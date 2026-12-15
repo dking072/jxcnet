@@ -1,0 +1,186 @@
+{
+ "frames": [
+  "w64_esmd_s0_0000",
+  "w64_esmd_t0_0000",
+  "w64_thermal_0000",
+  "w64_zenodo_density_0000"
+ ],
+ "arms": [
+  {
+   "arm": "both learned (production)",
+   "xc_spec": "production",
+   "x_spec": "production",
+   "frames": 4,
+   "s0_force_rmse": 19.001004343893797,
+   "s0_energy_offset_mha_per_water": 0.28941765141166087,
+   "s0_energy_spread_mha_per_water": 0.021095109573972863,
+   "s0_net_force_mean": 37.187167964946816,
+   "per_frame": [
+    {
+     "record": "w64_esmd_s0_0000",
+     "s0": 16.902412837375493,
+     "energy_mha_per_water": 0.2939285443268602,
+     "s0_cycles": 9,
+     "scf_seconds": 1.99
+    },
+    {
+     "record": "w64_esmd_t0_0000",
+     "s0": 15.759868511701532,
+     "energy_mha_per_water": 0.30007114637342625,
+     "s0_cycles": 22,
+     "scf_seconds": 2.85
+    },
+    {
+     "record": "w64_thermal_0000",
+     "s0": 15.185989262061522,
+     "energy_mha_per_water": 0.3095048462640193,
+     "s0_cycles": 23,
+     "scf_seconds": 2.97
+    },
+    {
+     "record": "w64_zenodo_density_0000",
+     "s0": 26.066710172325898,
+     "energy_mha_per_water": 0.2541660686823377,
+     "s0_cycles": 10,
+     "scf_seconds": 1.61
+    }
+   ]
+  },
+  {
+   "arm": "learned semilocal, exact exchange",
+   "xc_spec": "production",
+   "x_spec": "exact",
+   "frames": 4,
+   "s0_force_rmse": 11.282708222677664,
+   "s0_energy_offset_mha_per_water": -0.27999854377913636,
+   "s0_energy_spread_mha_per_water": 0.04152256120281812,
+   "s0_net_force_mean": 37.613338694706364,
+   "per_frame": [
+    {
+     "record": "w64_esmd_s0_0000",
+     "s0": 9.632238353128361,
+     "energy_mha_per_water": -0.2660405019234702,
+     "s0_cycles": 22,
+     "scf_seconds": 144.29
+    },
+    {
+     "record": "w64_esmd_t0_0000",
+     "s0": 8.34053235064042,
+     "energy_mha_per_water": -0.2532836025324059,
+     "s0_cycles": 17,
+     "scf_seconds": 193.16
+    },
+    {
+     "record": "w64_thermal_0000",
+     "s0": 8.278213803960758,
+     "energy_mha_per_water": -0.24953724226861596,
+     "s0_cycles": 6,
+     "scf_seconds": 39.57
+    },
+    {
+     "record": "w64_zenodo_density_0000",
+     "s0": 16.683066264469186,
+     "energy_mha_per_water": -0.3511328283920534,
+     "s0_cycles": 10,
+     "scf_seconds": 42.31
+    }
+   ]
+  },
+  {
+   "arm": "dense standard semilocal, learned exchange",
+   "xc_spec": "ref_o75h50_a302",
+   "x_spec": "production",
+   "frames": 4,
+   "s0_force_rmse": 16.243613298353953,
+   "s0_energy_offset_mha_per_water": 0.5703135294323758,
+   "s0_energy_spread_mha_per_water": 0.020163785983716813,
+   "s0_net_force_mean": 35.232142430699945,
+   "per_frame": [
+    {
+     "record": "w64_esmd_s0_0000",
+     "s0": 14.74828881611351,
+     "energy_mha_per_water": 0.5618279361598866,
+     "s0_cycles": 25,
+     "scf_seconds": 21.66
+    },
+    {
+     "record": "w64_esmd_t0_0000",
+     "s0": 12.951347464200087,
+     "energy_mha_per_water": 0.5547721147287632,
+     "s0_cycles": 53,
+     "scf_seconds": 46.21
+    },
+    {
+     "record": "w64_thermal_0000",
+     "s0": 12.757428146583315,
+     "energy_mha_per_water": 0.5596982504165737,
+     "s0_cycles": 20,
+     "scf_seconds": 17.34
+    },
+    {
+     "record": "w64_zenodo_density_0000",
+     "s0": 22.525951586751415,
+     "energy_mha_per_water": 0.6049558164242796,
+     "s0_cycles": 9,
+     "scf_seconds": 11.16
+    }
+   ]
+  },
+  {
+   "arm": "dense standard semilocal, exact exchange",
+   "xc_spec": "ref_o75h50_a302",
+   "x_spec": "exact",
+   "frames": 4,
+   "s0_force_rmse": 1.7916984744388535,
+   "s0_energy_offset_mha_per_water": 0.0009293960534506596,
+   "s0_energy_spread_mha_per_water": 0.0008311061632246057,
+   "s0_net_force_mean": 35.9049916023201,
+   "per_frame": [
+    {
+     "record": "w64_esmd_s0_0000",
+     "s0": 1.9304543322617411,
+     "energy_mha_per_water": 0.0017341050053687468,
+     "s0_cycles": 9,
+     "scf_seconds": 72.36
+    },
+    {
+     "record": "w64_esmd_t0_0000",
+     "s0": 1.9331522553737184,
+     "energy_mha_per_water": 0.0014614668124579566,
+     "s0_cycles": 9,
+     "scf_seconds": 58.42
+    },
+    {
+     "record": "w64_thermal_0000",
+     "s0": 1.5484514111727492,
+     "energy_mha_per_water": 0.0009461353940309891,
+     "s0_cycles": 7,
+     "scf_seconds": 75.86
+    },
+    {
+     "record": "w64_zenodo_density_0000",
+     "s0": 1.726064989813119,
+     "energy_mha_per_water": -0.00042412299805505427,
+     "s0_cycles": 21,
+     "scf_seconds": 125.23
+    }
+   ]
+  }
+ ],
+ "self_consistent_contributions": {
+  "frames": 4,
+  "semilocal_rms": 11.28046062051591,
+  "exchange_rms": 16.1840978462372,
+  "both_rms": 19.032933471362814,
+  "quadrature_sum": 19.727488814027744,
+  "vector_sum_rms": 19.046626729021213,
+  "non_additivity_rms": 0.10554637496237256,
+  "semilocal_exchange_correlation": -0.07230290147852127,
+  "energy_mha_per_water": {
+   "semilocal": -0.280927939832587,
+   "exchange": 0.5693841333789251,
+   "both": 0.2884882553582102,
+   "non_additivity": 3.206181187209722e-05
+  }
+ }
+}

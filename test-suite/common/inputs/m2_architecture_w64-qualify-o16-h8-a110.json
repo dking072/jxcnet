@@ -1,0 +1,161 @@
+{
+  "schema": "w64-cold-mljxc-architecture-v1",
+  "initialization": "fresh constructors; identity direct CDF; no learned state imported",
+  "seed": 20260914,
+  "grid_rule": "w64-qualify-o16-h8-a110",
+  "encoder_layers": 4,
+  "encoder_channels": 64,
+  "encoder_mmax": 2,
+  "architecture": {
+    "adaptive_config": {
+      "backbone": "equiformer-v3",
+      "radial_mode": "residual",
+      "radial_chart": "quantile",
+      "quantile_bins": 8,
+      "quantile_direct_scale": false,
+      "quantile_direct_parameters": true,
+      "quantile_height_logit_bound": 2.0,
+      "quantile_derivative_log_bound": 1.3862943611198906,
+      "quantile_scale_log_bound": 1.3862943611198906,
+      "l_max": 6,
+      "feature_widths": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "cutoff_angstrom": 5.0,
+      "average_neighbors": 8.0,
+      "seed": 20260914,
+      "slot_embedding_channels": 24,
+      "resolution_embedding_channels": 0,
+      "weight_hidden_channels": 192,
+      "residual_log_scale": 1.0,
+      "spoke_field_scale": 0.05,
+      "normalize_equivariant_features": true,
+      "canonical_feature_mixing": false,
+      "learned_global_moment_frame": false,
+      "enable_isotropic_residual": true,
+      "base_radii_trainable": true,
+      "direct_spokes": false,
+      "tie_direct_spoke_evaluations": false,
+      "enable_frame_id_embedding": false,
+      "density_derivative_floor": 1e-18,
+      "elements": [
+        1,
+        6,
+        8
+      ],
+      "enable_frame_rotation": true,
+      "frame_epsilon": 1e-10,
+      "frame_mode": "atom-feature-l1-l2",
+      "frame_maximum_angle_degrees": 20.0,
+      "frame_symmetry_threshold": 0.1,
+      "frame_seed_scale": 0.03333333333333333,
+      "frame_output_scale": 0.1,
+      "frame_moment_channels": 3,
+      "frame_moment_hierarchy": 0.125,
+      "frame_degeneracy_threshold": 1e-06,
+      "frame_sg1_degeneracy_tau": 0.001,
+      "frame_learned_degeneracy_tau": 0.001,
+      "frame_laboratory_salt_scale": 0.0001,
+      "frame_gs_degeneracy_tau": 0.3,
+      "frame_gs_salt_scale": 1.0,
+      "frame_gs_salt_floor_fraction": 1.0,
+      "frame_axis_samples": 4,
+      "frame_isotropic_samples": 8,
+      "protected_core_shells": [
+        0,
+        0,
+        0
+      ],
+      "xc_reweight_mode": "none",
+      "direct_xc_reweights": false,
+      "condition_direct_xc_reweights": false,
+      "minimum_xc_reweight": 0.5,
+      "maximum_xc_reweight": 2.0,
+      "measure_down_channels": 8,
+      "measure_radial_channels": 8,
+      "measure_hidden_channels": 128,
+      "residual_energy_mode": "none",
+      "residual_backbone_mode": "shared",
+      "residual_backbone_initialization": "copy",
+      "residual_down_channels": 8,
+      "residual_radial_channels": 8,
+      "residual_point_channels": 16,
+      "residual_l_max": 3,
+      "residual_cycles": 1,
+      "residual_message_layers": 1,
+      "residual_hidden_channels": 128,
+      "residual_energy_scale_ha": 0.01,
+      "state_conditioning": "none",
+      "state_conditioning_scale": 0.05
+    },
+    "parent_rule": {
+      "name": "r7-screen-heavy16-h8-a50",
+      "hydrogen": {
+        "radial_shells": 8,
+        "angular_points": 50
+      },
+      "carbon": {
+        "radial_shells": 16,
+        "angular_points": 50
+      },
+      "oxygen": {
+        "radial_shells": 16,
+        "angular_points": 50
+      },
+      "pruning": "none",
+      "shell_angular_fractions": null,
+      "shell_angular_counts": null,
+      "alignment": 1
+    }
+  },
+  "learned_j": {
+    "j_channels": 64,
+    "j_layers": 3,
+    "j_backbone_lmax": 4,
+    "j_m_max": 2,
+    "j_radial_channels": 48,
+    "j_attention_hidden_channels": 32,
+    "j_attention_heads": 4,
+    "j_ffn_hidden_channels": 384,
+    "j_edge_channels": 64,
+    "density_lmax": 4,
+    "local_rank": 96,
+    "j_cutoff_angstrom": 5.0,
+    "pair_cutoff_bohr": 6.0,
+    "force_isotropic_kernel_scale": 0.0,
+    "force_anisotropic_kernel_scale": 0.0,
+    "force_pair_kernel_scale": 0.0,
+    "force_pair_cutoff_bohr": 6.0,
+    "pair_kernel_envelope": "c2-only",
+    "range_separation_omega_bohr_inverse": 0.5,
+    "long_range_maximum_degree": 4,
+    "k_cutoff": 6.0,
+    "periodic_joint_neutral_reference": true,
+    "periodic_reference_couple_to_multipoles": false
+  },
+  "deployment_rule": {
+    "name": "w64-qualify-o16-h8-a110",
+    "hydrogen": {
+      "radial_shells": 8,
+      "angular_points": 110
+    },
+    "carbon": {
+      "radial_shells": 16,
+      "angular_points": 110
+    },
+    "oxygen": {
+      "radial_shells": 16,
+      "angular_points": 110
+    },
+    "pruning": "none",
+    "shell_angular_fractions": null,
+    "shell_angular_counts": null,
+    "alignment": 1
+  }
+}

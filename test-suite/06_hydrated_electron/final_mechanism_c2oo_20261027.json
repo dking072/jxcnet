@@ -1,0 +1,1417 @@
+{
+ "note": "101 trajectories of the water model; crossing: gap below 0.2 eV.",
+ "model_summary": {
+  "label": "fast runtime",
+  "trajectories": 101,
+  "finished": 101,
+  "crossed": 96,
+  "stayed_s1": 5,
+  "HAT": {
+   "count": 53,
+   "fraction": 0.525,
+   "mean_time_fs": 25.6,
+   "median_time_fs": 16.0
+  },
+  "HAT_cavity": {
+   "count": 27,
+   "fraction": 0.267,
+   "mean_time_fs": 12.6,
+   "median_time_fs": 13.0
+  },
+  "HAT_H3O": {
+   "count": 26,
+   "fraction": 0.257,
+   "mean_time_fs": 39.1,
+   "median_time_fs": 23.0
+  },
+  "PCET": {
+   "count": 43,
+   "fraction": 0.426,
+   "mean_time_fs": 297.0,
+   "median_time_fs": 266.0
+  },
+  "orbital_definition": {
+   "HAT": 54,
+   "PCET": 42
+  },
+  "vertical_ev": {
+   "mean": 7.969,
+   "sd": 0.197
+  }
+ },
+ "reference_summary": {
+  "label": "CP2K ROKS (deposited)",
+  "trajectories": 101,
+  "finished": 101,
+  "crossed": 99,
+  "stayed_s1": 2,
+  "HAT": {
+   "count": 53,
+   "fraction": 0.525,
+   "mean_time_fs": 26.2,
+   "median_time_fs": 14.0
+  },
+  "HAT_cavity": {
+   "count": 26,
+   "fraction": 0.257,
+   "mean_time_fs": 11.7,
+   "median_time_fs": 11.5
+  },
+  "HAT_H3O": {
+   "count": 27,
+   "fraction": 0.267,
+   "mean_time_fs": 40.2,
+   "median_time_fs": 26.0
+  },
+  "PCET": {
+   "count": 46,
+   "fraction": 0.455,
+   "mean_time_fs": 406.8,
+   "median_time_fs": 368.8
+  },
+  "vertical_ev": {
+   "mean": 8.066,
+   "sd": 0.194
+  }
+ },
+ "paired": {
+  "n_both_crossed": 94,
+  "mechanism_agreement": 0.798,
+  "discordant_model_hat_reference_pcet": 10,
+  "discordant_model_pcet_reference_hat": 9,
+  "mcnemar_exact_p": 1.0,
+  "model_hat": 0.564,
+  "model_hat_cavity": 0.287,
+  "model_hat_h3o": 0.277,
+  "model_pcet": 0.436,
+  "reference_hat": 0.553,
+  "reference_hat_cavity": 0.266,
+  "reference_hat_h3o": 0.287,
+  "reference_pcet": 0.447,
+  "rows": [
+   {
+    "id": 0,
+    "model": [
+     "PCET",
+     "PCET",
+     220.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     301.5
+    ]
+   },
+   {
+    "id": 1,
+    "model": [
+     "HAT",
+     "H3O",
+     16.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     20.0
+    ]
+   },
+   {
+    "id": 2,
+    "model": [
+     "PCET",
+     "PCET",
+     374.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     464.0
+    ]
+   },
+   {
+    "id": 3,
+    "model": [
+     "PCET",
+     "PCET",
+     297.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     443.0
+    ]
+   },
+   {
+    "id": 4,
+    "model": [
+     "PCET",
+     "PCET",
+     354.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     437.0
+    ]
+   },
+   {
+    "id": 5,
+    "model": [
+     "HAT",
+     "H3O",
+     30.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     29.0
+    ]
+   },
+   {
+    "id": 6,
+    "model": [
+     "PCET",
+     "PCET",
+     510.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     558.5
+    ]
+   },
+   {
+    "id": 7,
+    "model": [
+     "PCET",
+     "PCET",
+     199.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     352.5
+    ]
+   },
+   {
+    "id": 8,
+    "model": [
+     "PCET",
+     "PCET",
+     353.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     756.5
+    ]
+   },
+   {
+    "id": 9,
+    "model": [
+     "PCET",
+     "PCET",
+     242.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     505.5
+    ]
+   },
+   {
+    "id": 10,
+    "model": [
+     "HAT",
+     "H3O",
+     30.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     7.5
+    ]
+   },
+   {
+    "id": 11,
+    "model": [
+     "PCET",
+     "PCET",
+     175.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     897.0
+    ]
+   },
+   {
+    "id": 12,
+    "model": [
+     null,
+     null,
+     1000.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     291.5
+    ]
+   },
+   {
+    "id": 13,
+    "model": [
+     "HAT",
+     "H3O",
+     78.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     216.5
+    ]
+   },
+   {
+    "id": 14,
+    "model": [
+     "PCET",
+     "PCET",
+     267.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     510.0
+    ]
+   },
+   {
+    "id": 15,
+    "model": [
+     "HAT",
+     "cavity",
+     16.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     23.0
+    ]
+   },
+   {
+    "id": 16,
+    "model": [
+     "PCET",
+     "PCET",
+     100.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     39.0
+    ]
+   },
+   {
+    "id": 17,
+    "model": [
+     "PCET",
+     "PCET",
+     733.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     19.0
+    ]
+   },
+   {
+    "id": 18,
+    "model": [
+     "HAT",
+     "cavity",
+     12.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     29.0
+    ]
+   },
+   {
+    "id": 19,
+    "model": [
+     "HAT",
+     "H3O",
+     10.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     10.5
+    ]
+   },
+   {
+    "id": 20,
+    "model": [
+     "HAT",
+     "cavity",
+     15.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     17.5
+    ]
+   },
+   {
+    "id": 21,
+    "model": [
+     "HAT",
+     "cavity",
+     17.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     8.0
+    ]
+   },
+   {
+    "id": 22,
+    "model": [
+     "PCET",
+     "PCET",
+     179.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     653.5
+    ]
+   },
+   {
+    "id": 23,
+    "model": [
+     "PCET",
+     "PCET",
+     145.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     13.0
+    ]
+   },
+   {
+    "id": 24,
+    "model": [
+     "PCET",
+     "PCET",
+     233.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     226.0
+    ]
+   },
+   {
+    "id": 25,
+    "model": [
+     "HAT",
+     "cavity",
+     22.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     14.0
+    ]
+   },
+   {
+    "id": 26,
+    "model": [
+     "HAT",
+     "cavity",
+     15.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     21.0
+    ]
+   },
+   {
+    "id": 27,
+    "model": [
+     "PCET",
+     "PCET",
+     321.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     549.5
+    ]
+   },
+   {
+    "id": 28,
+    "model": [
+     "HAT",
+     "H3O",
+     42.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     8.0
+    ]
+   },
+   {
+    "id": 29,
+    "model": [
+     "HAT",
+     "H3O",
+     23.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     385.0
+    ]
+   },
+   {
+    "id": 30,
+    "model": [
+     "PCET",
+     "PCET",
+     199.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     503.0
+    ]
+   },
+   {
+    "id": 31,
+    "model": [
+     "HAT",
+     "H3O",
+     13.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     16.5
+    ]
+   },
+   {
+    "id": 32,
+    "model": [
+     "PCET",
+     "PCET",
+     398.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     266.0
+    ]
+   },
+   {
+    "id": 33,
+    "model": [
+     "HAT",
+     "H3O",
+     39.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     29.5
+    ]
+   },
+   {
+    "id": 34,
+    "model": [
+     "HAT",
+     "H3O",
+     13.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     13.0
+    ]
+   },
+   {
+    "id": 35,
+    "model": [
+     "HAT",
+     "cavity",
+     8.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     730.5
+    ]
+   },
+   {
+    "id": 36,
+    "model": [
+     "HAT",
+     "cavity",
+     9.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     637.0
+    ]
+   },
+   {
+    "id": 37,
+    "model": [
+     "HAT",
+     "H3O",
+     35.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     217.5
+    ]
+   },
+   {
+    "id": 38,
+    "model": [
+     "HAT",
+     "H3O",
+     12.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     349.0
+    ]
+   },
+   {
+    "id": 39,
+    "model": [
+     "HAT",
+     "H3O",
+     13.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     15.0
+    ]
+   },
+   {
+    "id": 40,
+    "model": [
+     "PCET",
+     "PCET",
+     539.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     906.5
+    ]
+   },
+   {
+    "id": 41,
+    "model": [
+     "PCET",
+     "PCET",
+     239.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     251.0
+    ]
+   },
+   {
+    "id": 42,
+    "model": [
+     "HAT",
+     "H3O",
+     9.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     9.0
+    ]
+   },
+   {
+    "id": 43,
+    "model": [
+     "HAT",
+     "H3O",
+     57.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     117.0
+    ]
+   },
+   {
+    "id": 44,
+    "model": [
+     "HAT",
+     "cavity",
+     14.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     15.0
+    ]
+   },
+   {
+    "id": 45,
+    "model": [
+     "HAT",
+     "cavity",
+     8.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     8.0
+    ]
+   },
+   {
+    "id": 46,
+    "model": [
+     "HAT",
+     "cavity",
+     10.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     10.5
+    ]
+   },
+   {
+    "id": 47,
+    "model": [
+     null,
+     null,
+     1000.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     12.0
+    ]
+   },
+   {
+    "id": 48,
+    "model": [
+     "PCET",
+     "PCET",
+     280.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     241.5
+    ]
+   },
+   {
+    "id": 49,
+    "model": [
+     "PCET",
+     "PCET",
+     187.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     428.0
+    ]
+   },
+   {
+    "id": 50,
+    "model": [
+     "HAT",
+     "cavity",
+     8.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     813.0
+    ]
+   },
+   {
+    "id": 51,
+    "model": [
+     "HAT",
+     "cavity",
+     16.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     242.0
+    ]
+   },
+   {
+    "id": 52,
+    "model": [
+     "PCET",
+     "PCET",
+     266.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     9.5
+    ]
+   },
+   {
+    "id": 53,
+    "model": [
+     "PCET",
+     "PCET",
+     105.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     621.5
+    ]
+   },
+   {
+    "id": 54,
+    "model": [
+     "PCET",
+     "PCET",
+     449.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     26.5
+    ]
+   },
+   {
+    "id": 55,
+    "model": [
+     "PCET",
+     "PCET",
+     228.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     147.0
+    ]
+   },
+   {
+    "id": 56,
+    "model": [
+     "HAT",
+     "H3O",
+     31.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     37.5
+    ]
+   },
+   {
+    "id": 57,
+    "model": [
+     "HAT",
+     "cavity",
+     8.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     8.5
+    ]
+   },
+   {
+    "id": 58,
+    "model": [
+     "HAT",
+     "cavity",
+     8.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     13.5
+    ]
+   },
+   {
+    "id": 59,
+    "model": [
+     "HAT",
+     "cavity",
+     16.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     16.5
+    ]
+   },
+   {
+    "id": 60,
+    "model": [
+     "PCET",
+     "PCET",
+     195.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     437.5
+    ]
+   },
+   {
+    "id": 61,
+    "model": [
+     "HAT",
+     "H3O",
+     22.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     26.0
+    ]
+   },
+   {
+    "id": 62,
+    "model": [
+     "HAT",
+     "H3O",
+     27.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     13.5
+    ]
+   },
+   {
+    "id": 63,
+    "model": [
+     "PCET",
+     "PCET",
+     402.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     29.0
+    ]
+   },
+   {
+    "id": 64,
+    "model": [
+     "HAT",
+     "cavity",
+     16.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     18.5
+    ]
+   },
+   {
+    "id": 65,
+    "model": [
+     "HAT",
+     "H3O",
+     101.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     127.0
+    ]
+   },
+   {
+    "id": 66,
+    "model": [
+     "PCET",
+     "PCET",
+     211.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     286.0
+    ]
+   },
+   {
+    "id": 67,
+    "model": [
+     "HAT",
+     "H3O",
+     19.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     21.5
+    ]
+   },
+   {
+    "id": 68,
+    "model": [
+     "PCET",
+     "PCET",
+     371.0
+    ],
+    "reference": [
+     null,
+     null,
+     1000.0
+    ]
+   },
+   {
+    "id": 69,
+    "model": [
+     "PCET",
+     "PCET",
+     178.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     31.0
+    ]
+   },
+   {
+    "id": 70,
+    "model": [
+     "PCET",
+     "PCET",
+     213.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     256.0
+    ]
+   },
+   {
+    "id": 71,
+    "model": [
+     null,
+     null,
+     1000.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     282.5
+    ]
+   },
+   {
+    "id": 72,
+    "model": [
+     "HAT",
+     "cavity",
+     13.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     14.0
+    ]
+   },
+   {
+    "id": 73,
+    "model": [
+     "HAT",
+     "H3O",
+     167.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     7.5
+    ]
+   },
+   {
+    "id": 74,
+    "model": [
+     "PCET",
+     "PCET",
+     292.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     419.5
+    ]
+   },
+   {
+    "id": 75,
+    "model": [
+     "PCET",
+     "PCET",
+     213.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     88.5
+    ]
+   },
+   {
+    "id": 76,
+    "model": [
+     "PCET",
+     "PCET",
+     674.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     291.0
+    ]
+   },
+   {
+    "id": 77,
+    "model": [
+     "PCET",
+     "PCET",
+     430.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     168.0
+    ]
+   },
+   {
+    "id": 78,
+    "model": [
+     "HAT",
+     "cavity",
+     11.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     12.5
+    ]
+   },
+   {
+    "id": 79,
+    "model": [
+     "PCET",
+     "PCET",
+     346.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     229.0
+    ]
+   },
+   {
+    "id": 80,
+    "model": [
+     "HAT",
+     "cavity",
+     8.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     10.0
+    ]
+   },
+   {
+    "id": 81,
+    "model": [
+     "PCET",
+     "PCET",
+     88.5
+    ],
+    "reference": [
+     null,
+     null,
+     1000.0
+    ]
+   },
+   {
+    "id": 82,
+    "model": [
+     "PCET",
+     "PCET",
+     591.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     307.0
+    ]
+   },
+   {
+    "id": 83,
+    "model": [
+     "HAT",
+     "H3O",
+     21.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     13.5
+    ]
+   },
+   {
+    "id": 84,
+    "model": [
+     "HAT",
+     "cavity",
+     13.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     13.5
+    ]
+   },
+   {
+    "id": 85,
+    "model": [
+     "HAT",
+     "cavity",
+     16.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     10.5
+    ]
+   },
+   {
+    "id": 86,
+    "model": [
+     "HAT",
+     "cavity",
+     7.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     7.5
+    ]
+   },
+   {
+    "id": 87,
+    "model": [
+     "PCET",
+     "PCET",
+     267.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     322.0
+    ]
+   },
+   {
+    "id": 88,
+    "model": [
+     "HAT",
+     "H3O",
+     18.5
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     30.0
+    ]
+   },
+   {
+    "id": 89,
+    "model": [
+     "HAT",
+     "cavity",
+     13.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     15.0
+    ]
+   },
+   {
+    "id": 90,
+    "model": [
+     "HAT",
+     "cavity",
+     17.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     419.5
+    ]
+   },
+   {
+    "id": 91,
+    "model": [
+     "PCET",
+     "PCET",
+     366.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     9.5
+    ]
+   },
+   {
+    "id": 92,
+    "model": [
+     "HAT",
+     "cavity",
+     9.5
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     9.5
+    ]
+   },
+   {
+    "id": 93,
+    "model": [
+     "HAT",
+     "cavity",
+     10.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     11.0
+    ]
+   },
+   {
+    "id": 94,
+    "model": [
+     null,
+     null,
+     1000.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     455.0
+    ]
+   },
+   {
+    "id": 95,
+    "model": [
+     "PCET",
+     "PCET",
+     197.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     451.5
+    ]
+   },
+   {
+    "id": 96,
+    "model": [
+     "HAT",
+     "H3O",
+     19.0
+    ],
+    "reference": [
+     "HAT",
+     "H3O",
+     32.5
+    ]
+   },
+   {
+    "id": 97,
+    "model": [
+     null,
+     null,
+     1000.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     256.5
+    ]
+   },
+   {
+    "id": 98,
+    "model": [
+     "HAT",
+     "H3O",
+     143.5
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     268.5
+    ]
+   },
+   {
+    "id": 99,
+    "model": [
+     "PCET",
+     "PCET",
+     135.0
+    ],
+    "reference": [
+     "PCET",
+     "PCET",
+     174.5
+    ]
+   },
+   {
+    "id": 100,
+    "model": [
+     "HAT",
+     "H3O",
+     20.0
+    ],
+    "reference": [
+     "HAT",
+     "cavity",
+     8.0
+    ]
+   }
+  ]
+ },
+ "vertical": {
+  "n": 101,
+  "model_mean": 7.96868519925614,
+  "model_sd": 0.1973781904458765,
+  "reference_mean": 8.066450085643558,
+  "reference_sd": 0.1935575845424707,
+  "mean_difference": -0.09776488638741733,
+  "sd_difference": 0.11641037949045621,
+  "correlation": 0.8228357868149113
+ }
+}

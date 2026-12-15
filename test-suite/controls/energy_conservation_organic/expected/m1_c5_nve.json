@@ -1,0 +1,52 @@
+{
+ "qm9_000121": {
+  "atoms": 13,
+  "steps": 10000,
+  "time_ps": 5.0,
+  "slope_mha_per_ps": -0.0014039106938447676,
+  "slope_per_ps_window": [
+   0.006401223798390387,
+   -0.0005269285539047761,
+   -0.004386896951624131,
+   -0.007059246173616507,
+   0.008317750961781853
+  ],
+  "fluctuation_rms_mha": 0.009150302906973487,
+  "max_abs_drift_mha": 0.057227,
+  "final_drift_mha": 0.0229882,
+  "step_mismatch_median_uha": 0.5231250000000001,
+  "step_mismatch_max_uha": 2.7125,
+  "step_mismatch_sum_mha": 0.0003610823500000042,
+  "temperature_mean_k": 116.48229510224962,
+  "temperature_sd_k": 12.918978798932356,
+  "step_s_median": 0.76,
+  "step_s_max": 14.8,
+  "scf_restarts": 0,
+  "fock_builds_median": 10.0
+ },
+ "qm9_000568": {
+  "atoms": 16,
+  "steps": 10000,
+  "time_ps": 5.0,
+  "slope_mha_per_ps": -0.0005330212750146395,
+  "slope_per_ps_window": [
+   0.007173868081244072,
+   -0.009404959265621923,
+   -0.016339653424236933,
+   0.019098079795766457,
+   0.009452159973160278
+  ],
+  "fluctuation_rms_mha": 0.01556281288499319,
+  "max_abs_drift_mha": 0.0896222,
+  "final_drift_mha": 0.0355787,
+  "step_mismatch_median_uha": 0.525795,
+  "step_mismatch_max_uha": 3.8122000000000003,
+  "step_mismatch_sum_mha": -0.011647480840000002,
+  "temperature_mean_k": 125.46635064200173,
+  "temperature_sd_k": 21.625443539459305,
+  "step_s_median": 0.87,
+  "step_s_max": 13.34,
+  "scf_restarts": 0,
+  "fock_builds_median": 10.0
+ }
+}

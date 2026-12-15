@@ -1,0 +1,16 @@
+# Control D (M2 observables): the 11 A1 frames (S0) and the four exact-ROKS start frames (S1); controls_m2_runtime
+# --task-list with --observables --density-error [--s1]. record (rel. to $RECORDS)  exact S1 (rel. to $ROKS_REF) or -  xc  x
+thermal/w64_thermal_0003.npz - - -
+esmd_t0/w64_esmd_t0_0000.npz start_esmd_t0_exact.pt - -
+esmd_s0/w64_esmd_s0_0002.npz - - -
+zenodo_density/w64_zenodo_density_0006.npz - - -
+zenodo_near1g/w64_zenodo_near1g_0000.npz - - -
+hbond_defect/w64_hbond_defect_0000.npz - - -
+ion_pair/w64_ion_pair_0000.npz - - -
+oh_stretch/w64_oh_stretch_0002.npz - - -
+proton_shared/w64_proton_shared_0005.npz - - -
+thermal/w64_thermal_0004.npz - - -
+compressed_oo/w64_compressed_oo_0000.npz - - -
+thermal/w64_thermal_0000.npz start_thermal_exact.pt - -
+zenodo_density/w64_zenodo_density_0000.npz start_zenodo_density_exact.pt - -
+esmd_s0/w64_esmd_s0_0000.npz start_esmd_s0_exact.pt - -

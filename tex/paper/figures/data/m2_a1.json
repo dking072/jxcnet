@@ -1,0 +1,4705 @@
+{
+ "semilocal": {
+  "specs": [
+   {
+    "spec": "cold_o12h5a50d31",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 283.33333333333337,
+    "energy_offset_mha_per_water": -0.6622582404320696,
+    "energy_spread_mha_per_water": 0.5467405953603834,
+    "energy_abs_max_mha_per_water": 1.8490532119059822,
+    "ov_rmse_mha": 0.29189023108625467,
+    "seconds": 0.8654545454545454,
+    "force_rmse_mev_per_ang": 614.4359624600789,
+    "force_max_mev_per_ang": 2783.4475760142946,
+    "net_force_mev_per_ang_mean": 0.13300449350277613,
+    "electron_error_mean": 0.15317268954138089,
+    "electron_error_max": 0.36745134978013994
+   },
+   {
+    "spec": "cold_o12h5a86d31",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 487.33333333333326,
+    "energy_offset_mha_per_water": -0.677289646940693,
+    "energy_spread_mha_per_water": 0.5135163215132252,
+    "energy_abs_max_mha_per_water": 1.8210448754731878,
+    "ov_rmse_mha": 0.2912868506028069,
+    "seconds": 1.1118181818181816,
+    "force_rmse_mev_per_ang": 610.9146813731021,
+    "force_max_mev_per_ang": 2780.407930465974,
+    "net_force_mev_per_ang_mean": 0.21985662843059092,
+    "electron_error_mean": 0.15979089492762713,
+    "electron_error_max": 0.3597815949318601
+   },
+   {
+    "spec": "cold_o12h5a110d31",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 623.3333333333333,
+    "energy_offset_mha_per_water": -0.673355250213372,
+    "energy_spread_mha_per_water": 0.5121526889141729,
+    "energy_abs_max_mha_per_water": 1.8119362488224766,
+    "ov_rmse_mha": 0.29124935398966023,
+    "seconds": 1.3218181818181818,
+    "force_rmse_mev_per_ang": 610.5265513327302,
+    "force_max_mev_per_ang": 2774.938616666536,
+    "net_force_mev_per_ang_mean": 0.2582095561982347,
+    "electron_error_mean": 0.15875164730771407,
+    "electron_error_max": 0.36041080872655584
+   },
+   {
+    "spec": "cold_o10h4a146d21",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 681.3333333333333,
+    "energy_offset_mha_per_water": 7.477209640203154,
+    "energy_spread_mha_per_water": 1.2877720491158438,
+    "energy_abs_max_mha_per_water": 8.71749753683515,
+    "ov_rmse_mha": 0.6630546336151683,
+    "seconds": 1.329090909090909,
+    "force_rmse_mev_per_ang": 1692.038253085804,
+    "force_max_mev_per_ang": 4952.490590699248,
+    "net_force_mev_per_ang_mean": 0.34271642162986754,
+    "electron_error_mean": -2.4729283955214885,
+    "electron_error_max": 2.7210112075641746
+   },
+   {
+    "spec": "cold_o12h5a146d31",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 827.3333333333335,
+    "energy_offset_mha_per_water": -0.6732146052813884,
+    "energy_spread_mha_per_water": 0.5122364914811605,
+    "energy_abs_max_mha_per_water": 1.8143021312333474,
+    "ov_rmse_mha": 0.2912114150372614,
+    "seconds": 1.4872727272727269,
+    "force_rmse_mev_per_ang": 610.3995719880367,
+    "force_max_mev_per_ang": 2758.80982527409,
+    "net_force_mev_per_ang_mean": 0.30395839355320853,
+    "electron_error_mean": 0.15881606199873619,
+    "electron_error_max": 0.36116329358912935
+   },
+   {
+    "spec": "cold_o12h5a146d00",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 1070.6666666666665,
+    "energy_offset_mha_per_water": -1.61699039198826,
+    "energy_spread_mha_per_water": 0.5145289294414488,
+    "energy_abs_max_mha_per_water": 2.76285564598,
+    "ov_rmse_mha": 0.2902429225406534,
+    "seconds": 1.7354545454545454,
+    "force_rmse_mev_per_ang": 613.6414526201658,
+    "force_max_mev_per_ang": 2771.848710367286,
+    "net_force_mev_per_ang_mean": 0.30111197166455766,
+    "electron_error_mean": 0.3033782595258365,
+    "electron_error_max": 0.5054112344377018
+   },
+   {
+    "spec": "cold_o12h5a194d31",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 1099.3333333333335,
+    "energy_offset_mha_per_water": -0.6717640021772472,
+    "energy_spread_mha_per_water": 0.5123467171099043,
+    "energy_abs_max_mha_per_water": 1.8130770753717051,
+    "ov_rmse_mha": 0.2912059136573319,
+    "seconds": 1.7536363636363637,
+    "force_rmse_mev_per_ang": 610.4925966438568,
+    "force_max_mev_per_ang": 2759.1596166497307,
+    "net_force_mev_per_ang_mean": 0.4150375821396167,
+    "electron_error_mean": 0.1575524170163941,
+    "electron_error_max": 0.3621721997312761
+   },
+   {
+    "spec": "cold_o16h8a146d42",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 1168.0,
+    "energy_offset_mha_per_water": 2.0534185934344618,
+    "energy_spread_mha_per_water": 0.1396040838096153,
+    "energy_abs_max_mha_per_water": 2.335449560741054,
+    "ov_rmse_mha": 0.04508481021924905,
+    "seconds": 1.8518181818181818,
+    "force_rmse_mev_per_ang": 83.38848692480055,
+    "force_max_mev_per_ang": 481.2074300467988,
+    "net_force_mev_per_ang_mean": 0.37714385242677406,
+    "electron_error_mean": -0.4915677175150005,
+    "electron_error_max": 0.5598724395149475
+   },
+   {
+    "spec": "cold_o16h8a194d42",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 1552.0,
+    "energy_offset_mha_per_water": 2.05461032720633,
+    "energy_spread_mha_per_water": 0.14040085631533294,
+    "energy_abs_max_mha_per_water": 2.3388526912975216,
+    "ov_rmse_mha": 0.04505115671144272,
+    "seconds": 2.251818181818182,
+    "force_rmse_mev_per_ang": 83.1555203355345,
+    "force_max_mev_per_ang": 476.74396142172696,
+    "net_force_mev_per_ang_mean": 0.5083788015423839,
+    "electron_error_mean": -0.4925454821816402,
+    "electron_error_max": 0.560689913722058
+   },
+   {
+    "spec": "cold_o12h5a302d31",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 1711.333333333333,
+    "energy_offset_mha_per_water": -0.6715581767992534,
+    "energy_spread_mha_per_water": 0.5118040788483122,
+    "energy_abs_max_mha_per_water": 1.812192280318925,
+    "ov_rmse_mha": 0.2912062485108043,
+    "seconds": 2.5118181818181817,
+    "force_rmse_mev_per_ang": 610.44098205045,
+    "force_max_mev_per_ang": 2754.1880568893475,
+    "net_force_mev_per_ang_mean": 0.5753553150363131,
+    "electron_error_mean": 0.15752595451109838,
+    "electron_error_max": 0.360701219218754
+   },
+   {
+    "spec": "cold_o20h10a302d53",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 2919.333333333333,
+    "energy_offset_mha_per_water": 5.803386691376478,
+    "energy_spread_mha_per_water": 0.08102684856259676,
+    "energy_abs_max_mha_per_water": 5.965838382107513,
+    "ov_rmse_mha": 0.08556532951164136,
+    "seconds": 3.580000000000001,
+    "force_rmse_mev_per_ang": 93.18279476001368,
+    "force_max_mev_per_ang": 441.27239066640095,
+    "net_force_mev_per_ang_mean": 0.7865608267346992,
+    "electron_error_mean": -1.0300787225449013,
+    "electron_error_max": 1.0543739840737203
+   },
+   {
+    "spec": "trunk_continue_revpbe",
+    "family": "other",
+    "frames": 4,
+    "points_per_atom": 827.3333333333334,
+    "energy_offset_mha_per_water": -1.874079037705978,
+    "energy_spread_mha_per_water": 0.011094389441207914,
+    "energy_abs_max_mha_per_water": 1.8900685137461792,
+    "ov_rmse_mha": 0.020906346819650104,
+    "seconds": 1.57,
+    "force_rmse_mev_per_ang": 10.485881035499409,
+    "force_max_mev_per_ang": 47.40974368887669,
+    "net_force_mev_per_ang_mean": 0.2914540195873035,
+    "electron_error_mean": 0.07921090367412376,
+    "electron_error_max": 0.08841063597913035
+   },
+   {
+    "spec": "perelem_mean_revpbe",
+    "family": "per-element",
+    "frames": 4,
+    "points_per_atom": 827.3333333333334,
+    "energy_offset_mha_per_water": 1.0979698460253928,
+    "energy_spread_mha_per_water": 0.11244346280559402,
+    "energy_abs_max_mha_per_water": 1.2573466941132594,
+    "ov_rmse_mha": 0.03835785976553465,
+    "seconds": 11.51,
+    "force_rmse_mev_per_ang": 43.108371279781366,
+    "force_max_mev_per_ang": 284.631785601051,
+    "net_force_mev_per_ang_mean": 0.18046442978022262,
+    "electron_error_mean": -0.3889261293212485,
+    "electron_error_max": 0.44701910419684054
+   },
+   {
+    "spec": "std_o6h3_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 152.0,
+    "energy_offset_mha_per_water": -48.5514915829184,
+    "energy_spread_mha_per_water": 3.0924796235782246,
+    "energy_abs_max_mha_per_water": 52.546025729335085,
+    "ov_rmse_mha": 1.7427002511643999,
+    "seconds": 19.432727272727274,
+    "force_rmse_mev_per_ang": 4218.498408939459,
+    "force_max_mev_per_ang": 13616.845998409868,
+    "net_force_mev_per_ang_mean": 0.08642229904688113,
+    "electron_error_mean": -1.1648630454987896,
+    "electron_error_max": 2.6265555715066853,
+    "points_per_element": {
+     "1": 114,
+     "8": 228
+    }
+   },
+   {
+    "spec": "std_o6h3_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 200.0,
+    "energy_offset_mha_per_water": -48.58812708470514,
+    "energy_spread_mha_per_water": 3.138250123061608,
+    "energy_abs_max_mha_per_water": 52.57070501235095,
+    "ov_rmse_mha": 1.7417456284121553,
+    "seconds": 0.5181818181818182,
+    "force_rmse_mev_per_ang": 4215.40939947469,
+    "force_max_mev_per_ang": 13657.120524965138,
+    "net_force_mev_per_ang_mean": 0.1257702743256142,
+    "electron_error_mean": -1.1506399345693539,
+    "electron_error_max": 2.5469331500101475,
+    "points_per_element": {
+     "1": 150,
+     "8": 300
+    }
+   },
+   {
+    "spec": "std_o8h4_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 202.66666666666669,
+    "energy_offset_mha_per_water": 44.610757280070686,
+    "energy_spread_mha_per_water": 3.4667222390563177,
+    "energy_abs_max_mha_per_water": 48.14770623407006,
+    "ov_rmse_mha": 1.1098391416360172,
+    "seconds": 1.2172727272727273,
+    "force_rmse_mev_per_ang": 4465.355734394985,
+    "force_max_mev_per_ang": 10680.971967696381,
+    "net_force_mev_per_ang_mean": 0.08386275442068275,
+    "electron_error_mean": -4.2438010785336,
+    "electron_error_max": 4.955339339453701,
+    "points_per_element": {
+     "1": 152,
+     "8": 304
+    }
+   },
+   {
+    "spec": "std_o10h5_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 253.33333333333337,
+    "energy_offset_mha_per_water": -2.590181471593804,
+    "energy_spread_mha_per_water": 1.6003988291237943,
+    "energy_abs_max_mha_per_water": 4.1384110071134295,
+    "ov_rmse_mha": 0.6881108364416183,
+    "seconds": 1.8127272727272725,
+    "force_rmse_mev_per_ang": 1903.9400837964542,
+    "force_max_mev_per_ang": 5139.310972722021,
+    "net_force_mev_per_ang_mean": 0.1382865701691218,
+    "electron_error_mean": 2.5496097281739427,
+    "electron_error_max": 2.925899274793437,
+    "points_per_element": {
+     "1": 190,
+     "8": 380
+    }
+   },
+   {
+    "spec": "std_o8h4_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 266.66666666666663,
+    "energy_offset_mha_per_water": 44.61797307288692,
+    "energy_spread_mha_per_water": 3.425706540904161,
+    "energy_abs_max_mha_per_water": 47.91800096819365,
+    "ov_rmse_mha": 1.1086002337143699,
+    "seconds": 1.0099999999999998,
+    "force_rmse_mev_per_ang": 4467.7037077473715,
+    "force_max_mev_per_ang": 10568.440328399607,
+    "net_force_mev_per_ang_mean": 0.1260925063564031,
+    "electron_error_mean": -4.243851314993932,
+    "electron_error_max": 4.845889116528326,
+    "points_per_element": {
+     "1": 200,
+     "8": 400
+    }
+   },
+   {
+    "spec": "std_o12h6_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 304.0,
+    "energy_offset_mha_per_water": 2.0480267286522906,
+    "energy_spread_mha_per_water": 0.917638352334008,
+    "energy_abs_max_mha_per_water": 3.1963187923502723,
+    "ov_rmse_mha": 0.3756939760204996,
+    "seconds": 0.6499999999999999,
+    "force_rmse_mev_per_ang": 1377.2076910980472,
+    "force_max_mev_per_ang": 4215.487708903453,
+    "net_force_mev_per_ang_mean": 0.13934402840702667,
+    "electron_error_mean": -0.9677632771391906,
+    "electron_error_max": 1.2909518293950555,
+    "points_per_element": {
+     "1": 228,
+     "8": 456
+    }
+   },
+   {
+    "spec": "std_o10h5_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 333.33333333333337,
+    "energy_offset_mha_per_water": -2.6052391527750065,
+    "energy_spread_mha_per_water": 1.605081933000766,
+    "energy_abs_max_mha_per_water": 4.232590054025209,
+    "ov_rmse_mha": 0.686548323916121,
+    "seconds": 0.6845454545454547,
+    "force_rmse_mev_per_ang": 1901.8258168028767,
+    "force_max_mev_per_ang": 5254.47556173074,
+    "net_force_mev_per_ang_mean": 0.157442195102424,
+    "electron_error_mean": 2.5707763938327264,
+    "electron_error_max": 2.9719831946481463,
+    "points_per_element": {
+     "1": 250,
+     "8": 500
+    }
+   },
+   {
+    "spec": "std_o6h3_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 344.0,
+    "energy_offset_mha_per_water": -48.61069638235276,
+    "energy_spread_mha_per_water": 3.0939930241518883,
+    "energy_abs_max_mha_per_water": 52.57100179572305,
+    "ov_rmse_mha": 1.7413140824434648,
+    "seconds": 0.5681818181818182,
+    "force_rmse_mev_per_ang": 4214.594496640287,
+    "force_max_mev_per_ang": 13665.72363897219,
+    "net_force_mev_per_ang_mean": 0.20660113141741376,
+    "electron_error_mean": -1.1340609618553066,
+    "electron_error_max": 2.5117718429177103,
+    "points_per_element": {
+     "1": 258,
+     "8": 516
+    }
+   },
+   {
+    "spec": "std_o15h8_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 392.66666666666663,
+    "energy_offset_mha_per_water": -4.366135865390061,
+    "energy_spread_mha_per_water": 0.40578304737589005,
+    "energy_abs_max_mha_per_water": 4.87868440944883,
+    "ov_rmse_mha": 0.13594875040435672,
+    "seconds": 1.7409090909090914,
+    "force_rmse_mev_per_ang": 489.4614920918976,
+    "force_max_mev_per_ang": 2005.2809498030902,
+    "net_force_mev_per_ang_mean": 0.1220253847932387,
+    "electron_error_mean": 0.5124111539113817,
+    "electron_error_max": 0.6783515477292212,
+    "points_per_element": {
+     "1": 304,
+     "8": 570
+    }
+   },
+   {
+    "spec": "std_o12h6_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 400.0,
+    "energy_offset_mha_per_water": 2.022215542624828,
+    "energy_spread_mha_per_water": 0.8839653568617674,
+    "energy_abs_max_mha_per_water": 3.197173883068949,
+    "ov_rmse_mha": 0.3711036833873665,
+    "seconds": 0.7154545454545453,
+    "force_rmse_mev_per_ang": 1374.2078485323668,
+    "force_max_mev_per_ang": 3984.2408388580116,
+    "net_force_mev_per_ang_mean": 0.16661083850124436,
+    "electron_error_mean": -0.9601242241078322,
+    "electron_error_max": 1.2139557739469637,
+    "points_per_element": {
+     "1": 300,
+     "8": 600
+    }
+   },
+   {
+    "spec": "std_o6h3_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 440.0,
+    "energy_offset_mha_per_water": -48.60913647250467,
+    "energy_spread_mha_per_water": 3.090683803599145,
+    "energy_abs_max_mha_per_water": 52.57974524297504,
+    "ov_rmse_mha": 1.741313853968502,
+    "seconds": 0.6836363636363636,
+    "force_rmse_mev_per_ang": 4214.367833815576,
+    "force_max_mev_per_ang": 13666.78421217397,
+    "net_force_mev_per_ang_mean": 0.26737393150541516,
+    "electron_error_mean": -1.134603979625121,
+    "electron_error_max": 2.5028784171531697,
+    "points_per_element": {
+     "1": 330,
+     "8": 660
+    }
+   },
+   {
+    "spec": "std_o8h4_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 458.66666666666674,
+    "energy_offset_mha_per_water": 44.59396462241015,
+    "energy_spread_mha_per_water": 3.4661028759133505,
+    "energy_abs_max_mha_per_water": 47.975754242302045,
+    "ov_rmse_mha": 1.1083610542671765,
+    "seconds": 0.8509090909090908,
+    "force_rmse_mev_per_ang": 4466.246572415457,
+    "force_max_mev_per_ang": 10655.919739143044,
+    "net_force_mev_per_ang_mean": 0.1575031904268463,
+    "electron_error_mean": -4.234975990657197,
+    "electron_error_max": 4.872535403759741,
+    "points_per_element": {
+     "1": 344,
+     "8": 688
+    }
+   },
+   {
+    "spec": "std_o20h10_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 506.66666666666674,
+    "energy_offset_mha_per_water": -1.6165805286634451,
+    "energy_spread_mha_per_water": 0.35162811448372405,
+    "energy_abs_max_mha_per_water": 2.018129258904988,
+    "ov_rmse_mha": 0.07263727000488539,
+    "seconds": 1.907272727272727,
+    "force_rmse_mev_per_ang": 182.6101119809423,
+    "force_max_mev_per_ang": 955.3983260874762,
+    "net_force_mev_per_ang_mean": 0.13073845928968855,
+    "electron_error_mean": 0.2841849577601,
+    "electron_error_max": 0.36432793348376435,
+    "points_per_element": {
+     "1": 380,
+     "8": 760
+    }
+   },
+   {
+    "spec": "std_o15h8_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 516.6666666666667,
+    "energy_offset_mha_per_water": -4.382258351639423,
+    "energy_spread_mha_per_water": 0.40584597585614735,
+    "energy_abs_max_mha_per_water": 5.008337359201143,
+    "ov_rmse_mha": 0.12703638404651196,
+    "seconds": 1.813636363636364,
+    "force_rmse_mev_per_ang": 476.25277605612604,
+    "force_max_mev_per_ang": 1761.2499744979873,
+    "net_force_mev_per_ang_mean": 0.16883042116784816,
+    "electron_error_mean": 0.5236285615530133,
+    "electron_error_max": 0.6273609367624431,
+    "points_per_element": {
+     "1": 400,
+     "8": 750
+    }
+   },
+   {
+    "spec": "std_o10h5_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 573.3333333333333,
+    "energy_offset_mha_per_water": -2.6119817743490503,
+    "energy_spread_mha_per_water": 1.5780451261935287,
+    "energy_abs_max_mha_per_water": 4.196418459344375,
+    "ov_rmse_mha": 0.686166170404031,
+    "seconds": 0.881818181818182,
+    "force_rmse_mev_per_ang": 1900.7535092963249,
+    "force_max_mev_per_ang": 5267.443676546743,
+    "net_force_mev_per_ang_mean": 0.245900737610381,
+    "electron_error_mean": 2.5733351894539696,
+    "electron_error_max": 2.9524700299458573,
+    "points_per_element": {
+     "1": 430,
+     "8": 860
+    }
+   },
+   {
+    "spec": "std_o6h3_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 584.0,
+    "energy_offset_mha_per_water": -48.60451989504657,
+    "energy_spread_mha_per_water": 3.0922198135801238,
+    "energy_abs_max_mha_per_water": 52.58053415609343,
+    "ov_rmse_mha": 1.7413224946976775,
+    "seconds": 0.8372727272727272,
+    "force_rmse_mev_per_ang": 4214.582202099367,
+    "force_max_mev_per_ang": 13651.710483748311,
+    "net_force_mev_per_ang_mean": 0.3060642347734344,
+    "electron_error_mean": -1.1389766902836207,
+    "electron_error_max": 2.50868588112877,
+    "points_per_element": {
+     "1": 438,
+     "8": 876
+    }
+   },
+   {
+    "spec": "std_o8h4_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 586.6666666666667,
+    "energy_offset_mha_per_water": 44.59908104849062,
+    "energy_spread_mha_per_water": 3.4677375118991227,
+    "energy_abs_max_mha_per_water": 47.98674483279841,
+    "ov_rmse_mha": 1.1083302152520902,
+    "seconds": 0.8745454545454546,
+    "force_rmse_mev_per_ang": 4466.259354812218,
+    "force_max_mev_per_ang": 10669.867684416695,
+    "net_force_mev_per_ang_mean": 0.14944982393896783,
+    "electron_error_mean": -4.2369973259689155,
+    "electron_error_max": 4.877930265942382,
+    "points_per_element": {
+     "1": 440,
+     "8": 880
+    }
+   },
+   {
+    "spec": "std_o20h10_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 666.6666666666667,
+    "energy_offset_mha_per_water": -1.6136740493487667,
+    "energy_spread_mha_per_water": 0.3744353600633346,
+    "energy_abs_max_mha_per_water": 2.03959970797829,
+    "ov_rmse_mha": 0.05687715529188925,
+    "seconds": 1.0745454545454545,
+    "force_rmse_mev_per_ang": 157.9389674098324,
+    "force_max_mev_per_ang": 841.1714392642057,
+    "net_force_mev_per_ang_mean": 0.15591098220387664,
+    "electron_error_mean": 0.2875390168835359,
+    "electron_error_max": 0.3635656282791615,
+    "points_per_element": {
+     "1": 500,
+     "8": 1000
+    }
+   },
+   {
+    "spec": "std_o12h6_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 688.0,
+    "energy_offset_mha_per_water": 2.0063824281395526,
+    "energy_spread_mha_per_water": 0.9220947898850415,
+    "energy_abs_max_mha_per_water": 3.252958286171559,
+    "ov_rmse_mha": 0.37019276238381593,
+    "seconds": 1.5772727272727274,
+    "force_rmse_mev_per_ang": 1372.3977043539921,
+    "force_max_mev_per_ang": 4024.2030726402318,
+    "net_force_mev_per_ang_mean": 0.21926325736021532,
+    "electron_error_mean": -0.9516725001305779,
+    "electron_error_max": 1.2226980035397332,
+    "points_per_element": {
+     "1": 516,
+     "8": 1032
+    }
+   },
+   {
+    "spec": "std_o10h5_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 733.3333333333333,
+    "energy_offset_mha_per_water": -2.6081630905402893,
+    "energy_spread_mha_per_water": 1.581882338228602,
+    "energy_abs_max_mha_per_water": 4.195477956363103,
+    "ov_rmse_mha": 0.6861586346597115,
+    "seconds": 1.079090909090909,
+    "force_rmse_mev_per_ang": 1900.731439743188,
+    "force_max_mev_per_ang": 5289.687774374732,
+    "net_force_mev_per_ang_mean": 0.3153218198801078,
+    "electron_error_mean": 2.571936505223076,
+    "electron_error_max": 2.9529264656941905,
+    "points_per_element": {
+     "1": 550,
+     "8": 1100
+    }
+   },
+   {
+    "spec": "std_o6h3_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 776.0,
+    "energy_offset_mha_per_water": -48.60137414594601,
+    "energy_spread_mha_per_water": 3.0903458573112887,
+    "energy_abs_max_mha_per_water": 52.57123369107841,
+    "ov_rmse_mha": 1.7413322494232724,
+    "seconds": 1.0527272727272725,
+    "force_rmse_mev_per_ang": 4214.674990798715,
+    "force_max_mev_per_ang": 13658.82706858772,
+    "net_force_mev_per_ang_mean": 0.38552595167392334,
+    "electron_error_mean": -1.141084705826286,
+    "electron_error_max": 2.5074872304460882,
+    "points_per_element": {
+     "1": 582,
+     "8": 1164
+    }
+   },
+   {
+    "spec": "std_o8h4_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 778.6666666666667,
+    "energy_offset_mha_per_water": 44.59780201493939,
+    "energy_spread_mha_per_water": 3.4697492410175625,
+    "energy_abs_max_mha_per_water": 47.9795818774913,
+    "ov_rmse_mha": 1.1083384105298697,
+    "seconds": 1.0963636363636367,
+    "force_rmse_mev_per_ang": 4466.416188688957,
+    "force_max_mev_per_ang": 10664.018259386723,
+    "net_force_mev_per_ang_mean": 0.22967533941222695,
+    "electron_error_mean": -4.236259848682354,
+    "electron_error_max": 4.872351427234435,
+    "points_per_element": {
+     "1": 584,
+     "8": 1168
+    }
+   },
+   {
+    "spec": "std_o12h6_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 880.0,
+    "energy_offset_mha_per_water": 2.0136291432273157,
+    "energy_spread_mha_per_water": 0.9250641427755537,
+    "energy_abs_max_mha_per_water": 3.258245700276774,
+    "ov_rmse_mha": 0.37018318377865306,
+    "seconds": 1.2554545454545456,
+    "force_rmse_mev_per_ang": 1372.560628526311,
+    "force_max_mev_per_ang": 3970.942011681565,
+    "net_force_mev_per_ang_mean": 0.29707788660510076,
+    "electron_error_mean": -0.955927300845386,
+    "electron_error_max": 1.226048963401979,
+    "points_per_element": {
+     "1": 660,
+     "8": 1320
+    }
+   },
+   {
+    "spec": "std_o30h20_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 886.6666666666665,
+    "energy_offset_mha_per_water": 0.012129309621497246,
+    "energy_spread_mha_per_water": 0.07286281283299421,
+    "energy_abs_max_mha_per_water": 0.15220001046900578,
+    "ov_rmse_mha": 0.0521457207945167,
+    "seconds": 1.5218181818181817,
+    "force_rmse_mev_per_ang": 101.34698123178477,
+    "force_max_mev_per_ang": 508.7397360691845,
+    "net_force_mev_per_ang_mean": 0.17805349855817187,
+    "electron_error_mean": -0.010467685869173238,
+    "electron_error_max": 0.07598289078129028,
+    "points_per_element": {
+     "1": 760,
+     "8": 1140
+    }
+   },
+   {
+    "spec": "std_o15h8_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 888.6666666666665,
+    "energy_offset_mha_per_water": -4.394314801306203,
+    "energy_spread_mha_per_water": 0.40818242834719193,
+    "energy_abs_max_mha_per_water": 5.007335106312905,
+    "ov_rmse_mha": 0.12567376798570098,
+    "seconds": 1.2872727272727271,
+    "force_rmse_mev_per_ang": 472.4479224458918,
+    "force_max_mev_per_ang": 1751.508101650278,
+    "net_force_mev_per_ang_mean": 0.24602610460450852,
+    "electron_error_mean": 0.5291425665699411,
+    "electron_error_max": 0.6452784595113599,
+    "points_per_element": {
+     "1": 688,
+     "8": 1290
+    }
+   },
+   {
+    "spec": "std_o10h5_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 973.3333333333335,
+    "energy_offset_mha_per_water": -2.6048296978987393,
+    "energy_spread_mha_per_water": 1.5816317905921797,
+    "energy_abs_max_mha_per_water": 4.188854259282948,
+    "ov_rmse_mha": 0.6861109353073943,
+    "seconds": 1.3190909090909093,
+    "force_rmse_mev_per_ang": 1900.7352031956468,
+    "force_max_mev_per_ang": 5281.70971384068,
+    "net_force_mev_per_ang_mean": 0.42107264911395403,
+    "electron_error_mean": 2.569620052999777,
+    "electron_error_max": 2.9488069372830523,
+    "points_per_element": {
+     "1": 730,
+     "8": 1460
+    }
+   },
+   {
+    "spec": "std_o8h4_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1034.6666666666665,
+    "energy_offset_mha_per_water": 44.5976446483754,
+    "energy_spread_mha_per_water": 3.471201935586692,
+    "energy_abs_max_mha_per_water": 47.977318188025194,
+    "ov_rmse_mha": 1.108333915424675,
+    "seconds": 1.3599999999999999,
+    "force_rmse_mev_per_ang": 4466.258240668653,
+    "force_max_mev_per_ang": 10656.700815307591,
+    "net_force_mev_per_ang_mean": 0.24722544019156756,
+    "electron_error_mean": -4.23641208467147,
+    "electron_error_max": 4.87097722208523,
+    "points_per_element": {
+     "1": 776,
+     "8": 1552
+    }
+   },
+   {
+    "spec": "std_o15h8_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1136.6666666666665,
+    "energy_offset_mha_per_water": -4.390146466283642,
+    "energy_spread_mha_per_water": 0.4127840212461016,
+    "energy_abs_max_mha_per_water": 5.012815967163853,
+    "ov_rmse_mha": 0.12558678392804537,
+    "seconds": 1.5518181818181818,
+    "force_rmse_mev_per_ang": 472.23801832118227,
+    "force_max_mev_per_ang": 1743.3233756128811,
+    "net_force_mev_per_ang_mean": 0.3264402538317712,
+    "electron_error_mean": 0.5277584493663053,
+    "electron_error_max": 0.6429842094072455,
+    "points_per_element": {
+     "1": 880,
+     "8": 1650
+    }
+   },
+   {
+    "spec": "std_o20h10_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1146.6666666666665,
+    "energy_offset_mha_per_water": -1.6294490357078912,
+    "energy_spread_mha_per_water": 0.3736848444978017,
+    "energy_abs_max_mha_per_water": 2.0704105791162775,
+    "ov_rmse_mha": 0.05194271431029252,
+    "seconds": 1.5827272727272723,
+    "force_rmse_mev_per_ang": 145.38697515628695,
+    "force_max_mev_per_ang": 834.2388275068494,
+    "net_force_mev_per_ang_mean": 0.2679087077115428,
+    "electron_error_mean": 0.2954559418709344,
+    "electron_error_max": 0.3867044599580822,
+    "points_per_element": {
+     "1": 860,
+     "8": 1720
+    }
+   },
+   {
+    "spec": "std_o30h20_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1166.6666666666665,
+    "energy_offset_mha_per_water": 0.0071017880019558725,
+    "energy_spread_mha_per_water": 0.07295512969745173,
+    "energy_abs_max_mha_per_water": 0.1213088863964984,
+    "ov_rmse_mha": 0.021759768545103114,
+    "seconds": 1.6772727272727272,
+    "force_rmse_mev_per_ang": 69.8012483259212,
+    "force_max_mev_per_ang": 346.9961711023131,
+    "net_force_mev_per_ang_mean": 0.28404557436267824,
+    "electron_error_mean": -0.0029554400589146016,
+    "electron_error_max": 0.05529374112114738,
+    "points_per_element": {
+     "1": 1000,
+     "8": 1500
+    }
+   },
+   {
+    "spec": "std_o12h6_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1168.0,
+    "energy_offset_mha_per_water": 2.012642187571326,
+    "energy_spread_mha_per_water": 0.9263600610515941,
+    "energy_abs_max_mha_per_water": 3.2493093280199226,
+    "ov_rmse_mha": 0.3701696393236045,
+    "seconds": 1.5418181818181815,
+    "force_rmse_mev_per_ang": 1372.5575156330572,
+    "force_max_mev_per_ang": 3976.977630011395,
+    "net_force_mev_per_ang_mean": 0.4198950992419857,
+    "electron_error_mean": -0.9554478568704833,
+    "electron_error_max": 1.2241379209852994,
+    "points_per_element": {
+     "1": 876,
+     "8": 1752
+    }
+   },
+   {
+    "spec": "std_o6h3_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1208.0,
+    "energy_offset_mha_per_water": -48.60261939460184,
+    "energy_spread_mha_per_water": 3.091248193914923,
+    "energy_abs_max_mha_per_water": 52.571586410366855,
+    "ov_rmse_mha": 1.7413242950487093,
+    "seconds": 1.471818181818182,
+    "force_rmse_mev_per_ang": 4214.627674370468,
+    "force_max_mev_per_ang": 13657.008274271155,
+    "net_force_mev_per_ang_mean": 0.5072677744374212,
+    "electron_error_mean": -1.1398275054021278,
+    "electron_error_max": 2.509544261961082,
+    "points_per_element": {
+     "1": 906,
+     "8": 1812
+    }
+   },
+   {
+    "spec": "std_o10h5_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1293.3333333333335,
+    "energy_offset_mha_per_water": -2.6036060118336963,
+    "energy_spread_mha_per_water": 1.5802739271912172,
+    "energy_abs_max_mha_per_water": 4.183592754553267,
+    "ov_rmse_mha": 0.6860978809158802,
+    "seconds": 1.6372727272727274,
+    "force_rmse_mev_per_ang": 1900.656298463464,
+    "force_max_mev_per_ang": 5274.917885496422,
+    "net_force_mev_per_ang_mean": 0.5874078790268212,
+    "electron_error_mean": 2.5686148183276702,
+    "electron_error_max": 2.944523031915537,
+    "points_per_element": {
+     "1": 970,
+     "8": 1940
+    }
+   },
+   {
+    "spec": "std_o20h10_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1466.6666666666665,
+    "energy_offset_mha_per_water": -1.6235446768505424,
+    "energy_spread_mha_per_water": 0.37488967206122303,
+    "energy_abs_max_mha_per_water": 2.064228885359398,
+    "ov_rmse_mha": 0.051717780897388155,
+    "seconds": 1.9563636363636363,
+    "force_rmse_mev_per_ang": 144.9297905972543,
+    "force_max_mev_per_ang": 839.560206099954,
+    "net_force_mev_per_ang_mean": 0.34840763351463405,
+    "electron_error_mean": 0.2922724173069417,
+    "electron_error_max": 0.38387958136900124,
+    "points_per_element": {
+     "1": 1100,
+     "8": 2200
+    }
+   },
+   {
+    "spec": "std_o15h8_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1508.6666666666665,
+    "energy_offset_mha_per_water": -4.388105531832907,
+    "energy_spread_mha_per_water": 0.4108961123237248,
+    "energy_abs_max_mha_per_water": 5.008642394798812,
+    "ov_rmse_mha": 0.1255466520226926,
+    "seconds": 2.293636363636364,
+    "force_rmse_mev_per_ang": 472.1841524428316,
+    "force_max_mev_per_ang": 1724.134911956326,
+    "net_force_mev_per_ang_mean": 0.41054293466781344,
+    "electron_error_mean": 0.5255611016616409,
+    "electron_error_max": 0.6413180095194093,
+    "points_per_element": {
+     "1": 1168,
+     "8": 2190
+    }
+   },
+   {
+    "spec": "std_o50h35_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1520.0,
+    "energy_offset_mha_per_water": 0.014650228971331685,
+    "energy_spread_mha_per_water": 0.07441109684459625,
+    "energy_abs_max_mha_per_water": 0.15787555922308627,
+    "ov_rmse_mha": 0.052072741975512524,
+    "seconds": 2.1772727272727272,
+    "force_rmse_mev_per_ang": 101.5554951581014,
+    "force_max_mev_per_ang": 508.9048779089032,
+    "net_force_mev_per_ang_mean": 0.37474251150301807,
+    "electron_error_mean": -0.010294492265100789,
+    "electron_error_max": 0.07808092373994668,
+    "points_per_element": {
+     "1": 1330,
+     "8": 1900
+    }
+   },
+   {
+    "spec": "std_o12h6_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1552.0,
+    "energy_offset_mha_per_water": 2.013556714934619,
+    "energy_spread_mha_per_water": 0.9259506483869127,
+    "energy_abs_max_mha_per_water": 3.2493687615331446,
+    "ov_rmse_mha": 0.3701560501314008,
+    "seconds": 1.9518181818181817,
+    "force_rmse_mev_per_ang": 1372.2937796936178,
+    "force_max_mev_per_ang": 3993.2869849023796,
+    "net_force_mev_per_ang_mean": 0.537255934063015,
+    "electron_error_mean": -0.9560842864346403,
+    "electron_error_max": 1.2205234741740014,
+    "points_per_element": {
+     "1": 1164,
+     "8": 2328
+    }
+   },
+   {
+    "spec": "std_o8h4_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1610.6666666666665,
+    "energy_offset_mha_per_water": 44.59768925790065,
+    "energy_spread_mha_per_water": 3.471428872731609,
+    "energy_abs_max_mha_per_water": 47.978830601207,
+    "ov_rmse_mha": 1.108327874046721,
+    "seconds": 1.9290909090909094,
+    "force_rmse_mev_per_ang": 4466.276073994987,
+    "force_max_mev_per_ang": 10658.647192920196,
+    "net_force_mev_per_ang_mean": 0.4380546244468709,
+    "electron_error_mean": -4.236239884818448,
+    "electron_error_max": 4.873002130686473,
+    "points_per_element": {
+     "1": 1208,
+     "8": 2416
+    }
+   },
+   {
+    "spec": "std_o20h10_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1946.666666666667,
+    "energy_offset_mha_per_water": -1.622296381907453,
+    "energy_spread_mha_per_water": 0.37171054406525833,
+    "energy_abs_max_mha_per_water": 2.0628078195681354,
+    "ov_rmse_mha": 0.05162852607194909,
+    "seconds": 2.39,
+    "force_rmse_mev_per_ang": 144.54768313776395,
+    "force_max_mev_per_ang": 858.922598511828,
+    "net_force_mev_per_ang_mean": 0.5001245691549069,
+    "electron_error_mean": 0.2911168311898109,
+    "electron_error_max": 0.38262709564173747,
+    "points_per_element": {
+     "1": 1460,
+     "8": 2920
+    }
+   },
+   {
+    "spec": "std_o50h35_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2000.0,
+    "energy_offset_mha_per_water": 0.009566653397665513,
+    "energy_spread_mha_per_water": 0.07325187792705137,
+    "energy_abs_max_mha_per_water": 0.12441368143223386,
+    "ov_rmse_mha": 0.021660036017868464,
+    "seconds": 2.6172727272727276,
+    "force_rmse_mev_per_ang": 69.97491907043054,
+    "force_max_mev_per_ang": 346.390056037581,
+    "net_force_mev_per_ang_mean": 0.4600718737502406,
+    "electron_error_mean": -0.003415647876269387,
+    "electron_error_max": 0.055939946352566494,
+    "points_per_element": {
+     "1": 1750,
+     "8": 2500
+    }
+   },
+   {
+    "spec": "std_o15h8_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2004.666666666667,
+    "energy_offset_mha_per_water": -4.387362749648096,
+    "energy_spread_mha_per_water": 0.4107351262075891,
+    "energy_abs_max_mha_per_water": 5.0071614705498035,
+    "ov_rmse_mha": 0.12553944435904388,
+    "seconds": 2.4072727272727272,
+    "force_rmse_mev_per_ang": 472.1636595477867,
+    "force_max_mev_per_ang": 1724.7839564458204,
+    "net_force_mev_per_ang_mean": 0.4996212382567555,
+    "electron_error_mean": 0.5246123226936251,
+    "electron_error_max": 0.6446379651677034,
+    "points_per_element": {
+     "1": 1552,
+     "8": 2910
+    }
+   },
+   {
+    "spec": "std_o30h20_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2006.666666666667,
+    "energy_offset_mha_per_water": -0.009671187812204158,
+    "energy_spread_mha_per_water": 0.004289281484353298,
+    "energy_abs_max_mha_per_water": 0.015555700032088282,
+    "ov_rmse_mha": 0.005410462319043987,
+    "seconds": 3.4490909090909097,
+    "force_rmse_mev_per_ang": 17.980358336314993,
+    "force_max_mev_per_ang": 99.55845085272654,
+    "net_force_mev_per_ang_mean": 0.4855753243459487,
+    "electron_error_mean": 0.004458630075677403,
+    "electron_error_max": 0.007652081356468443,
+    "points_per_element": {
+     "1": 1720,
+     "8": 2580
+    }
+   },
+   {
+    "spec": "std_o10h5_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2013.333333333333,
+    "energy_offset_mha_per_water": -2.602806026207953,
+    "energy_spread_mha_per_water": 1.5802721296498141,
+    "energy_abs_max_mha_per_water": 4.186738492616193,
+    "ov_rmse_mha": 0.6860934935472268,
+    "seconds": 2.3354545454545454,
+    "force_rmse_mev_per_ang": 1900.6844634060715,
+    "force_max_mev_per_ang": 5269.502705049925,
+    "net_force_mev_per_ang_mean": 0.9122167008063644,
+    "electron_error_mean": 2.5681037284116015,
+    "electron_error_max": 2.946850830420317,
+    "points_per_element": {
+     "1": 1510,
+     "8": 3020
+    }
+   },
+   {
+    "spec": "std_o12h6_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2416.0,
+    "energy_offset_mha_per_water": 2.013058420803086,
+    "energy_spread_mha_per_water": 0.9263614602418723,
+    "energy_abs_max_mha_per_water": 3.2512763244119114,
+    "ov_rmse_mha": 0.37015861427302044,
+    "seconds": 2.732727272727273,
+    "force_rmse_mev_per_ang": 1372.3599479207303,
+    "force_max_mev_per_ang": 3993.86898586601,
+    "net_force_mev_per_ang_mean": 0.8321238720438235,
+    "electron_error_mean": -0.9555817783018018,
+    "electron_error_max": 1.219314689951375,
+    "points_per_element": {
+     "1": 1812,
+     "8": 3624
+    }
+   },
+   {
+    "spec": "std_o30h20_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2566.666666666667,
+    "energy_offset_mha_per_water": -0.00483324679704951,
+    "energy_spread_mha_per_water": 0.0056501744228069405,
+    "energy_abs_max_mha_per_water": 0.015663551178324298,
+    "ov_rmse_mha": 0.0034474310582514613,
+    "seconds": 3.05,
+    "force_rmse_mev_per_ang": 11.583551971034497,
+    "force_max_mev_per_ang": 65.29558842515219,
+    "net_force_mev_per_ang_mean": 0.6245005260579256,
+    "electron_error_mean": 0.0023167758711947913,
+    "electron_error_max": 0.009462395544574065,
+    "points_per_element": {
+     "1": 2200,
+     "8": 3300
+    }
+   },
+   {
+    "spec": "std_o20h10_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 2586.666666666667,
+    "energy_offset_mha_per_water": -1.6211933101688154,
+    "energy_spread_mha_per_water": 0.3725177561370317,
+    "energy_abs_max_mha_per_water": 2.0656106355882997,
+    "ov_rmse_mha": 0.0515967050199077,
+    "seconds": 2.980909090909091,
+    "force_rmse_mev_per_ang": 144.38034386250752,
+    "force_max_mev_per_ang": 855.2671778113345,
+    "net_force_mev_per_ang_mean": 0.6369015106387903,
+    "electron_error_mean": 0.2903431730390842,
+    "electron_error_max": 0.3843580531713542,
+    "points_per_element": {
+     "1": 1940,
+     "8": 3880
+    }
+   },
+   {
+    "spec": "std_o15h8_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 3120.666666666667,
+    "energy_offset_mha_per_water": -4.3874305845557675,
+    "energy_spread_mha_per_water": 0.41075376078017467,
+    "energy_abs_max_mha_per_water": 5.0062041206122565,
+    "ov_rmse_mha": 0.12553508038037273,
+    "seconds": 3.459090909090909,
+    "force_rmse_mev_per_ang": 472.1864810309821,
+    "force_max_mev_per_ang": 1726.7401989056502,
+    "net_force_mev_per_ang_mean": 0.8159578404444542,
+    "electron_error_mean": 0.5247931126942831,
+    "electron_error_max": 0.6436706986685294,
+    "points_per_element": {
+     "1": 2416,
+     "8": 4530
+    }
+   },
+   {
+    "spec": "std_o30h20_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 3406.666666666666,
+    "energy_offset_mha_per_water": -0.0033499347049053604,
+    "energy_spread_mha_per_water": 0.002446471173129928,
+    "energy_abs_max_mha_per_water": 0.010028861962219082,
+    "ov_rmse_mha": 0.002372680948042536,
+    "seconds": 4.721818181818182,
+    "force_rmse_mev_per_ang": 6.883403030150068,
+    "force_max_mev_per_ang": 37.65718980911459,
+    "net_force_mev_per_ang_mean": 0.7153771097063759,
+    "electron_error_mean": 0.0008825453738836586,
+    "electron_error_max": 0.004711839918854821,
+    "points_per_element": {
+     "1": 2920,
+     "8": 4380
+    }
+   },
+   {
+    "spec": "std_o50h35_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 3440.0,
+    "energy_offset_mha_per_water": -0.007573561431369184,
+    "energy_spread_mha_per_water": 0.004723595839665043,
+    "energy_abs_max_mha_per_water": 0.014511545935569359,
+    "ov_rmse_mha": 0.005074520917945813,
+    "seconds": 16.72,
+    "force_rmse_mev_per_ang": 17.669820707291546,
+    "force_max_mev_per_ang": 101.76009932187657,
+    "net_force_mev_per_ang_mean": 0.7139325515209322,
+    "electron_error_mean": 0.004195221478808394,
+    "electron_error_max": 0.009564059129502311,
+    "points_per_element": {
+     "1": 3010,
+     "8": 4300
+    }
+   },
+   {
+    "spec": "std_o20h10_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 4026.666666666666,
+    "energy_offset_mha_per_water": -1.6211341072082208,
+    "energy_spread_mha_per_water": 0.37335097554561025,
+    "energy_abs_max_mha_per_water": 2.0671944654608865,
+    "ov_rmse_mha": 0.05159226036539625,
+    "seconds": 5.372727272727274,
+    "force_rmse_mev_per_ang": 144.35063269293858,
+    "force_max_mev_per_ang": 859.2969638970718,
+    "net_force_mev_per_ang_mean": 0.8767716073584019,
+    "electron_error_mean": 0.29037020304324623,
+    "electron_error_max": 0.38560713875381225,
+    "points_per_element": {
+     "1": 3020,
+     "8": 6040
+    }
+   },
+   {
+    "spec": "std_o50h35_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 4400.0,
+    "energy_offset_mha_per_water": -0.00279204474764392,
+    "energy_spread_mha_per_water": 0.004723995341167507,
+    "energy_abs_max_mha_per_water": 0.01128220539214908,
+    "ov_rmse_mha": 0.0029481754922959674,
+    "seconds": 6.9390909090909085,
+    "force_rmse_mev_per_ang": 11.163234896950554,
+    "force_max_mev_per_ang": 64.5688464037706,
+    "net_force_mev_per_ang_mean": 0.8782072618098149,
+    "electron_error_mean": 0.002291779314708203,
+    "electron_error_max": 0.005353354511385078,
+    "points_per_element": {
+     "1": 3850,
+     "8": 5500
+    }
+   },
+   {
+    "spec": "std_o30h20_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 4526.666666666666,
+    "energy_offset_mha_per_water": -0.0021927753329058094,
+    "energy_spread_mha_per_water": 0.0023652066486000724,
+    "energy_abs_max_mha_per_water": 0.005321402954727716,
+    "ov_rmse_mha": 0.0019024717250814812,
+    "seconds": 6.1036363636363635,
+    "force_rmse_mev_per_ang": 4.008305642703674,
+    "force_max_mev_per_ang": 18.731784951245707,
+    "net_force_mev_per_ang_mean": 0.9754153434011221,
+    "electron_error_mean": -3.8620882858967064e-05,
+    "electron_error_max": 0.002862731989353051,
+    "points_per_element": {
+     "1": 3880,
+     "8": 5820
+    }
+   },
+   {
+    "spec": "std_o50h35_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 5840.0,
+    "energy_offset_mha_per_water": -0.0013299393640909716,
+    "energy_spread_mha_per_water": 0.0019282045734809543,
+    "energy_abs_max_mha_per_water": 0.00486333722449217,
+    "ov_rmse_mha": 0.0015731287616626013,
+    "seconds": 7.704545454545454,
+    "force_rmse_mev_per_ang": 6.153537631405369,
+    "force_max_mev_per_ang": 34.23203661703916,
+    "net_force_mev_per_ang_mean": 0.9441959679391939,
+    "electron_error_mean": 0.0008715161325457385,
+    "electron_error_max": 0.0027826805064705695,
+    "points_per_element": {
+     "1": 5110,
+     "8": 7300
+    }
+   },
+   {
+    "spec": "std_o30h20_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 7046.666666666668,
+    "energy_offset_mha_per_water": -0.0023492870996041663,
+    "energy_spread_mha_per_water": 0.0029356635147450502,
+    "energy_abs_max_mha_per_water": 0.007787529770375556,
+    "ov_rmse_mha": 0.0017590466095243138,
+    "seconds": 10.458181818181819,
+    "force_rmse_mev_per_ang": 3.113377685463682,
+    "force_max_mev_per_ang": 14.026248644566286,
+    "net_force_mev_per_ang_mean": 0.98646769438128,
+    "electron_error_mean": 0.0003554590255858288,
+    "electron_error_max": 0.0037681772506630296,
+    "points_per_element": {
+     "1": 6040,
+     "8": 9060
+    }
+   },
+   {
+    "spec": "std_o50h35_a194",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 7760.0,
+    "energy_offset_mha_per_water": -0.00023632384941892198,
+    "energy_spread_mha_per_water": 0.001737982096736659,
+    "energy_abs_max_mha_per_water": 0.003382723478217997,
+    "ov_rmse_mha": 0.0007356564333321769,
+    "seconds": 11.638181818181819,
+    "force_rmse_mev_per_ang": 2.712128892605388,
+    "force_max_mev_per_ang": 14.436912711021842,
+    "net_force_mev_per_ang_mean": 1.1352625264396716,
+    "electron_error_mean": -9.624589633135243e-05,
+    "electron_error_max": 0.002853176414078007,
+    "points_per_element": {
+     "1": 6790,
+     "8": 9700
+    }
+   },
+   {
+    "spec": "std_o50h35_a302",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 12080.0,
+    "energy_offset_mha_per_water": -0.00019052521580611236,
+    "energy_spread_mha_per_water": 0.00040334990465537416,
+    "energy_abs_max_mha_per_water": 0.0008043380401723255,
+    "ov_rmse_mha": 0.0003112719903074015,
+    "seconds": 19.747272727272726,
+    "force_rmse_mev_per_ang": 0.8955158419153894,
+    "force_max_mev_per_ang": 4.660845760528207,
+    "net_force_mev_per_ang_mean": 1.973815779875713,
+    "electron_error_mean": 3.0835582658090225e-05,
+    "electron_error_max": 0.000728900282979339,
+    "points_per_element": {
+     "1": 10570,
+     "8": 15100
+    }
+   },
+   {
+    "spec": "stdbe_o8h4_a86",
+    "family": "standard, Becke radial",
+    "frames": 4,
+    "points_per_atom": 458.6666666666667,
+    "energy_offset_mha_per_water": -100.60156337709003,
+    "energy_spread_mha_per_water": 2.2490927944603047,
+    "energy_abs_max_mha_per_water": 102.96501614963915,
+    "ov_rmse_mha": 1.454567070352328,
+    "seconds": 7.5275,
+    "force_rmse_mev_per_ang": 1739.7548503490348,
+    "force_max_mev_per_ang": 5413.482579324051,
+    "net_force_mev_per_ang_mean": 0.4031370167727492,
+    "electron_error_mean": 23.76045730406841,
+    "electron_error_max": 24.67133816901776,
+    "points_per_element": {
+     "1": 344,
+     "8": 688
+    }
+   },
+   {
+    "spec": "stdbe_o10h5_a86",
+    "family": "standard, Becke radial",
+    "frames": 4,
+    "points_per_atom": 573.3333333333334,
+    "energy_offset_mha_per_water": 51.37063814415288,
+    "energy_spread_mha_per_water": 1.904306488763262,
+    "energy_abs_max_mha_per_water": 53.888629064477996,
+    "ov_rmse_mha": 0.9614287283266277,
+    "seconds": 4.3025,
+    "force_rmse_mev_per_ang": 1148.098086847263,
+    "force_max_mev_per_ang": 4917.396806151406,
+    "net_force_mev_per_ang_mean": 0.24799009790866056,
+    "electron_error_mean": 0.06418107319171895,
+    "electron_error_max": 0.5072789909105495,
+    "points_per_element": {
+     "1": 430,
+     "8": 860
+    }
+   },
+   {
+    "spec": "stdbe_o12h6_a86",
+    "family": "standard, Becke radial",
+    "frames": 4,
+    "points_per_atom": 688.0,
+    "energy_offset_mha_per_water": -9.718970497557876,
+    "energy_spread_mha_per_water": 1.1314034262868369,
+    "energy_abs_max_mha_per_water": 11.039012192085806,
+    "ov_rmse_mha": 0.6159121437789727,
+    "seconds": 11.8375,
+    "force_rmse_mev_per_ang": NaN,
+    "force_max_mev_per_ang": NaN,
+    "net_force_mev_per_ang_mean": NaN,
+    "electron_error_mean": -5.612334892760629,
+    "electron_error_max": 5.985889879898025,
+    "points_per_element": {
+     "1": 516,
+     "8": 1032
+    }
+   },
+   {
+    "spec": "nwchem_o10h5_a146",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 693.3333333333333,
+    "energy_offset_mha_per_water": -2.604877811268109,
+    "energy_spread_mha_per_water": 1.581648281477884,
+    "energy_abs_max_mha_per_water": 4.1892105390219925,
+    "ov_rmse_mha": 0.6861108617256163,
+    "seconds": 1.0463636363636364,
+    "force_rmse_mev_per_ang": 1900.7331324862944,
+    "force_max_mev_per_ang": 5282.143684939341,
+    "net_force_mev_per_ang_mean": 0.37787712735424567,
+    "electron_error_mean": 2.569717273427283,
+    "electron_error_max": 2.9495602343588416,
+    "points_per_element": {
+     "1": 538,
+     "8": 1004
+    }
+   },
+   {
+    "spec": "nwchem_o12h6_a146",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 820.0,
+    "energy_offset_mha_per_water": 2.0126406845316533,
+    "energy_spread_mha_per_water": 0.9263594627625753,
+    "energy_abs_max_mha_per_water": 3.249308334944967,
+    "ov_rmse_mha": 0.3701696409864693,
+    "seconds": 1.2154545454545458,
+    "force_rmse_mev_per_ang": 1372.556746317083,
+    "force_max_mev_per_ang": 3976.966895298616,
+    "net_force_mev_per_ang_mean": 0.38369774182561844,
+    "electron_error_mean": -0.9554348378165504,
+    "electron_error_max": 1.224188421815768,
+    "points_per_element": {
+     "1": 612,
+     "8": 1236
+    }
+   },
+   {
+    "spec": "nwchem_o10h5_a194",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 905.3333333333335,
+    "energy_offset_mha_per_water": -2.6035767103986,
+    "energy_spread_mha_per_water": 1.5803086443386833,
+    "energy_abs_max_mha_per_water": 4.183524726910637,
+    "ov_rmse_mha": 0.6860976332052102,
+    "seconds": 1.2745454545454544,
+    "force_rmse_mev_per_ang": 1900.6580059162186,
+    "force_max_mev_per_ang": 5274.938179949229,
+    "net_force_mev_per_ang_mean": 0.5395487261632144,
+    "electron_error_mean": 2.5685578052886266,
+    "electron_error_max": 2.94441953348462,
+    "points_per_element": {
+     "1": 694,
+     "8": 1328
+    }
+   },
+   {
+    "spec": "nwchem_o15h8_a146",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1040.6666666666665,
+    "energy_offset_mha_per_water": -4.388512810706806,
+    "energy_spread_mha_per_water": 0.4112838468797824,
+    "energy_abs_max_mha_per_water": 5.009086717490341,
+    "ov_rmse_mha": 0.1255503588184985,
+    "seconds": 1.470909090909091,
+    "force_rmse_mev_per_ang": 472.17337445271676,
+    "force_max_mev_per_ang": 1724.4419926460073,
+    "net_force_mev_per_ang_mean": 0.32060770568213315,
+    "electron_error_mean": 0.5262392888080801,
+    "electron_error_max": 0.6443460684224647,
+    "points_per_element": {
+     "1": 808,
+     "8": 1506
+    }
+   },
+   {
+    "spec": "nwchem_o12h6_a194",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1088.0,
+    "energy_offset_mha_per_water": 2.013558391771147,
+    "energy_spread_mha_per_water": 0.9259516987335887,
+    "energy_abs_max_mha_per_water": 3.2493732209553094,
+    "ov_rmse_mha": 0.3701560552708317,
+    "seconds": 1.4872727272727273,
+    "force_rmse_mev_per_ang": 1372.2922713482772,
+    "force_max_mev_per_ang": 3993.272298260799,
+    "net_force_mev_per_ang_mean": 0.5059243930317485,
+    "electron_error_mean": -0.9560784978085725,
+    "electron_error_max": 1.2205295019394953,
+    "points_per_element": {
+     "1": 828,
+     "8": 1608
+    }
+   },
+   {
+    "spec": "nwchem_o10h5_a302",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1317.3333333333335,
+    "energy_offset_mha_per_water": -2.602828262701892,
+    "energy_spread_mha_per_water": 1.5802569580710557,
+    "energy_abs_max_mha_per_water": 4.186690545235905,
+    "ov_rmse_mha": 0.6860936857888261,
+    "seconds": 1.6936363636363638,
+    "force_rmse_mev_per_ang": 1900.6823842808064,
+    "force_max_mev_per_ang": 5269.458303422513,
+    "net_force_mev_per_ang_mean": 0.802143585615757,
+    "electron_error_mean": 2.5681438583991807,
+    "electron_error_max": 2.9467523681370267,
+    "points_per_element": {
+     "1": 1006,
+     "8": 1940
+    }
+   },
+   {
+    "spec": "nwchem_o20h10_a146",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1330.6666666666665,
+    "energy_offset_mha_per_water": -1.6223051550073964,
+    "energy_spread_mha_per_water": 0.3716657385402499,
+    "energy_abs_max_mha_per_water": 2.0624052962783246,
+    "ov_rmse_mha": 0.051628803659379566,
+    "seconds": 1.8081818181818183,
+    "force_rmse_mev_per_ang": 144.5511734348822,
+    "force_max_mev_per_ang": 859.2119805989234,
+    "net_force_mev_per_ang_mean": 0.43828860878410736,
+    "electron_error_mean": 0.29115920040475307,
+    "electron_error_max": 0.38188936817084596,
+    "points_per_element": {
+     "1": 1004,
+     "8": 1984
+    }
+   },
+   {
+    "spec": "nwchem_o15h8_a194",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1388.6666666666665,
+    "energy_offset_mha_per_water": -4.387238839841317,
+    "energy_spread_mha_per_water": 0.4107472645365304,
+    "energy_abs_max_mha_per_water": 5.007121399689396,
+    "ov_rmse_mha": 0.1255387151688446,
+    "seconds": 1.8536363636363637,
+    "force_rmse_mev_per_ang": 472.1535714322746,
+    "force_max_mev_per_ang": 1725.3676907299723,
+    "net_force_mev_per_ang_mean": 0.4580324124590586,
+    "electron_error_mean": 0.5243622125047357,
+    "electron_error_max": 0.644519885063346,
+    "points_per_element": {
+     "1": 1084,
+     "8": 1998
+    }
+   },
+   {
+    "spec": "nwchem_o12h6_a302",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1600.0,
+    "energy_offset_mha_per_water": 2.0130529800157504,
+    "energy_spread_mha_per_water": 0.9263598615247893,
+    "energy_abs_max_mha_per_water": 3.2512696571487254,
+    "ov_rmse_mha": 0.37015863045022074,
+    "seconds": 2.048181818181818,
+    "force_rmse_mev_per_ang": 1372.3572728988556,
+    "force_max_mev_per_ang": 3993.862210044649,
+    "net_force_mev_per_ang_mean": 0.7529866855429931,
+    "electron_error_mean": -0.9555830360866366,
+    "electron_error_max": 1.2193155512509861,
+    "points_per_element": {
+     "1": 1236,
+     "8": 2328
+    }
+   },
+   {
+    "spec": "nwchem_o20h10_a194",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 1742.666666666667,
+    "energy_offset_mha_per_water": -1.6211687449858367,
+    "energy_spread_mha_per_water": 0.37252808393839754,
+    "energy_abs_max_mha_per_water": 2.0655161428213553,
+    "ov_rmse_mha": 0.05159697825158351,
+    "seconds": 2.2599999999999993,
+    "force_rmse_mev_per_ang": 144.37665604032108,
+    "force_max_mev_per_ang": 855.2632562637087,
+    "net_force_mev_per_ang_mean": 0.5521246773956356,
+    "electron_error_mean": 0.29028851177742415,
+    "electron_error_max": 0.3841881580981408,
+    "points_per_element": {
+     "1": 1328,
+     "8": 2572
+    }
+   },
+   {
+    "spec": "nwchem_o15h8_a302",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 2028.666666666667,
+    "energy_offset_mha_per_water": -4.387426556867564,
+    "energy_spread_mha_per_water": 0.41083189539144077,
+    "energy_abs_max_mha_per_water": 5.006654331908944,
+    "ov_rmse_mha": 0.1255356569175071,
+    "seconds": 2.501818181818182,
+    "force_rmse_mev_per_ang": 472.19107039271785,
+    "force_max_mev_per_ang": 1726.0959086251553,
+    "net_force_mev_per_ang_mean": 0.7164373784425025,
+    "electron_error_mean": 0.5248163139701464,
+    "electron_error_max": 0.6435653818761011,
+    "points_per_element": {
+     "1": 1588,
+     "8": 2910
+    }
+   },
+   {
+    "spec": "nwchem_o30h20_a146",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 2338.666666666667,
+    "energy_offset_mha_per_water": -0.003822927820287057,
+    "energy_spread_mha_per_water": 0.003210790181893197,
+    "energy_abs_max_mha_per_water": 0.01256414909622805,
+    "ov_rmse_mha": 0.0024366179348707506,
+    "seconds": 2.8927272727272726,
+    "force_rmse_mev_per_ang": 6.970349047161434,
+    "force_max_mev_per_ang": 38.334897811284264,
+    "net_force_mev_per_ang_mean": 0.6906576886186646,
+    "electron_error_mean": 0.0015402413086721108,
+    "electron_error_max": 0.007579439344453931,
+    "points_per_element": {
+     "1": 2032,
+     "8": 2952
+    }
+   },
+   {
+    "spec": "nwchem_o20h10_a302",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 2526.666666666667,
+    "energy_offset_mha_per_water": -1.6211467087592963,
+    "energy_spread_mha_per_water": 0.3733541596367536,
+    "energy_abs_max_mha_per_water": 2.067164480989536,
+    "ov_rmse_mha": 0.051592270377737635,
+    "seconds": 3.019090909090909,
+    "force_rmse_mev_per_ang": 144.35275035010577,
+    "force_max_mev_per_ang": 859.4049908563659,
+    "net_force_mev_per_ang_mean": 0.9469187224369251,
+    "electron_error_mean": 0.29039538784429003,
+    "electron_error_max": 0.38557934789605497,
+    "points_per_element": {
+     "1": 1940,
+     "8": 3700
+    }
+   },
+   {
+    "spec": "nwchem_o30h20_a194",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 3118.666666666667,
+    "energy_offset_mha_per_water": -0.002258157943625282,
+    "energy_spread_mha_per_water": 0.0022629178940128617,
+    "energy_abs_max_mha_per_water": 0.005098716468587838,
+    "ov_rmse_mha": 0.0019038897943236491,
+    "seconds": 3.7154545454545453,
+    "force_rmse_mev_per_ang": 4.017278087136451,
+    "force_max_mev_per_ang": 18.360090781415565,
+    "net_force_mev_per_ang_mean": 1.0087757737524927,
+    "electron_error_mean": -3.6430549734880266e-05,
+    "electron_error_max": 0.002583398409797155,
+    "points_per_element": {
+     "1": 2740,
+     "8": 3876
+    }
+   },
+   {
+    "spec": "nwchem_o50h35_a146",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 3992.0,
+    "energy_offset_mha_per_water": -0.0014749788152877065,
+    "energy_spread_mha_per_water": 0.0020748662584045485,
+    "energy_abs_max_mha_per_water": 0.004258134667978197,
+    "ov_rmse_mha": 0.001674344869472834,
+    "seconds": 5.803636363636363,
+    "force_rmse_mev_per_ang": 6.216222241403523,
+    "force_max_mev_per_ang": 35.52105080281054,
+    "net_force_mev_per_ang_mean": 0.9532568202858355,
+    "electron_error_mean": 0.0012277279061549962,
+    "electron_error_max": 0.0033967992600310026,
+    "points_per_element": {
+     "1": 3538,
+     "8": 4900
+    }
+   },
+   {
+    "spec": "nwchem_o30h20_a302",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 4574.666666666666,
+    "energy_offset_mha_per_water": -0.0023729451127688346,
+    "energy_spread_mha_per_water": 0.0029418707568627093,
+    "energy_abs_max_mha_per_water": 0.007680859210879021,
+    "ov_rmse_mha": 0.001765303125560362,
+    "seconds": 6.397272727272727,
+    "force_rmse_mev_per_ang": 3.12461166808488,
+    "force_max_mev_per_ang": 14.632458546636569,
+    "net_force_mev_per_ang_mean": 1.2936615574813595,
+    "electron_error_mean": 0.000385248212022692,
+    "electron_error_max": 0.003855827709571713,
+    "points_per_element": {
+     "1": 4060,
+     "8": 5604
+    }
+   },
+   {
+    "spec": "nwchem_o50h35_a194",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 5300.0,
+    "energy_offset_mha_per_water": -0.0002723396955223672,
+    "energy_spread_mha_per_water": 0.0018277053993443055,
+    "energy_abs_max_mha_per_water": 0.0034692302794958607,
+    "ov_rmse_mha": 0.0007449113811770238,
+    "seconds": 7.393636363636364,
+    "force_rmse_mev_per_ang": 2.7250104609927934,
+    "force_max_mev_per_ang": 14.555327137933668,
+    "net_force_mev_per_ang_mean": 1.2687364379905117,
+    "electron_error_mean": -0.00011734016271702785,
+    "electron_error_max": 0.0030204056394609324,
+    "points_per_element": {
+     "1": 4738,
+     "8": 6424
+    }
+   },
+   {
+    "spec": "nwchem_o50h35_a302",
+    "family": "standard, NWChem-pruned",
+    "frames": 11,
+    "points_per_atom": 7736.0,
+    "energy_offset_mha_per_water": -0.0001365569631110604,
+    "energy_spread_mha_per_water": 0.0003765035779099183,
+    "energy_abs_max_mha_per_water": 0.0007991545385443999,
+    "ov_rmse_mha": 0.0003358017308141655,
+    "seconds": 12.180909090909092,
+    "force_rmse_mev_per_ang": 0.9281893793966728,
+    "force_max_mev_per_ang": 5.2538843688355605,
+    "net_force_mev_per_ang_mean": 1.529034425021343,
+    "electron_error_mean": -5.091796424494532e-06,
+    "electron_error_max": 0.0007524123409439198,
+    "points_per_element": {
+     "1": 6970,
+     "8": 9268
+    }
+   },
+   {
+    "spec": "sg1_o20h10_a194",
+    "family": "standard, SG-1-pruned",
+    "frames": 11,
+    "points_per_atom": 1241.3333333333335,
+    "energy_offset_mha_per_water": -1.6231915820556446,
+    "energy_spread_mha_per_water": 0.3734924620276951,
+    "energy_abs_max_mha_per_water": 2.0692556239092497,
+    "ov_rmse_mha": 0.0516464672960283,
+    "seconds": 1.7154545454545451,
+    "force_rmse_mev_per_ang": 144.37097479125242,
+    "force_max_mev_per_ang": 849.294850128428,
+    "net_force_mev_per_ang_mean": 0.5101891977033775,
+    "electron_error_mean": 0.29209968123287083,
+    "electron_error_max": 0.3867733293583342,
+    "points_per_element": {
+     "1": 1004,
+     "8": 1716
+    }
+   },
+   {
+    "spec": "sg1_o30h20_a194",
+    "family": "standard, SG-1-pruned",
+    "frames": 11,
+    "points_per_atom": 2012.0,
+    "energy_offset_mha_per_water": -0.004244166170427635,
+    "energy_spread_mha_per_water": 0.0036435577494161537,
+    "energy_abs_max_mha_per_water": 0.01079706915518841,
+    "ov_rmse_mha": 0.0030189477125021004,
+    "seconds": 2.5999999999999996,
+    "force_rmse_mev_per_ang": 6.340764896908775,
+    "force_max_mev_per_ang": 31.961916744151317,
+    "net_force_mev_per_ang_mean": 0.8299013985715811,
+    "electron_error_mean": 0.0015329253177572934,
+    "electron_error_max": 0.005970284742943477,
+    "points_per_element": {
+     "1": 1712,
+     "8": 2612
+    }
+   },
+   {
+    "spec": "sg1_o50h35_a194",
+    "family": "standard, SG-1-pruned",
+    "frames": 11,
+    "points_per_atom": 3422.666666666666,
+    "energy_offset_mha_per_water": -0.0018852180297250372,
+    "energy_spread_mha_per_water": 0.0026735917121197216,
+    "energy_abs_max_mha_per_water": 0.00630334412443645,
+    "ov_rmse_mha": 0.0020367016068938474,
+    "seconds": 5.06,
+    "force_rmse_mev_per_ang": 4.6662314928795725,
+    "force_max_mev_per_ang": 27.426578747417857,
+    "net_force_mev_per_ang_mean": 1.3424278257920805,
+    "electron_error_mean": 0.0012190312142789398,
+    "electron_error_max": 0.005673678229641155,
+    "points_per_element": {
+     "1": 2986,
+     "8": 4296
+    }
+   },
+   {
+    "spec": "sg1_o50h50_a194",
+    "family": "standard, SG-1-pruned",
+    "frames": 11,
+    "points_per_atom": 4312.0,
+    "energy_offset_mha_per_water": -0.0019034280869851211,
+    "energy_spread_mha_per_water": 0.002687985845026374,
+    "energy_abs_max_mha_per_water": 0.006306173945702653,
+    "ov_rmse_mha": 0.002026908135268311,
+    "seconds": 6.24,
+    "force_rmse_mev_per_ang": 4.652100600575168,
+    "force_max_mev_per_ang": 27.595384828720228,
+    "net_force_mev_per_ang_mean": 1.4695581025771887,
+    "electron_error_mean": 0.0012357694789670859,
+    "electron_error_max": 0.0056801698219715036,
+    "points_per_element": {
+     "1": 4320,
+     "8": 4296
+    }
+   },
+   {
+    "spec": "ref_o75h50_a302",
+    "family": "standard, dense reference",
+    "frames": 11,
+    "points_per_atom": 17616.666666666664,
+    "energy_offset_mha_per_water": -0.0002140809947093203,
+    "energy_spread_mha_per_water": 0.00037601834846362226,
+    "energy_abs_max_mha_per_water": 0.000871070055197265,
+    "ov_rmse_mha": 0.00022384736092770453,
+    "seconds": 35.08909090909091,
+    "force_rmse_mev_per_ang": 0.8402979331733558,
+    "force_max_mev_per_ang": 4.72089227490838,
+    "net_force_mev_per_ang_mean": 2.1328231226234537,
+    "electron_error_mean": 4.40918245358675e-05,
+    "electron_error_max": 0.0007547762775175215,
+    "points_per_element": {
+     "1": 15100,
+     "8": 22650
+    }
+   },
+   {
+    "spec": "ref_o100h75_a590",
+    "family": "standard, dense reference",
+    "frames": 11,
+    "points_per_atom": 49166.66666666667,
+    "energy_offset_mha_per_water": -0.00011496953732471515,
+    "energy_spread_mha_per_water": 4.405393582047658e-05,
+    "energy_abs_max_mha_per_water": 0.00017957827536108084,
+    "ov_rmse_mha": 4.2554482684067526e-05,
+    "seconds": 184.10818181818183,
+    "force_rmse_mev_per_ang": 0.2735759596486144,
+    "force_max_mev_per_ang": 1.9302812201325223,
+    "net_force_mev_per_ang_mean": 4.429784625531465,
+    "electron_error_mean": 2.784862668518558e-05,
+    "electron_error_max": 0.00012300514481466962,
+    "points_per_element": {
+     "1": 44250,
+     "8": 59000
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a50",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 283.33333333333337,
+    "energy_offset_mha_per_water": -8.927341599722435,
+    "energy_spread_mha_per_water": 1.7395212783190832,
+    "energy_abs_max_mha_per_water": 10.646368537598594,
+    "ov_rmse_mha": 0.6665527046489068,
+    "seconds": 0.5763636363636363,
+    "force_rmse_mev_per_ang": 2159.3899179127206,
+    "force_max_mev_per_ang": 5898.420139399305,
+    "net_force_mev_per_ang_mean": 0.17854105971756828,
+    "electron_error_mean": 2.847258790580874,
+    "electron_error_max": 3.2533555477140226,
+    "points_per_element": {
+     "1": 200,
+     "8": 450
+    }
+   },
+   {
+    "spec": "std_o16h8d42_a50",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 400.0,
+    "energy_offset_mha_per_water": -2.7176360006858937,
+    "energy_spread_mha_per_water": 0.43523443184705835,
+    "energy_abs_max_mha_per_water": 3.3466362844212227,
+    "ov_rmse_mha": 0.13811185070278928,
+    "seconds": 0.7663636363636364,
+    "force_rmse_mev_per_ang": 457.08543821406994,
+    "force_max_mev_per_ang": 1877.0321134290639,
+    "net_force_mev_per_ang_mean": 0.18283195162962312,
+    "electron_error_mean": 0.28588958795277947,
+    "electron_error_max": 0.38946409158427286,
+    "points_per_element": {
+     "1": 300,
+     "8": 600
+    }
+   },
+   {
+    "spec": "std_o20h10d53_a50",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 483.33333333333326,
+    "energy_offset_mha_per_water": 3.2896427234910517,
+    "energy_spread_mha_per_water": 0.38432985487955756,
+    "energy_abs_max_mha_per_water": 4.007327104424974,
+    "ov_rmse_mha": 0.11946746597417694,
+    "seconds": 0.8881818181818183,
+    "force_rmse_mev_per_ang": 201.6744430244901,
+    "force_max_mev_per_ang": 1144.3983652357567,
+    "net_force_mev_per_ang_mean": 0.15918875324134396,
+    "electron_error_mean": -0.5838245944839958,
+    "electron_error_max": 0.7039269057004276,
+    "points_per_element": {
+     "1": 350,
+     "8": 750
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a86",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 487.33333333333326,
+    "energy_offset_mha_per_water": -8.94399405437732,
+    "energy_spread_mha_per_water": 1.7159046459004532,
+    "energy_abs_max_mha_per_water": 10.628011505033008,
+    "ov_rmse_mha": 0.6662726614237054,
+    "seconds": 0.8281818181818181,
+    "force_rmse_mev_per_ang": 2158.029233860013,
+    "force_max_mev_per_ang": 5925.758209184248,
+    "net_force_mev_per_ang_mean": 0.25312432902973875,
+    "electron_error_mean": 2.8552069649796294,
+    "electron_error_max": 3.2486085512549607,
+    "points_per_element": {
+     "1": 344,
+     "8": 774
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a110",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 623.3333333333333,
+    "energy_offset_mha_per_water": -8.938098012762989,
+    "energy_spread_mha_per_water": 1.714110006095487,
+    "energy_abs_max_mha_per_water": 10.623811391630156,
+    "ov_rmse_mha": 0.6662475264521596,
+    "seconds": 0.9845454545454544,
+    "force_rmse_mev_per_ang": 2157.71476480325,
+    "force_max_mev_per_ang": 5964.215789599468,
+    "net_force_mev_per_ang_mean": 0.3215290252965397,
+    "electron_error_mean": 2.8522406161364002,
+    "electron_error_max": 3.2481440661042598,
+    "points_per_element": {
+     "1": 440,
+     "8": 990
+    }
+   },
+   {
+    "spec": "std_o16h8d42_a86",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 688.0,
+    "energy_offset_mha_per_water": -2.731393654357211,
+    "energy_spread_mha_per_water": 0.44067260400330255,
+    "energy_abs_max_mha_per_water": 3.3359996608752773,
+    "ov_rmse_mha": 0.13689310345093958,
+    "seconds": 1.1,
+    "force_rmse_mev_per_ang": 452.72675495121996,
+    "force_max_mev_per_ang": 1878.1636100299106,
+    "net_force_mev_per_ang_mean": 0.25498150467255587,
+    "electron_error_mean": 0.2930015325566108,
+    "electron_error_max": 0.399886745563208,
+    "points_per_element": {
+     "1": 516,
+     "8": 1032
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a146",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 827.3333333333335,
+    "energy_offset_mha_per_water": -8.937380465452934,
+    "energy_spread_mha_per_water": 1.713423928302326,
+    "energy_abs_max_mha_per_water": 10.627270374574227,
+    "ov_rmse_mha": 0.666219134241398,
+    "seconds": 1.2318181818181821,
+    "force_rmse_mev_per_ang": 2157.7288225693505,
+    "force_max_mev_per_ang": 5961.012010395065,
+    "net_force_mev_per_ang_mean": 0.4504782871815092,
+    "electron_error_mean": 2.8516082162085676,
+    "electron_error_max": 3.249478741571238,
+    "points_per_element": {
+     "1": 584,
+     "8": 1314
+    }
+   },
+   {
+    "spec": "std_o20h10d53_a86",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 831.3333333333335,
+    "energy_offset_mha_per_water": 3.273867743093179,
+    "energy_spread_mha_per_water": 0.38944803742358985,
+    "energy_abs_max_mha_per_water": 4.036262351478914,
+    "ov_rmse_mha": 0.11732587850340906,
+    "seconds": 1.3009090909090908,
+    "force_rmse_mev_per_ang": 192.52797008987105,
+    "force_max_mev_per_ang": 1137.456215249913,
+    "net_force_mev_per_ang_mean": 0.2486449784745578,
+    "electron_error_mean": -0.5759077772222606,
+    "electron_error_max": 0.6947623791591013,
+    "points_per_element": {
+     "1": 602,
+     "8": 1290
+    }
+   },
+   {
+    "spec": "std_o16h8d42_a110",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 880.0,
+    "energy_offset_mha_per_water": -2.7272524144888908,
+    "energy_spread_mha_per_water": 0.44471975518433277,
+    "energy_abs_max_mha_per_water": 3.341853903648939,
+    "ov_rmse_mha": 0.1368054964117038,
+    "seconds": 1.331818181818182,
+    "force_rmse_mev_per_ang": 452.7020677499904,
+    "force_max_mev_per_ang": 1881.9743286954465,
+    "net_force_mev_per_ang_mean": 0.32887801556575474,
+    "electron_error_mean": 0.29132639000376703,
+    "electron_error_max": 0.3985197656809305,
+    "points_per_element": {
+     "1": 660,
+     "8": 1320
+    }
+   },
+   {
+    "spec": "std_o20h10d53_a110",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1063.3333333333335,
+    "energy_offset_mha_per_water": 3.279772090053378,
+    "energy_spread_mha_per_water": 0.39095324458460984,
+    "energy_abs_max_mha_per_water": 4.045426781706052,
+    "ov_rmse_mha": 0.11719650279371031,
+    "seconds": 1.5590909090909089,
+    "force_rmse_mev_per_ang": 192.19599077621035,
+    "force_max_mev_per_ang": 1142.7822129440858,
+    "net_force_mev_per_ang_mean": 0.34162818750504453,
+    "electron_error_mean": -0.5790913177646799,
+    "electron_error_max": 0.6952293703286614,
+    "points_per_element": {
+     "1": 770,
+     "8": 1650
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a194",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1099.3333333333335,
+    "energy_offset_mha_per_water": -8.93774893220911,
+    "energy_spread_mha_per_water": 1.7135881484692537,
+    "energy_abs_max_mha_per_water": 10.62644804414381,
+    "ov_rmse_mha": 0.6662306086037822,
+    "seconds": 1.4936363636363637,
+    "force_rmse_mev_per_ang": 2157.9432729911045,
+    "force_max_mev_per_ang": 5945.585367693177,
+    "net_force_mev_per_ang_mean": 0.581100630508282,
+    "electron_error_mean": 2.8516193118635083,
+    "electron_error_max": 3.248361762286777,
+    "points_per_element": {
+     "1": 776,
+     "8": 1746
+    }
+   },
+   {
+    "spec": "std_o16h8d42_a146",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1168.0,
+    "energy_offset_mha_per_water": -2.724786046242287,
+    "energy_spread_mha_per_water": 0.44314800469047977,
+    "energy_abs_max_mha_per_water": 3.33965973217909,
+    "ov_rmse_mha": 0.1367705045512993,
+    "seconds": 1.6145454545454543,
+    "force_rmse_mev_per_ang": 452.6072246850153,
+    "force_max_mev_per_ang": 1901.4031455555055,
+    "net_force_mev_per_ang_mean": 0.46303860085245563,
+    "electron_error_mean": 0.28917357342282396,
+    "electron_error_max": 0.39955983460083644,
+    "points_per_element": {
+     "1": 876,
+     "8": 1752
+    }
+   },
+   {
+    "spec": "std_o20h10d53_a146",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1411.3333333333335,
+    "energy_offset_mha_per_water": 3.2810203878693613,
+    "energy_spread_mha_per_water": 0.38797166934632976,
+    "energy_abs_max_mha_per_water": 4.038428460699794,
+    "ov_rmse_mha": 0.11716561942638108,
+    "seconds": 1.9154545454545449,
+    "force_rmse_mev_per_ang": 191.93220848405954,
+    "force_max_mev_per_ang": 1162.1465255842425,
+    "net_force_mev_per_ang_mean": 0.5013328948050179,
+    "electron_error_mean": -0.580246902742157,
+    "electron_error_max": 0.692642055921965,
+    "points_per_element": {
+     "1": 1022,
+     "8": 2190
+    }
+   },
+   {
+    "spec": "std_o16h8d42_a194",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1552.0,
+    "energy_offset_mha_per_water": -2.7238302061349806,
+    "energy_spread_mha_per_water": 0.44266053006353,
+    "energy_abs_max_mha_per_water": 3.3404415685343025,
+    "ov_rmse_mha": 0.13675907310023158,
+    "seconds": 2.035454545454545,
+    "force_rmse_mev_per_ang": 452.4659909531469,
+    "force_max_mev_per_ang": 1896.198890075987,
+    "net_force_mev_per_ang_mean": 0.5099446965841867,
+    "electron_error_mean": 0.2882565329336599,
+    "electron_error_max": 0.4007160617611589,
+    "points_per_element": {
+     "1": 1164,
+     "8": 2328
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a302",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1711.333333333333,
+    "energy_offset_mha_per_water": -8.938301476384737,
+    "energy_spread_mha_per_water": 1.7134164701854226,
+    "energy_abs_max_mha_per_water": 10.628411341033317,
+    "ov_rmse_mha": 0.6662333116074814,
+    "seconds": 2.1354545454545457,
+    "force_rmse_mev_per_ang": 2157.9013801385545,
+    "force_max_mev_per_ang": 5946.468322793496,
+    "net_force_mev_per_ang_mean": 0.8732883213308398,
+    "electron_error_mean": 2.852131943000948,
+    "electron_error_max": 3.2492636860514494,
+    "points_per_element": {
+     "1": 1208,
+     "8": 2718
+    }
+   },
+   {
+    "spec": "std_o20h10d53_a194",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 1875.333333333333,
+    "energy_offset_mha_per_water": 3.2821234575987783,
+    "energy_spread_mha_per_water": 0.38902639511950315,
+    "energy_abs_max_mha_per_water": 4.038666508750843,
+    "ov_rmse_mha": 0.1171445877705966,
+    "seconds": 2.3927272727272726,
+    "force_rmse_mev_per_ang": 191.7624074484901,
+    "force_max_mev_per_ang": 1158.5060141522729,
+    "net_force_mev_per_ang_mean": 0.6437340340252636,
+    "electron_error_mean": -0.5810204255400425,
+    "electron_error_max": 0.6934169057049075,
+    "points_per_element": {
+     "1": 1358,
+     "8": 2910
+    }
+   },
+   {
+    "spec": "std_o16h8d42_a302",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 2416.0,
+    "energy_offset_mha_per_water": -2.7243461324880545,
+    "energy_spread_mha_per_water": 0.4432879847735951,
+    "energy_abs_max_mha_per_water": 3.340070219787883,
+    "ov_rmse_mha": 0.13675646236270805,
+    "seconds": 2.842727272727273,
+    "force_rmse_mev_per_ang": 452.47704891475894,
+    "force_max_mev_per_ang": 1901.1266694716683,
+    "net_force_mev_per_ang_mean": 0.8763007335772851,
+    "electron_error_mean": 0.28890636801855346,
+    "electron_error_max": 0.3992830258291633,
+    "points_per_element": {
+     "1": 1812,
+     "8": 3624
+    }
+   },
+   {
+    "spec": "std_o20h10d53_a302",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 2919.333333333333,
+    "energy_offset_mha_per_water": 3.2821826613355998,
+    "energy_spread_mha_per_water": 0.38975145521276555,
+    "energy_abs_max_mha_per_water": 4.040298515145757,
+    "ov_rmse_mha": 0.11714256990140162,
+    "seconds": 3.402727272727273,
+    "force_rmse_mev_per_ang": 191.74348077023592,
+    "force_max_mev_per_ang": 1162.596794786809,
+    "net_force_mev_per_ang_mean": 1.021710661430848,
+    "electron_error_mean": -0.5809934770120176,
+    "electron_error_max": 0.6945959406808697,
+    "points_per_element": {
+     "1": 2114,
+     "8": 4530
+    }
+   },
+   {
+    "spec": "trained_o12h5a50d31",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 283.33333333333337,
+    "energy_offset_mha_per_water": -0.23517098265642258,
+    "energy_spread_mha_per_water": 0.10311611844526837,
+    "energy_abs_max_mha_per_water": 0.3789672959735313,
+    "ov_rmse_mha": 0.02896831689277359,
+    "seconds": 1.1181818181818182,
+    "force_rmse_mev_per_ang": 95.97053567434158,
+    "force_max_mev_per_ang": 424.62886244001544,
+    "net_force_mev_per_ang_mean": 0.0865517234039501,
+    "electron_error_mean": -0.15156905252270422,
+    "electron_error_max": 0.21877419437277013
+   },
+   {
+    "spec": "trained_o12h5a86d31",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 487.33333333333326,
+    "energy_offset_mha_per_water": -0.26138687536147,
+    "energy_spread_mha_per_water": 0.010145352119348517,
+    "energy_abs_max_mha_per_water": 0.2759241011291991,
+    "ov_rmse_mha": 0.009881913308673603,
+    "seconds": 1.8300000000000003,
+    "force_rmse_mev_per_ang": 22.431858714275464,
+    "force_max_mev_per_ang": 107.73631758611761,
+    "net_force_mev_per_ang_mean": 0.18610928151726827,
+    "electron_error_mean": -0.14018792482796077,
+    "electron_error_max": 0.15401483736678756
+   },
+   {
+    "spec": "trained_o12h5a110d31",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 623.3333333333333,
+    "energy_offset_mha_per_water": -0.25549603854070246,
+    "energy_spread_mha_per_water": 0.013529488843858566,
+    "energy_abs_max_mha_per_water": 0.27495870074423223,
+    "ov_rmse_mha": 0.008822268265626211,
+    "seconds": 2.277272727272727,
+    "force_rmse_mev_per_ang": 13.253430467275509,
+    "force_max_mev_per_ang": 64.07968388673821,
+    "net_force_mev_per_ang_mean": 0.22137574910258656,
+    "electron_error_mean": -0.14252014749513364,
+    "electron_error_max": 0.16068772824218058
+   },
+   {
+    "spec": "trained_o10h4a146d21",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 681.3333333333333,
+    "energy_offset_mha_per_water": 22.52020725006505,
+    "energy_spread_mha_per_water": 0.16784706885992515,
+    "energy_abs_max_mha_per_water": 22.688772728562512,
+    "ov_rmse_mha": 0.25196559669384105,
+    "seconds": 1.75,
+    "force_rmse_mev_per_ang": 234.22670859499405,
+    "force_max_mev_per_ang": 759.6970055142426,
+    "net_force_mev_per_ang_mean": 0.17576188058389478,
+    "electron_error_mean": -8.732545161083346,
+    "electron_error_max": 8.807875879236917
+   },
+   {
+    "spec": "trained_o12h5a146d31",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 827.3333333333335,
+    "energy_offset_mha_per_water": -0.25477266271713783,
+    "energy_spread_mha_per_water": 0.011975456283432544,
+    "energy_abs_max_mha_per_water": 0.27046746006487155,
+    "ov_rmse_mha": 0.008181689351489763,
+    "seconds": 15.994545454545454,
+    "force_rmse_mev_per_ang": 8.546795297989927,
+    "force_max_mev_per_ang": 45.8509925443462,
+    "net_force_mev_per_ang_mean": 0.183167014622073,
+    "electron_error_mean": -0.1433066261693522,
+    "electron_error_max": 0.15854334597617026
+   },
+   {
+    "spec": "trained_o12h5a146d00",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 1070.6666666666665,
+    "energy_offset_mha_per_water": -1.2846013886743568,
+    "energy_spread_mha_per_water": 0.013858573926268873,
+    "energy_abs_max_mha_per_water": 1.30172377399429,
+    "ov_rmse_mha": 0.011280369402565299,
+    "seconds": 2.380909090909091,
+    "force_rmse_mev_per_ang": 9.674326527214705,
+    "force_max_mev_per_ang": 53.00793995483558,
+    "net_force_mev_per_ang_mean": 0.2120977215077856,
+    "electron_error_mean": 0.015946970604390612,
+    "electron_error_max": 0.029099658457425903
+   },
+   {
+    "spec": "trained_o12h5a194d31",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 1099.3333333333335,
+    "energy_offset_mha_per_water": -0.25316865751756623,
+    "energy_spread_mha_per_water": 0.010585191275068106,
+    "energy_abs_max_mha_per_water": 0.2686470317492251,
+    "ov_rmse_mha": 0.007952617061679618,
+    "seconds": 2.8572727272727274,
+    "force_rmse_mev_per_ang": 6.582163725893816,
+    "force_max_mev_per_ang": 41.39171483261556,
+    "net_force_mev_per_ang_mean": 0.26371963192962616,
+    "electron_error_mean": -0.1445418014571942,
+    "electron_error_max": 0.15929628400630236
+   },
+   {
+    "spec": "trained_o16h8a146d42",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 1168.0,
+    "energy_offset_mha_per_water": -5.11636902831211,
+    "energy_spread_mha_per_water": 0.15431225917381503,
+    "energy_abs_max_mha_per_water": 5.404730557512227,
+    "ov_rmse_mha": 0.12612835768450728,
+    "seconds": 2.5545454545454547,
+    "force_rmse_mev_per_ang": 75.75706954483209,
+    "force_max_mev_per_ang": 426.11905124892223,
+    "net_force_mev_per_ang_mean": 0.32427588435419097,
+    "electron_error_mean": -0.20333197263002747,
+    "electron_error_max": 0.27660949705744997
+   },
+   {
+    "spec": "trained_o16h8a194d42",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 1552.0,
+    "energy_offset_mha_per_water": -5.116668729688715,
+    "energy_spread_mha_per_water": 0.15466359561364715,
+    "energy_abs_max_mha_per_water": 5.409116581341689,
+    "ov_rmse_mha": 0.1261235507377328,
+    "seconds": 3.4181818181818184,
+    "force_rmse_mev_per_ang": 75.41687291645228,
+    "force_max_mev_per_ang": 404.67820528929263,
+    "net_force_mev_per_ang_mean": 0.3335035451063613,
+    "electron_error_mean": -0.20384331989274332,
+    "electron_error_max": 0.27666187916912577
+   },
+   {
+    "spec": "trained_o12h5a302d31",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 1711.333333333333,
+    "energy_offset_mha_per_water": -0.252652512299122,
+    "energy_spread_mha_per_water": 0.010880352966613325,
+    "energy_abs_max_mha_per_water": 0.2674784035638922,
+    "ov_rmse_mha": 0.007899614016803839,
+    "seconds": 4.419090909090909,
+    "force_rmse_mev_per_ang": 5.8560066034466205,
+    "force_max_mev_per_ang": 47.639051028495984,
+    "net_force_mev_per_ang_mean": 0.4806857650437744,
+    "electron_error_mean": -0.14494713557542127,
+    "electron_error_max": 0.159617578052746
+   },
+   {
+    "spec": "trained_o20h10a302d53",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 2919.333333333333,
+    "energy_offset_mha_per_water": 5.727706647129031,
+    "energy_spread_mha_per_water": 0.18294218303147036,
+    "energy_abs_max_mha_per_water": 5.918004419323886,
+    "ov_rmse_mha": 0.128443750065647,
+    "seconds": 7.570909090909092,
+    "force_rmse_mev_per_ang": 121.32786397257135,
+    "force_max_mev_per_ang": 507.0486215744251,
+    "net_force_mev_per_ang_mean": 0.6221839360213689,
+    "electron_error_mean": -1.2165621024119198,
+    "electron_error_max": 1.261954459729111
+   },
+   {
+    "spec": "mesh_75",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 2197.265625,
+    "energy_offset_mha_per_water": 0.0028696381770630035,
+    "energy_spread_mha_per_water": 0.051798963634674546,
+    "energy_abs_max_mha_per_water": 0.09812770815686989,
+    "ov_rmse_mha": 0.019040170199031106,
+    "seconds": 1.2,
+    "force_rmse_mev_per_ang": 214.55516361081158,
+    "force_max_mev_per_ang": 1115.8562965384313,
+    "net_force_mev_per_ang_mean": 4756.0777619278015
+   },
+   {
+    "spec": "mesh_91",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 3924.848958333334,
+    "energy_offset_mha_per_water": -1.8660823593434501e-06,
+    "energy_spread_mha_per_water": 0.036914637781729556,
+    "energy_abs_max_mha_per_water": 0.07123132584885283,
+    "ov_rmse_mha": 0.007905052875095235,
+    "seconds": 1.9645454545454546,
+    "force_rmse_mev_per_ang": 105.69782031179983,
+    "force_max_mev_per_ang": 410.22560358476807,
+    "net_force_mev_per_ang_mean": 2003.442359191393
+   },
+   {
+    "spec": "mesh_101",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 5366.151041666666,
+    "energy_offset_mha_per_water": 0.01981402538615966,
+    "energy_spread_mha_per_water": 0.037722528544713016,
+    "energy_abs_max_mha_per_water": 0.09422096909794675,
+    "ov_rmse_mha": 0.009386595614745643,
+    "seconds": 2.6163636363636367,
+    "force_rmse_mev_per_ang": 138.68988298694887,
+    "force_max_mev_per_ang": 495.66286409972116,
+    "net_force_mev_per_ang_mean": 2147.858906702229
+   },
+   {
+    "spec": "mesh_121",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 9226.880208333332,
+    "energy_offset_mha_per_water": -0.003057434853656363,
+    "energy_spread_mha_per_water": 0.010270315102217662,
+    "energy_abs_max_mha_per_water": 0.02102238908596732,
+    "ov_rmse_mha": 0.005128693106630115,
+    "seconds": 4.252727272727272,
+    "force_rmse_mev_per_ang": 67.00901752795494,
+    "force_max_mev_per_ang": 322.5197700688757,
+    "net_force_mev_per_ang_mean": 1290.3160006664177
+   },
+   {
+    "spec": "mesh_135",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 12814.453125,
+    "energy_offset_mha_per_water": 0.0011414070872300447,
+    "energy_spread_mha_per_water": 0.00207828420939298,
+    "energy_abs_max_mha_per_water": 0.005351897816030515,
+    "ov_rmse_mha": 0.0017006360382055684,
+    "seconds": 5.788181818181818,
+    "force_rmse_mev_per_ang": 19.742328934427366,
+    "force_max_mev_per_ang": 118.01304536257021,
+    "net_force_mev_per_ang_mean": 358.5422321536825
+   },
+   {
+    "spec": "mesh_151",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 17932.036458333336,
+    "energy_offset_mha_per_water": -0.002063373073492934,
+    "energy_spread_mha_per_water": 0.0058457726851819216,
+    "energy_abs_max_mha_per_water": 0.013182356337182455,
+    "ov_rmse_mha": 0.0020643204259868904,
+    "seconds": 7.842727272727273,
+    "force_rmse_mev_per_ang": 32.45018850631259,
+    "force_max_mev_per_ang": 130.3497122765315,
+    "net_force_mev_per_ang_mean": 711.8034400385669
+   },
+   {
+    "spec": "mesh_161",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 21735.838541666664,
+    "energy_offset_mha_per_water": 0.001484688084676187,
+    "energy_spread_mha_per_water": 0.0036155289435963857,
+    "energy_abs_max_mha_per_water": 0.006548582893284305,
+    "ov_rmse_mha": 0.0018951176592696638,
+    "seconds": 9.353636363636364,
+    "force_rmse_mev_per_ang": 30.68262140343001,
+    "force_max_mev_per_ang": 118.56542852808614,
+    "net_force_mev_per_ang_mean": 708.94450650656
+   },
+   {
+    "spec": "mesh_181",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 30884.06770833333,
+    "energy_offset_mha_per_water": -0.00029953469296825375,
+    "energy_spread_mha_per_water": 0.002510860066424533,
+    "energy_abs_max_mha_per_water": 0.00458945001202693,
+    "ov_rmse_mha": 0.0011515938372739065,
+    "seconds": 12.982727272727272,
+    "force_rmse_mev_per_ang": 18.699595297329893,
+    "force_max_mev_per_ang": 71.15722222533374,
+    "net_force_mev_per_ang_mean": 388.04947390792677
+   },
+   {
+    "spec": "mesh_201",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 42294.796875,
+    "energy_offset_mha_per_water": -0.0008748720192337926,
+    "energy_spread_mha_per_water": 0.0007828943227985389,
+    "energy_abs_max_mha_per_water": 0.0019118308074439483,
+    "ov_rmse_mha": 0.0005803596624325074,
+    "seconds": 17.60909090909091,
+    "force_rmse_mev_per_ang": 8.969775005198548,
+    "force_max_mev_per_ang": 37.510290351207516,
+    "net_force_mev_per_ang_mean": 210.68643260502378
+   },
+   {
+    "spec": "mesh_241",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 72903.75520833334,
+    "energy_offset_mha_per_water": -0.00010511649906064235,
+    "energy_spread_mha_per_water": 3.4869512361728444e-05,
+    "energy_abs_max_mha_per_water": 0.00014023134609075782,
+    "ov_rmse_mha": 4.4338664199363574e-05,
+    "seconds": 29.565454545454546,
+    "force_rmse_mev_per_ang": 0.5404384500968434,
+    "force_max_mev_per_ang": 4.837988205826164,
+    "net_force_mev_per_ang_mean": 11.495635022583746
+   },
+   {
+    "spec": "mesh_281",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 115562.71354166669,
+    "energy_offset_mha_per_water": -0.00011040334149922418,
+    "energy_spread_mha_per_water": 3.249655368274173e-05,
+    "energy_abs_max_mha_per_water": 0.00016417286596848157,
+    "ov_rmse_mha": 2.3661852117413627e-05,
+    "seconds": 46.142727272727264,
+    "force_rmse_mev_per_ang": 0.3872171267334139,
+    "force_max_mev_per_ang": 2.43645404180051,
+    "net_force_mev_per_ang_mean": 7.237619063693046
+   },
+   {
+    "spec": "mesh_321",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 172271.671875,
+    "energy_offset_mha_per_water": -9.157524924222312e-05,
+    "energy_spread_mha_per_water": 4.086163183839122e-05,
+    "energy_abs_max_mha_per_water": 0.00016344599318429687,
+    "ov_rmse_mha": 2.3063986748483947e-05,
+    "seconds": 67.67181818181818,
+    "force_rmse_mev_per_ang": 0.3973805921423238,
+    "force_max_mev_per_ang": 2.0209185791765454,
+    "net_force_mev_per_ang_mean": 6.912808116881984
+   },
+   {
+    "spec": "mesh_359",
+    "family": "uniform mesh",
+    "frames": 11,
+    "points_per_atom": 240980.61979166663,
+    "energy_offset_mha_per_water": -9.96342634658602e-05,
+    "energy_spread_mha_per_water": 9.446077716916482e-06,
+    "energy_abs_max_mha_per_water": 0.00011541905342582481,
+    "ov_rmse_mha": 4.778234575751187e-06,
+    "seconds": 94.38181818181819,
+    "force_rmse_mev_per_ang": 0.08138203220633448,
+    "force_max_mev_per_ang": 1.50381134804183,
+    "net_force_mev_per_ang_mean": 4.306287233216303
+   }
+  ],
+  "frames": [
+   "w64_compressed_oo_0000",
+   "w64_esmd_s0_0002",
+   "w64_esmd_t0_0000",
+   "w64_hbond_defect_0000",
+   "w64_ion_pair_0000",
+   "w64_oh_stretch_0002",
+   "w64_proton_shared_0005",
+   "w64_thermal_0003",
+   "w64_thermal_0004",
+   "w64_zenodo_density_0006",
+   "w64_zenodo_near1g_0000"
+  ],
+  "pareto_force": {
+   "cold": [
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 614.4359624600789,
+     "spec": "cold_o12h5a50d31"
+    },
+    {
+     "points_per_atom": 487.33333333333326,
+     "value": 610.9146813731021,
+     "spec": "cold_o12h5a86d31"
+    },
+    {
+     "points_per_atom": 623.3333333333333,
+     "value": 610.5265513327302,
+     "spec": "cold_o12h5a110d31"
+    },
+    {
+     "points_per_atom": 827.3333333333335,
+     "value": 610.3995719880367,
+     "spec": "cold_o12h5a146d31"
+    },
+    {
+     "points_per_atom": 1168.0,
+     "value": 83.38848692480055,
+     "spec": "cold_o16h8a146d42"
+    },
+    {
+     "points_per_atom": 1552.0,
+     "value": 83.1555203355345,
+     "spec": "cold_o16h8a194d42"
+    }
+   ],
+   "other": [
+    {
+     "points_per_atom": 827.3333333333334,
+     "value": 10.485881035499409,
+     "spec": "trunk_continue_revpbe"
+    }
+   ],
+   "per-element": [
+    {
+     "points_per_atom": 827.3333333333334,
+     "value": 43.108371279781366,
+     "spec": "perelem_mean_revpbe"
+    }
+   ],
+   "standard": [
+    {
+     "points_per_atom": 152.0,
+     "value": 4218.498408939459,
+     "spec": "std_o6h3_a38"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 4215.40939947469,
+     "spec": "std_o6h3_a50"
+    },
+    {
+     "points_per_atom": 253.33333333333337,
+     "value": 1903.9400837964542,
+     "spec": "std_o10h5_a38"
+    },
+    {
+     "points_per_atom": 304.0,
+     "value": 1377.2076910980472,
+     "spec": "std_o12h6_a38"
+    },
+    {
+     "points_per_atom": 392.66666666666663,
+     "value": 489.4614920918976,
+     "spec": "std_o15h8_a38"
+    },
+    {
+     "points_per_atom": 506.66666666666674,
+     "value": 182.6101119809423,
+     "spec": "std_o20h10_a38"
+    },
+    {
+     "points_per_atom": 666.6666666666667,
+     "value": 157.9389674098324,
+     "spec": "std_o20h10_a50"
+    },
+    {
+     "points_per_atom": 886.6666666666665,
+     "value": 101.34698123178477,
+     "spec": "std_o30h20_a38"
+    },
+    {
+     "points_per_atom": 1166.6666666666665,
+     "value": 69.8012483259212,
+     "spec": "std_o30h20_a50"
+    },
+    {
+     "points_per_atom": 2006.666666666667,
+     "value": 17.980358336314993,
+     "spec": "std_o30h20_a86"
+    },
+    {
+     "points_per_atom": 2566.666666666667,
+     "value": 11.583551971034497,
+     "spec": "std_o30h20_a110"
+    },
+    {
+     "points_per_atom": 3406.666666666666,
+     "value": 6.883403030150068,
+     "spec": "std_o30h20_a146"
+    },
+    {
+     "points_per_atom": 4526.666666666666,
+     "value": 4.008305642703674,
+     "spec": "std_o30h20_a194"
+    },
+    {
+     "points_per_atom": 7046.666666666668,
+     "value": 3.113377685463682,
+     "spec": "std_o30h20_a302"
+    },
+    {
+     "points_per_atom": 7760.0,
+     "value": 2.712128892605388,
+     "spec": "std_o50h35_a194"
+    },
+    {
+     "points_per_atom": 12080.0,
+     "value": 0.8955158419153894,
+     "spec": "std_o50h35_a302"
+    }
+   ],
+   "standard, Becke radial": [
+    {
+     "points_per_atom": 458.6666666666667,
+     "value": 1739.7548503490348,
+     "spec": "stdbe_o8h4_a86"
+    },
+    {
+     "points_per_atom": 573.3333333333334,
+     "value": 1148.098086847263,
+     "spec": "stdbe_o10h5_a86"
+    }
+   ],
+   "standard, NWChem-pruned": [
+    {
+     "points_per_atom": 693.3333333333333,
+     "value": 1900.7331324862944,
+     "spec": "nwchem_o10h5_a146"
+    },
+    {
+     "points_per_atom": 820.0,
+     "value": 1372.556746317083,
+     "spec": "nwchem_o12h6_a146"
+    },
+    {
+     "points_per_atom": 1040.6666666666665,
+     "value": 472.17337445271676,
+     "spec": "nwchem_o15h8_a146"
+    },
+    {
+     "points_per_atom": 1330.6666666666665,
+     "value": 144.5511734348822,
+     "spec": "nwchem_o20h10_a146"
+    },
+    {
+     "points_per_atom": 1742.666666666667,
+     "value": 144.37665604032108,
+     "spec": "nwchem_o20h10_a194"
+    },
+    {
+     "points_per_atom": 2338.666666666667,
+     "value": 6.970349047161434,
+     "spec": "nwchem_o30h20_a146"
+    },
+    {
+     "points_per_atom": 3118.666666666667,
+     "value": 4.017278087136451,
+     "spec": "nwchem_o30h20_a194"
+    },
+    {
+     "points_per_atom": 4574.666666666666,
+     "value": 3.12461166808488,
+     "spec": "nwchem_o30h20_a302"
+    },
+    {
+     "points_per_atom": 5300.0,
+     "value": 2.7250104609927934,
+     "spec": "nwchem_o50h35_a194"
+    },
+    {
+     "points_per_atom": 7736.0,
+     "value": 0.9281893793966728,
+     "spec": "nwchem_o50h35_a302"
+    }
+   ],
+   "standard, SG-1-pruned": [
+    {
+     "points_per_atom": 1241.3333333333335,
+     "value": 144.37097479125242,
+     "spec": "sg1_o20h10_a194"
+    },
+    {
+     "points_per_atom": 2012.0,
+     "value": 6.340764896908775,
+     "spec": "sg1_o30h20_a194"
+    },
+    {
+     "points_per_atom": 3422.666666666666,
+     "value": 4.6662314928795725,
+     "spec": "sg1_o50h35_a194"
+    },
+    {
+     "points_per_atom": 4312.0,
+     "value": 4.652100600575168,
+     "spec": "sg1_o50h50_a194"
+    }
+   ],
+   "standard, dense reference": [
+    {
+     "points_per_atom": 17616.666666666664,
+     "value": 0.8402979331733558,
+     "spec": "ref_o75h50_a302"
+    },
+    {
+     "points_per_atom": 49166.66666666667,
+     "value": 0.2735759596486144,
+     "spec": "ref_o100h75_a590"
+    }
+   ],
+   "standard, inner shells removed": [
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 2159.3899179127206,
+     "spec": "std_o12h5d31_a50"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 457.08543821406994,
+     "spec": "std_o16h8d42_a50"
+    },
+    {
+     "points_per_atom": 483.33333333333326,
+     "value": 201.6744430244901,
+     "spec": "std_o20h10d53_a50"
+    },
+    {
+     "points_per_atom": 831.3333333333335,
+     "value": 192.52797008987105,
+     "spec": "std_o20h10d53_a86"
+    },
+    {
+     "points_per_atom": 1063.3333333333335,
+     "value": 192.19599077621035,
+     "spec": "std_o20h10d53_a110"
+    },
+    {
+     "points_per_atom": 1411.3333333333335,
+     "value": 191.93220848405954,
+     "spec": "std_o20h10d53_a146"
+    },
+    {
+     "points_per_atom": 1875.333333333333,
+     "value": 191.7624074484901,
+     "spec": "std_o20h10d53_a194"
+    },
+    {
+     "points_per_atom": 2919.333333333333,
+     "value": 191.74348077023592,
+     "spec": "std_o20h10d53_a302"
+    }
+   ],
+   "trained": [
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 95.97053567434158,
+     "spec": "trained_o12h5a50d31"
+    },
+    {
+     "points_per_atom": 487.33333333333326,
+     "value": 22.431858714275464,
+     "spec": "trained_o12h5a86d31"
+    },
+    {
+     "points_per_atom": 623.3333333333333,
+     "value": 13.253430467275509,
+     "spec": "trained_o12h5a110d31"
+    },
+    {
+     "points_per_atom": 827.3333333333335,
+     "value": 8.546795297989927,
+     "spec": "trained_o12h5a146d31"
+    },
+    {
+     "points_per_atom": 1099.3333333333335,
+     "value": 6.582163725893816,
+     "spec": "trained_o12h5a194d31"
+    },
+    {
+     "points_per_atom": 1711.333333333333,
+     "value": 5.8560066034466205,
+     "spec": "trained_o12h5a302d31"
+    }
+   ],
+   "uniform mesh": [
+    {
+     "points_per_atom": 2197.265625,
+     "value": 214.55516361081158,
+     "spec": "mesh_75"
+    },
+    {
+     "points_per_atom": 3924.848958333334,
+     "value": 105.69782031179983,
+     "spec": "mesh_91"
+    },
+    {
+     "points_per_atom": 9226.880208333332,
+     "value": 67.00901752795494,
+     "spec": "mesh_121"
+    },
+    {
+     "points_per_atom": 12814.453125,
+     "value": 19.742328934427366,
+     "spec": "mesh_135"
+    },
+    {
+     "points_per_atom": 30884.06770833333,
+     "value": 18.699595297329893,
+     "spec": "mesh_181"
+    },
+    {
+     "points_per_atom": 42294.796875,
+     "value": 8.969775005198548,
+     "spec": "mesh_201"
+    },
+    {
+     "points_per_atom": 72903.75520833334,
+     "value": 0.5404384500968434,
+     "spec": "mesh_241"
+    },
+    {
+     "points_per_atom": 115562.71354166669,
+     "value": 0.3872171267334139,
+     "spec": "mesh_281"
+    },
+    {
+     "points_per_atom": 240980.61979166663,
+     "value": 0.08138203220633448,
+     "spec": "mesh_359"
+    }
+   ],
+   "best standard (any radial scheme, pruning, inner-shell removal)": [
+    {
+     "points_per_atom": 152.0,
+     "value": 4218.498408939459,
+     "spec": "std_o6h3_a38"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 4215.40939947469,
+     "spec": "std_o6h3_a50"
+    },
+    {
+     "points_per_atom": 253.33333333333337,
+     "value": 1903.9400837964542,
+     "spec": "std_o10h5_a38"
+    },
+    {
+     "points_per_atom": 304.0,
+     "value": 1377.2076910980472,
+     "spec": "std_o12h6_a38"
+    },
+    {
+     "points_per_atom": 392.66666666666663,
+     "value": 489.4614920918976,
+     "spec": "std_o15h8_a38"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 457.08543821406994,
+     "spec": "std_o16h8d42_a50"
+    },
+    {
+     "points_per_atom": 483.33333333333326,
+     "value": 201.6744430244901,
+     "spec": "std_o20h10d53_a50"
+    },
+    {
+     "points_per_atom": 506.66666666666674,
+     "value": 182.6101119809423,
+     "spec": "std_o20h10_a38"
+    },
+    {
+     "points_per_atom": 666.6666666666667,
+     "value": 157.9389674098324,
+     "spec": "std_o20h10_a50"
+    },
+    {
+     "points_per_atom": 886.6666666666665,
+     "value": 101.34698123178477,
+     "spec": "std_o30h20_a38"
+    },
+    {
+     "points_per_atom": 1166.6666666666665,
+     "value": 69.8012483259212,
+     "spec": "std_o30h20_a50"
+    },
+    {
+     "points_per_atom": 2006.666666666667,
+     "value": 17.980358336314993,
+     "spec": "std_o30h20_a86"
+    },
+    {
+     "points_per_atom": 2012.0,
+     "value": 6.340764896908775,
+     "spec": "sg1_o30h20_a194"
+    },
+    {
+     "points_per_atom": 3118.666666666667,
+     "value": 4.017278087136451,
+     "spec": "nwchem_o30h20_a194"
+    },
+    {
+     "points_per_atom": 4526.666666666666,
+     "value": 4.008305642703674,
+     "spec": "std_o30h20_a194"
+    },
+    {
+     "points_per_atom": 4574.666666666666,
+     "value": 3.12461166808488,
+     "spec": "nwchem_o30h20_a302"
+    },
+    {
+     "points_per_atom": 5300.0,
+     "value": 2.7250104609927934,
+     "spec": "nwchem_o50h35_a194"
+    },
+    {
+     "points_per_atom": 7736.0,
+     "value": 0.9281893793966728,
+     "spec": "nwchem_o50h35_a302"
+    },
+    {
+     "points_per_atom": 12080.0,
+     "value": 0.8955158419153894,
+     "spec": "std_o50h35_a302"
+    }
+   ]
+  },
+  "pareto_energy_spread": {
+   "cold": [
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 0.5467405953603834,
+     "spec": "cold_o12h5a50d31"
+    },
+    {
+     "points_per_atom": 487.33333333333326,
+     "value": 0.5135163215132252,
+     "spec": "cold_o12h5a86d31"
+    },
+    {
+     "points_per_atom": 623.3333333333333,
+     "value": 0.5121526889141729,
+     "spec": "cold_o12h5a110d31"
+    },
+    {
+     "points_per_atom": 1168.0,
+     "value": 0.1396040838096153,
+     "spec": "cold_o16h8a146d42"
+    },
+    {
+     "points_per_atom": 2919.333333333333,
+     "value": 0.08102684856259676,
+     "spec": "cold_o20h10a302d53"
+    }
+   ],
+   "other": [
+    {
+     "points_per_atom": 827.3333333333334,
+     "value": 0.011094389441207914,
+     "spec": "trunk_continue_revpbe"
+    }
+   ],
+   "per-element": [
+    {
+     "points_per_atom": 827.3333333333334,
+     "value": 0.11244346280559402,
+     "spec": "perelem_mean_revpbe"
+    }
+   ],
+   "standard": [
+    {
+     "points_per_atom": 152.0,
+     "value": 3.0924796235782246,
+     "spec": "std_o6h3_a38"
+    },
+    {
+     "points_per_atom": 253.33333333333337,
+     "value": 1.6003988291237943,
+     "spec": "std_o10h5_a38"
+    },
+    {
+     "points_per_atom": 304.0,
+     "value": 0.917638352334008,
+     "spec": "std_o12h6_a38"
+    },
+    {
+     "points_per_atom": 392.66666666666663,
+     "value": 0.40578304737589005,
+     "spec": "std_o15h8_a38"
+    },
+    {
+     "points_per_atom": 506.66666666666674,
+     "value": 0.35162811448372405,
+     "spec": "std_o20h10_a38"
+    },
+    {
+     "points_per_atom": 886.6666666666665,
+     "value": 0.07286281283299421,
+     "spec": "std_o30h20_a38"
+    },
+    {
+     "points_per_atom": 2006.666666666667,
+     "value": 0.004289281484353298,
+     "spec": "std_o30h20_a86"
+    },
+    {
+     "points_per_atom": 3406.666666666666,
+     "value": 0.002446471173129928,
+     "spec": "std_o30h20_a146"
+    },
+    {
+     "points_per_atom": 4526.666666666666,
+     "value": 0.0023652066486000724,
+     "spec": "std_o30h20_a194"
+    },
+    {
+     "points_per_atom": 5840.0,
+     "value": 0.0019282045734809543,
+     "spec": "std_o50h35_a146"
+    },
+    {
+     "points_per_atom": 7760.0,
+     "value": 0.001737982096736659,
+     "spec": "std_o50h35_a194"
+    },
+    {
+     "points_per_atom": 12080.0,
+     "value": 0.00040334990465537416,
+     "spec": "std_o50h35_a302"
+    }
+   ],
+   "standard, Becke radial": [
+    {
+     "points_per_atom": 458.6666666666667,
+     "value": 2.2490927944603047,
+     "spec": "stdbe_o8h4_a86"
+    },
+    {
+     "points_per_atom": 573.3333333333334,
+     "value": 1.904306488763262,
+     "spec": "stdbe_o10h5_a86"
+    },
+    {
+     "points_per_atom": 688.0,
+     "value": 1.1314034262868369,
+     "spec": "stdbe_o12h6_a86"
+    }
+   ],
+   "standard, NWChem-pruned": [
+    {
+     "points_per_atom": 693.3333333333333,
+     "value": 1.581648281477884,
+     "spec": "nwchem_o10h5_a146"
+    },
+    {
+     "points_per_atom": 820.0,
+     "value": 0.9263594627625753,
+     "spec": "nwchem_o12h6_a146"
+    },
+    {
+     "points_per_atom": 1040.6666666666665,
+     "value": 0.4112838468797824,
+     "spec": "nwchem_o15h8_a146"
+    },
+    {
+     "points_per_atom": 1330.6666666666665,
+     "value": 0.3716657385402499,
+     "spec": "nwchem_o20h10_a146"
+    },
+    {
+     "points_per_atom": 2338.666666666667,
+     "value": 0.003210790181893197,
+     "spec": "nwchem_o30h20_a146"
+    },
+    {
+     "points_per_atom": 3118.666666666667,
+     "value": 0.0022629178940128617,
+     "spec": "nwchem_o30h20_a194"
+    },
+    {
+     "points_per_atom": 3992.0,
+     "value": 0.0020748662584045485,
+     "spec": "nwchem_o50h35_a146"
+    },
+    {
+     "points_per_atom": 5300.0,
+     "value": 0.0018277053993443055,
+     "spec": "nwchem_o50h35_a194"
+    },
+    {
+     "points_per_atom": 7736.0,
+     "value": 0.0003765035779099183,
+     "spec": "nwchem_o50h35_a302"
+    }
+   ],
+   "standard, SG-1-pruned": [
+    {
+     "points_per_atom": 1241.3333333333335,
+     "value": 0.3734924620276951,
+     "spec": "sg1_o20h10_a194"
+    },
+    {
+     "points_per_atom": 2012.0,
+     "value": 0.0036435577494161537,
+     "spec": "sg1_o30h20_a194"
+    },
+    {
+     "points_per_atom": 3422.666666666666,
+     "value": 0.0026735917121197216,
+     "spec": "sg1_o50h35_a194"
+    }
+   ],
+   "standard, dense reference": [
+    {
+     "points_per_atom": 17616.666666666664,
+     "value": 0.00037601834846362226,
+     "spec": "ref_o75h50_a302"
+    },
+    {
+     "points_per_atom": 49166.66666666667,
+     "value": 4.405393582047658e-05,
+     "spec": "ref_o100h75_a590"
+    }
+   ],
+   "standard, inner shells removed": [
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 1.7395212783190832,
+     "spec": "std_o12h5d31_a50"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 0.43523443184705835,
+     "spec": "std_o16h8d42_a50"
+    },
+    {
+     "points_per_atom": 483.33333333333326,
+     "value": 0.38432985487955756,
+     "spec": "std_o20h10d53_a50"
+    }
+   ],
+   "trained": [
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 0.10311611844526837,
+     "spec": "trained_o12h5a50d31"
+    },
+    {
+     "points_per_atom": 487.33333333333326,
+     "value": 0.010145352119348517,
+     "spec": "trained_o12h5a86d31"
+    }
+   ],
+   "uniform mesh": [
+    {
+     "points_per_atom": 2197.265625,
+     "value": 0.051798963634674546,
+     "spec": "mesh_75"
+    },
+    {
+     "points_per_atom": 3924.848958333334,
+     "value": 0.036914637781729556,
+     "spec": "mesh_91"
+    },
+    {
+     "points_per_atom": 9226.880208333332,
+     "value": 0.010270315102217662,
+     "spec": "mesh_121"
+    },
+    {
+     "points_per_atom": 12814.453125,
+     "value": 0.00207828420939298,
+     "spec": "mesh_135"
+    },
+    {
+     "points_per_atom": 42294.796875,
+     "value": 0.0007828943227985389,
+     "spec": "mesh_201"
+    },
+    {
+     "points_per_atom": 72903.75520833334,
+     "value": 3.4869512361728444e-05,
+     "spec": "mesh_241"
+    },
+    {
+     "points_per_atom": 115562.71354166669,
+     "value": 3.249655368274173e-05,
+     "spec": "mesh_281"
+    },
+    {
+     "points_per_atom": 240980.61979166663,
+     "value": 9.446077716916482e-06,
+     "spec": "mesh_359"
+    }
+   ],
+   "best standard (any radial scheme, pruning, inner-shell removal)": [
+    {
+     "points_per_atom": 152.0,
+     "value": 3.0924796235782246,
+     "spec": "std_o6h3_a38"
+    },
+    {
+     "points_per_atom": 253.33333333333337,
+     "value": 1.6003988291237943,
+     "spec": "std_o10h5_a38"
+    },
+    {
+     "points_per_atom": 304.0,
+     "value": 0.917638352334008,
+     "spec": "std_o12h6_a38"
+    },
+    {
+     "points_per_atom": 392.66666666666663,
+     "value": 0.40578304737589005,
+     "spec": "std_o15h8_a38"
+    },
+    {
+     "points_per_atom": 483.33333333333326,
+     "value": 0.38432985487955756,
+     "spec": "std_o20h10d53_a50"
+    },
+    {
+     "points_per_atom": 506.66666666666674,
+     "value": 0.35162811448372405,
+     "spec": "std_o20h10_a38"
+    },
+    {
+     "points_per_atom": 886.6666666666665,
+     "value": 0.07286281283299421,
+     "spec": "std_o30h20_a38"
+    },
+    {
+     "points_per_atom": 2006.666666666667,
+     "value": 0.004289281484353298,
+     "spec": "std_o30h20_a86"
+    },
+    {
+     "points_per_atom": 2012.0,
+     "value": 0.0036435577494161537,
+     "spec": "sg1_o30h20_a194"
+    },
+    {
+     "points_per_atom": 2338.666666666667,
+     "value": 0.003210790181893197,
+     "spec": "nwchem_o30h20_a146"
+    },
+    {
+     "points_per_atom": 3118.666666666667,
+     "value": 0.0022629178940128617,
+     "spec": "nwchem_o30h20_a194"
+    },
+    {
+     "points_per_atom": 3992.0,
+     "value": 0.0020748662584045485,
+     "spec": "nwchem_o50h35_a146"
+    },
+    {
+     "points_per_atom": 5300.0,
+     "value": 0.0018277053993443055,
+     "spec": "nwchem_o50h35_a194"
+    },
+    {
+     "points_per_atom": 7736.0,
+     "value": 0.0003765035779099183,
+     "spec": "nwchem_o50h35_a302"
+    }
+   ]
+  }
+ },
+ "exchange": {
+  "specs": [
+   {
+    "spec": "k0_only",
+    "family": "K0 only (no deformation exchange)",
+    "frames": 11,
+    "points_per_atom": 0.0,
+    "energy_offset_mha_per_water": 115.49513279637581,
+    "energy_spread_mha_per_water": 0.8664518521433676,
+    "energy_abs_max_mha_per_water": 116.50047433492072,
+    "ov_rmse_mha": 0.883717918991701,
+    "seconds": 1.4263636363636365,
+    "force_rmse_mev_per_ang": 298.5627342238241,
+    "force_max_mev_per_ang": 925.804901304474,
+    "net_force_mev_per_ang_mean": 0.012955336076574158
+   },
+   {
+    "spec": "xcold_o8h4a26",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 138.66666666666669,
+    "energy_offset_mha_per_water": 4.228847041779101,
+    "energy_spread_mha_per_water": 0.20263001095736227,
+    "energy_abs_max_mha_per_water": 4.677733001764439,
+    "ov_rmse_mha": 0.2153315587488158,
+    "seconds": 1.6163636363636364,
+    "force_rmse_mev_per_ang": 153.1838936897026,
+    "force_max_mev_per_ang": 685.3115989176298,
+    "net_force_mev_per_ang_mean": 0.013279511833374376
+   },
+   {
+    "spec": "xcold_o8h4a50d21",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 200.0,
+    "energy_offset_mha_per_water": 4.121332593282431,
+    "energy_spread_mha_per_water": 0.15098160434130034,
+    "energy_abs_max_mha_per_water": 4.370275942081836,
+    "ov_rmse_mha": 0.20954509370297897,
+    "seconds": 1.3990909090909092,
+    "force_rmse_mev_per_ang": 127.2496564619703,
+    "force_max_mev_per_ang": 484.16450776043956,
+    "net_force_mev_per_ang_mean": 0.013554217135713885
+   },
+   {
+    "spec": "xcold_o6h3a50",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 200.0,
+    "energy_offset_mha_per_water": 2.7203144151479326,
+    "energy_spread_mha_per_water": 0.21391647243348255,
+    "energy_abs_max_mha_per_water": 3.055216349855394,
+    "ov_rmse_mha": 0.35456748203938115,
+    "seconds": 1.8254545454545457,
+    "force_rmse_mev_per_ang": 139.70118856225204,
+    "force_max_mev_per_ang": 604.985640441504,
+    "net_force_mev_per_ang_mean": 0.015347751565218025
+   },
+   {
+    "spec": "xcold_o8h4a38",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 202.66666666666669,
+    "energy_offset_mha_per_water": 4.11732499791273,
+    "energy_spread_mha_per_water": 0.16899203764876672,
+    "energy_abs_max_mha_per_water": 4.324345078650316,
+    "ov_rmse_mha": 0.20988985454477457,
+    "seconds": 1.8299999999999998,
+    "force_rmse_mev_per_ang": 129.3772171972093,
+    "force_max_mev_per_ang": 533.4316764339363,
+    "net_force_mev_per_ang_mean": 0.01551164547760414
+   },
+   {
+    "spec": "xcold_o8h4a50",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 266.66666666666663,
+    "energy_offset_mha_per_water": 3.957237805421343,
+    "energy_spread_mha_per_water": 0.15029756287981308,
+    "energy_abs_max_mha_per_water": 4.204282457316744,
+    "ov_rmse_mha": 0.20884528125308854,
+    "seconds": 2.15,
+    "force_rmse_mev_per_ang": 126.29422537285645,
+    "force_max_mev_per_ang": 482.03312322097867,
+    "net_force_mev_per_ang_mean": 0.013995411845436161
+   },
+   {
+    "spec": "xcold_o10h5a50",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 333.33333333333337,
+    "energy_offset_mha_per_water": -1.0550306475547848,
+    "energy_spread_mha_per_water": 0.10735088943226108,
+    "energy_abs_max_mha_per_water": 1.2350418588484846,
+    "ov_rmse_mha": 0.09539943427686455,
+    "seconds": 2.566363636363637,
+    "force_rmse_mev_per_ang": 50.127982231932,
+    "force_max_mev_per_ang": 210.1489313866977,
+    "net_force_mev_per_ang_mean": 0.015381697308434694
+   },
+   {
+    "spec": "xcold_o12h6a50",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 400.0,
+    "energy_offset_mha_per_water": 0.3096252894685201,
+    "energy_spread_mha_per_water": 0.07767763500587474,
+    "energy_abs_max_mha_per_water": 0.5007284204803231,
+    "ov_rmse_mha": 0.05363881963945557,
+    "seconds": 2.8863636363636362,
+    "force_rmse_mev_per_ang": 52.076076959369395,
+    "force_max_mev_per_ang": 210.56089034177484,
+    "net_force_mev_per_ang_mean": 0.017764442840838137
+   },
+   {
+    "spec": "xcold_o8h4a86",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 458.66666666666674,
+    "energy_offset_mha_per_water": 3.6891816454077384,
+    "energy_spread_mha_per_water": 0.16061085109537726,
+    "energy_abs_max_mha_per_water": 3.9258212579511564,
+    "ov_rmse_mha": 0.20847306431721827,
+    "seconds": 3.371818181818182,
+    "force_rmse_mev_per_ang": 122.33937057308152,
+    "force_max_mev_per_ang": 438.7590612323281,
+    "net_force_mev_per_ang_mean": 0.017435154907347896
+   },
+   {
+    "spec": "xcold_o8h4a110",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 586.6666666666667,
+    "energy_offset_mha_per_water": 3.589703997964756,
+    "energy_spread_mha_per_water": 0.16020278806611396,
+    "energy_abs_max_mha_per_water": 3.805899045757455,
+    "ov_rmse_mha": 0.20847613819452082,
+    "seconds": 4.310909090909091,
+    "force_rmse_mev_per_ang": 121.89768330645208,
+    "force_max_mev_per_ang": 436.98659405014763,
+    "net_force_mev_per_ang_mean": 0.02147626730974507
+   },
+   {
+    "spec": "xcold_o12h6a86",
+    "family": "cold",
+    "frames": 11,
+    "points_per_atom": 688.0,
+    "energy_offset_mha_per_water": 0.16387702213828026,
+    "energy_spread_mha_per_water": 0.06659185127916437,
+    "energy_abs_max_mha_per_water": 0.3072724266206528,
+    "ov_rmse_mha": 0.05116918739251169,
+    "seconds": 5.337272727272727,
+    "force_rmse_mev_per_ang": 34.210605108791974,
+    "force_max_mev_per_ang": 167.26880277540394,
+    "net_force_mev_per_ang_mean": 0.019309500223811678
+   },
+   {
+    "spec": "std_o6h3_a26",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 104.0,
+    "energy_offset_mha_per_water": 8.611429239849345,
+    "energy_spread_mha_per_water": 0.36490017673126646,
+    "energy_abs_max_mha_per_water": 9.273691818146412,
+    "ov_rmse_mha": 0.5035320067640777,
+    "seconds": 38.63,
+    "force_rmse_mev_per_ang": 179.1881369200993,
+    "force_max_mev_per_ang": 733.9935182897497,
+    "net_force_mev_per_ang_mean": 0.015570706415851772,
+    "points_per_element": {
+     "1": 78,
+     "8": 156
+    }
+   },
+   {
+    "spec": "std_o8h4_a26",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 138.66666666666669,
+    "energy_offset_mha_per_water": 1.8188922008108845,
+    "energy_spread_mha_per_water": 0.19584523181521113,
+    "energy_abs_max_mha_per_water": 2.177025277800171,
+    "ov_rmse_mha": 0.2948343654954028,
+    "seconds": 1.8154545454545457,
+    "force_rmse_mev_per_ang": 217.195138241533,
+    "force_max_mev_per_ang": 868.2833421142664,
+    "net_force_mev_per_ang_mean": 0.01577042722070652,
+    "points_per_element": {
+     "1": 104,
+     "8": 208
+    }
+   },
+   {
+    "spec": "std_o6h3_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 152.0,
+    "energy_offset_mha_per_water": 8.337547452805914,
+    "energy_spread_mha_per_water": 0.39601444201417146,
+    "energy_abs_max_mha_per_water": 9.013502607480683,
+    "ov_rmse_mha": 0.505273812289929,
+    "seconds": 1.401818181818182,
+    "force_rmse_mev_per_ang": 162.7066201097466,
+    "force_max_mev_per_ang": 659.994664169061,
+    "net_force_mev_per_ang_mean": 0.015038643678211972,
+    "points_per_element": {
+     "1": 114,
+     "8": 228
+    }
+   },
+   {
+    "spec": "std_o10h5_a26",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 173.33333333333331,
+    "energy_offset_mha_per_water": -4.416471622836922,
+    "energy_spread_mha_per_water": 0.2478989985370263,
+    "energy_abs_max_mha_per_water": 4.752095545136337,
+    "ov_rmse_mha": 0.20879966244227455,
+    "seconds": 2.3154545454545454,
+    "force_rmse_mev_per_ang": 164.88824389398948,
+    "force_max_mev_per_ang": 638.3217276726788,
+    "net_force_mev_per_ang_mean": 0.014195761859049388,
+    "points_per_element": {
+     "1": 130,
+     "8": 260
+    }
+   },
+   {
+    "spec": "std_o6h3_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 200.0,
+    "energy_offset_mha_per_water": 8.066359738572213,
+    "energy_spread_mha_per_water": 0.37249375494269354,
+    "energy_abs_max_mha_per_water": 8.81256379666473,
+    "ov_rmse_mha": 0.5085300390163903,
+    "seconds": 1.5881818181818181,
+    "force_rmse_mev_per_ang": 152.63551691380397,
+    "force_max_mev_per_ang": 621.2477528154625,
+    "net_force_mev_per_ang_mean": 0.014918337186267838,
+    "points_per_element": {
+     "1": 150,
+     "8": 300
+    }
+   },
+   {
+    "spec": "std_o8h4_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 202.66666666666669,
+    "energy_offset_mha_per_water": 1.6914498514547416,
+    "energy_spread_mha_per_water": 0.1440075807581066,
+    "energy_abs_max_mha_per_water": 1.9230499923352795,
+    "ov_rmse_mha": 0.2906906733597637,
+    "seconds": 1.770909090909091,
+    "force_rmse_mev_per_ang": 199.68888143842602,
+    "force_max_mev_per_ang": 880.857216323294,
+    "net_force_mev_per_ang_mean": 0.016705423594701726,
+    "points_per_element": {
+     "1": 152,
+     "8": 304
+    }
+   },
+   {
+    "spec": "std_o12h6_a26",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 208.0,
+    "energy_offset_mha_per_water": 1.9247587549950125,
+    "energy_spread_mha_per_water": 0.14529235921804814,
+    "energy_abs_max_mha_per_water": 2.208850301847365,
+    "ov_rmse_mha": 0.12214576020206594,
+    "seconds": 3.6754545454545453,
+    "force_rmse_mev_per_ang": 106.19551813100682,
+    "force_max_mev_per_ang": 460.447191592079,
+    "net_force_mev_per_ang_mean": 0.011987878212345076,
+    "points_per_element": {
+     "1": 156,
+     "8": 312
+    }
+   },
+   {
+    "spec": "std_o10h5_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 253.33333333333337,
+    "energy_offset_mha_per_water": -4.471093505870997,
+    "energy_spread_mha_per_water": 0.24458006235035246,
+    "energy_abs_max_mha_per_water": 4.780026715267116,
+    "ov_rmse_mha": 0.20402832710461394,
+    "seconds": 3.963636363636364,
+    "force_rmse_mev_per_ang": 148.6155769791791,
+    "force_max_mev_per_ang": 634.4337096897273,
+    "net_force_mev_per_ang_mean": 0.01697893570863502,
+    "points_per_element": {
+     "1": 190,
+     "8": 380
+    }
+   },
+   {
+    "spec": "std_o8h4_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 266.66666666666663,
+    "energy_offset_mha_per_water": 1.496619087024314,
+    "energy_spread_mha_per_water": 0.1581133498624485,
+    "energy_abs_max_mha_per_water": 1.6866233616992243,
+    "ov_rmse_mha": 0.2900978194927513,
+    "seconds": 1.8881818181818177,
+    "force_rmse_mev_per_ang": 198.640202702536,
+    "force_max_mev_per_ang": 679.3631382796781,
+    "net_force_mev_per_ang_mean": 0.015088011959295074,
+    "points_per_element": {
+     "1": 200,
+     "8": 400
+    }
+   },
+   {
+    "spec": "std_o16h8_a26",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 277.33333333333337,
+    "energy_offset_mha_per_water": 0.644044442269287,
+    "energy_spread_mha_per_water": 0.1088254986475784,
+    "energy_abs_max_mha_per_water": 0.8605178325613583,
+    "ov_rmse_mha": 0.07227663175540303,
+    "seconds": 1.978181818181818,
+    "force_rmse_mev_per_ang": 87.78758184297892,
+    "force_max_mev_per_ang": 393.19744081863445,
+    "net_force_mev_per_ang_mean": 0.016180048927711847,
+    "points_per_element": {
+     "1": 208,
+     "8": 416
+    }
+   },
+   {
+    "spec": "std_o12h6_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 304.0,
+    "energy_offset_mha_per_water": 1.8621856121097529,
+    "energy_spread_mha_per_water": 0.1164302541362555,
+    "energy_abs_max_mha_per_water": 2.136588941040962,
+    "ov_rmse_mha": 0.11580781892353988,
+    "seconds": 2.2163636363636363,
+    "force_rmse_mev_per_ang": 90.73071234327075,
+    "force_max_mev_per_ang": 537.2308919920082,
+    "net_force_mev_per_ang_mean": 0.014746599841527793,
+    "points_per_element": {
+     "1": 228,
+     "8": 456
+    }
+   },
+   {
+    "spec": "std_o10h5_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 333.33333333333337,
+    "energy_offset_mha_per_water": -4.644242396507081,
+    "energy_spread_mha_per_water": 0.2557162099861846,
+    "energy_abs_max_mha_per_water": 4.945686120813475,
+    "ov_rmse_mha": 0.20388397718105883,
+    "seconds": 2.3327272727272725,
+    "force_rmse_mev_per_ang": 141.36140676702036,
+    "force_max_mev_per_ang": 518.2569106355024,
+    "net_force_mev_per_ang_mean": 0.015029214983048683,
+    "points_per_element": {
+     "1": 250,
+     "8": 500
+    }
+   },
+   {
+    "spec": "std_o6h3_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 344.0,
+    "energy_offset_mha_per_water": 7.607363440433829,
+    "energy_spread_mha_per_water": 0.36198004701234493,
+    "energy_abs_max_mha_per_water": 8.339795682787088,
+    "ov_rmse_mha": 0.5151015809875926,
+    "seconds": 2.493636363636364,
+    "force_rmse_mev_per_ang": 144.6022606179705,
+    "force_max_mev_per_ang": 585.605771045509,
+    "net_force_mev_per_ang_mean": 0.016912192813543482,
+    "points_per_element": {
+     "1": 258,
+     "8": 516
+    }
+   },
+   {
+    "spec": "std_o12h6_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 400.0,
+    "energy_offset_mha_per_water": 1.8026702696544057,
+    "energy_spread_mha_per_water": 0.09801012100093132,
+    "energy_abs_max_mha_per_water": 1.9673993774416143,
+    "ov_rmse_mha": 0.11213809719831618,
+    "seconds": 2.669090909090909,
+    "force_rmse_mev_per_ang": 82.80658514093574,
+    "force_max_mev_per_ang": 353.96029583666655,
+    "net_force_mev_per_ang_mean": 0.015446794279855057,
+    "points_per_element": {
+     "1": 300,
+     "8": 600
+    }
+   },
+   {
+    "spec": "std_o16h8_a38",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 405.33333333333337,
+    "energy_offset_mha_per_water": 0.7078466679521248,
+    "energy_spread_mha_per_water": 0.08339749416726021,
+    "energy_abs_max_mha_per_water": 0.8644174617340461,
+    "ov_rmse_mha": 0.05503357600589759,
+    "seconds": 2.7172727272727273,
+    "force_rmse_mev_per_ang": 60.00795583011902,
+    "force_max_mev_per_ang": 260.08219502098916,
+    "net_force_mev_per_ang_mean": 0.019217766821313112,
+    "points_per_element": {
+     "1": 304,
+     "8": 608
+    }
+   },
+   {
+    "spec": "std_o6h3_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 440.0,
+    "energy_offset_mha_per_water": 7.44283773181207,
+    "energy_spread_mha_per_water": 0.3595005955904876,
+    "energy_abs_max_mha_per_water": 8.161608682106358,
+    "ov_rmse_mha": 0.5177842568831391,
+    "seconds": 2.903636363636364,
+    "force_rmse_mev_per_ang": 143.64295627017734,
+    "force_max_mev_per_ang": 590.0346588022217,
+    "net_force_mev_per_ang_mean": 0.0178395545226354,
+    "points_per_element": {
+     "1": 330,
+     "8": 660
+    }
+   },
+   {
+    "spec": "std_o8h4_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 458.66666666666674,
+    "energy_offset_mha_per_water": 1.186584775953509,
+    "energy_spread_mha_per_water": 0.1497816853947276,
+    "energy_abs_max_mha_per_water": 1.4150534727941366,
+    "ov_rmse_mha": 0.2904862863305408,
+    "seconds": 3.1209090909090906,
+    "force_rmse_mev_per_ang": 196.38257569132242,
+    "force_max_mev_per_ang": 729.0011843747786,
+    "net_force_mev_per_ang_mean": 0.01738761395851466,
+    "points_per_element": {
+     "1": 344,
+     "8": 688
+    }
+   },
+   {
+    "spec": "std_o16h8_a50",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 533.3333333333333,
+    "energy_offset_mha_per_water": 0.6618246517606987,
+    "energy_spread_mha_per_water": 0.06343853936410991,
+    "energy_abs_max_mha_per_water": 0.7936194490352211,
+    "ov_rmse_mha": 0.048705871340848056,
+    "seconds": 3.682727272727273,
+    "force_rmse_mev_per_ang": 48.666359319249715,
+    "force_max_mev_per_ang": 251.96524394750512,
+    "net_force_mev_per_ang_mean": 0.020194215871057932,
+    "points_per_element": {
+     "1": 400,
+     "8": 800
+    }
+   },
+   {
+    "spec": "std_o10h5_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 573.3333333333333,
+    "energy_offset_mha_per_water": -4.91472121277068,
+    "energy_spread_mha_per_water": 0.24188079581426655,
+    "energy_abs_max_mha_per_water": 5.215962014611497,
+    "ov_rmse_mha": 0.2067905432735517,
+    "seconds": 4.167272727272726,
+    "force_rmse_mev_per_ang": 139.4095712293807,
+    "force_max_mev_per_ang": 516.8014266727332,
+    "net_force_mev_per_ang_mean": 0.022166942007016795,
+    "points_per_element": {
+     "1": 430,
+     "8": 860
+    }
+   },
+   {
+    "spec": "std_o6h3_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 584.0,
+    "energy_offset_mha_per_water": 7.270998487955517,
+    "energy_spread_mha_per_water": 0.3587793244464214,
+    "energy_abs_max_mha_per_water": 7.979518441132205,
+    "ov_rmse_mha": 0.5207495715839414,
+    "seconds": 4.102727272727273,
+    "force_rmse_mev_per_ang": 142.96454987219224,
+    "force_max_mev_per_ang": 571.9411607947939,
+    "net_force_mev_per_ang_mean": 0.024516523968070355,
+    "points_per_element": {
+     "1": 438,
+     "8": 876
+    }
+   },
+   {
+    "spec": "std_o8h4_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 586.6666666666667,
+    "energy_offset_mha_per_water": 1.0719406203508248,
+    "energy_spread_mha_per_water": 0.14820831145150312,
+    "energy_abs_max_mha_per_water": 1.306496852460759,
+    "ov_rmse_mha": 0.2907012763985743,
+    "seconds": 4.114545454545454,
+    "force_rmse_mev_per_ang": 196.25584957318594,
+    "force_max_mev_per_ang": 714.4069987912428,
+    "net_force_mev_per_ang_mean": 0.01578709278265444,
+    "points_per_element": {
+     "1": 440,
+     "8": 880
+    }
+   },
+   {
+    "spec": "std_o12h6_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 688.0,
+    "energy_offset_mha_per_water": 1.6406068793608102,
+    "energy_spread_mha_per_water": 0.11520866234100265,
+    "energy_abs_max_mha_per_water": 1.8450418373867628,
+    "ov_rmse_mha": 0.10989263871663972,
+    "seconds": 5.570909090909091,
+    "force_rmse_mev_per_ang": 68.3215173433675,
+    "force_max_mev_per_ang": 338.3607741567692,
+    "net_force_mev_per_ang_mean": 0.020341107149876934,
+    "points_per_element": {
+     "1": 516,
+     "8": 1032
+    }
+   },
+   {
+    "spec": "std_o10h5_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 733.3333333333333,
+    "energy_offset_mha_per_water": -5.01513579881477,
+    "energy_spread_mha_per_water": 0.24363690282554834,
+    "energy_abs_max_mha_per_water": 5.32300853649148,
+    "ov_rmse_mha": 0.20802657356765947,
+    "seconds": 5.606363636363636,
+    "force_rmse_mev_per_ang": 139.53423979543987,
+    "force_max_mev_per_ang": 510.78823434103515,
+    "net_force_mev_per_ang_mean": 0.026596801282036352,
+    "points_per_element": {
+     "1": 550,
+     "8": 1100
+    }
+   },
+   {
+    "spec": "std_o8h4_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 778.6666666666667,
+    "energy_offset_mha_per_water": 0.9447227268192955,
+    "energy_spread_mha_per_water": 0.14987875896210903,
+    "energy_abs_max_mha_per_water": 1.1808396849093405,
+    "ov_rmse_mha": 0.2910303746699281,
+    "seconds": 6.016363636363637,
+    "force_rmse_mev_per_ang": 196.21688876144597,
+    "force_max_mev_per_ang": 702.4038438212134,
+    "net_force_mev_per_ang_mean": 0.021595285443204028,
+    "points_per_element": {
+     "1": 584,
+     "8": 1168
+    }
+   },
+   {
+    "spec": "std_o12h6_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 880.0,
+    "energy_offset_mha_per_water": 1.5859552990200385,
+    "energy_spread_mha_per_water": 0.11489773580919033,
+    "energy_abs_max_mha_per_water": 1.7799215582605665,
+    "ov_rmse_mha": 0.1095119078777935,
+    "seconds": 7.245454545454546,
+    "force_rmse_mev_per_ang": 67.35113345805667,
+    "force_max_mev_per_ang": 324.674152557985,
+    "net_force_mev_per_ang_mean": 0.02822699482438201,
+    "points_per_element": {
+     "1": 660,
+     "8": 1320
+    }
+   },
+   {
+    "spec": "std_o16h8_a86",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 917.3333333333335,
+    "energy_offset_mha_per_water": 0.5600875828592831,
+    "energy_spread_mha_per_water": 0.0540392091728541,
+    "energy_abs_max_mha_per_water": 0.6535443295121457,
+    "ov_rmse_mha": 0.04677547287839585,
+    "seconds": 8.37,
+    "force_rmse_mev_per_ang": 38.455739248138315,
+    "force_max_mev_per_ang": 175.3366122732978,
+    "net_force_mev_per_ang_mean": 0.028825721401445167,
+    "points_per_element": {
+     "1": 688,
+     "8": 1376
+    }
+   },
+   {
+    "spec": "std_o10h5_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 973.3333333333335,
+    "energy_offset_mha_per_water": -5.125605635544528,
+    "energy_spread_mha_per_water": 0.24518288039733302,
+    "energy_abs_max_mha_per_water": 5.4417027095050585,
+    "ov_rmse_mha": 0.20941355753912183,
+    "seconds": 8.554545454545455,
+    "force_rmse_mev_per_ang": 139.67943124373514,
+    "force_max_mev_per_ang": 479.3292144062715,
+    "net_force_mev_per_ang_mean": 0.038216037126567466,
+    "points_per_element": {
+     "1": 730,
+     "8": 1460
+    }
+   },
+   {
+    "spec": "std_o12h6_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1168.0,
+    "energy_offset_mha_per_water": 1.5156755428640258,
+    "energy_spread_mha_per_water": 0.11424291911590365,
+    "energy_abs_max_mha_per_water": 1.7094531254724377,
+    "ov_rmse_mha": 0.10914296506035044,
+    "seconds": 11.409999999999998,
+    "force_rmse_mev_per_ang": 66.72788461651783,
+    "force_max_mev_per_ang": 302.7711763647112,
+    "net_force_mev_per_ang_mean": 0.029445801471472376,
+    "points_per_element": {
+     "1": 876,
+     "8": 1752
+    }
+   },
+   {
+    "spec": "std_o16h8_a110",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1173.3333333333335,
+    "energy_offset_mha_per_water": 0.5181701328230198,
+    "energy_spread_mha_per_water": 0.054414411352934296,
+    "energy_abs_max_mha_per_water": 0.6085664088248954,
+    "ov_rmse_mha": 0.04639944835497694,
+    "seconds": 11.544545454545455,
+    "force_rmse_mev_per_ang": 37.58311755658266,
+    "force_max_mev_per_ang": 191.09633341338218,
+    "net_force_mev_per_ang_mean": 0.03131630769865223,
+    "points_per_element": {
+     "1": 880,
+     "8": 1760
+    }
+   },
+   {
+    "spec": "std_o16h8_a146",
+    "family": "standard",
+    "frames": 11,
+    "points_per_atom": 1557.3333333333335,
+    "energy_offset_mha_per_water": 0.4713246230057987,
+    "energy_spread_mha_per_water": 0.0532510755150603,
+    "energy_abs_max_mha_per_water": 0.5569862451813012,
+    "ov_rmse_mha": 0.04613143609468973,
+    "seconds": 18.792727272727273,
+    "force_rmse_mev_per_ang": 36.82352175963184,
+    "force_max_mev_per_ang": 198.38227122303073,
+    "net_force_mev_per_ang_mean": 0.04090737223069974,
+    "points_per_element": {
+     "1": 1168,
+     "8": 2336
+    }
+   },
+   {
+    "spec": "std_o8h4d21_a50",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 200.0,
+    "energy_offset_mha_per_water": 1.6274550012682027,
+    "energy_spread_mha_per_water": 0.15830433311575862,
+    "energy_abs_max_mha_per_water": 1.8190133711091239,
+    "ov_rmse_mha": 0.2901039724224329,
+    "seconds": 1.3463636363636364,
+    "force_rmse_mev_per_ang": 199.62216862382954,
+    "force_max_mev_per_ang": 680.4536559587871,
+    "net_force_mev_per_ang_mean": 0.011791288190327757,
+    "points_per_element": {
+     "1": 150,
+     "8": 300
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a50",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 283.33333333333337,
+    "energy_offset_mha_per_water": -4.499009897612377,
+    "energy_spread_mha_per_water": 0.23214147829123655,
+    "energy_abs_max_mha_per_water": 4.764047584400188,
+    "ov_rmse_mha": 0.19953585781014108,
+    "seconds": 2.08,
+    "force_rmse_mev_per_ang": 151.51045306437928,
+    "force_max_mev_per_ang": 587.7685833407103,
+    "net_force_mev_per_ang_mean": 0.015312329546543447,
+    "points_per_element": {
+     "1": 200,
+     "8": 450
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a86",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 487.33333333333326,
+    "energy_offset_mha_per_water": -4.748585171002275,
+    "energy_spread_mha_per_water": 0.23165927820513596,
+    "energy_abs_max_mha_per_water": 5.045006748816139,
+    "ov_rmse_mha": 0.2023739060354289,
+    "seconds": 3.317272727272727,
+    "force_rmse_mev_per_ang": 150.27895512631983,
+    "force_max_mev_per_ang": 520.1919884907071,
+    "net_force_mev_per_ang_mean": 0.024236850955458987,
+    "points_per_element": {
+     "1": 344,
+     "8": 774
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a110",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 623.3333333333333,
+    "energy_offset_mha_per_water": -4.838941889817494,
+    "energy_spread_mha_per_water": 0.23277013595866797,
+    "energy_abs_max_mha_per_water": 5.151042060479449,
+    "ov_rmse_mha": 0.2035204403983595,
+    "seconds": 4.4772727272727275,
+    "force_rmse_mev_per_ang": 150.64959732379427,
+    "force_max_mev_per_ang": 501.3251130831636,
+    "net_force_mev_per_ang_mean": 0.028172076096629993,
+    "points_per_element": {
+     "1": 440,
+     "8": 990
+    }
+   },
+   {
+    "spec": "std_o12h5d31_a146",
+    "family": "standard, inner shells removed",
+    "frames": 11,
+    "points_per_atom": 827.3333333333335,
+    "energy_offset_mha_per_water": -4.9419515709339725,
+    "energy_spread_mha_per_water": 0.23172505094034987,
+    "energy_abs_max_mha_per_water": 5.253471991770731,
+    "ov_rmse_mha": 0.2048612714357686,
+    "seconds": 6.707272727272727,
+    "force_rmse_mev_per_ang": 150.9507579020305,
+    "force_max_mev_per_ang": 480.12454904460645,
+    "net_force_mev_per_ang_mean": 0.03383804604740915,
+    "points_per_element": {
+     "1": 584,
+     "8": 1314
+    }
+   },
+   {
+    "spec": "xchart_o8h4a26",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 104.0,
+    "energy_offset_mha_per_water": 0.7254798658695716,
+    "energy_spread_mha_per_water": 0.032338184185268896,
+    "energy_abs_max_mha_per_water": 0.7826989248895799,
+    "ov_rmse_mha": 0.05385700852649576,
+    "seconds": 2.2199999999999998,
+    "force_rmse_mev_per_ang": 43.89254269159629,
+    "force_max_mev_per_ang": 217.07089075150645,
+    "net_force_mev_per_ang_mean": 0.014789259473904103
+   },
+   {
+    "spec": "xchart_o6h3a50",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 133.33333333333331,
+    "energy_offset_mha_per_water": 11.498249103717036,
+    "energy_spread_mha_per_water": 0.14411971888280622,
+    "energy_abs_max_mha_per_water": 11.650280795135304,
+    "ov_rmse_mha": 0.23044607797199024,
+    "seconds": 1.1345454545454545,
+    "force_rmse_mev_per_ang": 92.1149169366078,
+    "force_max_mev_per_ang": 443.8031060635272,
+    "net_force_mev_per_ang_mean": 0.016358223382142063
+   },
+   {
+    "spec": "xchart_o8h4a38",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 152.0,
+    "energy_offset_mha_per_water": 0.6669827726181491,
+    "energy_spread_mha_per_water": 0.02474206480634142,
+    "energy_abs_max_mha_per_water": 0.7048635031781103,
+    "ov_rmse_mha": 0.0338489441145165,
+    "seconds": 1.2818181818181817,
+    "force_rmse_mev_per_ang": 26.668857512227373,
+    "force_max_mev_per_ang": 168.92488709260644,
+    "net_force_mev_per_ang_mean": 0.013892795751616026
+   },
+   {
+    "spec": "xchart_o8h4a50",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 200.0,
+    "energy_offset_mha_per_water": 0.5516777181129104,
+    "energy_spread_mha_per_water": 0.007888924323658859,
+    "energy_abs_max_mha_per_water": 0.5598808522091492,
+    "ov_rmse_mha": 0.027799920349795317,
+    "seconds": 15.24818181818182,
+    "force_rmse_mev_per_ang": 12.35291477291655,
+    "force_max_mev_per_ang": 70.35571582374948,
+    "net_force_mev_per_ang_mean": 0.017040082781817387
+   },
+   {
+    "spec": "xchart_o10h5a50",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 266.66666666666663,
+    "energy_offset_mha_per_water": -4.666726079176701,
+    "energy_spread_mha_per_water": 0.10966974844118356,
+    "energy_abs_max_mha_per_water": 4.799539717269985,
+    "ov_rmse_mha": 0.1383322681580945,
+    "seconds": 1.5563636363636364,
+    "force_rmse_mev_per_ang": 60.04966492743209,
+    "force_max_mev_per_ang": 270.66990490134003,
+    "net_force_mev_per_ang_mean": 0.017195495212598336
+   },
+   {
+    "spec": "xchart_o12h6a50",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 333.33333333333337,
+    "energy_offset_mha_per_water": 3.209464047199633,
+    "energy_spread_mha_per_water": 0.05799340529492838,
+    "energy_abs_max_mha_per_water": 3.3028545758500005,
+    "ov_rmse_mha": 0.07117258938559953,
+    "seconds": 2.3063636363636366,
+    "force_rmse_mev_per_ang": 67.42247650380668,
+    "force_max_mev_per_ang": 232.11768835103325,
+    "net_force_mev_per_ang_mean": 0.016265045924269902
+   },
+   {
+    "spec": "xchart_o8h4a86",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 344.0,
+    "energy_offset_mha_per_water": 0.3523580221845543,
+    "energy_spread_mha_per_water": 0.009939278602256386,
+    "energy_abs_max_mha_per_water": 0.37447985858407584,
+    "ov_rmse_mha": 0.027860177371692756,
+    "seconds": 2.097272727272727,
+    "force_rmse_mev_per_ang": 9.053261506470518,
+    "force_max_mev_per_ang": 46.257329255303446,
+    "net_force_mev_per_ang_mean": 0.01828400886651554
+   },
+   {
+    "spec": "xchart_o8h4a110",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 440.0,
+    "energy_offset_mha_per_water": 0.2758752021340632,
+    "energy_spread_mha_per_water": 0.008822088339944507,
+    "energy_abs_max_mha_per_water": 0.2975384236820755,
+    "ov_rmse_mha": 0.02879688065137184,
+    "seconds": 2.2881818181818185,
+    "force_rmse_mev_per_ang": 8.269847170386848,
+    "force_max_mev_per_ang": 50.660983777525914,
+    "net_force_mev_per_ang_mean": 0.021589519181918624
+   },
+   {
+    "spec": "xchart_o12h6a86",
+    "family": "trained",
+    "frames": 11,
+    "points_per_atom": 573.3333333333333,
+    "energy_offset_mha_per_water": 3.1091423925508894,
+    "energy_spread_mha_per_water": 0.06147142865882591,
+    "energy_abs_max_mha_per_water": 3.218704395357097,
+    "ov_rmse_mha": 0.06877449912853373,
+    "seconds": 2.9972727272727266,
+    "force_rmse_mev_per_ang": 57.270760097972605,
+    "force_max_mev_per_ang": 235.71868545816594,
+    "net_force_mev_per_ang_mean": 0.020635543032848983
+   },
+   {
+    "spec": "xcgrid_trained_o12h5a146d31",
+    "family": "trained XC grid as exchange points",
+    "frames": 11,
+    "points_per_atom": 827.3333333333335,
+    "energy_offset_mha_per_water": 0.4412816681285933,
+    "energy_spread_mha_per_water": 0.012242464318742097,
+    "energy_abs_max_mha_per_water": 0.463885737356895,
+    "ov_rmse_mha": 0.030497491819163933,
+    "seconds": 4.591818181818181,
+    "force_rmse_mev_per_ang": 10.72357298704448,
+    "force_max_mev_per_ang": 43.6644608955263,
+    "net_force_mev_per_ang_mean": 0.03442089328206815
+   }
+  ],
+  "frames": [
+   "w64_compressed_oo_0000",
+   "w64_esmd_s0_0002",
+   "w64_esmd_t0_0000",
+   "w64_hbond_defect_0000",
+   "w64_ion_pair_0000",
+   "w64_oh_stretch_0002",
+   "w64_proton_shared_0005",
+   "w64_thermal_0003",
+   "w64_thermal_0004",
+   "w64_zenodo_density_0006",
+   "w64_zenodo_near1g_0000"
+  ],
+  "pareto_force": {
+   "K0 only (no deformation exchange)": [
+    {
+     "points_per_atom": 0.0,
+     "value": 298.5627342238241,
+     "spec": "k0_only"
+    }
+   ],
+   "cold": [
+    {
+     "points_per_atom": 138.66666666666669,
+     "value": 153.1838936897026,
+     "spec": "xcold_o8h4a26"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 127.2496564619703,
+     "spec": "xcold_o8h4a50d21"
+    },
+    {
+     "points_per_atom": 266.66666666666663,
+     "value": 126.29422537285645,
+     "spec": "xcold_o8h4a50"
+    },
+    {
+     "points_per_atom": 333.33333333333337,
+     "value": 50.127982231932,
+     "spec": "xcold_o10h5a50"
+    },
+    {
+     "points_per_atom": 688.0,
+     "value": 34.210605108791974,
+     "spec": "xcold_o12h6a86"
+    }
+   ],
+   "standard": [
+    {
+     "points_per_atom": 104.0,
+     "value": 179.1881369200993,
+     "spec": "std_o6h3_a26"
+    },
+    {
+     "points_per_atom": 152.0,
+     "value": 162.7066201097466,
+     "spec": "std_o6h3_a38"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 152.63551691380397,
+     "spec": "std_o6h3_a50"
+    },
+    {
+     "points_per_atom": 208.0,
+     "value": 106.19551813100682,
+     "spec": "std_o12h6_a26"
+    },
+    {
+     "points_per_atom": 277.33333333333337,
+     "value": 87.78758184297892,
+     "spec": "std_o16h8_a26"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 82.80658514093574,
+     "spec": "std_o12h6_a50"
+    },
+    {
+     "points_per_atom": 405.33333333333337,
+     "value": 60.00795583011902,
+     "spec": "std_o16h8_a38"
+    },
+    {
+     "points_per_atom": 533.3333333333333,
+     "value": 48.666359319249715,
+     "spec": "std_o16h8_a50"
+    },
+    {
+     "points_per_atom": 917.3333333333335,
+     "value": 38.455739248138315,
+     "spec": "std_o16h8_a86"
+    },
+    {
+     "points_per_atom": 1173.3333333333335,
+     "value": 37.58311755658266,
+     "spec": "std_o16h8_a110"
+    },
+    {
+     "points_per_atom": 1557.3333333333335,
+     "value": 36.82352175963184,
+     "spec": "std_o16h8_a146"
+    }
+   ],
+   "standard, inner shells removed": [
+    {
+     "points_per_atom": 200.0,
+     "value": 199.62216862382954,
+     "spec": "std_o8h4d21_a50"
+    },
+    {
+     "points_per_atom": 283.33333333333337,
+     "value": 151.51045306437928,
+     "spec": "std_o12h5d31_a50"
+    },
+    {
+     "points_per_atom": 487.33333333333326,
+     "value": 150.27895512631983,
+     "spec": "std_o12h5d31_a86"
+    }
+   ],
+   "trained": [
+    {
+     "points_per_atom": 104.0,
+     "value": 43.89254269159629,
+     "spec": "xchart_o8h4a26"
+    },
+    {
+     "points_per_atom": 152.0,
+     "value": 26.668857512227373,
+     "spec": "xchart_o8h4a38"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 12.35291477291655,
+     "spec": "xchart_o8h4a50"
+    },
+    {
+     "points_per_atom": 344.0,
+     "value": 9.053261506470518,
+     "spec": "xchart_o8h4a86"
+    },
+    {
+     "points_per_atom": 440.0,
+     "value": 8.269847170386848,
+     "spec": "xchart_o8h4a110"
+    }
+   ],
+   "trained XC grid as exchange points": [
+    {
+     "points_per_atom": 827.3333333333335,
+     "value": 10.72357298704448,
+     "spec": "xcgrid_trained_o12h5a146d31"
+    }
+   ],
+   "best standard (any radial scheme, pruning, inner-shell removal)": [
+    {
+     "points_per_atom": 104.0,
+     "value": 179.1881369200993,
+     "spec": "std_o6h3_a26"
+    },
+    {
+     "points_per_atom": 152.0,
+     "value": 162.7066201097466,
+     "spec": "std_o6h3_a38"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 152.63551691380397,
+     "spec": "std_o6h3_a50"
+    },
+    {
+     "points_per_atom": 208.0,
+     "value": 106.19551813100682,
+     "spec": "std_o12h6_a26"
+    },
+    {
+     "points_per_atom": 277.33333333333337,
+     "value": 87.78758184297892,
+     "spec": "std_o16h8_a26"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 82.80658514093574,
+     "spec": "std_o12h6_a50"
+    },
+    {
+     "points_per_atom": 405.33333333333337,
+     "value": 60.00795583011902,
+     "spec": "std_o16h8_a38"
+    },
+    {
+     "points_per_atom": 533.3333333333333,
+     "value": 48.666359319249715,
+     "spec": "std_o16h8_a50"
+    },
+    {
+     "points_per_atom": 917.3333333333335,
+     "value": 38.455739248138315,
+     "spec": "std_o16h8_a86"
+    },
+    {
+     "points_per_atom": 1173.3333333333335,
+     "value": 37.58311755658266,
+     "spec": "std_o16h8_a110"
+    },
+    {
+     "points_per_atom": 1557.3333333333335,
+     "value": 36.82352175963184,
+     "spec": "std_o16h8_a146"
+    }
+   ]
+  },
+  "pareto_energy_spread": {
+   "K0 only (no deformation exchange)": [
+    {
+     "points_per_atom": 0.0,
+     "value": 0.8664518521433676,
+     "spec": "k0_only"
+    }
+   ],
+   "cold": [
+    {
+     "points_per_atom": 138.66666666666669,
+     "value": 0.20263001095736227,
+     "spec": "xcold_o8h4a26"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 0.15098160434130034,
+     "spec": "xcold_o8h4a50d21"
+    },
+    {
+     "points_per_atom": 266.66666666666663,
+     "value": 0.15029756287981308,
+     "spec": "xcold_o8h4a50"
+    },
+    {
+     "points_per_atom": 333.33333333333337,
+     "value": 0.10735088943226108,
+     "spec": "xcold_o10h5a50"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 0.07767763500587474,
+     "spec": "xcold_o12h6a50"
+    },
+    {
+     "points_per_atom": 688.0,
+     "value": 0.06659185127916437,
+     "spec": "xcold_o12h6a86"
+    }
+   ],
+   "standard": [
+    {
+     "points_per_atom": 104.0,
+     "value": 0.36490017673126646,
+     "spec": "std_o6h3_a26"
+    },
+    {
+     "points_per_atom": 138.66666666666669,
+     "value": 0.19584523181521113,
+     "spec": "std_o8h4_a26"
+    },
+    {
+     "points_per_atom": 202.66666666666669,
+     "value": 0.1440075807581066,
+     "spec": "std_o8h4_a38"
+    },
+    {
+     "points_per_atom": 277.33333333333337,
+     "value": 0.1088254986475784,
+     "spec": "std_o16h8_a26"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 0.09801012100093132,
+     "spec": "std_o12h6_a50"
+    },
+    {
+     "points_per_atom": 405.33333333333337,
+     "value": 0.08339749416726021,
+     "spec": "std_o16h8_a38"
+    },
+    {
+     "points_per_atom": 533.3333333333333,
+     "value": 0.06343853936410991,
+     "spec": "std_o16h8_a50"
+    },
+    {
+     "points_per_atom": 917.3333333333335,
+     "value": 0.0540392091728541,
+     "spec": "std_o16h8_a86"
+    },
+    {
+     "points_per_atom": 1557.3333333333335,
+     "value": 0.0532510755150603,
+     "spec": "std_o16h8_a146"
+    }
+   ],
+   "standard, inner shells removed": [
+    {
+     "points_per_atom": 200.0,
+     "value": 0.15830433311575862,
+     "spec": "std_o8h4d21_a50"
+    }
+   ],
+   "trained": [
+    {
+     "points_per_atom": 104.0,
+     "value": 0.032338184185268896,
+     "spec": "xchart_o8h4a26"
+    },
+    {
+     "points_per_atom": 152.0,
+     "value": 0.02474206480634142,
+     "spec": "xchart_o8h4a38"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 0.007888924323658859,
+     "spec": "xchart_o8h4a50"
+    }
+   ],
+   "trained XC grid as exchange points": [
+    {
+     "points_per_atom": 827.3333333333335,
+     "value": 0.012242464318742097,
+     "spec": "xcgrid_trained_o12h5a146d31"
+    }
+   ],
+   "best standard (any radial scheme, pruning, inner-shell removal)": [
+    {
+     "points_per_atom": 104.0,
+     "value": 0.36490017673126646,
+     "spec": "std_o6h3_a26"
+    },
+    {
+     "points_per_atom": 138.66666666666669,
+     "value": 0.19584523181521113,
+     "spec": "std_o8h4_a26"
+    },
+    {
+     "points_per_atom": 200.0,
+     "value": 0.15830433311575862,
+     "spec": "std_o8h4d21_a50"
+    },
+    {
+     "points_per_atom": 202.66666666666669,
+     "value": 0.1440075807581066,
+     "spec": "std_o8h4_a38"
+    },
+    {
+     "points_per_atom": 277.33333333333337,
+     "value": 0.1088254986475784,
+     "spec": "std_o16h8_a26"
+    },
+    {
+     "points_per_atom": 400.0,
+     "value": 0.09801012100093132,
+     "spec": "std_o12h6_a50"
+    },
+    {
+     "points_per_atom": 405.33333333333337,
+     "value": 0.08339749416726021,
+     "spec": "std_o16h8_a38"
+    },
+    {
+     "points_per_atom": 533.3333333333333,
+     "value": 0.06343853936410991,
+     "spec": "std_o16h8_a50"
+    },
+    {
+     "points_per_atom": 917.3333333333335,
+     "value": 0.0540392091728541,
+     "spec": "std_o16h8_a86"
+    },
+    {
+     "points_per_atom": 1557.3333333333335,
+     "value": 0.0532510755150603,
+     "spec": "std_o16h8_a146"
+    }
+   ]
+  }
+ }
+}

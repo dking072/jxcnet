@@ -1,0 +1,322 @@
+[
+ {
+  "name": "salicylaldehyde",
+  "smiles": "O=Cc1ccccc1O",
+  "atoms": 15,
+  "hbond_ang": 1.771,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "salicylic_acid",
+  "smiles": "OC(=O)c1ccccc1O",
+  "atoms": 16,
+  "hbond_ang": 1.701,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxyacetophenone",
+  "smiles": "CC(=O)c1ccccc1O",
+  "atoms": 18,
+  "hbond_ang": 1.704,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "salicylamide",
+  "smiles": "NC(=O)c1ccccc1O",
+  "atoms": 17,
+  "hbond_ang": 1.75,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "n_methylsalicylamide",
+  "smiles": "CNC(=O)c1ccccc1O",
+  "atoms": 20,
+  "hbond_ang": 1.747,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxybenzophenone",
+  "smiles": "O=C(c1ccccc1)c1ccccc1O",
+  "atoms": 25,
+  "hbond_ang": 1.761,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "malonaldehyde",
+  "smiles": "O=CC=CO",
+  "atoms": 9,
+  "hbond_ang": 1.851,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "acetylacetone_enol",
+  "smiles": "CC(=O)C=C(C)O",
+  "atoms": 15,
+  "hbond_ang": 1.777,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "maltol",
+  "smiles": "Cc1occc(=O)c1O",
+  "atoms": 15,
+  "hbond_ang": 2.194,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxychromone",
+  "smiles": "O=c1c(O)coc2ccccc12",
+  "atoms": 18,
+  "hbond_ang": 2.207,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "methyl_hydroxychromone",
+  "smiles": "Cc1oc2ccccc2c(=O)c1O",
+  "atoms": 21,
+  "hbond_ang": 2.165,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "tropolone",
+  "smiles": "O=c1cccccc1O",
+  "atoms": 15,
+  "hbond_ang": 2.062,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxyanthraquinone",
+  "smiles": "O=C1c2ccccc2C(=O)c2c(O)cccc12",
+  "atoms": 25,
+  "hbond_ang": 1.732,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxynaphthaldehyde",
+  "smiles": "O=Cc1c(O)ccc2ccccc12",
+  "atoms": 21,
+  "hbond_ang": 1.697,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "fluorosalicylaldehyde",
+  "smiles": "O=Cc1cc(F)ccc1O",
+  "atoms": 15,
+  "hbond_ang": 1.77,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "methyl_hydroxynaphthoate",
+  "smiles": "COC(=O)c1cc2ccccc2cc1O",
+  "atoms": 25,
+  "hbond_ang": 1.724,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "methylsalicylaldehyde",
+  "smiles": "Cc1ccc(O)c(C=O)c1",
+  "atoms": 18,
+  "hbond_ang": 1.771,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "o_vanillin",
+  "smiles": "COc1cccc(C=O)c1O",
+  "atoms": 19,
+  "hbond_ang": 1.751,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxypicolinaldehyde",
+  "smiles": "O=Cc1ncccc1O",
+  "atoms": 14,
+  "hbond_ang": 1.807,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxyindanone",
+  "smiles": "O=C1CCc2cccc(O)c21",
+  "atoms": 19,
+  "hbond_ang": 2.038,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "acetylnaphthol",
+  "smiles": "CC(=O)c1ccc2ccccc2c1O",
+  "atoms": 24,
+  "hbond_ang": 1.673,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxychalcone",
+  "smiles": "O=C(C=Cc1ccccc1)c1ccccc1O",
+  "atoms": 29,
+  "hbond_ang": 1.719,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "o_nitrophenol",
+  "smiles": "O=[N+]([O-])c1ccccc1O",
+  "atoms": 15,
+  "hbond_ang": 1.784,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hydroxypicolinic_acid",
+  "smiles": "OC(=O)c1ncccc1O",
+  "atoms": 15,
+  "hbond_ang": 1.711,
+  "donor": 8,
+  "acceptor": 8
+ },
+ {
+  "name": "hbo",
+  "smiles": "Oc1ccccc1-c1nc2ccccc2o1",
+  "atoms": 25,
+  "hbond_ang": 1.882,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "hbi",
+  "smiles": "Oc1ccccc1-c1nc2ccccc2[nH]1",
+  "atoms": 26,
+  "hbond_ang": 1.778,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "salicylidene_methylamine",
+  "smiles": "CN=Cc1ccccc1O",
+  "atoms": 19,
+  "hbond_ang": 1.767,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "salicylideneaniline",
+  "smiles": "Oc1ccccc1C=Nc1ccccc1",
+  "atoms": 26,
+  "hbond_ang": 1.783,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "hydroxyphenylpyridine",
+  "smiles": "Oc1ccccc1-c1ccccn1",
+  "atoms": 22,
+  "hbond_ang": 1.736,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "hydroxybenzoquinoline",
+  "smiles": "Oc1cccc2ccc3cccnc3c12",
+  "atoms": 24,
+  "hbond_ang": 1.75,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "hydroxyquinoline",
+  "smiles": "Oc1cccc2cccnc12",
+  "atoms": 18,
+  "hbond_ang": 2.122,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "hydroxyphenyloxazole",
+  "smiles": "Oc1ccccc1-c1ncco1",
+  "atoms": 19,
+  "hbond_ang": 1.885,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "hydroxyazobenzene",
+  "smiles": "Oc1ccccc1N=Nc1ccccc1",
+  "atoms": 25,
+  "hbond_ang": 2.118,
+  "donor": 8,
+  "acceptor": 7
+ },
+ {
+  "name": "aminobenzaldehyde",
+  "smiles": "Nc1ccccc1C=O",
+  "atoms": 16,
+  "hbond_ang": 1.938,
+  "donor": 7,
+  "acceptor": 8
+ },
+ {
+  "name": "aminoacetophenone",
+  "smiles": "CC(=O)c1ccccc1N",
+  "atoms": 19,
+  "hbond_ang": 1.94,
+  "donor": 7,
+  "acceptor": 8
+ },
+ {
+  "name": "methylaminobenzaldehyde",
+  "smiles": "CNc1ccccc1C=O",
+  "atoms": 19,
+  "hbond_ang": 1.86,
+  "donor": 7,
+  "acceptor": 8
+ },
+ {
+  "name": "aminophenylbenzoxazole",
+  "smiles": "Nc1ccccc1-c1nc2ccccc2o1",
+  "atoms": 26,
+  "hbond_ang": 2.027,
+  "donor": 7,
+  "acceptor": 7
+ },
+ {
+  "name": "aminopentenone",
+  "smiles": "CC(=O)C=C(C)N",
+  "atoms": 16,
+  "hbond_ang": 1.97,
+  "donor": 7,
+  "acceptor": 8
+ },
+ {
+  "name": "aminoacrolein",
+  "smiles": "NC=CC=O",
+  "atoms": 10,
+  "hbond_ang": 2.076,
+  "donor": 7,
+  "acceptor": 8
+ },
+ {
+  "name": "aminopyridine_imine",
+  "smiles": "CN=Cc1cccnc1N",
+  "atoms": 19,
+  "hbond_ang": 2.112,
+  "donor": 7,
+  "acceptor": 7
+ }
+]

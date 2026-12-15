@@ -1,0 +1,246 @@
+[
+ {
+  "config_id": "ala16",
+  "atoms": 172,
+  "linear": {
+   "mode": "linear",
+   "context_s": 113.70031417626888,
+   "lindep_removed": 0,
+   "lindep_threshold": "smooth",
+   "smooth_tau": 0.0001,
+   "smooth_softened": 159,
+   "smooth_smin": 2.181680370121647e-06,
+   "near_null_virtual_weight": [
+    2.5788132901527894e-06,
+    1.94597933866537e-05,
+    1.688698608243034e-05,
+    1.887617463914222e-05
+   ],
+   "scf_s": 39.19183784443885,
+   "fock_builds": 10,
+   "forces_s": 229.42241756804287,
+   "peak_gib": {
+    "context": 8.94,
+    "context_held": 8.55,
+    "scf": 12.74,
+    "forces_start_held": 6.61,
+    "forces": 11.3
+   },
+   "timings_ms": {
+    "one_electron_ms": 48530.3,
+    "learned_geometry_ms": 57648.7,
+    "j0_ms": 0.0,
+    "k0_ms": 7509.5,
+    "sl0_ms": 0.0,
+    "scf_ms": 39191.6,
+    "fock_median_ms": 857.8,
+    "learned_force_ms": 140428.5,
+    "one_electron_pulay_nuclear_ms": 74417.2,
+    "j0_force_ms": 0.0,
+    "k0_force_ms": 14381.8,
+    "sl0_force_ms": 0.0
+   },
+   "held_gib": {
+    "one_electron_held_gib": 0.39,
+    "learned_geometry_held_gib": 8.55,
+    "k0_held_gib": 1.71
+   },
+   "ov_bare_mha": 0.5937221575152576,
+   "oo_bare_mha": 0.06275460119730754,
+   "low_vv_bare_mha": 0.28778337395205267,
+   "oo_mha": 0.07080695574580208,
+   "ov_mha": 2.4972987561337154,
+   "low_vv_mha": 11.477770195280222,
+   "homo_error_ev": -0.01946377457888654,
+   "lumo_error_ev": 0.000601331018613905,
+   "force_rmse_mev_per_ang": 37.47788978721276,
+   "force_max_mev_per_ang": 225.6422214212822,
+   "force_sq_sum": 724769.5870176726,
+   "force_count": 516,
+   "dipole_error_debye": 0.17515694189732625
+  }
+ },
+ {
+  "config_id": "cyclosporin_a",
+  "atoms": 196,
+  "linear": {
+   "mode": "linear",
+   "context_s": 17.820348899811506,
+   "lindep_removed": 0,
+   "lindep_threshold": "smooth",
+   "smooth_tau": 0.0001,
+   "smooth_softened": 206,
+   "smooth_smin": 1.0386891100667394e-06,
+   "near_null_virtual_weight": [
+    8.160851818035915e-06,
+    9.064929611194429e-06,
+    3.804315888992826e-06,
+    3.727018041795373e-05
+   ],
+   "scf_s": 26.219425576739013,
+   "fock_builds": 11,
+   "forces_s": 33.27236804552376,
+   "peak_gib": {
+    "context": 10.45,
+    "context_held": 10.03,
+    "scf": 14.72,
+    "forces_start_held": 7.77,
+    "forces": 12.15
+   },
+   "timings_ms": {
+    "one_electron_ms": 181.9,
+    "learned_geometry_ms": 15101.5,
+    "j0_ms": 0.0,
+    "k0_ms": 2523.0,
+    "sl0_ms": 0.0,
+    "scf_ms": 26219.1,
+    "fock_median_ms": 1105.7,
+    "learned_force_ms": 26003.0,
+    "one_electron_pulay_nuclear_ms": 1470.5,
+    "j0_force_ms": 0.0,
+    "k0_force_ms": 5630.0,
+    "sl0_force_ms": 0.0
+   },
+   "held_gib": {
+    "one_electron_held_gib": 2.01,
+    "learned_geometry_held_gib": 10.03,
+    "k0_held_gib": 2.16
+   },
+   "ov_bare_mha": 0.7218117976173893,
+   "oo_bare_mha": 0.06825453650572216,
+   "low_vv_bare_mha": 0.3142870101731637,
+   "oo_mha": 0.10549465167390971,
+   "ov_mha": 5.468127756319275,
+   "low_vv_mha": 20.662458488790815,
+   "homo_error_ev": -0.0357306091482113,
+   "lumo_error_ev": 0.020459462865437955,
+   "force_rmse_mev_per_ang": 44.1562637779181,
+   "force_max_mev_per_ang": 283.64918473164283,
+   "force_sq_sum": 1146468.070925148,
+   "force_count": 588,
+   "dipole_error_debye": 0.11161235743743723
+  }
+ },
+ {
+  "config_id": "erythromycin",
+  "atoms": 118,
+  "linear": {
+   "mode": "linear",
+   "context_s": 10.246640581637621,
+   "lindep_removed": 0,
+   "lindep_threshold": "smooth",
+   "smooth_tau": 0.0001,
+   "smooth_softened": 132,
+   "smooth_smin": 9.525984384497375e-07,
+   "near_null_virtual_weight": [
+    5.498800745519397e-06,
+    2.9755778920447716e-05,
+    4.2828062246489624e-05,
+    1.183155185373165e-05
+   ],
+   "scf_s": 8.003797007724643,
+   "fock_builds": 11,
+   "forces_s": 12.734270628541708,
+   "peak_gib": {
+    "context": 6.25,
+    "context_held": 5.83,
+    "scf": 8.93,
+    "forces_start_held": 4.49,
+    "forces": 7.27
+   },
+   "timings_ms": {
+    "one_electron_ms": 104.3,
+    "learned_geometry_ms": 8904.2,
+    "j0_ms": 0.0,
+    "k0_ms": 1235.3,
+    "sl0_ms": 0.0,
+    "scf_ms": 8003.6,
+    "fock_median_ms": 497.8,
+    "learned_force_ms": 9817.9,
+    "one_electron_pulay_nuclear_ms": 417.6,
+    "j0_force_ms": 0.0,
+    "k0_force_ms": 2432.2,
+    "sl0_force_ms": 0.0
+   },
+   "held_gib": {
+    "one_electron_held_gib": 2.09,
+    "learned_geometry_held_gib": 5.83,
+    "k0_held_gib": 2.15
+   },
+   "ov_bare_mha": 1.6095249800933678,
+   "oo_bare_mha": 0.08635059705052979,
+   "low_vv_bare_mha": 0.4810209053554222,
+   "oo_mha": 0.15101331768199874,
+   "ov_mha": 7.970961676286625,
+   "low_vv_mha": 57.91868494128021,
+   "homo_error_ev": -0.03623077021635568,
+   "lumo_error_ev": 0.00918796256891503,
+   "force_rmse_mev_per_ang": 48.6553938805234,
+   "force_max_mev_per_ang": 396.09588641838195,
+   "force_sq_sum": 838040.9631987812,
+   "force_count": 354,
+   "dipole_error_debye": 0.04918428143302341
+  }
+ },
+ {
+  "config_id": "paclitaxel",
+  "atoms": 113,
+  "linear": {
+   "mode": "linear",
+   "context_s": 8.714161875657737,
+   "lindep_removed": 0,
+   "lindep_threshold": "smooth",
+   "smooth_tau": 0.0001,
+   "smooth_softened": 144,
+   "smooth_smin": 4.0093151976707604e-07,
+   "near_null_virtual_weight": [
+    2.031042057603661e-06,
+    5.393096917999754e-06,
+    6.824034032575683e-07,
+    3.881591361405173e-06
+   ],
+   "scf_s": 12.56181105133146,
+   "fock_builds": 11,
+   "forces_s": 18.539802201092243,
+   "peak_gib": {
+    "context": 8.8,
+    "context_held": 8.31,
+    "scf": 11.42,
+    "forces_start_held": 5.03,
+    "forces": 7.96
+   },
+   "timings_ms": {
+    "one_electron_ms": 119.7,
+    "learned_geometry_ms": 7281.4,
+    "j0_ms": 0.0,
+    "k0_ms": 1306.8,
+    "sl0_ms": 0.0,
+    "scf_ms": 12561.6,
+    "fock_median_ms": 473.5,
+    "learned_force_ms": 15346.6,
+    "one_electron_pulay_nuclear_ms": 483.2,
+    "j0_force_ms": 0.0,
+    "k0_force_ms": 2648.8,
+    "sl0_force_ms": 0.0
+   },
+   "held_gib": {
+    "one_electron_held_gib": 2.02,
+    "learned_geometry_held_gib": 8.31,
+    "k0_held_gib": 2.08
+   },
+   "ov_bare_mha": 1.2299946243565307,
+   "oo_bare_mha": 0.07650693633484182,
+   "low_vv_bare_mha": 0.2755031156240205,
+   "oo_mha": 0.13810803685967257,
+   "ov_mha": 7.106046089635583,
+   "low_vv_mha": 29.185770979102568,
+   "homo_error_ev": -0.05775435077292949,
+   "lumo_error_ev": -0.0036540239563750266,
+   "force_rmse_mev_per_ang": 43.63551756681528,
+   "force_max_mev_per_ang": 194.04532474820198,
+   "force_sq_sum": 645475.7953367835,
+   "force_count": 339,
+   "dipole_error_debye": 0.0467843157974502
+  }
+ }
+]

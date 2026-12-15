@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jxcnet"
+version = "0.0.1"
+description = "JXCNet: machine-learned energy functionals for hybrid density functional theory (runtime, reference-label generators and trainers)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "LICENSES/*"]
+authors = [{ name = "Daniel S. King" }]
+
+# Runtime dependencies. The reference calculations additionally need GPU4PySCF / CuPy, CP2K and
+# simple-dftd3 / pyscf-dispersion; the EquiformerV3 trunk is set up under third_party/equiformer_v3 (docs/installation.md;
+# test-suite/ENVIRONMENT.md lists the versions used for every result).
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "torch>=2.4",
+    "torch-geometric>=2.5",
+    "pyscf>=2.6",
+    "e3nn>=0.5",              # e3nn 0.4.x scales the learned-grid features differently
+    "ase>=3.23",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-xdist", "ruff"]
+mace = ["mace-torch==0.3.16"]          # MACE-POLAR-1 environment of the cost comparison (scripts/time_s0_mlip_cost.py)
+
+[tool.setuptools.packages.find]
+include = ["model*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

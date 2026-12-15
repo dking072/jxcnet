@@ -1,0 +1,10 @@
+w64/esmd_t0/w64_esmd_t0_0000.npz
+w64/zenodo_near1g/w64_zenodo_near1g_0000.npz
+w64/zenodo_density/w64_zenodo_density_0000.npz
+w64/thermal/w64_thermal_0000.npz
+w64/hbond_defect/w64_hbond_defect_0000.npz
+w64/compressed_oo/w64_compressed_oo_0000.npz
+w64/proton_shared/w64_proton_shared_0000.npz
+w64/ion_pair/w64_ion_pair_0000.npz
+w64/oh_stretch/w64_oh_stretch_0000.npz
+w64/esmd_s0/w64_esmd_s0_0000.npz

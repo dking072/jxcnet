@@ -1,0 +1,2621 @@
+[
+ {
+  "name": "std_o6h3_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    38,
+    0
+   ],
+   "1": [
+    3,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    38,
+    0
+   ],
+   "1": [
+    4,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    38,
+    0
+   ],
+   "1": [
+    5,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    38,
+    0
+   ],
+   "1": [
+    6,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    38,
+    0
+   ],
+   "1": [
+    8,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    38,
+    0
+   ],
+   "1": [
+    10,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    38,
+    0
+   ],
+   "1": [
+    20,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    38,
+    0
+   ],
+   "1": [
+    35,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o6h3_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    50,
+    0
+   ],
+   "1": [
+    3,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    50,
+    0
+   ],
+   "1": [
+    4,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    50,
+    0
+   ],
+   "1": [
+    5,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    50,
+    0
+   ],
+   "1": [
+    6,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    50,
+    0
+   ],
+   "1": [
+    8,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    50,
+    0
+   ],
+   "1": [
+    10,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    50,
+    0
+   ],
+   "1": [
+    20,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    50,
+    0
+   ],
+   "1": [
+    35,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o6h3_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    86,
+    0
+   ],
+   "1": [
+    3,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    86,
+    0
+   ],
+   "1": [
+    4,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    86,
+    0
+   ],
+   "1": [
+    5,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    86,
+    0
+   ],
+   "1": [
+    6,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    86,
+    0
+   ],
+   "1": [
+    8,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    86,
+    0
+   ],
+   "1": [
+    10,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    86,
+    0
+   ],
+   "1": [
+    20,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    86,
+    0
+   ],
+   "1": [
+    35,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o6h3_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    110,
+    0
+   ],
+   "1": [
+    3,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    110,
+    0
+   ],
+   "1": [
+    4,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    110,
+    0
+   ],
+   "1": [
+    5,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    110,
+    0
+   ],
+   "1": [
+    6,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    110,
+    0
+   ],
+   "1": [
+    8,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    110,
+    0
+   ],
+   "1": [
+    10,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    110,
+    0
+   ],
+   "1": [
+    20,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    110,
+    0
+   ],
+   "1": [
+    35,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o6h3_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    146,
+    0
+   ],
+   "1": [
+    3,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    146,
+    0
+   ],
+   "1": [
+    4,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    146,
+    0
+   ],
+   "1": [
+    5,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    146,
+    0
+   ],
+   "1": [
+    6,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    146,
+    0
+   ],
+   "1": [
+    8,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    146,
+    0
+   ],
+   "1": [
+    10,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    146,
+    0
+   ],
+   "1": [
+    20,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    146,
+    0
+   ],
+   "1": [
+    35,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o6h3_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    194,
+    0
+   ],
+   "1": [
+    3,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    194,
+    0
+   ],
+   "1": [
+    4,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    194,
+    0
+   ],
+   "1": [
+    5,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    194,
+    0
+   ],
+   "1": [
+    6,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    194,
+    0
+   ],
+   "1": [
+    8,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    194,
+    0
+   ],
+   "1": [
+    10,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    194,
+    0
+   ],
+   "1": [
+    20,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    194,
+    0
+   ],
+   "1": [
+    35,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o6h3_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    302,
+    0
+   ],
+   "1": [
+    3,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    302,
+    0
+   ],
+   "1": [
+    4,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    302,
+    0
+   ],
+   "1": [
+    5,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    302,
+    0
+   ],
+   "1": [
+    6,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o15h8_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    15,
+    302,
+    0
+   ],
+   "1": [
+    8,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    302,
+    0
+   ],
+   "1": [
+    10,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o30h20_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    30,
+    302,
+    0
+   ],
+   "1": [
+    20,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o50h35_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    50,
+    302,
+    0
+   ],
+   "1": [
+    35,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o10h5_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    10,
+    146,
+    0
+   ],
+   "1": [
+    5,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o12h6_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    12,
+    146,
+    0
+   ],
+   "1": [
+    6,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o15h8_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    15,
+    146,
+    0
+   ],
+   "1": [
+    8,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o20h10_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    20,
+    146,
+    0
+   ],
+   "1": [
+    10,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o30h20_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    30,
+    146,
+    0
+   ],
+   "1": [
+    20,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o50h35_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    50,
+    146,
+    0
+   ],
+   "1": [
+    35,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o10h5_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    10,
+    194,
+    0
+   ],
+   "1": [
+    5,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o12h6_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    12,
+    194,
+    0
+   ],
+   "1": [
+    6,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o15h8_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    15,
+    194,
+    0
+   ],
+   "1": [
+    8,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o20h10_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    20,
+    194,
+    0
+   ],
+   "1": [
+    10,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o30h20_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    30,
+    194,
+    0
+   ],
+   "1": [
+    20,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o50h35_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    50,
+    194,
+    0
+   ],
+   "1": [
+    35,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o10h5_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    10,
+    302,
+    0
+   ],
+   "1": [
+    5,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o12h6_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    12,
+    302,
+    0
+   ],
+   "1": [
+    6,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o15h8_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    15,
+    302,
+    0
+   ],
+   "1": [
+    8,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o20h10_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    20,
+    302,
+    0
+   ],
+   "1": [
+    10,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o30h20_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    30,
+    302,
+    0
+   ],
+   "1": [
+    20,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "nwchem_o50h35_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "nwchem",
+  "rules": {
+   "8": [
+    50,
+    302,
+    0
+   ],
+   "1": [
+    35,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "sg1_o20h10_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "sg1",
+  "rules": {
+   "8": [
+    20,
+    194,
+    0
+   ],
+   "1": [
+    10,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "sg1_o30h20_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "sg1",
+  "rules": {
+   "8": [
+    30,
+    194,
+    0
+   ],
+   "1": [
+    20,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "sg1_o50h35_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "sg1",
+  "rules": {
+   "8": [
+    50,
+    194,
+    0
+   ],
+   "1": [
+    35,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "sg1_o50h50_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "sg1",
+  "rules": {
+   "8": [
+    50,
+    194,
+    0
+   ],
+   "1": [
+    50,
+    194,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h5d31_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    50,
+    3
+   ],
+   "1": [
+    5,
+    50,
+    1
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8d42_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    50,
+    4
+   ],
+   "1": [
+    8,
+    50,
+    2
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10d53_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    50,
+    5
+   ],
+   "1": [
+    10,
+    50,
+    3
+   ]
+  }
+ },
+ {
+  "name": "std_o12h5d31_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    86,
+    3
+   ],
+   "1": [
+    5,
+    86,
+    1
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8d42_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    86,
+    4
+   ],
+   "1": [
+    8,
+    86,
+    2
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10d53_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    86,
+    5
+   ],
+   "1": [
+    10,
+    86,
+    3
+   ]
+  }
+ },
+ {
+  "name": "std_o12h5d31_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    110,
+    3
+   ],
+   "1": [
+    5,
+    110,
+    1
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8d42_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    110,
+    4
+   ],
+   "1": [
+    8,
+    110,
+    2
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10d53_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    110,
+    5
+   ],
+   "1": [
+    10,
+    110,
+    3
+   ]
+  }
+ },
+ {
+  "name": "std_o12h5d31_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    146,
+    3
+   ],
+   "1": [
+    5,
+    146,
+    1
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8d42_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    146,
+    4
+   ],
+   "1": [
+    8,
+    146,
+    2
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10d53_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    146,
+    5
+   ],
+   "1": [
+    10,
+    146,
+    3
+   ]
+  }
+ },
+ {
+  "name": "std_o12h5d31_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    194,
+    3
+   ],
+   "1": [
+    5,
+    194,
+    1
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8d42_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    194,
+    4
+   ],
+   "1": [
+    8,
+    194,
+    2
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10d53_a194",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    194,
+    5
+   ],
+   "1": [
+    10,
+    194,
+    3
+   ]
+  }
+ },
+ {
+  "name": "std_o12h5d31_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    302,
+    3
+   ],
+   "1": [
+    5,
+    302,
+    1
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8d42_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    302,
+    4
+   ],
+   "1": [
+    8,
+    302,
+    2
+   ]
+  }
+ },
+ {
+  "name": "std_o20h10d53_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    20,
+    302,
+    5
+   ],
+   "1": [
+    10,
+    302,
+    3
+   ]
+  }
+ },
+ {
+  "name": "ref_o75h50_a302",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    75,
+    302,
+    0
+   ],
+   "1": [
+    50,
+    302,
+    0
+   ]
+  }
+ },
+ {
+  "name": "ref_o100h75_a590",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    100,
+    590,
+    0
+   ],
+   "1": [
+    75,
+    590,
+    0
+   ]
+  }
+ },
+ {
+  "name": "mesh_75",
+  "family": "mesh",
+  "n": 75
+ },
+ {
+  "name": "mesh_91",
+  "family": "mesh",
+  "n": 91
+ },
+ {
+  "name": "mesh_101",
+  "family": "mesh",
+  "n": 101
+ },
+ {
+  "name": "mesh_121",
+  "family": "mesh",
+  "n": 121
+ },
+ {
+  "name": "mesh_135",
+  "family": "mesh",
+  "n": 135
+ },
+ {
+  "name": "mesh_151",
+  "family": "mesh",
+  "n": 151
+ },
+ {
+  "name": "mesh_161",
+  "family": "mesh",
+  "n": 161
+ },
+ {
+  "name": "mesh_181",
+  "family": "mesh",
+  "n": 181
+ },
+ {
+  "name": "mesh_201",
+  "family": "mesh",
+  "n": 201
+ },
+ {
+  "name": "mesh_241",
+  "family": "mesh",
+  "n": 241
+ },
+ {
+  "name": "mesh_281",
+  "family": "mesh",
+  "n": 281
+ },
+ {
+  "name": "mesh_321",
+  "family": "mesh",
+  "n": 321
+ },
+ {
+  "name": "mesh_359",
+  "family": "mesh",
+  "n": 359
+ },
+ {
+  "name": "trained_o12h5a146d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   146
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "cold_o12h5a146d31",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   146
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "trained_o12h5a50d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   50
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "cold_o12h5a50d31",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   50
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "trained_o12h5a86d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   86
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "cold_o12h5a86d31",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   86
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "trained_o12h5a110d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   110
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "cold_o12h5a110d31",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   110
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "trained_o12h5a194d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   194
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "cold_o12h5a194d31",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   194
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "trained_o12h5a302d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   302
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "cold_o12h5a302d31",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   302
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "trained_o12h5a146d00",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   146
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "cold_o12h5a146d00",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   5,
+   146
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "trained_o10h4a146d21",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   10,
+   4,
+   146
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "cold_o10h4a146d21",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   10,
+   4,
+   146
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "trained_o16h8a146d42",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   16,
+   8,
+   146
+  ],
+  "drops": [
+   4,
+   2
+  ]
+ },
+ {
+  "name": "cold_o16h8a146d42",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   16,
+   8,
+   146
+  ],
+  "drops": [
+   4,
+   2
+  ]
+ },
+ {
+  "name": "trained_o16h8a194d42",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   16,
+   8,
+   194
+  ],
+  "drops": [
+   4,
+   2
+  ]
+ },
+ {
+  "name": "cold_o16h8a194d42",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   16,
+   8,
+   194
+  ],
+  "drops": [
+   4,
+   2
+  ]
+ },
+ {
+  "name": "trained_o20h10a302d53",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   20,
+   10,
+   302
+  ],
+  "drops": [
+   5,
+   3
+  ]
+ },
+ {
+  "name": "cold_o20h10a302d53",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   20,
+   10,
+   302
+  ],
+  "drops": [
+   5,
+   3
+  ]
+ },
+ {
+  "name": "k0_only",
+  "family": "none"
+ },
+ {
+  "name": "std_o6h3_a26",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    6,
+    26,
+    0
+   ],
+   "1": [
+    3,
+    26,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o8h4_a26",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    26,
+    0
+   ],
+   "1": [
+    4,
+    26,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o10h5_a26",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    10,
+    26,
+    0
+   ],
+   "1": [
+    5,
+    26,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o12h6_a26",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    12,
+    26,
+    0
+   ],
+   "1": [
+    6,
+    26,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8_a26",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    26,
+    0
+   ],
+   "1": [
+    8,
+    26,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8_a38",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    38,
+    0
+   ],
+   "1": [
+    8,
+    38,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    50,
+    0
+   ],
+   "1": [
+    8,
+    50,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8_a86",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    86,
+    0
+   ],
+   "1": [
+    8,
+    86,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8_a110",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    110,
+    0
+   ],
+   "1": [
+    8,
+    110,
+    0
+   ]
+  }
+ },
+ {
+  "name": "std_o16h8_a146",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    16,
+    146,
+    0
+   ],
+   "1": [
+    8,
+    146,
+    0
+   ]
+  }
+ },
+ {
+  "name": "xchart_o8h4a50",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   8,
+   4,
+   50
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o8h4a50",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   8,
+   4,
+   50
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o8h4a26",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   8,
+   4,
+   26
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o8h4a26",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   8,
+   4,
+   26
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o8h4a38",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   8,
+   4,
+   38
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o8h4a38",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   8,
+   4,
+   38
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o8h4a86",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   8,
+   4,
+   86
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o8h4a86",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   8,
+   4,
+   86
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o8h4a110",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   8,
+   4,
+   110
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o8h4a110",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   8,
+   4,
+   110
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o6h3a50",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   6,
+   3,
+   50
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o6h3a50",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   6,
+   3,
+   50
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o10h5a50",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   10,
+   5,
+   50
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o10h5a50",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   10,
+   5,
+   50
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o12h6a50",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   12,
+   6,
+   50
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o12h6a50",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   6,
+   50
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xchart_o12h6a86",
+  "family": "learned",
+  "checkpoint": "${M2_X}",
+  "rule": [
+   12,
+   6,
+   86
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o12h6a86",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   12,
+   6,
+   86
+  ],
+  "drops": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "xcgrid_trained_o12h5a146d31",
+  "family": "learned",
+  "checkpoint": "${M2_XC}",
+  "rule": [
+   12,
+   5,
+   146
+  ],
+  "drops": [
+   3,
+   1
+  ]
+ },
+ {
+  "name": "xcold_o8h4a50d21",
+  "family": "learned",
+  "checkpoint": null,
+  "rule": [
+   8,
+   4,
+   50
+  ],
+  "drops": [
+   2,
+   1
+  ]
+ },
+ {
+  "name": "std_o8h4d21_a50",
+  "family": "standard",
+  "radi": "treutler",
+  "prune": "none",
+  "rules": {
+   "8": [
+    8,
+    50,
+    2
+   ],
+   "1": [
+    4,
+    50,
+    1
+   ]
+  }
+ }
+]

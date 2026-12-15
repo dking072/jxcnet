@@ -1,0 +1,271 @@
+{
+ "source": "scripts.pbeh40_exact_esmd (160 steps from the model's initial state); scripts.esmd_mechanism_compare",
+ "trajectories": {
+  "29": {
+   "model": {
+    "n_frames": 48,
+    "t_end_fs": 23.5,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 11.0,
+    "max_free_h": 1,
+    "max_h_o_distance": 1.5657835755879554,
+    "max_h_o_time_fs": 23.5,
+    "max_h_index": 187,
+    "end": {
+     "free_h": 1,
+     "hydronium": 0,
+     "hydroxyl": 1
+    }
+   },
+   "exact": {
+    "n_frames": 161,
+    "t_end_fs": 80.0,
+    "first_free_h_fs": 21.0,
+    "first_hydronium_fs": 11.0,
+    "max_free_h": 1,
+    "max_h_o_distance": 2.8320318587794877,
+    "max_h_o_time_fs": 79.5,
+    "max_h_index": 187,
+    "end": {
+     "free_h": 1,
+     "hydronium": 0,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0,
+     "10": 0.005456548770456937,
+     "20": 0.013451336372000649
+    },
+    "rmsd_vs_model_end": [
+     23.5,
+     0.016944843443139235
+    ]
+   },
+   "deposited": {
+    "n_frames": 771,
+    "t_end_fs": 385.0,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 12.5,
+    "max_free_h": 0,
+    "max_h_o_distance": 1.3531455945314976,
+    "max_h_o_time_fs": 13.0,
+    "max_h_index": 34,
+    "end": {
+     "free_h": 0,
+     "hydronium": 2,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0,
+     "10": 0.0321703023624047,
+     "20": 0.08513708523482146
+    },
+    "rmsd_vs_model_end": [
+     23.5,
+     0.08801758730196106
+    ]
+   }
+  },
+  "38": {
+   "model": {
+    "n_frames": 27,
+    "t_end_fs": 13.0,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": null,
+    "max_free_h": 1,
+    "max_h_o_distance": 1.9042587000491815,
+    "max_h_o_time_fs": 13.0,
+    "max_h_index": 92,
+    "end": {
+     "free_h": 1,
+     "hydronium": 0,
+     "hydroxyl": 1
+    }
+   },
+   "exact": {
+    "n_frames": 161,
+    "t_end_fs": 80.0,
+    "first_free_h_fs": 8.0,
+    "first_hydronium_fs": null,
+    "max_free_h": 1,
+    "max_h_o_distance": 2.2333239345300977,
+    "max_h_o_time_fs": 37.5,
+    "max_h_index": 92,
+    "end": {
+     "free_h": 1,
+     "hydronium": 0,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0,
+     "10": 0.007865535188866218
+    },
+    "rmsd_vs_model_end": [
+     13.0,
+     0.013056078119181339
+    ]
+   },
+   "deposited": {
+    "n_frames": 699,
+    "t_end_fs": 349.0,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 4.5,
+    "max_free_h": 0,
+    "max_h_o_distance": 1.2759980407508467,
+    "max_h_o_time_fs": 23.0,
+    "max_h_index": 134,
+    "end": {
+     "free_h": 0,
+     "hydronium": 2,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0,
+     "10": 0.08249142009201245
+    },
+    "rmsd_vs_model_end": [
+     13.0,
+     0.10568620505753598
+    ]
+   }
+  },
+  "52": {
+   "model": {
+    "n_frames": 534,
+    "t_end_fs": 266.5,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 9.5,
+    "max_free_h": 0,
+    "max_h_o_distance": 1.3746995675601277,
+    "max_h_o_time_fs": 9.0,
+    "max_h_index": 145,
+    "end": {
+     "free_h": 0,
+     "hydronium": 1,
+     "hydroxyl": 1
+    }
+   },
+   "exact": {
+    "n_frames": 161,
+    "t_end_fs": 80.0,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 9.5,
+    "max_free_h": 0,
+    "max_h_o_distance": 1.3642666085531088,
+    "max_h_o_time_fs": 9.5,
+    "max_h_index": 145,
+    "end": {
+     "free_h": 0,
+     "hydronium": 2,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0,
+     "10": 0.00763826028914912,
+     "20": 0.015920274452100657,
+     "30": 0.021964377949378073,
+     "40": 0.029422110264504628,
+     "50": 0.03278948322450675,
+     "60": 0.036850997020447654,
+     "70": 0.045705565904618856,
+     "80": 0.05701568241634086
+    },
+    "rmsd_vs_model_end": [
+     80.0,
+     0.05701568241634086
+    ]
+   },
+   "deposited": {
+    "n_frames": 20,
+    "t_end_fs": 9.5,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": null,
+    "max_free_h": 1,
+    "max_h_o_distance": 2.088436257107217,
+    "max_h_o_time_fs": 9.0,
+    "max_h_index": 130,
+    "end": {
+     "free_h": 1,
+     "hydronium": 0,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0
+    },
+    "rmsd_vs_model_end": [
+     9.5,
+     0.10102478482518015
+    ]
+   }
+  },
+  "91": {
+   "model": {
+    "n_frames": 775,
+    "t_end_fs": 387.0,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 9.5,
+    "max_free_h": 1,
+    "max_h_o_distance": 1.4212390693929713,
+    "max_h_o_time_fs": 8.5,
+    "max_h_index": 32,
+    "end": {
+     "free_h": 0,
+     "hydronium": 1,
+     "hydroxyl": 1
+    }
+   },
+   "exact": {
+    "n_frames": 161,
+    "t_end_fs": 80.0,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": 9.5,
+    "max_free_h": 1,
+    "max_h_o_distance": 1.4189449107410763,
+    "max_h_o_time_fs": 8.5,
+    "max_h_index": 32,
+    "end": {
+     "free_h": 0,
+     "hydronium": 2,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0,
+     "10": 0.004867963832548509,
+     "20": 0.012508639675906631,
+     "30": 0.018050564734067236,
+     "40": 0.023510317206073796,
+     "50": 0.02871370003532718,
+     "60": 0.036043215078468124,
+     "70": 0.04471966124974193,
+     "80": 0.0542936843666385
+    },
+    "rmsd_vs_model_end": [
+     80.0,
+     0.0542936843666385
+    ]
+   },
+   "deposited": {
+    "n_frames": 20,
+    "t_end_fs": 9.5,
+    "first_free_h_fs": null,
+    "first_hydronium_fs": null,
+    "max_free_h": 1,
+    "max_h_o_distance": 2.068813428030667,
+    "max_h_o_time_fs": 9.5,
+    "max_h_index": 41,
+    "end": {
+     "free_h": 1,
+     "hydronium": 0,
+     "hydroxyl": 1
+    },
+    "rmsd_vs_model": {
+     "0": 0.0
+    },
+    "rmsd_vs_model_end": [
+     9.5,
+     0.09392526169871383
+    ]
+   }
+  }
+ }
+}

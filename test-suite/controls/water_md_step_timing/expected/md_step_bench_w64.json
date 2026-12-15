@@ -1,0 +1,78 @@
+{
+ "bench": "one NVIDIA H200",
+ "engines": {
+  "fast_s1_warm": {
+   "steps": 21,
+   "counted_from_step": 2,
+   "counted": 19,
+   "median_s": 1.55,
+   "mean_s": 1.601,
+   "min_s": 1.4,
+   "max_s": 1.85,
+   "first_step_s": 37.08,
+   "meta": "2026-10-29 20:02:40 8b848bda Mer NVIDIA H200"
+  },
+  "fast_s1_prev": {
+   "steps": 21,
+   "counted_from_step": 2,
+   "counted": 19,
+   "median_s": 2.27,
+   "mean_s": 2.437,
+   "min_s": 2.25,
+   "max_s": 3.45,
+   "first_step_s": 35.79,
+   "meta": "2026-10-29 20:05:18 8b848bda Mer NVIDIA H200"
+  },
+  "fast_s0_warm": {
+   "steps": 21,
+   "counted_from_step": 2,
+   "counted": 19,
+   "median_s": 1.73,
+   "mean_s": 1.766,
+   "min_s": 1.72,
+   "max_s": 1.88,
+   "first_step_s": 21.75,
+   "meta": "2026-10-29 20:19:59 8b848bda Mer NVIDIA H200"
+  },
+  "exact_s1_warm": {
+   "steps": 8,
+   "counted_from_step": 1,
+   "counted": 7,
+   "median_s": 68.962,
+   "mean_s": 74.888,
+   "min_s": 58.774,
+   "max_s": 129.724,
+   "first_step_s": 106.2379196289694,
+   "meta": "2026-10-29 20:07:30 8b848bda Mer NVIDIA H200"
+  },
+  "exact_s0_warm": {
+   "steps": 9,
+   "counted_from_step": 1,
+   "counted": 8,
+   "median_s": 64.395,
+   "mean_s": 67.367,
+   "min_s": 64.187,
+   "max_s": 72.735,
+   "first_step_s": 68.6147387319943,
+   "meta": "2026-10-29 20:21:38 8b848bda Mer NVIDIA H200"
+  }
+ },
+ "ratios": {
+  "s1_warm": {
+   "median": 44.5,
+   "mean": 46.8,
+   "min": 42.0
+  },
+  "s1_exact_warm_vs_model_prev": {
+   "median": 30.4,
+   "mean": 30.7,
+   "min": 26.1
+  },
+  "s0": {
+   "median": 37.2,
+   "mean": 38.1,
+   "min": 37.3
+  }
+ },
+ "cp2k_note": "CP2K 8.1 MD step on one 48-core Xeon 6342 node with in-core integrals at the teacher settings: S0 42 s, S1 128 s (W64; docs/pbeh40-fast-runtime.md)"
+}

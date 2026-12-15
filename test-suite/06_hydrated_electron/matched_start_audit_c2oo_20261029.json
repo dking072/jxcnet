@@ -1,0 +1,349 @@
+{
+ "description": "CP2K 8.1 dynamics on S1 (ROKS, constant energy, 120 fs) from the initial state of the water model (deposited frame 0 and the recovered velocities), at 900 Ry without density smoothing and at the deposited grid settings; scripts/cp2k_esmd_matched_start.py.",
+ "trajectories": {
+  "29": {
+   "model_c2oo": {
+    "mechanism": "HAT",
+    "crossing_fs": 23.5,
+    "vertical_ev": 8.015
+   },
+   "deposited": {
+    "mechanism": "PCET",
+    "crossing_fs": 385.0,
+    "vertical_ev": 8.103,
+    "rmsd_vs_model_20fs": 0.08513708523482146
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 7.988,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 19.0,
+    "free_h_index": 187,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": 0.04077954459182739
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 8.047,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 19.0,
+    "free_h_index": 187,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": 0.03621086744675318
+   },
+   "cp2k_label_agrees_with": {
+    "model": true,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": true,
+    "deposited": false,
+    "cp2k_label": true
+   }
+  },
+  "37": {
+   "model_c2oo": {
+    "mechanism": "HAT",
+    "crossing_fs": 35.5,
+    "vertical_ev": 7.939
+   },
+   "deposited": {
+    "mechanism": "PCET",
+    "crossing_fs": 217.5,
+    "vertical_ev": 8.2,
+    "rmsd_vs_model_20fs": 0.12439189251338892
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 7.907,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 7.5,
+    "free_h_index": 92,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": 0.1608448714455119
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 7.949,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 8.0,
+    "free_h_index": 92,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": 0.15110413899344932
+   },
+   "cp2k_label_agrees_with": {
+    "model": true,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": true,
+    "deposited": false,
+    "cp2k_label": true
+   }
+  },
+  "38": {
+   "model_c2oo": {
+    "mechanism": "HAT",
+    "crossing_fs": 12.5,
+    "vertical_ev": 8.056
+   },
+   "deposited": {
+    "mechanism": "PCET",
+    "crossing_fs": 349.0,
+    "vertical_ev": 8.427,
+    "rmsd_vs_model_20fs": null
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 7.961,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 6.5,
+    "free_h_index": 92,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": null
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 8.044,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 6.5,
+    "free_h_index": 92,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": null
+   },
+   "cp2k_label_agrees_with": {
+    "model": true,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": true,
+    "deposited": false,
+    "cp2k_label": true
+   }
+  },
+  "17": {
+   "model_c2oo": {
+    "mechanism": "PCET",
+    "crossing_fs": 733.0,
+    "vertical_ev": 7.771
+   },
+   "deposited": {
+    "mechanism": "HAT",
+    "crossing_fs": 19.0,
+    "vertical_ev": 7.856,
+    "rmsd_vs_model_20fs": null
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 7.78,
+    "hat_by_120fs": false,
+    "first_free_h_fs": null,
+    "free_h_index": null,
+    "first_hydronium_fs": 5.5,
+    "rmsd_vs_model_20fs": 0.015531035876980159
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 7.822,
+    "hat_by_120fs": false,
+    "first_free_h_fs": null,
+    "free_h_index": null,
+    "first_hydronium_fs": 5.5,
+    "rmsd_vs_model_20fs": 0.015728455480625986
+   },
+   "cp2k_label_agrees_with": {
+    "model": true,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": true,
+    "deposited": false,
+    "cp2k_label": true
+   }
+  },
+  "63": {
+   "model_c2oo": {
+    "mechanism": "PCET",
+    "crossing_fs": 402.5,
+    "vertical_ev": 7.989
+   },
+   "deposited": {
+    "mechanism": "HAT",
+    "crossing_fs": 29.0,
+    "vertical_ev": 8.046,
+    "rmsd_vs_model_20fs": 0.14215158481729182
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 7.966,
+    "hat_by_120fs": false,
+    "first_free_h_fs": null,
+    "free_h_index": null,
+    "first_hydronium_fs": 6.5,
+    "rmsd_vs_model_20fs": 0.018013451241943708
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 8.042,
+    "hat_by_120fs": false,
+    "first_free_h_fs": null,
+    "free_h_index": null,
+    "first_hydronium_fs": 8.0,
+    "rmsd_vs_model_20fs": 0.018126771767746457
+   },
+   "cp2k_label_agrees_with": {
+    "model": true,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": true,
+    "deposited": false,
+    "cp2k_label": true
+   }
+  },
+  "2": {
+   "model_c2oo": {
+    "mechanism": "PCET",
+    "crossing_fs": 374.5,
+    "vertical_ev": 8.131
+   },
+   "deposited": {
+    "mechanism": "PCET",
+    "crossing_fs": 464.0,
+    "vertical_ev": 8.205,
+    "rmsd_vs_model_20fs": 0.055741996802885704
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 8.138,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 24.5,
+    "free_h_index": 20,
+    "first_hydronium_fs": 11.5,
+    "rmsd_vs_model_20fs": 0.016724151149781537
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 8.154,
+    "hat_by_120fs": false,
+    "first_free_h_fs": null,
+    "free_h_index": null,
+    "first_hydronium_fs": 13.0,
+    "rmsd_vs_model_20fs": 0.020488363951711726
+   },
+   "cp2k_label_agrees_with": {
+    "model": false,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": true,
+    "deposited": true,
+    "cp2k_label": false
+   }
+  },
+  "9": {
+   "model_c2oo": {
+    "mechanism": "PCET",
+    "crossing_fs": 242.5,
+    "vertical_ev": 7.892
+   },
+   "deposited": {
+    "mechanism": "PCET",
+    "crossing_fs": 505.5,
+    "vertical_ev": 8.0,
+    "rmsd_vs_model_20fs": 0.05562419411700869
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 7.825,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 37.5,
+    "free_h_index": 34,
+    "first_hydronium_fs": 8.0,
+    "rmsd_vs_model_20fs": 0.03813706013079425
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 7.865,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 40.0,
+    "free_h_index": 34,
+    "first_hydronium_fs": 8.0,
+    "rmsd_vs_model_20fs": 0.03207896627497131
+   },
+   "cp2k_label_agrees_with": {
+    "model": false,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": false,
+    "deposited": false,
+    "cp2k_label": true
+   }
+  },
+  "32": {
+   "model_c2oo": {
+    "mechanism": "PCET",
+    "crossing_fs": 398.0,
+    "vertical_ev": 8.066
+   },
+   "deposited": {
+    "mechanism": "PCET",
+    "crossing_fs": 266.0,
+    "vertical_ev": 8.178,
+    "rmsd_vs_model_20fs": 0.05208573105342559
+   },
+   "cp2k_plain900": {
+    "vertical_ev": 8.006,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 7.0,
+    "free_h_index": 139,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": 0.234089884929882
+   },
+   "cp2k_deposited": {
+    "vertical_ev": 8.068,
+    "hat_by_120fs": true,
+    "first_free_h_fs": 7.5,
+    "free_h_index": 139,
+    "first_hydronium_fs": null,
+    "rmsd_vs_model_20fs": 0.23102999967180532
+   },
+   "cp2k_label_agrees_with": {
+    "model": false,
+    "deposited": false
+   },
+   "cp2k_depgrid_agrees_with": {
+    "model": false,
+    "deposited": false,
+    "cp2k_label": true
+   },
+   "valid": false,
+   "note": "CP2K leaves the model 6-10x faster than on any other trajectory (RMSD 0.23 A at 20 fs) and its O-H contracts where the model and the deposit stretch: a different ROKS S1 state; excluded from the counts below"
+  }
+ },
+ "summary": {
+  "discordant_model_vs_deposited": [
+   "29",
+   "37",
+   "38",
+   "17",
+   "63"
+  ],
+  "cp2k_label_follows_model_on_discordant": 5,
+  "cp2k_depgrid_follows_model_on_discordant": 5,
+  "label_vs_depgrid_same_branch": 7,
+  "cp2k_depgrid_agrees_model": 6,
+  "cp2k_depgrid_agrees_deposited": 1,
+  "n": 8,
+  "deposited_minus_cp2k_depgrid_vertical_ev": {
+   "29": 0.056,
+   "37": 0.251,
+   "38": 0.383,
+   "17": 0.034,
+   "63": 0.004,
+   "2": 0.051,
+   "9": 0.135,
+   "32": 0.11
+  },
+  "valid": [
+   "2",
+   "9",
+   "17",
+   "29",
+   "37",
+   "38",
+   "63"
+  ],
+  "n_valid": 7,
+  "cp2k_depgrid_agrees_model_valid": 6,
+  "cp2k_label_agrees_model_valid": 5,
+  "cp2k_depgrid_agrees_deposited_valid": 1
+ }
+}

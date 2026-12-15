@@ -1,0 +1,2317 @@
+diff --git a/experimental/models/equiformer_v3/activation.py b/experimental/models/equiformer_v3/activation.py
+index b5764e6..b601cea 100644
+--- a/experimental/models/equiformer_v3/activation.py
++++ b/experimental/models/equiformer_v3/activation.py
+@@ -319,7 +319,13 @@ class SeparableS2Activation_SwiGLU_Merge(S2Activation_SwiGLU):
+         output_scalars = output_scalars.reshape(output_scalars.shape[0], 1, output_scalars.shape[1])
+         output_vectors = super().forward(inputs)
+         outputs = output_vectors #.clone()
+-        outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + output_scalars
++        outputs = torch.cat(
++            (
++                outputs.narrow(1, 0, 1) + output_scalars,
++                outputs.narrow(1, 1, outputs.shape[1] - 1),
++            ),
++            dim=1,
++        )
+         return outputs
+     
+ 
+@@ -351,7 +357,13 @@ class SeparableS2Activation_SwiGLU_Merge_MemoryEfficient(S2Activation_SwiGLU_Mem
+         output_scalars = self.act(scalars)
+         output_scalars = output_scalars.reshape(output_scalars.shape[0], 1, output_scalars.shape[-1])
+         outputs = output_vectors #.clone()
+-        outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + output_scalars
++        outputs = torch.cat(
++            (
++                outputs.narrow(1, 0, 1) + output_scalars,
++                outputs.narrow(1, 1, outputs.shape[1] - 1),
++            ),
++            dim=1,
++        )
+         return outputs
+ 
+ 
+@@ -467,7 +479,13 @@ class SeparableGateS2Activation_SwiGLU_Merge(GateActivation):
+         output_vectors = output_vectors * gate_scalars
+         # 6. Merge
+         outputs = output_vectors
+-        outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + output_scalars
++        outputs = torch.cat(
++            (
++                outputs.narrow(1, 0, 1) + output_scalars,
++                outputs.narrow(1, 1, outputs.shape[1] - 1),
++            ),
++            dim=1,
++        )
+         return outputs
+ 
+ 
+@@ -503,7 +521,13 @@ class SeparableGateS2Activation_SwiGLU_Merge_MemoryEfficient(SeparableGateS2Acti
+         output_vectors = output_vectors * gate_scalars
+         # 6. Merge
+         outputs = output_vectors
+-        outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + output_scalars
++        outputs = torch.cat(
++            (
++                outputs.narrow(1, 0, 1) + output_scalars,
++                outputs.narrow(1, 1, outputs.shape[1] - 1),
++            ),
++            dim=1,
++        )
+         return outputs
+ 
+ 
+@@ -514,4 +538,4 @@ class SeparableGateS2Activation_SwiGLU_Merge_MemoryEfficient(SeparableGateS2Acti
+             scalars,
+             use_reentrant=False
+         )
+-        return outputs
+\ No newline at end of file
++        return outputs
+diff --git a/experimental/models/equiformer_v3/drop.py b/experimental/models/equiformer_v3/drop.py
+index d7ae057..e776276 100644
+--- a/experimental/models/equiformer_v3/drop.py
++++ b/experimental/models/equiformer_v3/drop.py
+@@ -21,9 +21,17 @@ class GraphDropPath(torch.nn.Module):
+         self.drop_prob = drop_prob
+ 
+ 
+-    def forward(self, x, batch):
+-        batch_size = batch.max() + 1
+-        shape = (batch_size, ) + (1, ) * (x.ndim - 1)  # work with different dim tensors
++    def forward(self, x, batch):
++        if batch.is_cuda and torch.cuda.is_current_stream_capturing():
++            batch_size = getattr(self, "_captured_batch_size", None)
++            if batch_size is None:
++                raise RuntimeError(
++                    "GraphDropPath must be warmed before CUDA graph capture"
++                )
++        else:
++            batch_size = int(batch.max().item()) + 1
++            self._captured_batch_size = batch_size
++        shape = (batch_size, ) + (1, ) * (x.ndim - 1)  # work with different dim tensors
+         ones = torch.ones(shape, dtype=x.dtype, device=x.device)
+         drop = drop_path(ones, self.drop_prob, self.training)
+         out = x * drop[batch]
+@@ -81,4 +89,4 @@ class EquivariantDropout(torch.nn.Module):
+         mask = self.drop(mask)
+         mask = torch.index_select(mask, dim=1, index=self.expand_index)
+         out = x * mask
+-        return out
+\ No newline at end of file
++        return out
+diff --git a/experimental/models/equiformer_v3/edge_rot_mat.py b/experimental/models/equiformer_v3/edge_rot_mat.py
+index 205d539..60da719 100644
+--- a/experimental/models/equiformer_v3/edge_rot_mat.py
++++ b/experimental/models/equiformer_v3/edge_rot_mat.py
+@@ -8,13 +8,16 @@ import torch
+ _ROTATION_MASK_THRESHOLD = 0.999999
+ 
+ 
+-def init_edge_rot_mat(edge_distance_vec, use_rotation_mask=False):
++def init_edge_rot_mat(edge_distance_vec, use_rotation_mask=False, cartesian_wigner=False):
+     edge_vec_0 = edge_distance_vec
+     edge_vec_0_distance = torch.sqrt(torch.sum(edge_vec_0**2, dim=1))
+ 
+     # Make sure the atoms are far enough apart
+     #assert torch.min(edge_vec_0_distance) < 0.0001
+-    if torch.min(edge_vec_0_distance) < 0.0001:
++    if (
++        not edge_distance_vec.is_cuda
++        or not torch.cuda.is_current_stream_capturing()
++    ) and torch.min(edge_vec_0_distance) < 0.0001:
+         print(
+             "Error edge_vec_0_distance: {}".format(
+                 torch.min(edge_vec_0_distance)
+@@ -23,46 +26,43 @@ def init_edge_rot_mat(edge_distance_vec, use_rotation_mask=False):
+ 
+     norm_x = edge_vec_0 / (edge_vec_0_distance.view(-1, 1))
+ 
+-    if use_rotation_mask:
++    if use_rotation_mask and not cartesian_wigner:
+         """
+             For gradient methods, we do not backpropogate rotation if y component of 
+             the unit vector of relative position is very close to `_ROTATION_MASK_THRESHOLD`.
+         """
+-        yprod = norm_x @ norm_x.new_tensor([0.0, 1.0, 0.0])
+-        norm_x[yprod >  _ROTATION_MASK_THRESHOLD] = norm_x.new_tensor([0.0,  1.0, 0.0])
+-        norm_x[yprod < -_ROTATION_MASK_THRESHOLD] = norm_x.new_tensor([0.0, -1.0, 0.0])
++        # Construct constants on device without a CPU-to-GPU copy so this
++        # geometry kernel remains CUDA-graph capturable.
++        yprod = norm_x[:, 1]
++        zero = torch.zeros_like(yprod)
++        positive = torch.stack((zero, torch.ones_like(yprod), zero), dim=1)
++        negative = torch.stack((zero, -torch.ones_like(yprod), zero), dim=1)
++        norm_x = torch.where(
++            (yprod > _ROTATION_MASK_THRESHOLD)[:, None], positive, norm_x
++        )
++        norm_x = torch.where(
++            (yprod < -_ROTATION_MASK_THRESHOLD)[:, None], negative, norm_x
++        )
+ 
+-    edge_vec_2 = torch.rand_like(edge_vec_0) - 0.5
+-    edge_vec_2 = edge_vec_2 / (
+-        torch.sqrt(torch.sum(edge_vec_2**2, dim=1)).view(-1, 1)
+-    )
+-    # Create two rotated copys of the random vectors in case the random vector is aligned with norm_x
+-    # With two 90 degree rotated vectors, at least one should not be aligned with norm_x
+-    edge_vec_2b = edge_vec_2.clone()
+-    edge_vec_2b[:, 0] = -edge_vec_2[:, 1]
+-    edge_vec_2b[:, 1] = edge_vec_2[:, 0]
+-    edge_vec_2c = edge_vec_2.clone()
+-    edge_vec_2c[:, 1] = -edge_vec_2[:, 2]
+-    edge_vec_2c[:, 2] = edge_vec_2[:, 1]
+-    vec_dot_b = torch.abs(torch.sum(edge_vec_2b * norm_x, dim=1)).view(
+-        -1, 1
+-    )
+-    vec_dot_c = torch.abs(torch.sum(edge_vec_2c * norm_x, dim=1)).view(
+-        -1, 1
+-    )
+-
+-    vec_dot = torch.abs(torch.sum(edge_vec_2 * norm_x, dim=1)).view(-1, 1)
+-    edge_vec_2 = torch.where(
+-        torch.gt(vec_dot, vec_dot_b), edge_vec_2b, edge_vec_2
+-    )
+-    vec_dot = torch.abs(torch.sum(edge_vec_2 * norm_x, dim=1)).view(-1, 1)
+-    edge_vec_2 = torch.where(
+-        torch.gt(vec_dot, vec_dot_c), edge_vec_2c, edge_vec_2
+-    )
++    # Choose a deterministic gauge for the transverse edge frame.  The
++    # upstream implementation used a fresh random vector here.  Although the
++    # exact equivariant algebra is gauge independent, rematerialized mixed
++    # force derivatives then replayed a *different numerical computation*.
++    # That made a forward JVP and its reverse-over-reverse authority disagree
++    # at the percent level in parameter space.  The Cartesian axis least
++    # aligned with the edge is deterministic and bounded away from parallel.
++    least_aligned_axis = torch.argmin(torch.abs(norm_x), dim=1)
++    edge_vec_2 = torch.nn.functional.one_hot(
++        least_aligned_axis, num_classes=3
++    ).to(dtype=norm_x.dtype)
+ 
+     vec_dot = torch.abs(torch.sum(edge_vec_2 * norm_x, dim=1))
+     # Check the vectors aren't aligned
+-    assert torch.max(vec_dot) < 0.99
++    if (
++        not edge_distance_vec.is_cuda
++        or not torch.cuda.is_current_stream_capturing()
++    ):
++        assert torch.max(vec_dot) <= (1.0 / 3.0) ** 0.5 + 1.0e-6
+ 
+     norm_z = torch.cross(norm_x, edge_vec_2, dim=1)
+     norm_z = norm_z / (
+@@ -84,7 +84,7 @@ def init_edge_rot_mat(edge_distance_vec, use_rotation_mask=False):
+     edge_rot_mat_inv = torch.cat([norm_z, norm_x, norm_y], dim=2)
+     edge_rot_mat = torch.transpose(edge_rot_mat_inv, 1, 2)
+ 
+-    if use_rotation_mask:
++    if use_rotation_mask or cartesian_wigner:
+         return edge_rot_mat
+     else:
+-        return edge_rot_mat.detach()
+\ No newline at end of file
++        return edge_rot_mat.detach()
+diff --git a/experimental/models/equiformer_v3/equiformer_v3.py b/experimental/models/equiformer_v3/equiformer_v3.py
+index 0019f68..fe7369f 100644
+--- a/experimental/models/equiformer_v3/equiformer_v3.py
++++ b/experimental/models/equiformer_v3/equiformer_v3.py
+@@ -1,763 +1,880 @@
+-import math
+-import torch
+-
+-from fairchem.core.common.registry import registry
+-from fairchem.core.common.utils import conditional_grad
+-from fairchem.core.models.base import GraphModelMixin
+-
+-from .edge_rot_mat import init_edge_rot_mat
+-from .envelope import PolynomialEnvelope
+-from .so3 import (
+-    SO3Rotation,
+-    SO3Linear
+-)
+-from .radial_function import (
+-    GaussianSmearing,
+-    RadialFunction
+-)
+-from .layer_norm import (
+-    EquivariantLayerNorm,
+-    EquivariantSeparableLayerNorm,
+-    EquivariantMergeLayerNorm,
+-    RMSNorm,
+-    get_normalization_layer
+-)
+-from .transformer_block import (
+-    EquivariantGraphAttention,
+-    FeedForwardNetwork,
+-    TransBlockV3,
+-)
+-from .input_block import EdgeDegreeEmbedding
+-from .output_block import (
+-    ScalarFeedForwardNetwork,
+-    FeedForwardNetworkStressHead,
+-    EquivariantGraphAttentionStressHead
+-)
+-
+-
+-# Statistics of IS2RE 100K
+-_AVG_NUM_NODES = 77.81317
+-_AVG_DEGREE = 23.395238876342773    # IS2RE: 100k, max_radius = 5, max_neighbors = 100
+-
+-_NORM_SCALE_NODES = math.sqrt(_AVG_NUM_NODES)   # 8.82117735906041
+-_NORM_SCALE_DEGREE = math.sqrt(_AVG_DEGREE)     # 4.836862503353054
+-
+-
+-@registry.register_model("equiformer_v3")
+-class EquiformerV3_OC(torch.nn.Module, GraphModelMixin):
+-    """
+-    Args:
+-        use_pbc (bool):         Use periodic boundary conditions
+-        use_pbc_single (bool, optional):    Process batch PBC graphs one at a time.
+-                                            This argument is set to True when training on MPTraj.
+-        otf_graph (bool):       Compute graph On The Fly (OTF)
+-
+-        regress_forces (bool):  Compute forces
+-        regress_stress (bool):  Compute stress
+-        direct_prediction (bool):   Whether to use direct methods to predict forces and stress
+-
+-        max_neighbors (int):    Maximum number of neighbors per atom
+-        max_radius (float):     Maximum distance between nieghboring atoms in Angstroms
+-        num_radial_basis (int): Number of radial basis functions
+-        max_num_elements (int): Maximum atomic number
+-
+-        num_layers (int):           Number of layers in the GNN
+-        num_channels (int):         Number of channels in node embeddings
+-        attn_hidden_channels (int): Number of hidden channels in equivariant graph attention
+-        num_heads (int):            Number of attention heads
+-        attn_alpha_channels (int):  Number of channels for alpha vector in each attention head
+-        attn_value_channels (int):  Number of channels for value vector in each attention head
+-        ffn_hidden_channels (int):  Number of hidden channels in feedforward network
+-        norm_type (str):            Type of normalization layer 
+-                                    (['sep_layer_norm', 'merge_layer_norm', 
+-                                    'merge_layer_norm_attn_rms_norm', 'merge_rms_norm'])
+-
+-        lmax (int):                 Maximum degrees (l)
+-        mmax (int):                 Maximum order (m)
+-        attn_grid_resolution_list (list:int):      
+-                                    Grid resolution list in class `SO3Grid` in attention
+-        ffn_grid_resolution_list (list:int):      
+-                                    Grid resolution list in class `SO3Grid` in feedforward network
+-
+-        edge_channels (int):                Number of channels for edge-wise invariant features
+-        use_atom_edge_embedding (bool):     Whether to use atomic embedding along with relative distance for edge scalar features
+-        use_envelope (bool):        Whether to apply an envelope function to attention
+-        
+-        attn_activation (str):      Type of activation function in equivariant graph attention
+-        use_attn_renorm (bool):     Whether to re-normalize attention weights
+-        use_add_merge (bool):       Default: False
+-                                    If True, use addition to merge the source/target node features instead of concat, 
+-                                    which can save 2x compute when rotating with Wigner-D matrices.
+-        use_rad_l_parametrization (bool):
+-                                    Default: True
+-                                    If True, all the m components within the same type-L vector will share the same
+-                                    weight from the radial function.
+-        softcap (float):            Default: None
+-                                    If not None, use soft capping to limit the range of attention logits to
+-                                    [- `softcap`, + `softcap`].
+-        attn_eps (float):           Default: 1e-16
+-                                    Epsilon value used in the softmax operation of attention
+-        ffn_activation (str):       Type of activation function for feedforward network
+-        use_grid_mlp (bool):        If `True`, use projecting to grids and performing MLPs for FFNs.
+-
+-        use_gate_force_head (bool): If `True`, use `GateActivation` in the equivariant attention of the force prediction head.
+-
+-        alpha_drop (float):         Dropout rate for the hidden features in non-linear MLP attention
+-        attn_mask_rate (float):     Mask rate for neighbors considered in attention
+-        attn_weights_drop (float):  Dropout rate for attention weights
+-        value_drop (float):         Dropout rate for the hidden features in non-linear value vectors
+-        drop_path_rate (float):     Drop path rate
+-        proj_drop (float):          Dropout rate for outputs of attention and FFN in Transformer blocks
+-        ffn_drop (float):           Dropout rate for the hidden features in FFN
+-        use_head_reg (bool):        Whether to apply regularization to output head (dummy argument for backend compatibility)
+-        
+-        gradient_checkpointing_block_list (list):
+-                                    A list indicating which block we apply gradient/activation checkpointing to save memory.
+-
+-        avg_num_nodes (float):   Normalization factor for sum aggregation over nodes
+-        avg_degree (float):      Normalization factor for sum aggregation over edges
+-
+-        enforce_max_neighbors_strictly (bool):      When edges are subselected based on the `max_neighbors` arg, arbitrarily select amongst equidistant / degenerate edges to have exactly the correct number.
+-    """
+-    def __init__(
+-        self,
+-
+-        use_pbc=True,
+-        use_pbc_single=False, 
+-        otf_graph=True,
+-
+-        regress_forces=True,
+-        regress_stress=False,
+-        direct_prediction=True,
+-        
+-        max_neighbors=20,
+-        max_radius=12.0,
+-        num_radial_basis=600,
+-        max_num_elements=128,
+-
+-        num_layers=12,
+-        num_channels=128,
+-        attn_hidden_channels=64,
+-        num_heads=8,
+-        attn_alpha_channels=32,
+-        attn_value_channels=16,
+-        ffn_hidden_channels=128,
+-        norm_type='merge_layer_norm',
+-
+-        lmax=6,
+-        mmax=2,
+-        attn_grid_resolution_list=[20, 8],
+-        ffn_grid_resolution_list=[20, 20],
+-
+-        edge_channels=128,
+-        use_atom_edge_embedding=True,
+-        use_envelope=True,
+-
+-        attn_activation='sep-merge_gates2_swiglu',
+-        use_attn_renorm=True,
+-        use_add_merge=False,
+-        use_rad_l_parametrization=True,
+-        softcap=None,
+-        attn_eps=1e-16,
+-        ffn_activation='sep-merge_gates2_swiglu',
+-        use_grid_mlp=True,
+-
+-        use_gate_force_head=True,
+-
+-        alpha_drop=0.0,
+-        attn_mask_rate=0.0,
+-        attn_weights_drop=0.1,
+-        value_drop=0.0,
+-        drop_path_rate=0.05,
+-        proj_drop=0.0,
+-        ffn_drop=0.0,
+-        use_head_reg=False,
+-        
+-        gradient_checkpointing_block_list=None,
+-
+-        avg_num_nodes=_AVG_NUM_NODES,
+-        avg_degree=_AVG_DEGREE,
+-
+-        enforce_max_neighbors_strictly=True,
+-    ):
+-        super().__init__()
+-
+-        self.use_pbc = use_pbc
+-        self.use_pbc_single = use_pbc_single
+-        self.otf_graph = otf_graph
+-        
+-        self.regress_forces = regress_forces
+-        self.regress_stress = regress_stress
+-        self.direct_prediction = direct_prediction
+-        
+-        self.max_neighbors = max_neighbors
+-        self.max_radius = max_radius
+-        self.cutoff = max_radius
+-        self.num_radial_basis = num_radial_basis
+-        self.max_num_elements = max_num_elements
+-
+-        self.num_layers = num_layers
+-        self.num_channels = num_channels
+-        self.attn_hidden_channels = attn_hidden_channels
+-        self.num_heads = num_heads
+-        self.attn_alpha_channels = attn_alpha_channels
+-        self.attn_value_channels = attn_value_channels
+-        self.ffn_hidden_channels = ffn_hidden_channels
+-        self.norm_type = norm_type
+-
+-        self.lmax = lmax
+-        self.mmax = mmax
+-        self.attn_grid_resolution_list = attn_grid_resolution_list
+-        self.ffn_grid_resolution_list = ffn_grid_resolution_list
+-
+-        self.edge_channels = edge_channels
+-        self.use_atom_edge_embedding = use_atom_edge_embedding
+-        self.use_envelope = use_envelope
+-
+-        self.attn_activation = attn_activation
+-        self.use_attn_renorm = use_attn_renorm
+-        self.use_add_merge = use_add_merge
+-        self.use_rad_l_parametrization = use_rad_l_parametrization
+-        self.softcap = softcap
+-        self.attn_eps = attn_eps
+-        self.ffn_activation = ffn_activation
+-        self.use_grid_mlp = use_grid_mlp
+-
+-        self.use_gate_force_head = use_gate_force_head
+-
+-        self.alpha_drop = alpha_drop
+-        self.attn_mask_rate = attn_mask_rate
+-        self.attn_weights_drop = attn_weights_drop
+-        self.value_drop = value_drop
+-        self.drop_path_rate = drop_path_rate
+-        self.proj_drop = proj_drop
+-        self.ffn_drop = ffn_drop
+-        self.use_head_reg = use_head_reg
+-
+-        self.gradient_checkpointing_block_list = gradient_checkpointing_block_list
+-        if self.gradient_checkpointing_block_list is not None:
+-            assert len(self.gradient_checkpointing_block_list) == self.num_layers
+-        else:
+-            self.gradient_checkpointing_block_list = [0] * self.num_layers
+-
+-        self.avg_num_nodes = avg_num_nodes
+-        self.avg_degree = avg_degree
+-
+-        self.enforce_max_neighbors_strictly = enforce_max_neighbors_strictly
+-
+-        # Atom-type embedding
+-        self.sphere_embedding = torch.nn.Embedding(self.max_num_elements, self.num_channels)
+-
+-        # Radial basis function
+-        self.distance_expansion = GaussianSmearing(
+-            0.0,
+-            self.cutoff,
+-            self.num_radial_basis,
+-            2.0,
+-        )
+-        edge_input_channels = int(self.distance_expansion.num_output)
+-        
+-        # The sizes of radial functions (input channels and 2 hidden channels)
+-        self.edge_channels_list = [edge_input_channels] + [self.edge_channels] * 2
+-
+-        # Envelope function
+-        self.envelope_func = PolynomialEnvelope(
+-            cutoff=self.cutoff,
+-            exponent=5
+-        ) if self.use_envelope else None
+-
+-        # Computing Wigner-D matrices
+-        self.so3_rotation = SO3Rotation(self.lmax, self.mmax, use_rotation_mask=(not self.direct_prediction))
+-
+-        # Edge-degree embedding
+-        self.edge_degree_embedding = EdgeDegreeEmbedding(
+-            num_channels=self.num_channels,
+-            lmax=self.lmax,
+-            mmax=self.mmax,
+-            so3_rotation=self.so3_rotation,
+-            max_num_elements=self.max_num_elements,
+-            edge_channels_list=self.edge_channels_list,
+-            use_atom_edge_embedding=self.use_atom_edge_embedding,
+-            rescale_factor=self.avg_degree
+-        )
+-
+-        # Transformer block
+-        self.blocks = torch.nn.ModuleList()
+-        for i in range(self.num_layers):
+-            if self.gradient_checkpointing_block_list[i] == 1:
+-                attn_activation = self.attn_activation.replace('_mem', '')
+-                ffn_activation  = self.ffn_activation.replace('_mem', '')
+-            else:
+-                attn_activation = self.attn_activation
+-                ffn_activation  = self.ffn_activation
+-            block_config_dict = dict(
+-                num_in_channels=self.num_channels,
+-                attn_hidden_channels=self.attn_hidden_channels,
+-                num_heads=self.num_heads,
+-                attn_alpha_channels=self.attn_alpha_channels,
+-                attn_value_channels=self.attn_value_channels,
+-                ffn_hidden_channels=self.ffn_hidden_channels,
+-                num_out_channels=self.num_channels,
+-                lmax=self.lmax,
+-                mmax=self.mmax,
+-                so3_rotation=self.so3_rotation,
+-                attn_grid_resolution_list=self.attn_grid_resolution_list,
+-                ffn_grid_resolution_list=self.ffn_grid_resolution_list,
+-                max_num_elements=self.max_num_elements,
+-                edge_channels_list=self.edge_channels_list,
+-                use_atom_edge_embedding=self.use_atom_edge_embedding,
+-                attn_activation=attn_activation,
+-                use_attn_renorm=self.use_attn_renorm,
+-                use_add_merge=self.use_add_merge,
+-                use_rad_l_parametrization=self.use_rad_l_parametrization,
+-                softcap=self.softcap,
+-                attn_eps=self.attn_eps,
+-                ffn_activation=ffn_activation,
+-                use_grid_mlp=self.use_grid_mlp,
+-                norm_type=self.norm_type,
+-                alpha_drop=self.alpha_drop,
+-                attn_mask_rate=self.attn_mask_rate,
+-                attn_weights_drop=attn_weights_drop,
+-                value_drop=self.value_drop,
+-                drop_path_rate=self.drop_path_rate,
+-                proj_drop=self.proj_drop,
+-                ffn_drop=self.ffn_drop
+-            )
+-            block_class = TransBlockV3
+-            self.blocks.append(block_class(**block_config_dict))
+-
+-        # Output blocks for energy and forces (and optionally stress)
+-        self.norm = get_normalization_layer(
+-            self.norm_type, 
+-            lmax=self.lmax, 
+-            num_channels=self.num_channels
+-        )
+-        self.energy_block = ScalarFeedForwardNetwork(
+-            num_in_channels=self.num_channels,
+-            num_hidden_channels=self.ffn_hidden_channels,
+-            num_out_channels=1,
+-            dropout=0.0
+-        )
+-        if self.direct_prediction:
+-            if self.regress_forces:
+-                self.force_block = EquivariantGraphAttention(
+-                    num_in_channels=self.num_channels,
+-                    num_hidden_channels=self.attn_hidden_channels,
+-                    num_heads=self.num_heads,
+-                    attn_alpha_channels=self.attn_alpha_channels,
+-                    attn_value_channels=self.attn_value_channels,
+-                    num_out_channels=1,
+-                    lmax=self.lmax,
+-                    mmax=self.mmax,
+-                    so3_rotation=self.so3_rotation,
+-                    grid_resolution_list=self.attn_grid_resolution_list,
+-                    max_num_elements=self.max_num_elements,
+-                    edge_channels_list=self.edge_channels_list,
+-                    use_atom_edge_embedding=self.use_atom_edge_embedding,
+-                    activation=('sep_s2' if not self.use_gate_force_head else 'gate'),
+-                    use_attn_renorm=self.use_attn_renorm,
+-                    use_add_merge=self.use_add_merge,
+-                    use_rad_l_parametrization=self.use_rad_l_parametrization,
+-                    softcap=self.softcap,
+-                    eps=self.attn_eps,
+-                    alpha_drop=0.0, 
+-                    attn_mask_rate=0.0,
+-                    attn_weights_drop=0.0,
+-                    value_drop=0.0
+-                )
+-                if 'rms_norm' in norm_type:
+-                    if self.force_block.alpha_norm is not None:
+-                        del self.force_block.alpha_norm
+-                        self.force_block.alpha_norm = RMSNorm(self.attn_alpha_channels)
+-            if self.regress_stress:
+-                self.stress_block = FeedForwardNetworkStressHead(
+-                    num_in_channels=self.num_channels,
+-                    num_hidden_channels=self.ffn_hidden_channels,
+-                    num_out_channels=1,
+-                    lmax=self.lmax,
+-                    mmax=self.mmax,
+-                    grid_resolution_list=self.ffn_grid_resolution_list,
+-                    activation='gate',
+-                    use_grid_mlp=False,
+-                    dropout=0.0,
+-                )
+-                
+-        self.apply(self._init_weights)
+-
+-
+-    def _forward_edge(
+-        self, 
+-        edge_distance, 
+-        edge_distance_vec
+-    ):
+-        # Compute 3x3 rotation matrix per edge
+-        edge_rot_mat = self._init_edge_rot_mat(edge_distance_vec)
+-
+-        # Compute Wigner-D matrices
+-        self.so3_rotation.set_wigner(edge_rot_mat)
+-
+-        # Envelope function
+-        edge_envelope_weight = self.envelope_func(edge_distance) if self.envelope_func is not None else None
+-
+-        # Radial basis function
+-        edge_distance = self.distance_expansion(edge_distance)
+-
+-        return edge_distance, edge_envelope_weight
+-    
+-
+-    def _forward_embedding(
+-        self, 
+-        atomic_numbers, 
+-        edge_distance, 
+-        edge_index, 
+-        edge_envelope_weight
+-    ):
+-        num_atoms = len(atomic_numbers)
+-                
+-        # Initialize node embedding
+-        x = torch.zeros(
+-            (
+-                num_atoms,
+-                ((self.lmax + 1) ** 2),
+-                self.num_channels
+-            ),
+-            device=self.device,
+-            dtype=self.dtype
+-        )
+-
+-        # Atom-type embedding
+-        atom_embedding = self.sphere_embedding(atomic_numbers)
+-        x[:, 0, :] = atom_embedding
+-
+-        # Edge-degree embedding
+-        edge_degree = self.edge_degree_embedding(
+-            atomic_numbers,
+-            edge_distance,
+-            edge_index,
+-            edge_envelope_weight
+-        )
+-        x = x + edge_degree
+-
+-        return x
+-    
+-
+-    def _forward_blocks(
+-        self,
+-        x,
+-        source_atomic_numbers, 
+-        target_atomic_numbers, 
+-        edge_distance, 
+-        edge_index,
+-        edge_envelope_weight,
+-        batch
+-    ):
+-        # Transformer blocks
+-        for i in range(self.num_layers):
+-            if self.gradient_checkpointing_block_list[i] == 0:
+-                x = self.blocks[i](
+-                    x, 
+-                    source_atomic_numbers, 
+-                    target_atomic_numbers, 
+-                    edge_distance, 
+-                    edge_index,
+-                    edge_envelope_weight,
+-                    batch,     # for GraphDropPath
+-                )
+-            elif self.gradient_checkpointing_block_list[i] == 1:
+-                x = torch.utils.checkpoint.checkpoint(
+-                    self.blocks[i],
+-                    x,                  
+-                    source_atomic_numbers,
+-                    target_atomic_numbers,
+-                    edge_distance,
+-                    edge_index,
+-                    edge_envelope_weight,
+-                    batch,     # for GraphDropPath
+-                    use_reentrant=False
+-                )
+-            else:
+-                raise ValueError
+-            
+-        # Final layer norm
+-        x = self.norm(x)
+-        x_scalar = x.narrow(1, 0, 1)
+-        x_scalar = x_scalar.view(x_scalar.shape[0], self.num_channels)
+-        return x_scalar, x
+-        
+-
+-    def _forward_direct(self, data):
+-        self.batch_size = len(data.natoms)
+-        self.dtype = data.pos.dtype
+-        self.device = data.pos.device
+-
+-        (
+-            edge_index,
+-            edge_distance,
+-            edge_distance_vec,
+-            cell_offsets,
+-            _,  # cell offset distances
+-            neighbors,
+-        ) = self.generate_graph(
+-            data,
+-            enforce_max_neighbors_strictly=self.enforce_max_neighbors_strictly,
+-            use_pbc_single=self.use_pbc_single
+-        )
+-
+-        atomic_numbers = data.atomic_numbers.long()
+-        source_atomic_numbers = atomic_numbers[edge_index[0]]
+-        target_atomic_numbers = atomic_numbers[edge_index[1]]
+-
+-        edge_distance, edge_envelope_weight = self._forward_edge(edge_distance, edge_distance_vec)
+-        x = self._forward_embedding(atomic_numbers, edge_distance, edge_index, edge_envelope_weight)
+-        x_scalar, x = self._forward_blocks(
+-            x,
+-            source_atomic_numbers, 
+-            target_atomic_numbers, 
+-            edge_distance, 
+-            edge_index,
+-            edge_envelope_weight,
+-            data.batch
+-        )
+-
+-        outputs = {}
+-
+-        # Energy prediction
+-        node_energy = self.energy_block(x_scalar)
+-        energy = torch.zeros(self.batch_size, device=node_energy.device, dtype=node_energy.dtype)
+-        energy.index_add_(0, data.batch, node_energy.view(-1))
+-        energy = energy / self.avg_num_nodes
+-        outputs['energy'] = energy
+-
+-        # Force prediction
+-        if self.regress_forces:
+-            forces = self.force_block(
+-                x,
+-                source_atomic_numbers,
+-                target_atomic_numbers,
+-                edge_distance,
+-                edge_index,
+-                edge_envelope_weight
+-            )
+-            forces = forces.narrow(1, 1, 3)
+-            forces = forces.view(-1, 3)
+-            outputs['forces'] = forces
+-        
+-        # Stress Prediction
+-        if self.regress_stress:
+-            stress = self.stress_block(
+-                x,
+-                batch_size=self.batch_size,
+-                batch=data.batch
+-            )
+-            outputs['stress'] = stress
+-                
+-        return outputs
+-    
+-
+-    @conditional_grad(torch.enable_grad())
+-    def _forward_gradient(self, data):
+-        """
+-            1.  We have additional `@conditional_grad` as the decorator since the decorator might not be compatible with 
+-                `torch.compile()` in direct methods.
+-        """
+-        self.batch_size = len(data.natoms)
+-        self.dtype = data.pos.dtype
+-        self.device = data.pos.device
+-
+-        """
+-            For gradient methods
+-        """
+-        displacement = None
+-        orig_cell = None
+-        if self.regress_stress and self.regress_forces:
+-            displacement = torch.zeros(
+-                (3, 3),
+-                dtype=self.dtype,
+-                device=self.device,
+-            )
+-            displacement = displacement.view(-1, 3, 3).expand(self.batch_size, 3, 3)
+-            displacement.requires_grad = True
+-            symmetric_displacement = 0.5 * (
+-                displacement + displacement.transpose(-1, -2)
+-            )
+-
+-            data.pos.requires_grad = True
+-            data.pos = data.pos + torch.bmm(
+-                data.pos.unsqueeze(-2),
+-                torch.index_select(symmetric_displacement, 0, data.batch)
+-            ).squeeze(-2)
+-
+-            orig_cell = data.cell
+-            data.cell = data.cell + torch.bmm(
+-                data.cell, symmetric_displacement
+-            )
+-        elif not self.regress_stress and self.regress_forces:
+-            data.pos.requires_grad = True
+-
+-        (
+-            edge_index,
+-            edge_distance,
+-            edge_distance_vec,
+-            cell_offsets,
+-            _,  # cell offset distances
+-            neighbors,
+-        ) = self.generate_graph(
+-            data,
+-            enforce_max_neighbors_strictly=self.enforce_max_neighbors_strictly,
+-            use_pbc_single=self.use_pbc_single
+-        )
+-
+-        atomic_numbers = data.atomic_numbers.long()
+-        source_atomic_numbers = atomic_numbers[edge_index[0]]
+-        target_atomic_numbers = atomic_numbers[edge_index[1]]
+-
+-        edge_distance, edge_envelope_weight = self._forward_edge(edge_distance, edge_distance_vec)
+-        x = self._forward_embedding(atomic_numbers, edge_distance, edge_index, edge_envelope_weight)
+-        x_scalar, x = self._forward_blocks(
+-            x,
+-            source_atomic_numbers, 
+-            target_atomic_numbers, 
+-            edge_distance, 
+-            edge_index,
+-            edge_envelope_weight,
+-            data.batch
+-        )
+-
+-        outputs = {}
+-
+-        # Energy prediction
+-        node_energy = self.energy_block(x_scalar)
+-        energy = torch.zeros(self.batch_size, device=node_energy.device, dtype=node_energy.dtype)
+-        energy.index_add_(0, data.batch, node_energy.view(-1))
+-        energy = energy / self.avg_num_nodes
+-        outputs['energy'] = energy
+-
+-        if self.regress_stress and self.regress_forces:
+-            # Stress and forces prediction
+-            grads = torch.autograd.grad(
+-                [energy.sum()],
+-                [data.pos, displacement],
+-                create_graph=self.training,
+-            )
+-            forces = torch.neg(grads[0])
+-            virial = grads[1].view(-1, 3, 3)
+-            volume = torch.det(data.cell).abs().unsqueeze(-1)
+-            stress = virial / volume.view(-1, 1, 1)
+-            virial = torch.neg(virial)
+-            outputs['forces'] = forces
+-            outputs['stress'] = stress.view(-1, 9)
+-            data.cell = orig_cell
+-    
+-        elif not self.regress_stress and self.regress_forces:
+-            forces = (
+-                -1
+-                * torch.autograd.grad(
+-                    energy.sum(), data.pos, create_graph=self.training
+-                )[0]
+-            )
+-            outputs['forces'] = forces
+-
+-        return outputs
+-    
+-
+-    def forward(self, data):
+-        if self.direct_prediction:
+-            outputs = self._forward_direct(data)
+-        else:
+-            outputs = self._forward_gradient(data)
+-        return outputs
+-
+-
+-    # Initialize the edge rotation matrics
+-    def _init_edge_rot_mat(self, edge_distance_vec):
+-        return init_edge_rot_mat(edge_distance_vec, use_rotation_mask=(not self.direct_prediction))
+-
+-
+-    @property
+-    def num_params(self):
+-        return sum(p.numel() for p in self.parameters())
+-
+-
+-    def _init_weights(self, m):
+-        if (isinstance(m, torch.nn.Linear)
+-            or isinstance(m, SO3Linear)
+-        ):
+-            if m.bias is not None:
+-                torch.nn.init.constant_(m.bias, 0)
+-        elif isinstance(m, torch.nn.LayerNorm):
+-            torch.nn.init.constant_(m.bias, 0)
+-            torch.nn.init.constant_(m.weight, 1.0)
+-        elif (isinstance(m, RadialFunction)):
+-            m.apply(self._uniform_init_linear_weights)
+-
+-
+-    def _uniform_init_linear_weights(self, m):
+-        if isinstance(m, torch.nn.Linear):
+-            if m.bias is not None:
+-                torch.nn.init.constant_(m.bias, 0)
+-            std = 1 / math.sqrt(m.in_features)
+-            torch.nn.init.uniform_(m.weight, -std, std)
+-
+-
+-    @torch.jit.ignore
+-    def no_weight_decay(self):
+-        no_wd_list = []
+-        named_parameters_list = [name for name, _ in self.named_parameters()]
+-        for module_name, module in self.named_modules():
+-            if (isinstance(module, torch.nn.Embedding)
+-                or isinstance(module, torch.nn.Linear)
+-                or isinstance(module, SO3Linear)
+-                or isinstance(module, torch.nn.LayerNorm)
+-                or isinstance(module, RMSNorm)
+-                or isinstance(module, EquivariantLayerNorm)
+-                or isinstance(module, EquivariantSeparableLayerNorm)
+-                or isinstance(module, EquivariantMergeLayerNorm)
+-            ):
+-                for parameter_name, _ in module.named_parameters():
+-                    if (isinstance(module, torch.nn.Linear)
+-                        or isinstance(module, SO3Linear)
+-                    ):
+-                        if 'weight' in parameter_name:
+-                            continue
+-                    global_parameter_name = module_name + '.' + parameter_name
+-                    assert global_parameter_name in named_parameters_list
+-                    no_wd_list.append(global_parameter_name)
+-        return set(no_wd_list)
+-
+-
+-    @torch._dynamo.disable
+-    def generate_graph(
+-        self, 
+-        data,
+-        cutoff=None,
+-        max_neighbors=None,
+-        use_pbc=None,
+-        otf_graph=None,
+-        enforce_max_neighbors_strictly=None,
+-        use_pbc_single=False,
+-    ):
+-        graph_data = super().generate_graph(
+-            data,
+-            cutoff,
+-            max_neighbors,
+-            use_pbc,
+-            otf_graph,
+-            enforce_max_neighbors_strictly,
+-            use_pbc_single
+-        )
+-
+-        edge_index   = graph_data.edge_index
+-        edge_dist    = graph_data.edge_distance
+-        distance_vec = graph_data.edge_distance_vec
+-        cell_offsets = graph_data.cell_offsets
+-        cell_offset_distances = graph_data.offset_distances
+-        neighbors    = graph_data.neighbors
+-
+-        return (
+-            edge_index,
+-            edge_dist,
+-            distance_vec,
+-            cell_offsets,
+-            cell_offset_distances,
+-            neighbors,
+-        )
+\ No newline at end of file
++import math
++import os
++
++import torch
++
++from fairchem.core.common.registry import registry
++from fairchem.core.common.utils import conditional_grad
++from fairchem.core.models.base import GraphModelMixin
++
++from .edge_rot_mat import init_edge_rot_mat
++from .envelope import PolynomialEnvelope
++from .so3 import (
++    SO3Rotation,
++    SO3Linear
++)
++from .radial_function import (
++    GaussianSmearing,
++    RadialFunction
++)
++from .layer_norm import (
++    EquivariantLayerNorm,
++    EquivariantSeparableLayerNorm,
++    EquivariantMergeLayerNorm,
++    RMSNorm,
++    get_normalization_layer
++)
++from .transformer_block import (
++    EquivariantGraphAttention,
++    FeedForwardNetwork,
++    TransBlockV3,
++)
++from .input_block import EdgeDegreeEmbedding
++from .output_block import (
++    ScalarFeedForwardNetwork,
++    FeedForwardNetworkStressHead,
++    EquivariantGraphAttentionStressHead
++)
++
++
++# Statistics of IS2RE 100K
++_AVG_NUM_NODES = 77.81317
++_AVG_DEGREE = 23.395238876342773    # IS2RE: 100k, max_radius = 5, max_neighbors = 100
++
++_NORM_SCALE_NODES = math.sqrt(_AVG_NUM_NODES)   # 8.82117735906041
++_NORM_SCALE_DEGREE = math.sqrt(_AVG_DEGREE)     # 4.836862503353054
++
++
++@registry.register_model("equiformer_v3")
++class EquiformerV3_OC(torch.nn.Module, GraphModelMixin):
++    """
++    Args:
++        use_pbc (bool):         Use periodic boundary conditions
++        use_pbc_single (bool, optional):    Process batch PBC graphs one at a time.
++                                            This argument is set to True when training on MPTraj.
++        otf_graph (bool):       Compute graph On The Fly (OTF)
++
++        regress_forces (bool):  Compute forces
++        regress_stress (bool):  Compute stress
++        direct_prediction (bool):   Whether to use direct methods to predict forces and stress
++
++        max_neighbors (int):    Maximum number of neighbors per atom
++        max_radius (float):     Maximum distance between nieghboring atoms in Angstroms
++        num_radial_basis (int): Number of radial basis functions
++        max_num_elements (int): Maximum atomic number
++
++        num_layers (int):           Number of layers in the GNN
++        num_channels (int):         Number of channels in node embeddings
++        attn_hidden_channels (int): Number of hidden channels in equivariant graph attention
++        num_heads (int):            Number of attention heads
++        attn_alpha_channels (int):  Number of channels for alpha vector in each attention head
++        attn_value_channels (int):  Number of channels for value vector in each attention head
++        ffn_hidden_channels (int):  Number of hidden channels in feedforward network
++        norm_type (str):            Type of normalization layer 
++                                    (['sep_layer_norm', 'merge_layer_norm', 
++                                    'merge_layer_norm_attn_rms_norm', 'merge_rms_norm'])
++
++        lmax (int):                 Maximum degrees (l)
++        mmax (int):                 Maximum order (m)
++        attn_grid_resolution_list (list:int):      
++                                    Grid resolution list in class `SO3Grid` in attention
++        ffn_grid_resolution_list (list:int):      
++                                    Grid resolution list in class `SO3Grid` in feedforward network
++
++        edge_channels (int):                Number of channels for edge-wise invariant features
++        use_atom_edge_embedding (bool):     Whether to use atomic embedding along with relative distance for edge scalar features
++        use_envelope (bool):        Whether to apply an envelope function to attention
++        
++        attn_activation (str):      Type of activation function in equivariant graph attention
++        use_attn_renorm (bool):     Whether to re-normalize attention weights
++        use_add_merge (bool):       Default: False
++                                    If True, use addition to merge the source/target node features instead of concat, 
++                                    which can save 2x compute when rotating with Wigner-D matrices.
++        use_rad_l_parametrization (bool):
++                                    Default: True
++                                    If True, all the m components within the same type-L vector will share the same
++                                    weight from the radial function.
++        softcap (float):            Default: None
++                                    If not None, use soft capping to limit the range of attention logits to
++                                    [- `softcap`, + `softcap`].
++        attn_eps (float):           Default: 1e-16
++                                    Epsilon value used in the softmax operation of attention
++        ffn_activation (str):       Type of activation function for feedforward network
++        use_grid_mlp (bool):        If `True`, use projecting to grids and performing MLPs for FFNs.
++
++        use_gate_force_head (bool): If `True`, use `GateActivation` in the equivariant attention of the force prediction head.
++
++        alpha_drop (float):         Dropout rate for the hidden features in non-linear MLP attention
++        attn_mask_rate (float):     Mask rate for neighbors considered in attention
++        attn_weights_drop (float):  Dropout rate for attention weights
++        value_drop (float):         Dropout rate for the hidden features in non-linear value vectors
++        drop_path_rate (float):     Drop path rate
++        proj_drop (float):          Dropout rate for outputs of attention and FFN in Transformer blocks
++        ffn_drop (float):           Dropout rate for the hidden features in FFN
++        use_head_reg (bool):        Whether to apply regularization to output head (dummy argument for backend compatibility)
++        
++        gradient_checkpointing_block_list (list):
++                                    A list indicating which block we apply gradient/activation checkpointing to save memory.
++
++        avg_num_nodes (float):   Normalization factor for sum aggregation over nodes
++        avg_degree (float):      Normalization factor for sum aggregation over edges
++
++        enforce_max_neighbors_strictly (bool):      When edges are subselected based on the `max_neighbors` arg, arbitrarily select amongst equidistant / degenerate edges to have exactly the correct number.
++    """
++    def __init__(
++        self,
++
++        use_pbc=True,
++        use_pbc_single=False, 
++        otf_graph=True,
++
++        regress_forces=True,
++        regress_stress=False,
++        direct_prediction=True,
++        
++        max_neighbors=20,
++        max_radius=12.0,
++        num_radial_basis=600,
++        max_num_elements=128,
++
++        num_layers=12,
++        num_channels=128,
++        attn_hidden_channels=64,
++        num_heads=8,
++        attn_alpha_channels=32,
++        attn_value_channels=16,
++        ffn_hidden_channels=128,
++        norm_type='merge_layer_norm',
++
++        lmax=6,
++        mmax=2,
++        attn_grid_resolution_list=[20, 8],
++        ffn_grid_resolution_list=[20, 20],
++
++        edge_channels=128,
++        use_atom_edge_embedding=True,
++        use_envelope=True,
++
++        attn_activation='sep-merge_gates2_swiglu',
++        use_attn_renorm=True,
++        use_add_merge=False,
++        use_rad_l_parametrization=True,
++        softcap=None,
++        attn_eps=1e-16,
++        ffn_activation='sep-merge_gates2_swiglu',
++        use_grid_mlp=True,
++
++        use_gate_force_head=True,
++
++        alpha_drop=0.0,
++        attn_mask_rate=0.0,
++        attn_weights_drop=0.1,
++        value_drop=0.0,
++        drop_path_rate=0.05,
++        proj_drop=0.0,
++        ffn_drop=0.0,
++        use_head_reg=False,
++        
++        gradient_checkpointing_block_list=None,
++
++        avg_num_nodes=_AVG_NUM_NODES,
++        avg_degree=_AVG_DEGREE,
++
++        enforce_max_neighbors_strictly=True,
++    ):
++        super().__init__()
++
++        self.use_pbc = use_pbc
++        self.use_pbc_single = use_pbc_single
++        self.otf_graph = otf_graph
++        
++        self.regress_forces = regress_forces
++        self.regress_stress = regress_stress
++        self.direct_prediction = direct_prediction
++        
++        self.max_neighbors = max_neighbors
++        self.max_radius = max_radius
++        self.cutoff = max_radius
++        self.num_radial_basis = num_radial_basis
++        self.max_num_elements = max_num_elements
++
++        self.num_layers = num_layers
++        self.num_channels = num_channels
++        self.attn_hidden_channels = attn_hidden_channels
++        self.num_heads = num_heads
++        self.attn_alpha_channels = attn_alpha_channels
++        self.attn_value_channels = attn_value_channels
++        self.ffn_hidden_channels = ffn_hidden_channels
++        self.norm_type = norm_type
++
++        self.lmax = lmax
++        self.mmax = mmax
++        self.attn_grid_resolution_list = attn_grid_resolution_list
++        self.ffn_grid_resolution_list = ffn_grid_resolution_list
++
++        self.edge_channels = edge_channels
++        self.use_atom_edge_embedding = use_atom_edge_embedding
++        self.use_envelope = use_envelope
++
++        self.attn_activation = attn_activation
++        self.use_attn_renorm = use_attn_renorm
++        self.use_add_merge = use_add_merge
++        self.use_rad_l_parametrization = use_rad_l_parametrization
++        self.softcap = softcap
++        self.attn_eps = attn_eps
++        self.ffn_activation = ffn_activation
++        self.use_grid_mlp = use_grid_mlp
++
++        self.use_gate_force_head = use_gate_force_head
++
++        self.alpha_drop = alpha_drop
++        self.attn_mask_rate = attn_mask_rate
++        self.attn_weights_drop = attn_weights_drop
++        self.value_drop = value_drop
++        self.drop_path_rate = drop_path_rate
++        self.proj_drop = proj_drop
++        self.ffn_drop = ffn_drop
++        self.use_head_reg = use_head_reg
++
++        self.gradient_checkpointing_block_list = gradient_checkpointing_block_list
++        if self.gradient_checkpointing_block_list is not None:
++            assert len(self.gradient_checkpointing_block_list) == self.num_layers
++        else:
++            self.gradient_checkpointing_block_list = [0] * self.num_layers
++
++        self.avg_num_nodes = avg_num_nodes
++        self.avg_degree = avg_degree
++
++        self.enforce_max_neighbors_strictly = enforce_max_neighbors_strictly
++
++        # Atom-type embedding
++        self.sphere_embedding = torch.nn.Embedding(self.max_num_elements, self.num_channels)
++
++        # Radial basis function
++        self.distance_expansion = GaussianSmearing(
++            0.0,
++            self.cutoff,
++            self.num_radial_basis,
++            2.0,
++        )
++        edge_input_channels = int(self.distance_expansion.num_output)
++        
++        # The sizes of radial functions (input channels and 2 hidden channels)
++        self.edge_channels_list = [edge_input_channels] + [self.edge_channels] * 2
++
++        # Envelope function
++        self.envelope_func = PolynomialEnvelope(
++            cutoff=self.cutoff,
++            exponent=5
++        ) if self.use_envelope else None
++
++        # Computing Wigner-D matrices
++        self.so3_rotation = SO3Rotation(self.lmax, self.mmax, use_rotation_mask=(not self.direct_prediction))
++
++        # Edge-degree embedding
++        self.edge_degree_embedding = EdgeDegreeEmbedding(
++            num_channels=self.num_channels,
++            lmax=self.lmax,
++            mmax=self.mmax,
++            so3_rotation=self.so3_rotation,
++            max_num_elements=self.max_num_elements,
++            edge_channels_list=self.edge_channels_list,
++            use_atom_edge_embedding=self.use_atom_edge_embedding,
++            rescale_factor=self.avg_degree
++        )
++
++        # Transformer block
++        self.blocks = torch.nn.ModuleList()
++        for i in range(self.num_layers):
++            if self.gradient_checkpointing_block_list[i] == 1:
++                attn_activation = self.attn_activation.replace('_mem', '')
++                ffn_activation  = self.ffn_activation.replace('_mem', '')
++            else:
++                attn_activation = self.attn_activation
++                ffn_activation  = self.ffn_activation
++            block_config_dict = dict(
++                num_in_channels=self.num_channels,
++                attn_hidden_channels=self.attn_hidden_channels,
++                num_heads=self.num_heads,
++                attn_alpha_channels=self.attn_alpha_channels,
++                attn_value_channels=self.attn_value_channels,
++                ffn_hidden_channels=self.ffn_hidden_channels,
++                num_out_channels=self.num_channels,
++                lmax=self.lmax,
++                mmax=self.mmax,
++                so3_rotation=self.so3_rotation,
++                attn_grid_resolution_list=self.attn_grid_resolution_list,
++                ffn_grid_resolution_list=self.ffn_grid_resolution_list,
++                max_num_elements=self.max_num_elements,
++                edge_channels_list=self.edge_channels_list,
++                use_atom_edge_embedding=self.use_atom_edge_embedding,
++                attn_activation=attn_activation,
++                use_attn_renorm=self.use_attn_renorm,
++                use_add_merge=self.use_add_merge,
++                use_rad_l_parametrization=self.use_rad_l_parametrization,
++                softcap=self.softcap,
++                attn_eps=self.attn_eps,
++                ffn_activation=ffn_activation,
++                use_grid_mlp=self.use_grid_mlp,
++                norm_type=self.norm_type,
++                alpha_drop=self.alpha_drop,
++                attn_mask_rate=self.attn_mask_rate,
++                attn_weights_drop=attn_weights_drop,
++                value_drop=self.value_drop,
++                drop_path_rate=self.drop_path_rate,
++                proj_drop=self.proj_drop,
++                ffn_drop=self.ffn_drop
++            )
++            block_class = TransBlockV3
++            self.blocks.append(block_class(**block_config_dict))
++
++        # Output blocks for energy and forces (and optionally stress)
++        self.norm = get_normalization_layer(
++            self.norm_type, 
++            lmax=self.lmax, 
++            num_channels=self.num_channels
++        )
++        self.energy_block = ScalarFeedForwardNetwork(
++            num_in_channels=self.num_channels,
++            num_hidden_channels=self.ffn_hidden_channels,
++            num_out_channels=1,
++            dropout=0.0
++        )
++        if self.direct_prediction:
++            if self.regress_forces:
++                self.force_block = EquivariantGraphAttention(
++                    num_in_channels=self.num_channels,
++                    num_hidden_channels=self.attn_hidden_channels,
++                    num_heads=self.num_heads,
++                    attn_alpha_channels=self.attn_alpha_channels,
++                    attn_value_channels=self.attn_value_channels,
++                    num_out_channels=1,
++                    lmax=self.lmax,
++                    mmax=self.mmax,
++                    so3_rotation=self.so3_rotation,
++                    grid_resolution_list=self.attn_grid_resolution_list,
++                    max_num_elements=self.max_num_elements,
++                    edge_channels_list=self.edge_channels_list,
++                    use_atom_edge_embedding=self.use_atom_edge_embedding,
++                    activation=('sep_s2' if not self.use_gate_force_head else 'gate'),
++                    use_attn_renorm=self.use_attn_renorm,
++                    use_add_merge=self.use_add_merge,
++                    use_rad_l_parametrization=self.use_rad_l_parametrization,
++                    softcap=self.softcap,
++                    eps=self.attn_eps,
++                    alpha_drop=0.0, 
++                    attn_mask_rate=0.0,
++                    attn_weights_drop=0.0,
++                    value_drop=0.0
++                )
++                if 'rms_norm' in norm_type:
++                    if self.force_block.alpha_norm is not None:
++                        del self.force_block.alpha_norm
++                        self.force_block.alpha_norm = RMSNorm(self.attn_alpha_channels)
++            if self.regress_stress:
++                self.stress_block = FeedForwardNetworkStressHead(
++                    num_in_channels=self.num_channels,
++                    num_hidden_channels=self.ffn_hidden_channels,
++                    num_out_channels=1,
++                    lmax=self.lmax,
++                    mmax=self.mmax,
++                    grid_resolution_list=self.ffn_grid_resolution_list,
++                    activation='gate',
++                    use_grid_mlp=False,
++                    dropout=0.0,
++                )
++                
++        self.apply(self._init_weights)
++
++
++    def _forward_edge(
++        self, 
++        edge_distance, 
++        edge_distance_vec
++    ):
++        # Compute 3x3 rotation matrix per edge
++        edge_rot_mat = self._init_edge_rot_mat(edge_distance_vec)
++
++        # Compute Wigner-D matrices
++        self.so3_rotation.set_wigner(edge_rot_mat)
++
++        # Envelope function
++        edge_envelope_weight = self.envelope_func(edge_distance) if self.envelope_func is not None else None
++
++        # Radial basis function
++        edge_distance = self.distance_expansion(edge_distance)
++
++        return edge_distance, edge_envelope_weight
++    
++
++    def _forward_embedding(
++        self, 
++        atomic_numbers, 
++        edge_distance, 
++        edge_index, 
++        edge_envelope_weight
++    ):
++        num_atoms = len(atomic_numbers)
++                
++        # Initialize node embedding
++        x_tail = torch.zeros(
++            (
++                num_atoms,
++                ((self.lmax + 1) ** 2) - 1,
++                self.num_channels
++            ),
++            device=self.device,
++            dtype=self.dtype
++        )
++
++        # Atom-type embedding
++        atom_embedding = self.sphere_embedding(atomic_numbers)
++        x = torch.cat((atom_embedding[:, None, :], x_tail), dim=1)
++
++        # Edge-degree embedding
++        edge_degree = self.edge_degree_embedding(
++            atomic_numbers,
++            edge_distance,
++            edge_index,
++            edge_envelope_weight
++        )
++        x = x + edge_degree
++
++        return x
++    
++
++    def _forward_blocks(
++        self,
++        x,
++        source_atomic_numbers, 
++        target_atomic_numbers, 
++        edge_distance, 
++        edge_index,
++        edge_envelope_weight,
++        batch
++    ):
++        # Transformer blocks
++        selective_autocast = {
++            int(value)
++            for value in os.environ.get(
++                "NAO_EQUIFORMER_AUTOCAST_BLOCKS", ""
++            ).split(",")
++            if value.strip()
++        }
++        selective_dtype_name = os.environ.get(
++            "NAO_EQUIFORMER_AUTOCAST_BLOCK_DTYPE", "fp16"
++        ).lower()
++        selective_dtype = (
++            torch.bfloat16
++            if selective_dtype_name == "bf16"
++            else torch.float16
++        )
++        for i in range(self.num_layers):
++            use_selective_autocast = i in selective_autocast and x.is_cuda
++            autocast_context = torch.autocast(
++                device_type="cuda",
++                dtype=selective_dtype,
++                enabled=use_selective_autocast,
++            )
++            with autocast_context:
++                checkpoint_this = (self.gradient_checkpointing_block_list[i] == 1
++                                   and x.shape[0] >= _checkpoint_min_nodes())
++                if not checkpoint_this:
++                    x = self.blocks[i](
++                        x, 
++                        source_atomic_numbers, 
++                        target_atomic_numbers, 
++                        edge_distance, 
++                        edge_index,
++                        edge_envelope_weight,
++                        batch,     # for GraphDropPath
++                    )
++                elif _target_chunk_nodes() > 0:
++                    x = _target_chunked_block(
++                        self.blocks[i], self.so3_rotation, x, source_atomic_numbers,
++                        target_atomic_numbers, edge_distance, edge_index, edge_envelope_weight,
++                        _target_chunk_nodes(),
++                    )
++                else:
++                    x = torch.utils.checkpoint.checkpoint(
++                        self.blocks[i],
++                        x,
++                        source_atomic_numbers,
++                        target_atomic_numbers,
++                        edge_distance,
++                        edge_index,
++                        edge_envelope_weight,
++                        batch,     # for GraphDropPath
++                        use_reentrant=False
++                    )
++            if use_selective_autocast:
++                x = x.float()
++            
++        # Final layer norm
++        x = self.norm(x)
++        x_scalar = x.narrow(1, 0, 1)
++        x_scalar = x_scalar.view(x_scalar.shape[0], self.num_channels)
++        return x_scalar, x
++        
++
++    def _forward_direct(self, data):
++        self.batch_size = len(data.natoms)
++        self.dtype = data.pos.dtype
++        self.device = data.pos.device
++
++        (
++            edge_index,
++            edge_distance,
++            edge_distance_vec,
++            cell_offsets,
++            _,  # cell offset distances
++            neighbors,
++        ) = self.generate_graph(
++            data,
++            enforce_max_neighbors_strictly=self.enforce_max_neighbors_strictly,
++            use_pbc_single=self.use_pbc_single
++        )
++
++        atomic_numbers = data.atomic_numbers.long()
++        source_atomic_numbers = atomic_numbers[edge_index[0]]
++        target_atomic_numbers = atomic_numbers[edge_index[1]]
++
++        edge_distance, edge_envelope_weight = self._forward_edge(edge_distance, edge_distance_vec)
++        x = self._forward_embedding(atomic_numbers, edge_distance, edge_index, edge_envelope_weight)
++        x_scalar, x = self._forward_blocks(
++            x,
++            source_atomic_numbers, 
++            target_atomic_numbers, 
++            edge_distance, 
++            edge_index,
++            edge_envelope_weight,
++            data.batch
++        )
++
++        outputs = {}
++
++        # Energy prediction
++        node_energy = self.energy_block(x_scalar)
++        energy = torch.zeros(self.batch_size, device=node_energy.device, dtype=node_energy.dtype)
++        energy.index_add_(0, data.batch, node_energy.view(-1))
++        energy = energy / self.avg_num_nodes
++        outputs['energy'] = energy
++
++        # Force prediction
++        if self.regress_forces:
++            forces = self.force_block(
++                x,
++                source_atomic_numbers,
++                target_atomic_numbers,
++                edge_distance,
++                edge_index,
++                edge_envelope_weight
++            )
++            forces = forces.narrow(1, 1, 3)
++            forces = forces.view(-1, 3)
++            outputs['forces'] = forces
++        
++        # Stress Prediction
++        if self.regress_stress:
++            stress = self.stress_block(
++                x,
++                batch_size=self.batch_size,
++                batch=data.batch
++            )
++            outputs['stress'] = stress
++                
++        return outputs
++    
++
++    @conditional_grad(torch.enable_grad())
++    def _forward_gradient(self, data):
++        """
++            1.  We have additional `@conditional_grad` as the decorator since the decorator might not be compatible with 
++                `torch.compile()` in direct methods.
++        """
++        self.batch_size = len(data.natoms)
++        self.dtype = data.pos.dtype
++        self.device = data.pos.device
++
++        """
++            For gradient methods
++        """
++        displacement = None
++        orig_cell = None
++        if self.regress_stress and self.regress_forces:
++            displacement = torch.zeros(
++                (3, 3),
++                dtype=self.dtype,
++                device=self.device,
++            )
++            displacement = displacement.view(-1, 3, 3).expand(self.batch_size, 3, 3)
++            displacement.requires_grad = True
++            symmetric_displacement = 0.5 * (
++                displacement + displacement.transpose(-1, -2)
++            )
++
++            data.pos.requires_grad = True
++            data.pos = data.pos + torch.bmm(
++                data.pos.unsqueeze(-2),
++                torch.index_select(symmetric_displacement, 0, data.batch)
++            ).squeeze(-2)
++
++            orig_cell = data.cell
++            data.cell = data.cell + torch.bmm(
++                data.cell, symmetric_displacement
++            )
++        elif not self.regress_stress and self.regress_forces:
++            data.pos.requires_grad = True
++
++        (
++            edge_index,
++            edge_distance,
++            edge_distance_vec,
++            cell_offsets,
++            _,  # cell offset distances
++            neighbors,
++        ) = self.generate_graph(
++            data,
++            enforce_max_neighbors_strictly=self.enforce_max_neighbors_strictly,
++            use_pbc_single=self.use_pbc_single
++        )
++
++        atomic_numbers = data.atomic_numbers.long()
++        source_atomic_numbers = atomic_numbers[edge_index[0]]
++        target_atomic_numbers = atomic_numbers[edge_index[1]]
++
++        edge_distance, edge_envelope_weight = self._forward_edge(edge_distance, edge_distance_vec)
++        x = self._forward_embedding(atomic_numbers, edge_distance, edge_index, edge_envelope_weight)
++        x_scalar, x = self._forward_blocks(
++            x,
++            source_atomic_numbers, 
++            target_atomic_numbers, 
++            edge_distance, 
++            edge_index,
++            edge_envelope_weight,
++            data.batch
++        )
++
++        outputs = {}
++
++        # Energy prediction
++        node_energy = self.energy_block(x_scalar)
++        energy = torch.zeros(self.batch_size, device=node_energy.device, dtype=node_energy.dtype)
++        energy.index_add_(0, data.batch, node_energy.view(-1))
++        energy = energy / self.avg_num_nodes
++        outputs['energy'] = energy
++
++        if self.regress_stress and self.regress_forces:
++            # Stress and forces prediction
++            grads = torch.autograd.grad(
++                [energy.sum()],
++                [data.pos, displacement],
++                create_graph=self.training,
++            )
++            forces = torch.neg(grads[0])
++            virial = grads[1].view(-1, 3, 3)
++            volume = torch.det(data.cell).abs().unsqueeze(-1)
++            stress = virial / volume.view(-1, 1, 1)
++            virial = torch.neg(virial)
++            outputs['forces'] = forces
++            outputs['stress'] = stress.view(-1, 9)
++            data.cell = orig_cell
++    
++        elif not self.regress_stress and self.regress_forces:
++            forces = (
++                -1
++                * torch.autograd.grad(
++                    energy.sum(), data.pos, create_graph=self.training
++                )[0]
++            )
++            outputs['forces'] = forces
++
++        return outputs
++    
++
++    def forward(self, data):
++        if self.direct_prediction:
++            outputs = self._forward_direct(data)
++        else:
++            outputs = self._forward_gradient(data)
++        return outputs
++
++
++    # Initialize the edge rotation matrics
++    def _init_edge_rot_mat(self, edge_distance_vec):
++        return init_edge_rot_mat(edge_distance_vec, use_rotation_mask=(not self.direct_prediction),
++            cartesian_wigner=getattr(self.so3_rotation, 'cartesian_wigner', False))
++
++
++    @property
++    def num_params(self):
++        return sum(p.numel() for p in self.parameters())
++
++
++    def _init_weights(self, m):
++        if (isinstance(m, torch.nn.Linear)
++            or isinstance(m, SO3Linear)
++        ):
++            if m.bias is not None:
++                torch.nn.init.constant_(m.bias, 0)
++        elif isinstance(m, torch.nn.LayerNorm):
++            torch.nn.init.constant_(m.bias, 0)
++            torch.nn.init.constant_(m.weight, 1.0)
++        elif (isinstance(m, RadialFunction)):
++            m.apply(self._uniform_init_linear_weights)
++
++
++    def _uniform_init_linear_weights(self, m):
++        if isinstance(m, torch.nn.Linear):
++            if m.bias is not None:
++                torch.nn.init.constant_(m.bias, 0)
++            std = 1 / math.sqrt(m.in_features)
++            torch.nn.init.uniform_(m.weight, -std, std)
++
++
++    @torch.jit.ignore
++    def no_weight_decay(self):
++        no_wd_list = []
++        named_parameters_list = [name for name, _ in self.named_parameters()]
++        for module_name, module in self.named_modules():
++            if (isinstance(module, torch.nn.Embedding)
++                or isinstance(module, torch.nn.Linear)
++                or isinstance(module, SO3Linear)
++                or isinstance(module, torch.nn.LayerNorm)
++                or isinstance(module, RMSNorm)
++                or isinstance(module, EquivariantLayerNorm)
++                or isinstance(module, EquivariantSeparableLayerNorm)
++                or isinstance(module, EquivariantMergeLayerNorm)
++            ):
++                for parameter_name, _ in module.named_parameters():
++                    if (isinstance(module, torch.nn.Linear)
++                        or isinstance(module, SO3Linear)
++                    ):
++                        if 'weight' in parameter_name:
++                            continue
++                    global_parameter_name = module_name + '.' + parameter_name
++                    assert global_parameter_name in named_parameters_list
++                    no_wd_list.append(global_parameter_name)
++        return set(no_wd_list)
++
++
++    @torch._dynamo.disable
++    def generate_graph(
++        self, 
++        data,
++        cutoff=None,
++        max_neighbors=None,
++        use_pbc=None,
++        otf_graph=None,
++        enforce_max_neighbors_strictly=None,
++        use_pbc_single=False,
++    ):
++        graph_data = super().generate_graph(
++            data,
++            cutoff,
++            max_neighbors,
++            use_pbc,
++            otf_graph,
++            enforce_max_neighbors_strictly,
++            use_pbc_single
++        )
++
++        edge_index   = graph_data.edge_index
++        edge_dist    = graph_data.edge_distance
++        distance_vec = graph_data.edge_distance_vec
++        cell_offsets = graph_data.cell_offsets
++        cell_offset_distances = graph_data.offset_distances
++        neighbors    = graph_data.neighbors
++
++        return (
++            edge_index,
++            edge_dist,
++            distance_vec,
++            cell_offsets,
++            cell_offset_distances,
++            neighbors,
++        )
++
++
++def _checkpoint_min_nodes():
++    """Checkpointed blocks recompute their forward in the backward pass; below this node count (env
++    NAO_EQUIFORMER_CHECKPOINT_MIN_NODES, default 0 = always) the plain block is used: memory is not limiting."""
++    return int(os.environ.get("NAO_EQUIFORMER_CHECKPOINT_MIN_NODES", "0") or 0)
++
++
++def _target_chunk_nodes():
++    """NAO_EQUIFORMER_TARGET_CHUNK_NODES > 0: recompute checkpointed blocks per target-node chunk."""
++    return int(os.environ.get("NAO_EQUIFORMER_TARGET_CHUNK_NODES", "0") or 0)
++
++
++def _target_chunked_block(block, rotation, x, source_atomic_numbers, target_atomic_numbers,
++                          edge_distance, edge_index, edge_envelope_weight, chunk_nodes):
++    """One transformer block, checkpointed per target-node chunk (exact; memory O(edges / chunks)).
++
++    The block output of nodes S depends only on the block input and the edges whose target is in S:
++    attention (softmax over each target's incoming edges) aggregates into S, and the residuals, norm_2
++    and the FFN are node-local.  norm_1 is node-local and is applied once outside the checkpoints.
++    The shared SO3Rotation holds every edge's Wigner matrices; each chunk installs its edge subset for
++    the duration of its (re)computation.  Forward hooks on the attention activation (hub_spoke_grid
++    exports the penultimate block's per-edge attention scalars) receive the full tensor in global edge
++    order once; each chunk returns its slice as a checkpoint output, so its gradient is exact.
++    Inference-only regularizers (drop path / proj drop) must be off.
++    """
++    def _active(module):
++        if module is None or not module.training:
++            return False
++        rate = getattr(module, "drop_prob", getattr(module, "p", getattr(module, "drop_rate", None)))
++        return rate is None or float(rate) > 0.0
++    if _active(block.drop_path) or _active(block.proj_drop):
++        raise RuntimeError("target-chunked blocks require inactive drop path / projection dropout")
++    from torch.utils.checkpoint import checkpoint
++    count = x.shape[0]
++    normed = block.norm_1(x)
++    wigner, wigner_inv = rotation.wigner, rotation.wigner_inv
++    target = edge_index[1]
++    alpha = block.ga.alpha_act
++    external_hooks = list(alpha._forward_hooks.values())
++    outputs, edge_lists, captures = [], [], []
++    for start in range(0, count, chunk_nodes):
++        stop = min(start + chunk_nodes, count)
++        edges = ((target >= start) & (target < stop)).nonzero().squeeze(1)
++        edge_lists.append(edges)
++
++        def run(normed_, x_chunk, distance_, envelope_, wigner_, wigner_inv_,
++                edges=edges, start=start, stop=stop):
++            saved = rotation.wigner, rotation.wigner_inv
++            rotation.wigner, rotation.wigner_inv = wigner_[edges], wigner_inv_[edges]
++            grabbed = []
++            # External hooks must not see chunk tensors (they would export a checkpoint-internal
++            # intermediate): suspend them while the chunk (re)computes and grab the output locally.
++            suspended = dict(alpha._forward_hooks)
++            alpha._forward_hooks.clear()
++            handle = (alpha.register_forward_hook(lambda _m, _i, out: grabbed.append(out))
++                      if external_hooks else None)
++            try:
++                attention = block.ga(normed_, source_atomic_numbers[edges], target_atomic_numbers[edges],
++                                     distance_[edges], edge_index[:, edges],
++                                     None if envelope_ is None else envelope_[edges])
++            finally:
++                rotation.wigner, rotation.wigner_inv = saved
++                if handle is not None:
++                    handle.remove()
++                alpha._forward_hooks.update(suspended)
++            out = attention[start:stop] + x_chunk
++            residual = out if block.ffn_shortcut is None else block.ffn_shortcut(out)
++            out = block.ffn(block.norm_2(out)) + residual
++            return (out, grabbed[-1]) if external_hooks else out
++
++        result = checkpoint(run, normed, x[start:stop], edge_distance, edge_envelope_weight, wigner,
++                            wigner_inv, use_reentrant=False, determinism_check="none")
++        if external_hooks:
++            outputs.append(result[0])
++            captures.append(result[1])
++        else:
++            outputs.append(result)
++    if external_hooks:
++        order = torch.argsort(torch.cat(edge_lists))
++        full = torch.cat(captures, dim=0)[order]
++        for hook in external_hooks:
++            hook(alpha, None, full)
++    return torch.cat(outputs, dim=0)
+diff --git a/experimental/models/equiformer_v3/input_block.py b/experimental/models/equiformer_v3/input_block.py
+index d30584f..44fb097 100644
+--- a/experimental/models/equiformer_v3/input_block.py
++++ b/experimental/models/equiformer_v3/input_block.py
+@@ -81,9 +81,10 @@ class EdgeDegreeEmbedding(torch.nn.Module):
+         if self.use_atom_edge_embedding:
+             source_element = atomic_numbers[edge_index[0]]  # Source atom atomic number
+             target_element = atomic_numbers[edge_index[1]]  # Target atom atomic number
+-            source_embedding = self.source_embedding(source_element)
+-            target_embedding = self.target_embedding(target_element)
+-            x_edge = torch.cat((edge_distance, source_embedding, target_embedding), dim=1)
++            source_embedding = self.source_embedding(source_element)
++            target_embedding = self.target_embedding(target_element)
++            edge_distance = edge_distance.to(dtype=source_embedding.dtype)
++            x_edge = torch.cat((edge_distance, source_embedding, target_embedding), dim=1)
+         else:
+             x_edge = edge_distance
+ 
+@@ -113,4 +114,4 @@ class EdgeDegreeEmbedding(torch.nn.Module):
+     
+ 
+     def extra_repr(self):
+-        return 'rescale_factor={}'.format(self.rescale_factor)
+\ No newline at end of file
++        return 'rescale_factor={}'.format(self.rescale_factor)
+diff --git a/experimental/models/equiformer_v3/layer_norm.py b/experimental/models/equiformer_v3/layer_norm.py
+index 46db840..a459cb0 100644
+--- a/experimental/models/equiformer_v3/layer_norm.py
++++ b/experimental/models/equiformer_v3/layer_norm.py
+@@ -273,7 +273,14 @@ class EquivariantMergeLayerNorm(torch.nn.Module):
+         outputs = inputs * feature_norm
+ 
+         if self.affine and self.centering:
+-            outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + self.affine_bias.view(1, 1, self.num_channels)
++            outputs = torch.cat(
++                (
++                    outputs.narrow(1, 0, 1)
++                    + self.affine_bias.view(1, 1, self.num_channels),
++                    outputs.narrow(1, 1, outputs.shape[1] - 1),
++                ),
++                dim=1,
++            )
+         
+         return outputs
+     
+@@ -332,4 +339,4 @@ class RMSNorm(torch.nn.Module):
+     
+ 
+     def __repr__(self):
+-        return f"{self.__class__.__name__}(num_channels={self.num_channels}, eps={self.eps})"
+\ No newline at end of file
++        return f"{self.__class__.__name__}(num_channels={self.num_channels}, eps={self.eps})"
+diff --git a/experimental/models/equiformer_v3/radial_function.py b/experimental/models/equiformer_v3/radial_function.py
+index 9624d4d..fc22c5a 100644
+--- a/experimental/models/equiformer_v3/radial_function.py
++++ b/experimental/models/equiformer_v3/radial_function.py
+@@ -84,8 +84,9 @@ class RadialFunction(torch.nn.Module):
+                 assert channels_list[-1] % (self.lmax + 1) == 0
+ 
+ 
+-    def forward(self, inputs):
+-        outputs = self.net(inputs)
++    def forward(self, inputs):
++        inputs = inputs.to(dtype=self.net[0].weight.dtype)
++        outputs = self.net(inputs)
+         if self.use_expand:
+             if not self.use_rad_l_parametrization:
+                 # Convert to the format that can be directly multiplied with SO(2) features
+@@ -94,4 +95,4 @@ class RadialFunction(torch.nn.Module):
+                 # Convert to the format that can be directly multiplied with SO(3) features
+                 outputs = outputs.view(outputs.shape[0], (self.lmax + 1), -1)
+             outputs = torch.index_select(outputs, dim=1, index=self.expand_index)    
+-        return outputs
+\ No newline at end of file
++        return outputs
+diff --git a/experimental/models/equiformer_v3/so3.py b/experimental/models/equiformer_v3/so3.py
+index 8a87003..81c3f35 100644
+--- a/experimental/models/equiformer_v3/so3.py
++++ b/experimental/models/equiformer_v3/so3.py
+@@ -259,7 +259,9 @@ class SO3Embedding():
+             device=self.embedding.device,
+             dtype=self.embedding.dtype,
+         )
+-        new_embedding.index_add_(0, edge_index, self.embedding)
++        new_embedding = torch.index_add(
++            new_embedding, 0, edge_index, self.embedding
++        )
+         self.set_embedding(new_embedding)
+ 
+ 
+@@ -312,7 +314,10 @@ class SO3Rotation(torch.nn.Module):
+         super().__init__()
+         self.lmax = lmax
+         self.mmax = mmax
+-        self.use_rotation_mask = use_rotation_mask
++        self.use_rotation_mask = use_rotation_mask
++        # Opt-in Cartesian polynomial backend; historical checkpoints keep
++        # the legacy function until the production controller enables this.
++        self.cartesian_wigner = False
+         
+         # The output of Wigner-D matrix only has a subset of m components
+         mapping = CoefficientMappingModule(
+@@ -345,32 +350,37 @@ class SO3Rotation(torch.nn.Module):
+         wigner = self._rotation_to_wigner_matrix(rot_mat3x3, 0, self.lmax)
+         #wigner = torch.matmul(self.wigner_index_to_m_array, wigner)
+         wigner = torch.einsum('mi, nij -> nmj', self.wigner_index_to_m_array, wigner)
+-        if torch.is_autocast_enabled():
+-            wigner = wigner.to(torch.float16)
++        autocast_enabled = torch.is_autocast_enabled("cuda")
++        autocast_dtype = torch.get_autocast_dtype("cuda")
++        if autocast_enabled:
++            wigner = wigner.to(autocast_dtype)
+         wigner_inv = torch.transpose(wigner, 1, 2).contiguous()
+         wigner_inv = wigner_inv * self.wigner_inv_rescale
+-        if torch.is_autocast_enabled():
+-            wigner_inv = wigner_inv.to(torch.float16)
++        if autocast_enabled:
++            wigner_inv = wigner_inv.to(autocast_dtype)
+         self.wigner = wigner            #.detach()
+         self.wigner_inv = wigner_inv    #.detach()
+ 
+ 
+     # Rotate the embedding
+-    def rotate(self, inputs):
+-        #outputs = torch.einsum('bji, bic -> bjc', self.wigner, inputs)
+-        outputs = torch.bmm(self.wigner, inputs)
++    def rotate(self, inputs):
++        #outputs = torch.einsum('bji, bic -> bjc', self.wigner, inputs)
++        outputs = torch.bmm(self.wigner, inputs.to(self.wigner.dtype))
+         return outputs
+ 
+ 
+     # Rotate the embedding by the inverse of the rotation matrix
+     def rotate_inv(self, inputs):
+         #outputs = torch.einsum('bij, bjc -> bic', self.wigner_inv, inputs)
+-        outputs = torch.bmm(self.wigner_inv, inputs)
++        outputs = torch.bmm(self.wigner_inv, inputs.to(self.wigner_inv.dtype))
+         return outputs
+     
+ 
+     # Compute Wigner matrices from rotation matrix
+-    def _rotation_to_wigner_matrix(self, edge_rot_mat, start_lmax, end_lmax):
++    def _rotation_to_wigner_matrix(self, edge_rot_mat, start_lmax, end_lmax):
++        if self.cartesian_wigner:
++            from model.pbe_operator.cartesian_wigner import cartesian_wigner_matrix
++            return cartesian_wigner_matrix(edge_rot_mat, start_lmax, end_lmax)
+         #x = edge_rot_mat @ edge_rot_mat.new_tensor([0.0, 1.0, 0.0])
+         #x = torch.einsum(
+         #    'bij, j -> bi',
+@@ -389,37 +399,61 @@ class SO3Rotation(torch.nn.Module):
+         gamma = torch.atan2(R[..., 0, 2], R[..., 0, 0])
+ 
+         if self.use_rotation_mask:
+-            yprod = (x @ x.new_tensor([0, 1, 0])).detach()
+-            backprop_mask = (yprod > -_ROTATION_MASK_THRESHOLD) & (yprod < _ROTATION_MASK_THRESHOLD)
+-            alpha_detach = alpha[(~backprop_mask)].clone().detach()
+-            gamma_detach = gamma[(~backprop_mask)].clone().detach()
+-            beta_detach = beta.clone().detach()
+-            beta_detach[yprod >  _ROTATION_MASK_THRESHOLD] = 0.0
+-            beta_detach[yprod < -_ROTATION_MASK_THRESHOLD] = math.pi
+-            beta_detach = beta_detach[(~backprop_mask)]
++            # Equivalent device-local expression, safe inside CUDA graph
++            # capture (``new_tensor`` would enqueue a CPU-to-device copy).
++            yprod = x[:, 1].detach()
++            backprop_mask = (yprod > -_ROTATION_MASK_THRESHOLD) & (yprod < _ROTATION_MASK_THRESHOLD)
++            alpha_detach = alpha.detach()
++            gamma_detach = gamma.detach()
++            beta_detach = beta.clone().detach()
++            beta_detach = torch.where(
++                yprod > _ROTATION_MASK_THRESHOLD,
++                torch.zeros_like(beta_detach),
++                beta_detach,
++            )
++            beta_detach = torch.where(
++                yprod < -_ROTATION_MASK_THRESHOLD,
++                torch.full_like(beta_detach, math.pi),
++                beta_detach,
++            )
+ 
+         size = int((end_lmax + 1) ** 2) - int((start_lmax) ** 2)
+-        wigner = torch.zeros(len(alpha), size, size, device=edge_rot_mat.device)
++        wigner_dtype = (
++            torch.get_autocast_dtype("cuda")
++            if torch.is_autocast_enabled("cuda")
++            else alpha.dtype
++        )
++        wigner = torch.zeros(
++            len(alpha),
++            size,
++            size,
++            device=edge_rot_mat.device,
++            dtype=wigner_dtype,
++        )
+         start = 0
+         for lmax in range(start_lmax, end_lmax + 1):
+             if self.use_rotation_mask:
+-                block = wigner_D(
+-                    lmax, 
+-                    alpha[backprop_mask], 
+-                    beta[backprop_mask], 
+-                    gamma[backprop_mask]
+-                )
+-                block_detach = wigner_D(
++                block = wigner_D(
++                    lmax, 
++                    alpha,
++                    beta,
++                    gamma,
++                )
++                block_detach = wigner_D(
+                     lmax, 
+                     alpha_detach, 
+                     beta_detach, 
+                     gamma_detach
+-                )
++                )
++                block = block.to(dtype=wigner.dtype)
++                block_detach = block_detach.to(dtype=wigner.dtype)
+                 end = start + block.size()[1]
+-                wigner[   backprop_mask, start:end, start:end] = block
+-                wigner[(~backprop_mask), start:end, start:end] = block_detach
+-            elif not self.use_rotation_mask:
+-                block = wigner_D(lmax, alpha, beta, gamma)
++                wigner[:, start:end, start:end] = torch.where(
++                    backprop_mask[:, None, None], block, block_detach
++                )
++            elif not self.use_rotation_mask:
++                block = wigner_D(lmax, alpha, beta, gamma)
++                block = block.to(dtype=wigner.dtype)
+                 end = start + block.size()[1]
+                 wigner[:, start:end, start:end] = block
+             start = end
+@@ -592,12 +626,17 @@ class SO3Linear(torch.nn.Module):
+         self.register_buffer('expand_index', expand_index)
+ 
+ 
+-    def forward(self, inputs):
+-        weight = torch.index_select(self.weight, dim=0, index=self.expand_index)        # [(L_max + 1) ** 2, C_out, C_in]
+-        outputs = torch.einsum('bmi, moi -> bmo', inputs, weight)                       # [N, (L_max + 1) ** 2, C_out]
+-        outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + self.bias
+-        return outputs
++    def forward(self, inputs):
++        weight = torch.index_select(self.weight, dim=0, index=self.expand_index)        # [(L_max + 1) ** 2, C_out, C_in]
++        outputs = torch.einsum('bmi, moi -> bmo', inputs, weight)                       # [N, (L_max + 1) ** 2, C_out]
++        # ``outputs`` is a fresh einsum result.  Apply the scalar-channel bias
++        # in place instead of copying the complete irrep tensor through a
++        # narrow/add/cat sequence.  This preserves the exact SO(3) contract
++        # (bias only at l=m=0) and removes one full-size temporary per layer.
++        if self.bias is not None:
++            outputs.narrow(1, 0, 1).add_(self.bias)
++        return outputs
+ 
+ 
+     def __repr__(self):
+-        return f"{self.__class__.__name__}(in_features={self.in_features}, out_features={self.out_features}, lmax={self.lmax}, bias={(self.bias is not None)})"
+\ No newline at end of file
++        return f"{self.__class__.__name__}(in_features={self.in_features}, out_features={self.out_features}, lmax={self.lmax}, bias={(self.bias is not None)})"
+diff --git a/experimental/models/equiformer_v3/softmax.py b/experimental/models/equiformer_v3/softmax.py
+index cdc0051..c5e03dc 100644
+--- a/experimental/models/equiformer_v3/softmax.py
++++ b/experimental/models/equiformer_v3/softmax.py
+@@ -1,6 +1,10 @@
+-import torch
+-from torch_geometric.utils import scatter, segment
+-from torch_geometric.utils.num_nodes import maybe_num_nodes
++import os
++
++import torch
++from torch_geometric.utils import scatter, segment
++from torch_geometric.utils.num_nodes import maybe_num_nodes
++
++from .utils import deterministic_group_max, deterministic_group_sum
+ 
+ 
+ class SoftCap(torch.nn.Module):
+@@ -61,15 +65,36 @@ class GraphSoftmax(torch.nn.Module):
+             out = self.dropout(out)
+             out_sum = segment(out, ptr, reduce='sum') + self.eps
+             out_sum = out_sum.repeat_interleave(count, dim=dim)
+-        elif index is not None:
+-            N = maybe_num_nodes(index, num_nodes)
+-            src_max = scatter(src.detach(), index, dim, dim_size=N, reduce='max')
+-            out = src - src_max.index_select(dim, index)
+-            out = out.exp()
++        elif index is not None:
++            N = maybe_num_nodes(index, num_nodes)
++            deterministic = (
++                os.environ.get(
++                    "NAO_EQUIFORMER_DETERMINISTIC_REDUCTIONS", "0"
++                )
++                == "1"
++            )
++            if deterministic:
++                if dim != 0:
++                    raise ValueError(
++                        "deterministic Equiformer softmax requires dim=0"
++                    )
++                src_max = deterministic_group_max(src, index, N)
++            else:
++                src_max = scatter(
++                    src.detach(), index, dim, dim_size=N, reduce='max'
++                )
++            out = src - src_max.index_select(dim, index)
++            out = out.exp()
+             if exp_rescale is not None:
+                 out = out * exp_rescale
+             out = self.dropout(out)
+-            out_sum = scatter(out, index, dim, dim_size=N, reduce='sum') + self.eps
++            if deterministic:
++                out_sum = deterministic_group_sum(out, index, N) + self.eps
++            else:
++                out_sum = (
++                    scatter(out, index, dim, dim_size=N, reduce='sum')
++                    + self.eps
++                )
+             out_sum = out_sum.index_select(dim, index)
+         else:
+             raise NotImplementedError
+@@ -80,4 +105,4 @@ class GraphSoftmax(torch.nn.Module):
+     
+ 
+     def extra_repr(self):
+-        return 'eps={}'.format(self.eps)
+\ No newline at end of file
++        return 'eps={}'.format(self.eps)
+diff --git a/experimental/models/equiformer_v3/transformer_block.py b/experimental/models/equiformer_v3/transformer_block.py
+index 5562a0c..64c815a 100644
+--- a/experimental/models/equiformer_v3/transformer_block.py
++++ b/experimental/models/equiformer_v3/transformer_block.py
+@@ -522,7 +522,13 @@ class FeedForwardNetwork(torch.nn.Module):
+                     )
+                 else:
+                     # Add the scalar MLP outputs to the grid MLP outputs
+-                    outputs[:, 0:1, :] = outputs.narrow(1, 0, 1) + gating_scalars
++                    outputs = torch.cat(
++                        (
++                            outputs.narrow(1, 0, 1) + gating_scalars,
++                            outputs.narrow(1, 1, outputs.shape[1] - 1),
++                        ),
++                        dim=1,
++                    )
+         else:
+             act_input_dict = prepare_activation_forward_param(
+                 act_name=self.activation, 
+@@ -752,4 +758,4 @@ class TransBlockV3(torch.nn.Module):
+ 
+         outputs = outputs + x_res
+ 
+-        return outputs
+\ No newline at end of file
++        return outputs
+diff --git a/experimental/models/equiformer_v3/utils.py b/experimental/models/equiformer_v3/utils.py
+index 7163c47..4e1bff2 100644
+--- a/experimental/models/equiformer_v3/utils.py
++++ b/experimental/models/equiformer_v3/utils.py
+@@ -1,11 +1,55 @@
+-import torch
++import os
++
++import torch
++
++
++def deterministic_group_sum(inputs, index, dim_size):
++    """Reduce target-sorted edge rows without CUDA atomic additions.
++
++    ``index_add`` is higher-order differentiable, but its CUDA atomic update
++    order is not reproducible.  That last-bit variation matters when an
++    Equiformer feature defines a learned angular frame and the trunk is
++    rematerialized during the force reverse.  A prefix scan followed by
++    deterministic boundary gathers has a fully composable autograd rule and
++    returns one row for every node, including nodes with no incoming edges.
++
++    The opt-in caller owns the target sort.  Keeping it at graph construction
++    avoids sorting the same immutable edge list in every transformer block.
++    """
++
++    nodes = torch.arange(dim_size + 1, device=index.device, dtype=index.dtype)
++    boundaries = torch.searchsorted(index, nodes)
++    prefix = torch.cat(
++        (inputs.new_zeros((1,) + inputs.shape[1:]), inputs.cumsum(dim=0)),
++        dim=0,
++    )
++    return prefix.index_select(0, boundaries[1:]) - prefix.index_select(
++        0, boundaries[:-1]
++    )
++
++
++def deterministic_group_max(inputs, index, dim_size):
++    """Detached target-group maximum matching ``deterministic_group_sum``."""
++
++    nodes = torch.arange(dim_size + 1, device=index.device, dtype=index.dtype)
++    boundaries = torch.searchsorted(index, nodes)
++    lengths = boundaries[1:] - boundaries[:-1]
++    return torch.segment_reduce(
++        inputs.detach(), "max", lengths=lengths, initial=-torch.inf
++    )
+ 
+ 
+-def reduce_edge(inputs, edge_index, output_shape):
+-    outputs = torch.zeros(
++def reduce_edge(inputs, edge_index, output_shape):
++    if os.environ.get("NAO_EQUIFORMER_DETERMINISTIC_REDUCTIONS", "0") == "1":
++        return deterministic_group_sum(inputs, edge_index, output_shape[0])
++    outputs = torch.zeros(
+         *output_shape,
+         device=inputs.device,
+         dtype=inputs.dtype,
+     )
+-    outputs.index_add_(0, edge_index, inputs)
+-    return outputs
+\ No newline at end of file
++    # Keep the reduction functional.  In-place ``index_add_`` has incomplete
++    # higher-order forward-AD composition on supported PyTorch releases: its
++    # coordinate tangent is right, but differentiating that tangent with
++    # respect to upstream Equiformer parameters is not.  The out-of-place
++    # primitive has the same forward value and a composable JVP/VJP rule.
++    return torch.index_add(outputs, 0, edge_index, inputs)
+diff --git a/experimental/models/equiformer_v3/wigner.py b/experimental/models/equiformer_v3/wigner.py
+index 9ff2ec9..54897a7 100644
+--- a/experimental/models/equiformer_v3/wigner.py
++++ b/experimental/models/equiformer_v3/wigner.py
+@@ -5,7 +5,8 @@ import torch
+ # Borrowed from e3nn @ 0.4.0:
+ # https://github.com/e3nn/e3nn/blob/0.4.0/e3nn/o3/_wigner.py#L10
+ # _Jd is a list of tensors of shape (2l+1, 2l+1)
+-_Jd = torch.load(os.path.join(os.path.dirname(__file__), "Jd.pt"))
++_Jd = torch.load(os.path.join(os.path.dirname(__file__), "Jd.pt"))
++_Jd_device_cache = {}
+ 
+ 
+ # Borrowed from e3nn @ 0.4.0:
+@@ -20,7 +21,15 @@ def wigner_D(l, alpha, beta, gamma):
+         )
+ 
+     alpha, beta, gamma = torch.broadcast_tensors(alpha, beta, gamma)
+-    J = _Jd[l].to(dtype=alpha.dtype, device=alpha.device)
++    cache_key = (l, alpha.device.type, alpha.device.index, alpha.dtype)
++    J = _Jd_device_cache.get(cache_key)
++    if J is None:
++        if alpha.is_cuda and torch.cuda.is_current_stream_capturing():
++            raise RuntimeError(
++                "Wigner constants must be warmed before CUDA graph capture"
++            )
++        J = _Jd[l].to(dtype=alpha.dtype, device=alpha.device)
++        _Jd_device_cache[cache_key] = J
+     Xa = _z_rot_mat(alpha, l)
+     Xb = _z_rot_mat(beta, l)
+     Xc = _z_rot_mat(gamma, l)
+@@ -35,4 +44,4 @@ def _z_rot_mat(angle, l):
+     frequencies = torch.arange(l, -l - 1, -1, dtype=dtype, device=device)
+     M[..., inds, reversed_inds] = torch.sin(frequencies * angle[..., None])
+     M[..., inds, inds] = torch.cos(frequencies * angle[..., None])
+-    return M
+\ No newline at end of file
++    return M

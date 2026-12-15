@@ -1,0 +1,64 @@
+{
+ "source": "test-suite/06_hydrated_electron/final_mechanism_c2oo_20261027.json",
+ "n_classified_in_both": 94,
+ "resamples": 10000,
+ "seed": 0,
+ "hat_share_difference": {
+  "value": 0.010638297872340425,
+  "ci95": [
+   -0.07446808510638298,
+   0.10638297872340426
+  ]
+ },
+ "hat_cavity_share_difference": {
+  "value": 0.02127659574468085,
+  "ci95": [
+   -0.06382978723404255,
+   0.10638297872340426
+  ]
+ },
+ "hat_h3o_share_difference": {
+  "value": -0.010638297872340425,
+  "ci95": [
+   -0.11702127659574468,
+   0.09574468085106383
+  ]
+ },
+ "crossing_time_hat": {
+  "n": 43,
+  "median_shift_fs": -0.5,
+  "wilcoxon_p": 0.46007243694192446
+ },
+ "crossing_time_pcet": {
+  "n": 32,
+  "median_shift_fs": -86.0,
+  "wilcoxon_p": 0.005981310038370084
+ },
+ "survival_difference_200fs": {
+  "model": 0.3465346534653465,
+  "reference": 0.44554455445544555,
+  "value": -0.09900990099009901,
+  "ci95": [
+   -0.19801980198019803,
+   0.0
+  ]
+ },
+ "survival_difference_400fs": {
+  "model": 0.12871287128712872,
+  "reference": 0.2376237623762376,
+  "value": -0.10891089108910891,
+  "ci95": [
+   -0.21782178217821782,
+   0.0
+  ]
+ },
+ "restricted_mean_s1_time_fs": {
+  "model": 189.38118811881188,
+  "reference": 218.81683168316832,
+  "value": -29.435643564356436,
+  "ci95": [
+   -88.31893564356436,
+   30.876485148514845
+  ]
+ }
+}

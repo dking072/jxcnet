@@ -1,0 +1,1032 @@
+\documentclass[aps,prb,twocolumn,superscriptaddress,a4paper,10pt,longbibliography,floatfix]{revtex4-2}
+\usepackage{graphicx,amsmath,amssymb,bm,booktabs,xcolor}
+\usepackage{iftex}
+\ifPDFTeX\usepackage[T1]{fontenc}\fi
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\R}{\mathbf R}
+\newcommand{\mevA}{meV/\AA}
+\newcommand{\mHa}{m$E_\mathrm{h}$}
+\newcommand{\wB}{$\omega$B97X-D}
+\newcommand{\figref}[1]{Fig.~\ref{#1}}
+\renewcommand{\figurename}{Figure}
+\renewcommand{\tablename}{Table}
+
+
+\begin{document}
+
+\title{Electronic Structure from Machine-Learned Energy Functionals}
+
+\author{Daniel S. King}
+\email{daniel.king.dk2299@yale.edu}
+\affiliation{Department of Chemistry, Yale University, New Haven, Connecticut 06520, USA}
+\author{Christian Venturella}
+\affiliation{Department of Chemistry, Yale University, New Haven, Connecticut 06520, USA}
+\author{Christopher Hillenbrand}
+\affiliation{Department of Chemistry, Yale University, New Haven, Connecticut 06520, USA}
+\author{Tianyu Zhu}
+\email{tianyu.zhu@yale.edu}
+\affiliation{Department of Chemistry, Yale University, New Haven, Connecticut 06520, USA}
+
+\date{\today}
+
+\begin{abstract}
+We present JXCNet, a machine-learning framework for accelerated electronic structure theory in which
+all expensive operators are derived by autodifferentiation of machine-learned energy functionals of the geometry and
+density matrix, without two-electron integrals. Trained only on closed-shell ground-state
+operators and forces, the framework provides accurate ionized and excited states for hybrid density functional theory roughly one to two orders of magnitude faster than standard
+integral-direct GPU codes. We demonstrate the approach on excitation energies, ionization energies, electron affinities and singlet--triplet gaps, for which
+it generally obtains errors less than 0.05~eV, and force errors for these states of 20--40~\mevA{} RMSE. We also use JXCNet to compute excited-state dynamics from only ground-state training, including the hydrated-electron dynamics of photoexcited liquid water,
+in agreement with reference first-principles simulations. JXCNet thus extends research on the computation of expensive operators within standard electronic structure codes into the machine-learning era.
+\end{abstract}
+
+\maketitle
+
+%=====================================================================
+\section{Introduction}
+
+Machine-learned interatomic potentials (MLIPs) have revolutionized simulations of ground-state molecular
+dynamics~\cite{batzner2022,liao2026,unke2021review}, enabling nanoscale simulations with
+close to \textit{ab initio} accuracy across much of chemical space~\cite{batatia2025,wood2025,batatia2026polar}. They generally
+do so, however, by discarding most of the electronic structure in the \textit{ab initio} calculations whose energies
+and forces they aim to reproduce, and are therefore less directly applicable in problems where more than one
+electronic state is involved, such as excited-state dynamics, singlet--triplet gaps, and redox potentials. Centrally,
+extensions of MLIPs beyond the ground
+state~\cite{westermayr2021,mausenberger2024,muller2025,juergens2026}, most recently as
+foundation models for excited states~\cite{martyka2026,barrett2025,friederich2026}, target energies and forces from a
+specific set of states. However, directly learning a predefined set of states limits model transferability to
+chemical problems involving states beyond those in training.
+
+Machine learning has thus increasingly been applied to electronic structure itself. Models of the ground-state electron density~\cite{brockherde2017,pegolo2026}, of the one-electron density
+matrix~\cite{shao2023}, of the Kohn--Sham Hamiltonian or
+wavefunction~\cite{schutt2019,unke2021,li2022,zhong2023,yu2023,tang2024,luo2025,zhang2026sap},
+and of the many-body Green's function~\cite{venturella2025} each predict one output of a converged calculation directly. However, while they have greatly
+accelerated the computation of band structures, nonadiabatic carrier dynamics~\cite{zhang2025namd}, and other electronic observables, they lack the cohesion and flexibility of standard electronic structure
+codes: the predicted Hamiltonians are not the derivative of an energy, so forces, response, and self-consistency do not
+follow from them coherently. Moreover, the evaluation of energies and forces still requires computing the two-electron energies of the
+original method~\cite{kim2026}.
+
+Other models target self-consistency itself, by learning the Kohn--Sham density map and iterating it to its
+fixed point~\cite{song2026,khan2026}, by building the fixed-point or variational condition into Hamiltonian training or
+prediction~\cite{zhang2024sc,li2024nndft}, or by predicting initial guesses that shorten the
+iterations~\cite{liu2025guess,eberhard2026sail}. Machine-learned semiempirical~\cite{zhou2022,xia2026} and effective minimal-basis
+Hamiltonians~\cite{cignoni2024,suman2025} retain an electronic model from which excited states and response can be
+derived, but do not reproduce the operators of the reference method. Machine-learned
+exchange--correlation functionals~\cite{kirkpatrick2021,luise2025,zhang2026lrtddft,chen2021deepks,bystrom2024,jin2026,eberhard2026xc} retain an energy-consistent
+description of electronic structure, but do not reduce the cost of calculations significantly below standard density functional theory implementations. To our knowledge, no machine-learning approach provides accelerated excited-state dynamics while preserving
+the electronic structure (i.e., operators and linear response) of the reference method.
+
+For most practical applications, the cost of computing such excited-state forces in standard codes lies in computing the
+two-electron energies of Coulomb repulsion, exchange, and correlation. Decades of method development have targeted
+these energies: atom-centered quadrature~\cite{becke1988,treutler1995,lebedev1999}, density fitting~\cite{whitten1973,weigend2002}, 
+tensor hypercontraction and interpolative separable
+density fitting~\cite{hohenstein2012,parrish2012,kokkila2015,lu2015,hillersbendtsen2025,hillersbendtsen2026}, seminumerical
+exchange~\cite{friesner1985,neese2009,laqua2020,hohenstein2026}, algorithms exploiting electronic
+locality~\cite{prentice2020,nakata2020,ratcliff2020,kuhne2020}, and implementations on graphics processing units
+(GPUs)~\cite{ufimtsev2008,seritan2021,wu2024gpu4pyscf}. Here, we continue this tradition into the machine-learning
+era with JXCNet (for Coulomb (J), exchange (X), and correlation (C) network). JXCNet learns compact energy functionals
+of the density matrix and geometry to compute these energies. Automatic differentiation~\cite{tamayo2018,zhang2022pyscfad} of these
+energy functionals with respect to the density matrix then yields all operators expected of an
+electronic structure code, allowing for rapid self-consistent solutions, excited states, and their
+forces (\figref{fig:method}a).
+
+We train JXCNet at three levels of hybrid density functional theory, for organic molecules, transition-metal
+complexes, and liquid water. In each case, JXCNet is trained on closed-shell ground-state operators and forces only,
+yet transfers accurately to excited states, oxidation states, and spin states, and to excited-state dynamics in
+molecules and in liquid water. JXCNet thus provides accelerated electronic structure one to two orders
+of magnitude faster than standard integral-direct codes.
+
+%=====================================================================
+\section{Results}
+\label{sec:theory}
+
+\subsection{The JXCNet Framework}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_method.pdf}
+\caption{Overview of JXCNet. JXCNet evaluates the expensive two-electron energies and integrals of mean-field theories (semilocal
+exchange--correlation, Coulomb, and exact exchange) through compact grids predicted from the geometry. \textbf{a}: Schematic of the method. Left: the three
+models. Center: a message-passing network predicts three grids from the
+geometry to compute energies $E_\mathrm{xc}$, $E_J$ and $E_K$ with the density matrix $P$, whose derivatives with
+respect to $P$ are added to the one-electron operator $h$ to form the Fock matrix $F$.
+Right: the training loss (Eq.~(\ref{eq:loss})), and the oxidation, spin and excited states computed from $F$ and from
+the second derivative of the energy ($A$: Tamm--Dancoff response matrix). \textbf{b}: Force RMSE of each learned term at the reference density for 100 QM9 test
+molecules as a function of the number of grid points per atom. Stars denote the learned grids and circles the standard atom-centered grids. The inset shows the
+semilocal grid of the organic JXCNet around one water molecule in a cluster of 32 water molecules before and after
+training (points near the molecular plane; the marker size indicates the weight). \textbf{c}: Wall times of a cold-start ground-state SCF (left) and of one S$_1$ energy and force (right) at the \wB{}/def2-SVPD level as a function of the number of basis functions, from
+pyrazine to paclitaxel, for the organic JXCNet (blue circles) and for GPU4PySCF~\cite{wu2024gpu4pyscf} with direct
+(orange squares) and density-fitted (DF; gray triangles) integrals on one NVIDIA B200 GPU. Open circles represent molecules of 162--196 atoms and an organic chromophore in finite (non-periodic) water droplets of up to 258 molecules (802 atoms,
+10\,511 basis functions). OOM indicates that GPU memory was exceeded. \textbf{d}: The three learned terms (Eqs.~(\ref{eq:b97}), (\ref{eq:j}) and
+(\ref{eq:thc})). The semilocal schematic shows the shells of the standard grid of an atom (gray) and a learned grid
+(green), in which the shells are deformed along each direction according to the chemical environment; the Coulomb schematic shows the Gaussian-smeared
+Coulomb interaction between learned grid points; the exchange schematic shows hypercontraction between the learned grid points.}
+\label{fig:method}
+\end{figure*}
+
+JXCNet replaces the two-electron energies of mean-field calculations (semilocal exchange--correlation, Coulomb, and
+exact exchange) by learned functionals of the density matrix $P$ and the nuclear positions $\R$ (\figref{fig:method}).
+Each is evaluated on machine-learned real-space grids, and no four-index or density-fitting integrals are computed at runtime. All
+remaining energy terms are computed analytically.
+
+Centrally, JXCNet predicts three geometry-dependent grids, with points $\mathbf r_g$ and quadrature weights $w_g$, from
+machine-learned atomic representations (\figref{fig:method}b,d); we here use EquiformerV3~\cite{liao2026}. As in
+standard grids, each atom carries radial shells of points on fixed Lebedev directions~\cite{lebedev1999}, and a Becke
+partition divides space between neighboring atoms~\cite{becke1988}. JXCNet learns a deformation of the standard
+Treutler--Ahlrichs radial distribution of these points~\cite{treutler1995} along each direction: the point of shell
+$k$ of atom $A$ along the direction $\hat{\mathbf s}$ sits at
+\begin{equation}
+\begin{aligned}
+\mathbf r_g&=\R_A+r^\theta_{Ak}(\hat{\mathbf s})\,\hat{\mathbf s},\\
+r^\theta_{Ak}(\hat{\mathbf s})&=\xi_Z\,e^{s^\theta_A(\hat{\mathbf s})}\,g\big(F^\theta_A(q_k,\hat{\mathbf s})\big),
+\end{aligned}
+\label{eq:radial}
+\end{equation}
+where $\xi_Z\,g(q_k)$ are the standard radii of element $Z$, and the superscript $\theta$ marks what the network
+predicts for each atom and direction: the scale factor $e^{s^\theta_A}$ and the monotonic map $F^\theta_A$ of the unit
+interval onto itself, which deform them ($s^\theta_A=0$ and $F^\theta_A(q)=q$ return the standard grid). The radii are then limited smoothly at the boundary with
+neighboring atoms, and the weights follow from them by a change of variables (Methods, Sec.~\ref{sec:m:energy}).
+
+The semilocal exchange--correlation, Coulomb, and exact exchange energies are then computed
+on their respective machine-learned grids:
+
+\paragraph{Semilocal exchange--correlation} is computed, in line with standard codes~\cite{pople1992}, as
+\begin{equation}
+E_\mathrm{xc}[P]=\sum_g w_g\,e_\mathrm{xc}\big(\rho(\mathbf r_g),\nabla\rho(\mathbf r_g)\big),
+\label{eq:b97}
+\end{equation}
+in which $e_\mathrm{xc}$ is the semilocal energy density of the reference functional, applied to the electron density $\rho$ and its gradient, evaluated at the learned grid points
+$\mathbf r_g$ with weights $w_g$.
+
+
+\paragraph{The Coulomb energy} is first decomposed into contributions that arise from the free-atom reference density matrix
+$P_0$ and the change in density matrix $\delta P$:
+
+\begin{equation}
+\begin{aligned}
+E_J[P]&=E_{J_0}[P]+E_{\Delta J}[\delta P],\\
+E_{J_0}[P]&=\Tr\!\big[(P-\tfrac12P_0)\,J[P_0]\big],
+\end{aligned}
+\label{eq:j0}
+\end{equation}
+in which $J[P_0]$ can be computed efficiently~\cite{soler2002}: because the free atoms are neutral, it combines with the attraction
+of the nuclei into a short-ranged potential (Methods, Sec.~\ref{sec:m:energy}).
+We then compute $E_{\Delta J}$ on a grid as a mesh code would, but on a second, compact
+machine-learned atom-centered grid (\figref{fig:method}d):
+\begin{equation}
+E_{\Delta J}[\delta P]=\tfrac12\sum_{g,h}q_g\,v_{gh}\,q_h,\qquad q_g=w_g\,\delta\rho(\mathbf r_g),
+\label{eq:j}
+\end{equation}
+where $g$ and $h$ run over the points on this grid, $\delta\rho$ is the
+electron density of $\delta P$, $q_g$ is the charge on point $g$, and $v_{gh}$ is the interaction of two smeared
+Gaussian charges centered on the points. The construction resembles a
+density fit in $s$-type Gaussians centered on the grid points~\cite{whitten1973}, but the charges are read off of the density.
+
+\paragraph{Exact exchange}
+Exact exchange arises from antisymmetry and can be calculated as the
+Coulomb energy of the density matrix between two points in space with itself,
+\begin{equation}
+E_K=-\tfrac14\iint\gamma(\mathbf r,\mathbf r')^2\,v(|\mathbf r-\mathbf r'|)\,d\mathbf r\,d\mathbf r',
+\label{eq:exchange}
+\end{equation}
+where $\gamma(\mathbf r,\mathbf r')=\sum_{\mu\nu}\phi_\mu(\mathbf r)P_{\mu\nu}\phi_\nu(\mathbf r')$ for basis
+functions $\phi_\mu$ and $v$ is the Coulomb interaction. Our exchange term places both coordinates of this expression on a third learned grid, in the form of tensor
+hypercontraction~\cite{hohenstein2012,parrish2012,lu2015}, following its recent use with a density-difference
+ansatz and overlap-fitted weights by Mart\'inez and
+co-workers~\cite{hillersbendtsen2025,hillersbendtsen2026}. As for the Coulomb term, the free atoms are first split off,
+\begin{equation}
+\begin{aligned}
+E_K[P]&=E_{K_0}[P]+E_{\Delta K}[\delta P],\\
+E_{K_0}[P]&=-\tfrac14\Tr\!\big[(2P-P_0)\,K[P_0]\big],
+\end{aligned}
+\label{eq:k0}
+\end{equation}
+where the exchange matrix $K[P_0]$ of the free atoms is assembled efficiently from precomputed tables for pairs of atoms
+(Methods, Sec.~\ref{sec:m:energy}). The exchange of the deformation
+is then a sum over pairs of points of this grid:
+\begin{equation}
+E_{\Delta K}[\delta P]=-\tfrac14\sum_{p,q}\tilde w_p\,\tilde w_q\,v_\omega(\mathbf r_p,\mathbf r_q)\,\rho_{pq}^2,
+\label{eq:thc}
+\end{equation}
+where $\rho_{pq}=\sum_{\mu\nu}\phi_\mu(\mathbf r_p)\,\delta P_{\mu\nu}\,\phi_\nu(\mathbf r_q)$ is the deformation
+density matrix between two points and $v_\omega$ is the interaction of Gaussian charges on the points, as in
+Eq.~(\ref{eq:j}), with the range separation of the functional. The weights $\tilde w$ are fitted so that
+$\sum_p\tilde w_p\,\phi_\mu(\mathbf r_p)\phi_\nu(\mathbf r_p)$ reproduces the overlap matrix $S_{\mu\nu}$ of the
+basis functions. As in linear-scaling methods~\cite{prentice2020,nakata2020,ratcliff2020,kuhne2020}, the Coulomb and exchange sums are
+separated by range, so that neither runs over all pairs of points of a large system (Methods,
+Sec.~\ref{sec:m:energy}).
+
+\paragraph{Periodic systems}
+For periodic systems with pseudopotentials, the Coulomb energy is evaluated entirely on a regular mesh, as in mixed
+Gaussian and plane-wave codes~\cite{vandevondele2005}. The semilocal and exchange grids
+are learned as for molecules, except that the exchange grid uses its quadrature weights directly, without the overlap
+fit or Eq.~(\ref{eq:overlaploss}) (Methods, Sec.~\ref{sec:m:impl}).
+
+\subsection{Model Training}
+
+\paragraph{Loss function}
+Each learned energy is trained at the converged
+ground-state density $P^\star$ of its reference functional on both operators (i.e., density-matrix derivatives) in addition to forces (i.e., nuclear derivatives):
+\begin{equation}
+\mathcal L_c=\lambda_F\big\|F_c(P^\star)-F_c^\mathrm{ref}\big\|^2
++\lambda_f\big\|\mathbf f_c(P^\star)-\mathbf f_c^\mathrm{ref}\big\|^2,
+\label{eq:loss}
+\end{equation}
+where $c\in\{\mathrm{xc},\Delta J,\Delta K\}$ denotes the learned term, $F_c=\partial E_c/\partial P$ is its
+operator, resolved with different weights into the occupied--occupied (OO), occupied--virtual (OV) and
+virtual--virtual (VV) blocks in the reference's canonical orbitals, and $\mathbf f_c=-\partial E_c/\partial\R$ is the
+force of the term at fixed density. For the exchange term of the molecular models, the loss contains an additional
+overlap term, which improves transferability:
+\begin{equation}
+\begin{aligned}
+\mathcal L_S&=\lambda_S\big\|S^{-1/2}\big(\tilde S-S\big)S^{-1/2}\big\|^2,\\
+\tilde S_{\mu\nu}&=\sum_p\tilde w_p\,\phi_\mu(\mathbf r_p)\,\phi_\nu(\mathbf r_p),
+\end{aligned}
+\label{eq:overlaploss}
+\end{equation}
+where $\tilde S$ is the overlap matrix as reproduced by the exchange grid with its fitted weights. The Coulomb grid of the transition-metal JXCNet is in
+addition fine-tuned with a term for the frontier orbital energies, which improves transferability to open-shell states (Methods,
+Sec.~\ref{sec:m:impl}, Eq.~(\ref{eq:jlevel})).
+
+We trained three JXCNet models, each only on closed-shell ground-state calculations with its reference functional
+(Table~\ref{tab:models} of the Methods): an organic model on 1\,314 QM9 molecules~\cite{ramakrishnan2014} at
+\wB{}/def2-SVPD~\cite{chai2008,weigend2005,rappoport2010}, a transition-metal model on 1\,314 complexes of
+tmQM~\cite{balcells2020} at B3LYP-D3(BJ)/def2-TZVP~\cite{becke1993,stephens1994,grimme2010,grimme2011,weigend2005}, and a water model on
+327 configurations of 64 water molecules (W64) at
+PBEh(40)-rVV10/DZVP-GTH~\cite{perdew1996,adamo1999,sabatini2013,vandevondele2005,diazmiron2026}. Further details on datasets and training are given in the Methods
+(Secs.~\ref{sec:m:impl} and \ref{sec:m:data}).
+
+\subsection{Efficiency and ground-state accuracy}
+\label{sec:r:performance}
+
+We evaluate how the learned grids of JXCNet compare with the standard grids available in
+PySCF~\cite{sun2020}. \figref{fig:method}b shows the force error of each learned term of the organic JXCNet, evaluated
+at the reference density of the 100 QM9 test molecules, next to that of standard grids of increasing size.
+For the semilocal and Coulomb terms we take the grids that PySCF generates, with and
+without pruning (Methods, Sec.~\ref{sec:m:bench}). As is seen, the learned grids need much fewer points than standard grids of the same accuracy (\figref{fig:method}b).
+
+The compact learned grids and the absence of two-electron integrals translate to significantly faster calculations
+than standard codes. \figref{fig:method}c compares the organic JXCNet with GPU4PySCF~\cite{wu2024gpu4pyscf} on a B200 
+at the \wB{}/def2-SVPD level of theory. For one iteration of the ground-state SCF, JXCNet is 21--36 times faster than GPU4PySCF: an iteration takes 0.30~s against 7.1~s for paclitaxel (113 atoms).
+Calculating the S$_1$ energy and its analytic force, which adds three roots of the Tamm--Dancoff approximation
+(TDA)~\cite{hirata1999} and the response equations of the force to the SCF, is 58--188 times faster than integral-direct GPU4PySCF: paclitaxel takes 12.5~s against 39~min. 
+
+While density fitting~\cite{weigend2008} significantly improves the speed of GPU4PySCF, JXCNet remains 2--5 times faster per SCF iteration and 8--15 times faster for S$_1$. However, density-fitted GPU4PySCF runs out of
+memory at 1\,595 basis functions on the 180~GB B200, whereas JXCNet runs molecules of up to 2\,624 basis functions (196
+atoms) within the 32~GB of an RTX~5090.
+On the B200 we ran JXCNet up to 3-hydroxyflavone in a finite, non-periodic droplet of 258 water molecules (802 atoms, 10\,511 basis functions),
+where the ground-state SCF takes 57~s and the S$_1$ energy and force 6.1~min (open circles in \figref{fig:method}c;
+Methods, Sec.~\ref{sec:m:bench}).
+
+For the closed-shell ground states on which they were trained, all three models follow their reference functionals
+closely (gray bars of \figref{fig:accuracy}), with force root-mean-square errors (RMSEs) below 20~\mevA{} on
+their test sets. On the 100 QM9
+test molecules the organic JXCNet has a force RMSE of 12.6~\mevA, and on the 109 molecules of the QUEST
+database~\cite{loos2025} its HOMO and LUMO energies have mean absolute errors (MAEs) of 0.010 and 0.011~eV. Beyond
+its training molecules of at most nine heavy atoms, its force RMSE is 16.4~\mevA{} on QM9 molecules with unseen ring
+frameworks, 13--26~\mevA{} for alkanes, peptides, natural products and a drug molecule of up to 122 atoms, and 38--49~\mevA{} for four
+molecules of 113--196 atoms (Methods, Sec.~\ref{sec:m:data}). The transition-metal JXCNet has a force RMSE of
+17.5~\mevA{} and HOMO and LUMO MAEs of 0.012 and 0.015~eV on held-out tmQM complexes, and the water JXCNet has force
+RMSEs of 16--19~\mevA{} and HOMO and LUMO MAEs of 0.031 and 0.055~eV on held-out W64 configurations (Table~\ref{tab:w64} of the
+Methods).
+
+\subsection{Transferability to excited and ionized states}
+\label{sec:r:transfer}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth,trim=0 14 0 0,clip]{figures/fig2_accuracy.pdf}
+\caption{Transfer from closed-shell ground states to excited, charged and spin states. Errors of the organic and
+transition-metal JXCNet models relative to their reference methods (organic:
+\wB{}/def2-SVPD; transition metals: B3LYP-D3(BJ)/def2-TZVP). Both models were trained on closed-shell ground states.
+Colors and tags indicate the type of state: closed-shell ground states (gray), excited states (blue), oxidation states
+(green) and spin states (purple). In \textbf{a} and \textbf{b} the value is given above each bar and the number of
+reactions or structures below its label. \textbf{a}: Mean absolute errors (MAEs) of the $\Delta$SCF ionization
+energies (IP) and electron affinities (EA) of the G21IP and G21EA subsets of GMTKN55~\cite{goerigk2017} (molecules of H, C, N, O and F), and of the vertical ionization potentials, electron affinities and singlet--triplet gaps
+($\Delta E_\mathrm{ST}$) of tmQM test complexes. \textbf{b}: Force RMSEs for QM9 and tmQM test molecules in the ground state (S$_0$), excited
+singlets (S$_1$, S$_2$) and the vertical cation (D$_0^+$), anion (D$_0^-$) and triplet (T$_1$) at the reference closed-shell
+geometry. For an excited state with another root within 0.2~eV, the force is averaged over the near-degenerate states.
+ \textbf{c}: MAEs of the TDA singlet and triplet excitation energies for selected QUEST~\cite{loos2025} states
+within the ten lowest roots by type of excitation (Ryd.: Rydberg; CT: charge transfer), and of the HOMO energy, the
+LUMO energy and the HOMO--LUMO gap of the QUEST molecules and the tmQM test complexes. The numbers of states and
+structures are given in parentheses. \textbf{d}: TDA absorption spectra of $p$-nitroaniline (top), porphine (middle),
+and the chromium complex BAHYEO (bottom) from GPU4PySCF (orange solid lines) and JXCNet (blue dashed
+lines), with a Gaussian broadening of 0.1~eV. \textbf{e}: MAEs of the TDA singlet (S$_1$--S$_{10}$) and triplet
+(T$_1$--T$_5$) excitation energies of 80 tmQM test complexes by metal, with the number of complexes in parentheses.
+The insets in \textbf{a}, \textbf{b} and \textbf{e} show example structures from the datasets.}
+\label{fig:accuracy}
+\end{figure*}
+
+We now evaluate how well the JXCNet models transfer to redox, triplet, and excited states from the closed-shell ground states
+they were trained on. Ionization energies, electron affinities and singlet--triplet gaps are computed as differences of self-consistent energies
+($\Delta$SCF; \figref{fig:accuracy}a). For the ionization energies and electron affinities of the molecules in
+the G21IP and G21EA subsets of GMTKN55~\cite{goerigk2017}, the organic JXCNet has MAEs of 0.053 and 0.052~eV (1.2~kcal/mol) against its
+\wB{}/def2-SVPD reference. The five ionization energies and three electron affinities of isolated atoms in the same
+benchmark are not included, as the QM9 training data contain no isolated atoms; however, their MAEs
+are only moderate (0.113 and 0.118~eV, respectively). The transition-metal JXCNet reproduces the vertical ionization potentials, electron
+affinities and singlet--triplet gaps of held-out tmQM complexes with MAEs of 0.019, 0.011 and 0.030~eV against its
+B3LYP-D3(BJ)/def2-TZVP reference.
+
+\figref{fig:accuracy}b compares the forces of these states with those of the reference. On the QM9 test molecules,
+where the ground-state force RMSE is 12.6~\mevA, the organic JXCNet has force RMSEs of 24.4 and 29.2~\mevA{} in the two
+lowest excited singlets, 20.9~\mevA{} in the cations and 33.4~\mevA{} in the triplets; the anions have the largest
+force RMSE, 39.7~\mevA{} (median per molecule 26.7~\mevA). The transition-metal JXCNet has force RMSEs of 18.3, 20.8
+and 28.7~\mevA{} in the oxidized, reduced and triplet states, against 17.5~\mevA{} in the ground state.
+
+Excitation energies are compared in \figref{fig:accuracy}c and \figref{fig:accuracy}e. On the QUEST
+molecules, the organic JXCNet has MAEs relative to its \wB{}/def2-SVPD reference of 0.014--0.026~eV for valence and charge-transfer singlets, 0.033--0.044~eV for
+the corresponding triplets and 0.03--0.05~eV for Rydberg states. On 80 held-out tmQM complexes the MAEs are
+0.022~eV for the singlets and 0.028~eV for the triplets. Intensities, which probe the transition densities and not
+only the energies, are reproduced as well (\figref{fig:accuracy}d): the absorption spectra of $p$-nitroaniline,
+free-base porphine and a chromium carbonyl complex follow the reference spectra band by band, and over the QM9 and
+tmQM test sets the oscillator strengths of bright states have median relative deviations of 3.0\% and 2.5\%
+(Methods, Sec.~\ref{sec:m:bench}).
+
+%=====================================================================
+
+\subsection{Dynamics of photoexcited water}
+\label{sec:r:water}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_water.pdf}
+\caption{Hydrated-electron dynamics in liquid water from ground-state training. The water JXCNet, trained only on
+closed-shell ground-state data at the PBEh(40)-rVV10/DZVP-GTH level, is compared with CP2K, GPU4PySCF and experiment. \textbf{a}: O--O radial distribution functions of 64 water molecules at
+300~K from CP2K (orange solid line) and JXCNet (blue dashed line). The bands indicate two block standard errors, and
+the inset shows the simulation cell. \textbf{b}: Infrared spectra from CP2K and JXCNet. The experimental
+spectrum~\cite{bertie1996} (gray) is included for comparison. \textbf{c}: Wall time of one MD step in the ground state (S$_0$) and in the ROKS S$_1$ state for cells of
+64 and 128 water molecules (W64 and W128), for JXCNet (blue bars) and GPU4PySCF~\cite{wu2024gpu4pyscf} (orange bars;
+our implementation of the reference functional) on the same NVIDIA H200 GPU, and for
+CP2K~\cite{kuhne2020} on a 48-core node (black ticks). The numbers give the ratio of the GPU4PySCF and JXCNet wall times.
+\textbf{d}: Hole (blue) and excited electron (orange) of the S$_1$ state of JXCNet at the excitation (left) and at the
+S$_1$/S$_0$ crossing (right) of two trajectories, one that crosses by hydrogen-atom transfer (HAT; top) and one that
+crosses by proton-coupled electron transfer (PCET; bottom). The orbital densities are integrated through the cell and
+shown relative to the maximum of each map; $r_g$ is the radius of gyration of the electron. \textbf{e}: S$_1$/S$_0$ crossings from
+the 101 deposited starting configurations in the CP2K trajectories~\cite{diazmiron2026} and with JXCNet. The
+rings give the number of trajectories that cross within 1~ps by each mechanism or do not cross. HAT crossings are
+divided by whether the hydrogen atom forms an H$_3$O radical (via H$_3$O) or enters a cavity. The curves show the
+fraction of trajectories remaining on S$_1$ (bands: Wilson 95\% intervals), and the numbers the
+mean time on S$_1$ up to 1~ps.}
+\label{fig:water}
+\end{figure*}
+
+Modeling excited-state dynamics in the condensed phase remains difficult and has been the
+target of much recent work~\cite{diazmiron2026,malosso2026}. A recent
+example is the birth of the hydrated electron in
+photoexcited water, which D\'iaz Mir\'on \emph{et al.}~\cite{diazmiron2026} simulated with 101 excited-state
+trajectories of W64 at the PBEh(40)-rVV10 level, and which has since been modeled with a machine-learned potential
+trained on excitation energies and forces~\cite{malosso2026}. Here, we test whether a JXCNet trained on ground states
+is accurate enough to repeat such a study, against the trajectories deposited by D\'iaz Mir\'on
+\emph{et al.}~\cite{diazmiron2025data}.
+
+We trained the water JXCNet on ground-state calculations of W64 only, including starting and later frames of the
+published trajectories, with labels from our implementation of PBEh(40)-rVV10 built on GPU4PySCF~1.8.1~\cite{wu2024gpu4pyscf}; the dynamics is compared with CP2K~\cite{kuhne2020} at converged settings (Methods,
+Secs.~\ref{sec:m:data} and \ref{sec:m:water}). On held-out configurations the water
+JXCNet has S$_0$ and S$_1$ force RMSEs of 16--19~\mevA{} against GPU4PySCF, and its vertical S$_1$
+excitation energy is 0.06--0.10~eV too low (Table~\ref{tab:w64}). Here, S$_1$ of water is the lowest excited singlet of restricted open-shell Kohn--Sham theory
+(ROKS)~\cite{frank1998}, as in the original study.
+
+Over 24~ps of liquid water at 300~K, of which we analyze the last 21~ps, the water JXCNet reproduces the structure and vibrational spectrum of CP2K
+(\figref{fig:water}a,b; Table~\ref{tab:liquid}). The first peak of the O--O radial distribution function
+$g_\mathrm{OO}$ lies at 2.71~\AA{} in both, and the centroids of the infrared bands agree to within 14~cm$^{-1}$.
+
+One MD step of the 192-atom cell takes 1.73~s in S$_0$ and 1.55~s in ROKS S$_1$ on an H200 GPU
+(\figref{fig:water}c). These steps are 37 and 44 times faster than GPU4PySCF, and 24 and 83 times faster than CP2K on
+a 48-core node; for W128 (384 atoms), the advantage over GPU4PySCF grows to 108 and 130 times (Methods,
+Sec.~\ref{sec:m:water}).
+
+We then repeated the excited-state dynamics of the 101 deposited hydrated-electron
+trajectories~\cite{diazmiron2025data} with the water JXCNet, from the deposited starting positions
+until the S$_1$/S$_0$ crossing. Directly after the excitation the electron is spread over several water molecules,
+and the trajectories reach the crossing in one of two ways (\figref{fig:water}d). In hydrogen-atom transfer (HAT) the
+electron localizes on a departing hydrogen as its O--H bond breaks, forming a hydrogen atom, in most cases within
+50~fs. In proton-coupled electron transfer (PCET) a proton transfer produces a hydronium and a hydroxyl radical while
+the electron localizes in a solvent cavity as the hydrated electron, and the crossing follows over 0.1--0.9~ps.
+
+JXCNet reproduces the branching between the two mechanisms (\figref{fig:water}e). Of the 94 trajectories that cross
+with both methods, the deposited runs give HAT in 55\% and PCET in 45\%, and JXCNet gives HAT in 56\% and PCET in
+44\%, with the same mechanism in 80\% of the individual trajectories.
+For the trajectories we tested on which the two disagree, both GPU4PySCF and CP2K at converged settings follow the
+mechanism of JXCNet when started from JXCNet's initial conditions (Methods, Sec.~\ref{sec:m:water}). The survival on S$_1$ also agrees
+(\figref{fig:water}e): the fraction of trajectories still on S$_1$ follows that of the deposited runs within
+the 95\% intervals, with a mean time on S$_1$ of 189~fs against 219~fs up to 1~ps.
+
+\subsection{Internal conversion and proton transfer}
+\label{sec:espt}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_molecular.pdf}
+\caption{Surface-hopping dynamics with the organic JXCNet, compared with GPU4PySCF at the \wB{}/def2-SVPD level. Each
+method runs curvature-driven surface hopping~\cite{shu2022} from the same initial conditions: 64 trajectories of
+pyrazine and 192 of methyl salicylate.
+\textbf{a}: Populations of the active state of pyrazine (S$_1$: purple; S$_2$: green; S$_3$ and S$_4$ combined: red),
+started in the brightest of the four lowest roots, from GPU4PySCF (solid lines) and JXCNet (dashed lines). The error
+bars indicate 95\% binomial intervals. \textbf{b}: Population of the keto* form of methyl salicylate after
+excited-state intramolecular proton transfer (ESIPT), from GPU4PySCF (orange), the organic JXCNet (green dashed) and
+the JXCNet fine-tuned on proton-transfer geometries of other molecules (blue). The error bars indicate bootstrap 95\%
+intervals. The insets show the two molecules.}
+\label{fig:molecular}
+\end{figure*}
+
+Finally, we evaluate the organic JXCNet
+on two ultrafast processes: internal conversion in pyrazine and excited-state intramolecular proton
+transfer (ESIPT) in methyl salicylate. For the dynamics we use curvature-driven surface hopping~\cite{shu2022} and run JXCNet and GPU4PySCF from the same
+initial conditions. In pyrazine, the standard benchmark of internal conversion through a conical intersection, the
+organic JXCNet reproduces the S$_3$/S$_4\to$S$_2\to$S$_1$ cascade of its reference (\figref{fig:molecular}a). No
+population difference between the two is statistically significant, and the population of the bright states falls
+below one half at 15.5~fs against 14.0~fs for the reference, on the scale of the measured 22~fs
+lifetime~\cite{suzuki2010}.
+
+In methyl salicylate the proton is transferred across an O--H$\cdots$O=C hydrogen bond~\cite{weller1956}. QM9 contains no
+stretched, shared-proton geometries, and the organic JXCNet alone does not describe the transfer: its S$_1$ surface is
+too flat, with neither the 0.058~eV barrier of the reference nor a keto* minimum (\figref{fig:esipt} of the Methods).
+Fine-tuning it on proton-transfer geometries of other molecules, with ground-state labels only, brings the barrier to
+within 0.009~eV of the reference without loss of accuracy elsewhere (Table~\ref{tab:espt}; Methods,
+Sec.~\ref{sec:m:espt}). With the fine-tuned JXCNet, the keto* population of methyl salicylate agrees with that of the reference within
+the statistical intervals over 192 paired trajectories (\figref{fig:molecular}b). The median time of the first proton
+transfer is 43.5~fs against 39.5~fs for the reference, with a median difference of 1.0~fs between paired trajectories.
+With JXCNet, batches of 64 trajectories took 3.6~GPU-hours for pyrazine and
+10.4~GPU-hours for methyl salicylate (Methods, Sec.~\ref{sec:m:espt}).
+
+%=====================================================================
+\section{Discussion}
+
+We have introduced JXCNet, a machine-learning approach to electronic structure in which trained models evaluate all
+expensive two-electron energies of mean-field codes (semilocal exchange--correlation, Coulomb and exact exchange) as
+functionals of the geometry and density matrix, providing operators and excited states through automatic
+differentiation. Centrally, we view JXCNet as extending several established numerical and reduced-scaling electronic
+structure
+techniques~\cite{becke1988,treutler1995,soler2002,hohenstein2012,hillersbendtsen2026,prentice2020,nakata2020,ratcliff2020,kuhne2020}
+into the machine-learning era.
+
+This construction offers several advantages. First, because JXCNet is built from physical energies and operators,
+it can be trained on ground-state data alone and transfer excellently to redox, excited, and spin states.
+Second, JXCNet fits naturally into existing electronic structure codes, taking the place
+of the integral engine and quadrature in standard codes. Third, because
+the one-electron and long-range Coulomb and exchange interactions are analytic rather than learned, long-range
+effects are not limited by neural network cutoff.
+
+Nevertheless, the approach has its limitations. First, despite utilizing an equivariant message-passing model, the learned
+grids of JXCNet are not themselves equivariant, so the forces depend weakly on orientation (by
+7.8~\mevA{} for the organic model, against 0.4~\mevA{} for the dense grid of its reference; Methods,
+Sec.~\ref{sec:m:energy}). We note that the use of non-equivariant grids is standard in commonly used
+codes~\cite{johnson1994}, as no continuous rotation rule exists in symmetric environments~\cite{dym2024}; we leave equivariance to be explored in future work.
+Second, while JXCNet is significantly faster than standard electronic structure codes, it remains more expensive
+than standard MLIPs. On the same GPU, one ground-state energy and force of the organic JXCNet takes 11--21 times as
+long as an EquiformerV3 potential with the architecture of its trunk, and 4--300 times as long as
+MACE-POLAR-1-L~\cite{batatia2026polar}, growing with system size (Methods, \figref{fig:mlipcost}).
+We therefore expect JXCNet to have a larger impact where explicit electronic structure is required or in
+cases in which electronic transferability from ground-state data is of use.
+
+However, although JXCNet currently computes the
+two-electron energies with explicit physics-based contraction, the training scheme of Eq.~(\ref{eq:loss}) is generalizable to approaches with looser ties to physical constructions, which may prove faster. Additionally, training reduced or machine-learned basis sets~\cite{venturella2026narf,suman2025} may
+be possible to further accelerate calculations. We encourage the development of further approaches that utilize joint operator and force training.
+
+We likewise find that training on separate labels for exchange, Coulomb, and correlation is not essential. An organic
+JXCNet trained on the total energy, force, and Fock matrix alone has similar errors for ground and excited
+singlet states and only somewhat larger errors in the oxidized, reduced, and triplet states (Methods, \figref{fig:labels}). Even when trained
+on energies and forces alone, JXCNet retains reasonable accuracy for many electronic states not included in training,
+paralleling the latent inference
+of physical charges from Coulombic physics in long-range MLIPs~\cite{king2025les}. These findings open the possibility of training JXCNet on existing datasets such as OMol25~\cite{levine2025} and its subset with Hamiltonian matrices~\cite{kaniselvan2025}.
+
+In summary, we view JXCNet as providing a cohesive framework for accelerating electronic structure
+calculations in the machine-learning era. Future work aims to develop JXCNet beyond mean-field calculations, 
+investigate JXCNet as a potential foundation model for electronic structure, and
+apply JXCNet to model important problems involving excited states in condensed-phase simulations and at scale.
+
+%=====================================================================
+\section{Methods}
+\label{sec:m}
+
+\subsection{Energy functional and its derivatives}
+\label{sec:m:energy}
+
+\paragraph{Total energy}
+In JXCNet, only the three two-electron energies are learned. The remaining terms are inexpensive and are kept exact:
+the one-electron Hamiltonian $h$, the nuclear repulsion $E_\mathrm{nn}$, and the dispersion correction
+$E_\mathrm{disp}$ of the functional. For a closed-shell system the energy is
+\begin{multline}
+E(P;\R)=\Tr(hP)+E_\mathrm{nn}+E_\mathrm{disp}+E_\mathrm{xc}[P]\\
++E_{J_0}[P]+E_{\Delta J}[\delta P]+E_{K_0}[P]+E_{\Delta K}[\delta P].
+\label{eq:energy}
+\end{multline}
+A single network predicts the three grids from the geometry, and everything else follows from this energy by
+automatic differentiation: the Fock matrix $F=\partial E/\partial P$~\cite{pople1992}, the forces, the excited
+states of the Tamm--Dancoff approximation (TDA)~\cite{hirata1999} with their forces~\cite{furche2002}, and, with
+separate densities for the two spins, unrestricted and restricted open-shell Kohn--Sham (ROKS)~\cite{frank1998}
+states.
+
+\paragraph{Free-atom terms}
+The free-atom terms require no electron-repulsion integrals at runtime. Because every free atom is neutral,
+$J[P_0]$ combines with the attraction of the nuclei into a short-ranged neutral-atom potential~\cite{soler2002}. The
+free-atom exchange $K[P_0]$ is assembled from tables that are fitted once for every pair of elements; replacing them
+with the exact $K[P_0]$ changes the force RMSE of 16 QM9 test molecules by 0.1~\mevA.
+
+\paragraph{Learned grids}
+In the scheme of Treutler and Ahlrichs~\cite{treutler1995}, the radial shells of an atom of element $Z$ sit at the
+radii $r_k=\xi_Z\,g(q_k)$, where the $q_k$ are Chebyshev points of the unit interval,
+$g(q)=(2q)^{0.6}\ln[1/(1-q)]/\ln 2$, and $\xi_Z$ is a tabulated length. Eq.~(\ref{eq:radial}) deforms this scheme
+along each Lebedev direction $\hat{\mathbf s}$ of atom $A$. In it, $F^\theta_A(\cdot,\hat{\mathbf s})$ is a
+monotonic rational-quadratic spline~\cite{durkan2019} of the unit interval onto itself, which maps consecutive intervals of the standard coordinate $q$,
+of lengths $p_j=e^{a_j}/\sum_i e^{a_i}$, onto equal segments $j$ of the interval, so that a larger $p_j$ places more
+shells in segment $j$. The scores $a_j$ are predicted from the equivariant atom features $h_A^{lm}$ of the network,
+which rotate with the molecule like the spherical harmonics $Y_{lm}$:
+\begin{equation}
+a_{Aj}(\hat{\mathbf s})=a_{0j}\big(h_A^{0}\big)+\sum_{l\geq1}\sum_{m}W_{lj}\big(h_A^{0}\big)\,h_A^{lm}\,
+Y_{lm}(\hat{\mathbf s}),
+\label{eq:theta}
+\end{equation}
+where $a_{0j}$ and $W_{lj}$ are small networks of the rotation-invariant features $h_A^{0}$. The log-scale
+$s^\theta_A(\hat{\mathbf s})$ and the slopes of the spline at its knots are further outputs of the same form.
+Each radius is then limited smoothly where it approaches a neighboring atom, $r\to r/[1+(r/L)^2]^{1/2}$, where
+$L$ is 2.2 times the distance along $\hat{\mathbf s}$ to the boundary of the Becke cell of the atom; this step
+has no learned parameter. The weights follow from the radii by a change of
+variables, and the three grids are independent outputs of the same features.
+
+\paragraph{Coulomb and exchange sums}
+In Eq.~(\ref{eq:j}), each grid point carries the charge $q_g$ that the deformation density assigns to its volume
+$w_g$, spread into a Gaussian of width $\sigma_g\propto w_g^{1/3}$, and
+$v_{gh}=\mathrm{erf}(\kappa_{gh}r_{gh})/r_{gh}$ with $\kappa_{gh}^{-2}=2(\sigma_g^2+\sigma_h^2)$ is the Coulomb
+interaction of two such Gaussians, which has no learned parameter. The charges are evaluated from
+$\delta P-\mathrm{diag}(c)$, with $c_\mu=[\delta P(\tilde S_J-S)]_{\mu\mu}/(\tilde S_J)_{\mu\mu}$ and
+$\tilde S_J$ the overlap matrix as integrated on the Coulomb grid, so that they sum to the exact charge
+$\Tr(S\,\delta P)$ of the deformation density. For large molecules, the long-range part of this
+interaction is evaluated on a regular mesh, as in particle-mesh Ewald methods~\cite{essmann1995}. The exchange sum of
+Eq.~(\ref{eq:thc}) runs only over pairs of points on atoms within a fixed range, because the density matrix of a
+system with an energy gap decays with distance~\cite{kohn1996}. This range is a setting of the calculation and not of
+the model: the organic model is trained with 6~\AA{} and run with 12~\AA, which extended $\pi$ systems require.
+
+\paragraph{Evaluation of rotational invariance}
+The angular points of every grid lie on Lebedev directions that are fixed in the laboratory frame, as in standard
+codes~\cite{johnson1994}, so that rotational invariance holds only approximately. Over 24 rotations of 30 QM9 test molecules, the forces
+of the organic model vary by 7.8~\mevA{} (median), compared with 0.4~\mevA{} for the reference at grid level 4; the
+forces of the water model vary by 12.9~\mevA{} (RMS over 24 rotations of the grid directions; 12.8~\mevA{} for a
+second configuration). A frame attached to
+each atom would make the grids exactly invariant, but no such frame is continuous where the environment of an atom is
+symmetric~\cite{dym2024}. We therefore keep the fixed directions
+and train the organic and transition-metal models with a random rotation of every structure; the water model is
+trained without rotations.
+
+\subsection{Model construction and training}
+\label{sec:m:impl}
+
+The three models share one construction: an EquiformerV3 trunk~\cite{liao2026} that reads atomic numbers and
+positions, an output head for each learned grid, and a GPU runtime that evaluates Eq.~(\ref{eq:energy}) and its
+derivatives. The trunk has four layers with features up to degree $l=6$ and 64 channels per degree (12.3 million
+parameters), and a neighbor cutoff of 10~\AA{} (5~\AA{} for water). Each model is trained from random initialization on the loss of Eqs.~(\ref{eq:loss}) and (\ref{eq:overlaploss}) with the Adam
+optimizer, a warm-up of 100 updates, a cosine decay, and learning rates of $10^{-4}$ for the trunk and
+$2\times10^{-4}$ for the heads ($10^{-4}$ for the Coulomb heads). The loss of the Coulomb term updates its heads
+only. In the
+organic and transition-metal models, force errors enter the loss in units of 50~\mevA{} and operator errors in units
+of 0.6~\mHa; in all three, the occupied--occupied block carries one tenth of the weight of the occupied--virtual
+block. In the organic and transition-metal models, the virtual--virtual block is restricted to the 26 lowest
+virtual orbitals; in the water model, it comprises the valence virtual orbitals and enters the semilocal term only. In the water model, the mean squared force error in (eV/\AA)$^2$ is added to the mean squared errors of the operator blocks in
+m$E_\mathrm{h}^2$ with weights of 0.512 (occupied--virtual), 0.0512 (occupied--occupied), and 0.05 (virtual--virtual), and each update uses one configuration. The overlap term of Eq.~(\ref{eq:overlaploss}) is the mean square of the elements of the residual in units of
+$5\times10^{-3}$, with a weight of 0.1.
+
+\begin{table}[t]
+\caption{Reference functional, basis set, dataset, numbers of structures and numbers of grid points per atom of the
+three JXCNet models. The structures are molecules (QM9), complexes (tmQM) and configurations of 64 water molecules
+(W64). Grid sizes are given for non-hydrogen (non-H) and hydrogen (H) atoms.}
+\label{tab:models}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+ & Organic & Transition metals & Water\\
+\hline
+Functional & \wB{} & B3LYP-D3(BJ) & PBEh(40)-rVV10\\
+Basis set & def2-SVPD & def2-TZVP & DZVP-GTH\\
+Dataset & QM9 & tmQM & W64\\
+\multicolumn{4}{l}{Structures}\\
+\quad Training & 1\,314 & 1\,314 & 327\\
+\quad Validation & 100 & 50 & 32\\
+\quad Test & 100 & 50\footnotemark[2] & 14\\
+\multicolumn{4}{l}{Grid points per atom (non-H / H)}\\
+\quad Semilocal & 1\,632 / 730 & 1\,752\footnotemark[1] / 730 & 1\,314 / 584\\
+\quad Exchange & 300 / 300 & 300 / 300 & 300 / 150\\
+\quad Coulomb & 1\,132 / 610 & 1\,752\footnotemark[1] / 730 & mesh\\
+\end{tabular}
+\end{ruledtabular}
+\footnotetext[1]{C, N, O and F; 2\,336 for Si, P, S and Cl, and 3\,504 for the metals.}
+\footnotetext[2]{Ground-state forces; the tests of excited states and of $\Delta$SCF states use 80 and 46 held-out
+complexes.}
+\end{table}
+
+\paragraph{Organic model} The organic model is trained for 6\,000 updates of four molecules, which takes 6.5~h on a
+single GPU (grid sizes in Table~\ref{tab:models}). Its exchange weights are the least-squares fit of the overlap
+matrix~\cite{hillersbendtsen2026}. For proton transfer, we continue the training for 800 updates with the same
+loss, learning rates of $2\times10^{-5}$ ($10^{-4}$ for the semilocal heads), and an exchange range of 12~\AA,
+with about 40\% of each batch drawn from the proton-transfer set (Sec.~\ref{sec:m:data}).
+
+\paragraph{Water model} With pseudopotentials, the whole Coulomb energy is evaluated on a regular
+mesh~\cite{vandevondele2005}, which it shares with the local pseudopotential and the rVV10 nonlocal
+correlation~\cite{sabatini2013}. The exchange of the deformation uses the interaction of the functional, truncated at
+6~\AA~\cite{guidon2009}, with the quadrature weights of the grid. The overlap fit of the weights and the overlap
+term of the loss are not used; they appear to be unnecessary because the interaction is truncated and the
+pseudopotentials remove the core electrons. The model is trained for 4\,000 updates. Its S$_1$
+state is that of ROKS~\cite{frank1998}: one set of orbitals holds a doubly occupied core and two singly occupied
+orbitals, from which we form the triplet determinant T and the mixed-spin determinant M, an equal mixture of the
+singlet and the triplet. The singlet energy $E_{\mathrm S_1}=2E_\mathrm M-E_\mathrm T$ is minimized directly over
+orbital rotations, and the closed-shell ground state does not enter it.
+
+\paragraph{Transition-metal model} The transition-metal model follows the organic model, with the B3LYP semilocal
+integrand (the VWN5 variant of PySCF~\cite{sun2020}), an exchange kernel of $0.2\,K$, D3(BJ) dispersion, and a
+free-atom $P_0$ for each of its 19 elements. After 6\,000 updates, a small density-independent error of the learned
+Coulomb operator shifted the frontier orbital energies of the self-consistent solution and left the lowest triplets
+0.06~eV too high. We therefore fine-tuned the Coulomb grid for 600 updates, with the trunk and the other grids
+frozen, on a loss with one additional term:
+\begin{equation}
+\mathcal L_{\Delta J}^{\mathrm{ft}}=\mathcal L_{\Delta J}+\lambda_\varepsilon\sum_p\delta\varepsilon_p^2,\qquad
+\delta\varepsilon_p=\langle p|\,\delta J+J[P^{(1)}]\,|p\rangle.
+\label{eq:jlevel}
+\end{equation}
+Here, $\delta\varepsilon_p$ is the first-order shift that the error $\delta J$ of the learned Coulomb operator
+induces in the energy of the reference orbital $p$, $P^{(1)}$ is the first-order change of the density that this
+error induces, and the sum runs over the occupied orbitals within 3~eV of the HOMO and the virtual orbitals within 3~eV of the LUMO.
+The mean square of the shifts enters in units of 0.6~\mHa{} with a weight of 3. This term uses the same ground-state
+labels as Eq.~(\ref{eq:loss}). The fine-tune lowers the MAE of the lowest triplets of the validation complexes from
+0.056 to 0.023~eV at a cost of 1.1~\mevA{} in the ground-state forces. These MAEs cover the 44 of the 50 validation complexes whose lowest triplet excitation energy is positive in the reference, the rule by which
+the test complexes were also selected; in the other six, the closed-shell reference state is unstable toward a triplet.
+
+\paragraph{Runtime}
+Excited states are computed with singlet and triplet TDA, S$_1$ forces with the Z-vector method~\cite{furche2002},
+and open-shell states with spin-resolved semilocal and exchange terms. JXCNet evaluates the learned terms and
+their operators in single precision. Diffuse and triple-zeta basis sets are nearly
+linearly dependent in large molecules, which amplifies the single-precision noise of the operators in an orthonormal
+basis. The SCF therefore uses the metric $f(S)=S+\tau\exp[-(S/\tau)^2]$, which raises the eigenvalues of the overlap
+matrix $S$ below $\tau$ to about $\tau$, together with a penalty that keeps the raised directions unoccupied. Both
+are smooth functions of the geometry, and the analytic forces include their derivatives. The transition-metal model
+uses $\tau=10^{-3}$, the organic model $\tau=10^{-4}$ from 30 atoms on (or $10^{-3}$ where its SCF does not converge),
+and the water model the full basis.
+
+\subsection{Datasets}
+\label{sec:m:data}
+
+Every training label is a closed-shell ground-state calculation with the reference functional: the converged density
+matrix and, for each learned term, its exact operator and fixed-density force (Eq.~(\ref{eq:loss})). Public datasets
+of energies and forces do not contain these quantities, so we computed all labels for this work.
+
+\paragraph{QM9} The organic model is trained on 1\,314 molecules of QM9~\cite{ramakrishnan2014} with \wB{}/def2-SVPD
+labels from PySCF~\cite{sun2020} (grid level 4), validated on a further 100, and tested on 100 held-out
+molecules. All of these molecules are without point-group symmetry ($C_1$), as are 87\% of a stratified sample of
+3\,000 QM9 molecules; the QUEST and GMTKN55 molecules are not restricted in this way. We test its generalization on 97 QM9 molecules whose ring frameworks are absent from the pool of training
+molecules, and on four molecules of 113--196 atoms (paclitaxel, erythromycin, Ala$_{16}$, and cyclosporin A), whose
+ground-state force RMSEs are 38--49~\mevA. Size alone does not account for these errors: linear alkanes of 38--122
+atoms, Ala$_4$, Ala$_8$, cholesterol, $\beta$-carotene, and atorvastatin have force RMSEs of 13--26~\mevA.
+
+\paragraph{tmQM} The transition-metal model is trained on 1\,314 closed-shell 3d complexes of
+tmQM~\cite{balcells2020} (1\,041 neutral, 210 cations, and 63 anions) with H, C, N, O, F, P, S, Cl, and Si ligands, labeled with B3LYP-D3(BJ)/def2-TZVP (grid
+level 4), and validated on 50. The tests use held-out complexes: 50 for the ground-state forces, 80 for the TDA
+excited states, and 46 for the $\Delta$SCF energies and forces: 42 complexes with at most five per metal, of which
+the 37 that are not anions are also reduced, and four Cu(I) phenanthroline complexes, for which the oxidized and
+triplet states are computed. The test complexes were selected by rules that use the reference calculations only:
+a positive lowest triplet in the reference and at most 70 atoms (60 for the $\Delta$SCF set); the ground-state set has no size limit. The HOMO and LUMO errors are those of the 80 complexes of the excited-state set. For the 16 held-out complexes whose reference has a negative lowest triplet,
+we compute instead the energy of the broken-symmetry state relative to the closed-shell state, with the SCF started from the reference state:
+JXCNet and the reference agree in all 16 on whether the symmetry breaks, and for the eight in which it does, the energy lowering of
+0.13--1.32~eV is reproduced with an MAE of 0.054~eV.
+
+\paragraph{Benchmark sets} Excitation and frontier orbital energies are tested on the QUEST
+database~\cite{loos2025}, and $\Delta$SCF ionization energies and electron affinities on the G21IP and G21EA subsets
+of GMTKN55~\cite{goerigk2017}, in each case for the species made of H, C, N, O, and F. From the QUEST states of these
+109 molecules we leave out genuine double excitations, fluorescence states, and states above the ten lowest roots of
+the reference functional, which leaves 509 singlets and 370 triplets. JXCNet and reference roots
+are paired by the overlap of their transition density matrices. The G21IP and G21EA energies are differences of
+self-consistent total energies at the geometries of the benchmark, and their errors are relative to the same
+calculation with the reference functional, not to the high-level values of the benchmark: against those,
+\wB{}/def2-SVPD itself has MAEs of 0.20 and 0.22~eV and JXCNet of 0.22 and 0.26~eV over all reactions.
+\figref{fig:accuracy}a shows the 10 ionization energies and 9 electron affinities of molecules. The 5 ionization
+energies (H, C, N, O, F) and 3 electron affinities (C, O, F) of isolated atoms have MAEs of 0.113 and 0.118~eV, with
+errors of up to 0.21~eV for O and F, and including them raises the MAEs of the two sets from 0.053 and 0.052~eV to
+0.073 and 0.069~eV. An isolated atom is absent from the training data and has no neighbor within the cutoff of the
+network, and two atomic cations, N$^+$ and F$^+$, were converged with double-precision operators. The six double
+ionization energies of the DIPCS10 subset for these elements, which are not shown, have an MAE of 0.087~eV. The forces of the 61 charged or open-shell species of the three subsets with more than one atom have an RMSE of 48.1~\mevA{} against the analytic gradients of the reference, and those of the 14 neutral closed-shell species an RMSE of 26.5~\mevA. Unless specified otherwise, every other statistic covers its whole test set; the S$_2$ forces cover 94 of the 100 QM9 test molecules (Sec.~\ref{sec:m:bench}).
+
+\paragraph{Liquid water} The water model is trained on 327 configurations of 64 water molecules (192 atoms in a cubic cell of 12.42~\AA, or of 11.8--14.1~\AA{} for 36 configurations of other densities),
+validated on 32, and
+tested on 14, all labeled with our GPU4PySCF implementation of PBEh(40)-rVV10 (Sec.~\ref{sec:m:water}) with the basis
+set and pseudopotentials of Ref.~\citenum{diazmiron2026} (DZVP-GTH~\cite{vandevondele2005},
+GTH-PBE0~\cite{goedecker1996}, $\Gamma$ point). The training configurations are 91 starting frames and 34 later
+frames of the published S$_1$ trajectories~\cite{diazmiron2025data}, 55 liquid frames from the dataset
+of \DJ{}\`ao \emph{et al.}~\cite{dao2026,stein2025data}, and 147 perturbations of the starting frames, all labeled in the
+closed-shell ground state.
+
+\paragraph{Proton-transfer set} The proton-transfer set holds 668 frames of 38 molecules with intramolecular hydrogen
+bonds: S$_0$ and S$_1$ minima, relaxed scans along the proton-transfer coordinate in both states, and random
+displacements of the S$_0$ minimum, at geometries of the organic model. The fine-tune uses the 578 frames of 33
+molecules, and the 90 frames of the other five are held out for validation; methyl salicylate is in neither part.
+
+\subsection{Details on benchmarks}
+\label{sec:m:bench}
+
+\paragraph{Learned grids against standard grids}
+The standard grids of \figref{fig:method}b and \figref{fig:grids} are atom-centered grids with Treutler--Ahlrichs
+radial shells~\cite{treutler1995}, Lebedev angular points~\cite{lebedev1999}, and Becke
+partitioning~\cite{becke1988}, the default construction of PySCF~\cite{sun2020} and of most other Gaussian-basis codes, with and without pruning of the angular points near the nuclei
+(NWChem and SG-1 schemes; for the water model, also with Becke radial shells and without the innermost shells), so that their size is set by the number of shells and of angular points. Each term is evaluated at the
+reference density, so that its error is that of the grid alone, and the figures show the lowest error reached by any
+standard grid up to each size. The number of points per atom is the total number of grid points of a structure divided
+by its number of atoms, hydrogen atoms included, averaged over the structures, and is counted in the same way for the
+learned and the standard grids. For the transition-metal model, whose grid sizes depend on the element
+(Table~\ref{tab:models}), this gives 1\,371 points per atom for the semilocal and Coulomb grids. For exchange, for which standard codes have no grid, we use grids of the same
+construction with the overlap-fitted weights of the trained grid. The accuracy of the learned grids is the result of
+training: before training, grids of the same size have force errors 62, 18, and 14 times those of the trained
+semilocal, exchange, and Coulomb grids of the organic model.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig8_grids.pdf}
+\caption{Force RMSE of each learned term at the reference density as a function of the number of grid points per atom
+(total number of points divided by the number of atoms, averaged over the structures) for the transition-metal and
+water models, as in \figref{fig:method}b. Stars denote the learned grids and circles the standard grids (the most
+accurate grid up to each size). \textbf{a}: Transition-metal model, 50 tmQM validation
+complexes. \textbf{b}: Water model, 11 W64 configurations. The Coulomb energy of the water model is evaluated on a
+regular mesh.}
+\label{fig:grids}
+\end{figure}
+
+\paragraph{Timing} One calculation of \figref{fig:method}c comprises the SCF, three TDA roots (four for pyrazine), and the analytic
+S$_1$ force. Every timed calculation is a cold start, and
+compilation and kernel builds happen in an untimed first call. GPU4PySCF~1.8.1 was run in double precision with the
+settings of the reference (direct Coulomb and exchange, grid level 4) and with density fitting
+(def2-universal-jkfit); we did not time it with coarser grids. The time of one SCF iteration is the wall time of the SCF, including its setup, divided by the number of iterations.
+Each code runs the SCF to its own threshold: JXCNet converges the occupied--virtual block of the Fock matrix to a root mean square of
+$5\times10^{-7}$~Ha, and GPU4PySCF converges the energy to $10^{-10}$~Ha.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_mlip_cost.pdf}
+\caption{Wall time of one ground-state (S$_0$) energy and force as a function of the number of atoms on one NVIDIA
+B200 GPU, for the organic JXCNet (blue circles), an EquiformerV3 potential with the architecture of the JXCNet trunk
+(violet squares), and MACE-POLAR-1-L (green triangles). The systems are those of \figref{fig:method}c: organic
+molecules of 10--196 atoms and an organic chromophore in droplets of 91, 168, and 258 water molecules. Each point is
+the fastest of three calls (two from 300 atoms on) after an untimed first call.}
+\label{fig:mlipcost}
+\end{figure}
+
+\paragraph{Cost against interatomic potentials} In \figref{fig:mlipcost}, we compare the cost of one ground-state
+energy and force of the organic model with that of two MLIPs on the same B200 GPU. The first is an EquiformerV3
+potential with the architecture of the JXCNet trunk (12.3 million parameters, 10~\AA{} cutoff), with random weights,
+the energy head of EquiformerV3~\cite{liao2026} summed over atoms, and forces from automatic differentiation. The
+second is MACE-POLAR-1-L~\cite{batatia2026polar} (25.7 million parameters), run through the calculator of mace-torch
+without cuEquivariance kernels. Both potentials run in single precision and keep their activations for the backward
+pass at every size (108~GiB for EquiformerV3 at 802 atoms), whereas the JXCNet runtime recomputes those of its trunk
+from 129 atoms on to leave memory for the SCF. The SCF of JXCNet starts from the free-atom guess; started from the
+converged density of the same geometry, as in dynamics, the calculation takes 12--27\% less time. JXCNet takes
+11--21 times as long as the EquiformerV3 potential at every size, whereas its cost relative to MACE-POLAR-1-L grows
+from 4 times at 10 atoms to 300 times at 802 atoms. Below 50 atoms, the time of MACE-POLAR-1-L does not depend on
+the size of the system (0.04--0.05~s per call).
+
+\paragraph{Forces of near-degenerate states} Where another root lies within 0.2~eV, the force of a single adiabatic
+state depends on how the states mix, and a small error in the gap changes the mixing. In \figref{fig:accuracy}b such
+a state therefore enters with the force averaged over its group of near-degenerate states (consecutive roots less
+than 0.2~eV apart), which does not depend on the mixing. The states with no other root within 0.2~eV have force RMSEs
+of 24.0~\mevA{} (S$_1$, 83 molecules) and 27.6~\mevA{} (S$_2$, 48 molecules). We computed the forces of S$_1$--S$_3$
+for all 100 QM9 test molecules, and those of S$_4$ and S$_5$ for the 19 molecules in which the group of S$_2$ reaches
+S$_4$. In six molecules the group of S$_2$ extends beyond S$_5$, so that its average cannot be formed, and the S$_2$
+statistic covers the other 94.
+
+\paragraph{Open-shell states} The forces of the oxidized, reduced, and triplet states of \figref{fig:accuracy}b and
+the $\Delta$SCF energies of the tmQM complexes are computed at the reference closed-shell geometry, with the SCF started from the
+density of the reference state so that both methods describe the same state. All but three of the states whose forces are reported reach an SCF residual of $10^{-6}$; the forces of one reduced tmQM complex and of two QM9 anions are evaluated at residuals of $2.5\times10^{-6}$, $8\times10^{-6}$, and $1.6\times10^{-5}$.
+The $\Delta$SCF energies of the tmQM complexes are converged to $3\times10^{-5}$.
+
+\paragraph{Energy conservation} In 5~ps of constant-energy ground-state dynamics of two QM9 molecules, the total
+energy drifts by less than 0.002~\mHa\,ps$^{-1}$ from velocities drawn at 300~K. The 67 of the 101 constant-energy S$_1$ trajectories of the hydrated electron that last at least 40 steps drift by a median of $+2.9$~\mHa\,ps$^{-1}$ per cell (0.4~meV per atom per picosecond). From four common
+starting points, JXCNet, GPU4PySCF, and CP2K drift by $+1.3$, $-16$, and $-15$~\mHa\,ps$^{-1}$. Central finite differences of the energy scatter around
+the analytic forces by a few \mevA, as expected from the rounding of the single-precision operators, which changes
+the energy by $10^{-7}$--$10^{-6}$~Ha from one geometry to the next. In scans over steps of 0.0025--0.04~bohr for
+four systems of 13--76 atoms, the part of the deviation that does not come from this noise is at most 2.1~\mevA.
+
+\paragraph{Absorption spectra} Oscillator strengths are compared for pairs of roots that agree within 0.1~eV and
+have no other root within 0.1~eV. On the QM9 and tmQM test sets, the oscillator strengths of the bright roots (a
+reference oscillator strength of at least 0.01) have median relative deviations of 3.0\% and 2.5\%, and the spectra
+have median cosine similarities of 0.9990 and 0.9996.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_label_controls.pdf}
+\caption{Errors of the organic JXCNet (blue) and of two controls trained on the same molecules for the same number of
+updates, in which the loss acts on the sum of the three learned terms only: on its energy, force, and Fock matrix
+(green), or on its energy and force (yellow). The statistics are those of \figref{fig:accuracy}a--c, relative to
+\wB{}/def2-SVPD, with the value above each bar and the number of reactions, structures, or states below each label.
+\textbf{a}: MAEs of the $\Delta$SCF ionization energies (IP) and electron affinities (EA) of the molecules of the
+G21IP and G21EA subsets of GMTKN55.
+\textbf{b}: Force RMSEs on the QM9 test molecules. \textbf{c}: MAEs of the QUEST singlet (S) and triplet (T)
+excitation energies and of the HOMO energy, the LUMO energy, and the HOMO--LUMO gap of the QUEST molecules. Each
+statistic covers the states that converge or are matched with all three models (99 of the 100 anions, 501 of the 509
+singlets, and 368 of the 370 triplets).}
+\label{fig:labels}
+\end{figure}
+
+\paragraph{Operator label partitioning}
+JXCNet is trained on separate operator and force labels for each learned term (Eq.~(\ref{eq:loss})). To test whether
+this partitioning is needed, we trained two controls of the organic model on the same molecules for the same number
+of updates, with the loss acting on the sum of the three learned terms only (\figref{fig:labels}). The labels of the
+first control are the energy, force, and operator of the sum, which, as the other terms of the energy are analytic,
+are the total energy, force, and Fock matrix of a standard calculation; those of the second are the energy and force
+alone. In both, the squared error of the energy per atom enters in units of 1~\mHa$^2$ with a weight of 0.1, and the
+overlap term of Eq.~(\ref{eq:overlaploss}) is kept. With the Fock matrix, the control is as accurate as JXCNet for
+the ground and excited singlet states (force RMSEs of 13.4, 23.2, and 30.9~\mevA{} in S$_0$, S$_1$, and S$_2$,
+against 12.6, 24.4, and 29.2~\mevA; QUEST singlet MAE of 0.024 against 0.025~eV) and somewhat less accurate for the
+oxidized, reduced, and triplet states (force RMSEs of 25.2, 42.6, and 35.4~\mevA{} against 20.9, 38.5, and 33.4~\mevA; the reduced states are the 99 anions that converge with all three models). Without it, the force RMSE is 31.8~\mevA{} in the ground state and 46--118~\mevA{} in the other states.
+Separate labels for each term are therefore not essential, whereas the operator labels lower the force errors
+by a factor of about two to three.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig6_basis.pdf}
+\caption{Errors of the organic model, trained in def2-SVPD (shaded), when run unchanged in def2-SVP, def2-TZVP and
+def2-TZVPD, relative to the \wB{} reference in each basis set for 16 QM9 test molecules. \textbf{a}: Error of the
+occupied--virtual (OV) block of each learned term at the reference density (8 of the molecules) and of the
+self-consistent Fock matrix. \textbf{b}: RMS errors of the HOMO and LUMO energies (gray) and of the five lowest singlet
+excitation energies (blue; states with no other root within 0.1~eV). \textbf{c}: Ground-state force RMSE, with the
+value above each point.}
+\label{fig:basis}
+\end{figure}
+
+\paragraph{Other basis sets}
+The grids of a model are the same in every basis set, but they were trained to integrate the densities and the
+products of basis functions of one basis. Run unchanged on 16 QM9 test molecules (\figref{fig:basis}), the organic
+model loses little without the diffuse functions (def2-SVP), but its force RMSE rises to 55~\mevA{} in def2-TZVP and
+to 79~\mevA{} in def2-TZVPD. A model for a larger basis set therefore has to be trained in it, as the
+transition-metal model was.
+
+\subsection{Water and hydrated-electron simulations}
+\label{sec:m:water}
+
+\paragraph{References} PBEh(40)-rVV10 combines 0.6 PBE exchange~\cite{perdew1996} with 0.4 exact exchange through a
+6~\AA{} truncated Coulomb kernel~\cite{adamo1999,guidon2009}, PBE correlation, and rVV10~\cite{sabatini2013}. The
+training labels and the single-point comparisons come from our own implementation of this functional in
+GPU4PySCF~\cite{wu2024gpu4pyscf}, whose self-consistent iterations apply the exchange as an adaptively compressed
+operator~\cite{lin2016}. CP2K~8.1~\cite{kuhne2020} reproduces it to 2.5~\mevA{} at a cutoff of 900~Ry
+without density smoothing, and our CP2K calculations use these settings. The deposited trajectories of
+Ref.~\citenum{diazmiron2026}, shown in \figref{fig:water}e, were run at 400~Ry with smoothing, which differs from the
+converged functional by 29--32~\mevA. Table~\ref{tab:w64} summarizes the accuracy and the cost of the water model.
+
+\begin{table}[t]
+\caption{Errors of the water model relative to GPU4PySCF on held-out W64 configurations (192 atoms; forces: RMSE), and
+wall time per MD step in seconds for JXCNet on an NVIDIA RTX~5090 and an NVIDIA H200, for GPU4PySCF on the same H200
+with the same warm start, and for CP2K on one 48-core Xeon 6342 node.}
+\label{tab:w64}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lr}
+exchange OV / OO & 0.028 / 0.034~\mHa\\
+\quad 24 of the 32 validation frames & \\
+S$_0$ force, 4 / 10 frames\footnotemark[1] & 19.0 / 15.7~\mevA\\
+S$_1$ force (S$_1-$S$_0$ part), 4 frames & 19.0 (2.9)~\mevA\\
+S$_1$ force, 8 trajectory frames\footnotemark[2] & 15.5--20.3~\mevA\\
+vertical S$_1-$S$_0$ energy, 4 frames & $-0.06$ to $-0.10$~eV\\
+HOMO / LUMO, 14 frames (MAE) & 0.031 / 0.055~eV\\
+\end{tabular}
+\end{ruledtabular}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+step & RTX~5090 & H200 & GPU4PySCF & CP2K\\
+\hline
+W64, S$_0$ & 1.56 & 1.73 & 64.4 & 42\\
+W64, S$_1$ & 1.30 & 1.55 & 69.0 & 128\\
+W128, S$_0$ & & 3.89 & 421 & \\
+W128, S$_1$ & & 3.37 & 437 & \\
+\end{tabular}
+\end{ruledtabular}
+\footnotetext[1]{Thermal, hydrated-electron start, density-varied and near-crossing frames; never seen in training.}
+\footnotetext[2]{From the water model's own hydrated-electron trajectories, six at its S$_1$/S$_0$ crossings.}
+\end{table}
+
+\paragraph{Timing} MD steps are compared with GPU4PySCF in the same job on one NVIDIA H200, with the same warm start
+and convergence thresholds: the S$_0$ density is extrapolated~\cite{kolafa2004} and converged by DIIS, and ROKS
+starts from the extrapolated orbitals. The S$_1$ step of JXCNet is shorter than its S$_0$ step because the ROKS
+minimization converges in fewer iterations, a median of four compared with six. CP2K steps are timed in its own MD on
+one 48-core node. The 128-molecule cell was only timed, with JXCNet and GPU4PySCF. The 24~ps of liquid water and the 101 hydrated-electron
+trajectories took 33 and 37~GPU-hours.
+
+\paragraph{Liquid water} One trajectory per method was run from the same configuration at 300~K with 0.5~fs steps
+and a Bussi thermostat~\cite{bussi2007}. The first 3~ps are discarded, which leaves 21.0~ps for JXCNet and 11.2~ps
+for CP2K, and uncertainties are standard errors over four contiguous blocks. The height of the first minimum of
+$g_\mathrm{OO}$ fluctuates slowly in both runs, so we also compare it over the span that both runs cover. The
+infrared spectrum is the dipole-derivative autocorrelation function with the harmonic quantum
+correction~\cite{ramirez2004} (Table~\ref{tab:liquid}); the experimental spectrum is that of Bertie and
+Lan~\cite{bertie1996}. Both liquids are more structured than X-ray
+diffraction~\cite{skinner2013}; the DZVP-GTH basis, the inherited rVV10 parameters, and classical nuclei are possible
+causes that we have not separated.
+
+\begin{table}[t]
+\caption{Properties of liquid water at 300~K from the water model and from CP2K, with block standard errors of the
+last digits in parentheses, and from experiment (infrared: Bertie and Lan~\cite{bertie1996}; $g_\mathrm{OO}$: X-ray
+diffraction at 295~K~\cite{skinner2013}).}
+\label{tab:liquid}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+ & JXCNet & CP2K & exp.\\
+\hline
+first $g_\mathrm{OO}$ peak: position (\AA) & 2.71 & 2.71 & 2.80\\
+\quad height & 3.50(12) & 3.66(2) & 2.57\\
+first minimum: position (\AA) & 3.27 & 3.27 & 3.45\\
+\quad height & 0.63(4) & 0.51(2) & 0.84\\
+\quad height, 1~ps windows over 3--14~ps & 0.54(2) & 0.47(2) & \\
+O--O coordination number & 4.46(8) & 4.37(13) & 4.3\\
+IR libration (cm$^{-1}$) & 740(7) & 745(4) & 631\\
+IR bend (cm$^{-1}$) & 1682(1) & 1678(2) & 1642\\
+IR stretch (cm$^{-1}$) & 3523(5) & 3509(6) & 3384\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\paragraph{Hydrated electron} We follow the protocol of Ref.~\citenum{diazmiron2026}: the 101 deposited initial
+positions, with velocities recovered from the first two deposited frames, ROKS dynamics on S$_1$ at constant energy
+with 0.5~fs steps, an S$_0$ calculation for the gap at every step, the crossing marked when the gap falls below
+0.2~eV, and a stop at a gap of zero or at 1~ps. Of the 101
+starting configurations, 91 are in the training set with ground-state labels (Sec.~\ref{sec:m:data}). On later frames
+of the trajectories, six of them at the S$_1$/S$_0$ crossings, the S$_1$ force RMSE is 15.5--20.3~\mevA{}
+(Table~\ref{tab:w64}), as on held-out configurations. A crossing is assigned to HAT when the center of the excited
+electron lies within 0.6~\AA{} of the nearest hydrogen and to PCET otherwise, and the same analysis is applied to the
+deposited trajectories. Rerun with GPU4PySCF and with CP2K from the initial state of JXCNet, the trajectories that we tested on which the two methods disagree follow the mechanism of JXCNet. Single trajectories branch on small differences, so
+the comparison rests on the ensemble.
+
+\subsection{Proton-transfer and surface-hopping simulations}
+\label{sec:m:espt}
+
+\paragraph{Proton-transfer energetics} For methyl salicylate, each method computes
+the S$_0$ minimum, the enol* and keto* minima of S$_1$ with their emission energies, and a 19-point S$_1$-relaxed
+scan along $d=r_\mathrm{OH}-r_\mathrm{H\cdots O}$ (\figref{fig:esipt}). Without proton-transfer data, the S$_1$
+surface of methyl salicylate in the organic model has neither a barrier nor a keto* minimum, consistent with the absence of
+shared-proton geometries from QM9. The fine-tune lowers the ground-state force RMSE on the 30 held-out frames with a shared proton ($|d|\le0.2$~\AA) from 58.0 to 14.7~\mevA{} and brings the barrier to within 0.009~eV of the reference (Table~\ref{tab:espt}),
+without loss of accuracy on QM9 or QUEST.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig7_esipt.pdf}
+\caption{S$_1$ energy of methyl salicylate along the proton-transfer coordinate
+$d=r_\mathrm{OH}-r_\mathrm{H\cdots O}$ from S$_1$-relaxed scans with GPU4PySCF (orange circles), the organic model
+(green triangles) and the fine-tuned model (blue squares), relative to the enol* minimum of each method. Methyl
+salicylate was not in the fine-tuning data. The inset shows the enol form, with the hydrogen bond along which the
+proton moves (dotted line).}
+\label{fig:esipt}
+\end{figure}
+
+\begin{table}[b]
+\caption{S$_1$ proton-transfer barrier and transition energies (eV) of methyl salicylate from the organic model,
+the fine-tuned model and the reference (GPU4PySCF). The barrier is from S$_1$-relaxed scans. Transition energies
+are gas-phase TDA values at stationary points without zero-point or solvent corrections (adiabatic: S$_1$ at the
+enol* minimum minus S$_0$ at its minimum). The experimental values are the jet origin~\cite{felker1982} and the
+band maximum in solution~\cite{kosower1975}.}
+\label{tab:espt}
+\footnotesize
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+ & organic & fine-tuned & reference & exp.\\
+\hline
+S$_1$ barrier & none & 0.066 & 0.058 & \\
+adiabatic S$_1$ & & 4.419 & 4.429 & 3.73\\
+keto* emission & & 3.512 & 3.511 & 2.79\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\paragraph{Surface hopping} We use curvature-driven surface hopping~\cite{shu2022}, which replaces the nonadiabatic
+couplings by the curvature of the adiabatic energies along the trajectory, with fewest-switches
+hopping~\cite{tully1990}, velocity rescaling, and energy-based decoherence~\cite{granucci2007}. We chose this scheme
+because it requires only the energies and forces of the states, which both codes provide in the same way. Each
+method runs Wigner samples of the ground-state minimum with 0.5~fs steps from the same initial conditions, which
+cancels the error of the propagator in the comparison~\cite{jira2025}: 64 samples of pyrazine, and 192 of methyl
+salicylate from two independent draws of 64 and 128. Pyrazine
+starts from the brightest of the four lowest roots and runs for 100~fs, and methyl salicylate starts from S$_1$ and
+runs for 200~fs. The keto* population is the fraction of trajectories in which the proton is closer to the carbonyl
+oxygen than to the phenol oxygen ($d>0$) at that time, and the first proton transfer of a trajectory is the first time
+at which this holds on an excited state (0.04 of the reference trajectories and 0.05 of those of the fine-tuned model
+reach S$_0$ within 200~fs). Population differences are evaluated with paired bootstrap intervals over the initial
+conditions. For the fine-tuned model, the keto* population differs from that of the reference by $-0.03$ (95\%
+interval $-0.07$ to $+0.02$), $-0.02$ ($-0.08$ to $+0.05$), $+0.04$ ($-0.05$ to $+0.12$) and $+0.06$ ($-0.03$ to
+$+0.14$) at 50, 100, 150 and 200~fs, and the fraction of trajectories that transfer the proton within 200~fs by $+0.01$ ($-0.05$ to $+0.06$). For the organic model, this fraction differs by $+0.15$ ($+0.08$ to $+0.20$),
+and the keto* population by $+0.10$ ($+0.04$ to $+0.17$) at 50~fs and by at most $+0.03$ at 100, 150 and 200~fs,
+where the intervals include zero. The median times of the first transfer are over the trajectories that transfer the proton
+(148 of the reference and 150 of the fine-tuned model), and their paired difference over the 135 initial conditions in which both do. With either model, 64 trajectories took 3.6~GPU-hours for pyrazine and 10.4~GPU-hours for methyl
+salicylate.
+
+%=====================================================================
+\textbf{Data availability}\quad The inputs and expected outputs of the reported calculations will be made available in the code repository at
+\url{https://github.com/dking072/jxcnet}. Model files will be made available on Zenodo at \url{https://doi.org/10.5281/zenodo.25113253}.
+
+\textbf{Code availability}\quad The JXCNet runtime, training code, and test suite will be made available at
+\url{https://github.com/dking072/jxcnet}.
+
+\textbf{Acknowledgements}\quad This work was supported by a Cottrell Scholar Award (CS-CSA-226-036) and an AI seed
+grant from the Yale Dean of Science. C.V. acknowledges partial support from the Department of Defense through the
+National Defense Science and Engineering Graduate (NDSEG) Fellowship Program. We thank the Yale Center for Research
+Computing for guidance and use of the research computing infrastructure.
+
+\textbf{AI use declaration}\quad We used ChatGPT and Codex (GPT 6-6.2 Sol and 6-6.2 Astra) and Claude (Opus 5.5 and
+Fable 5.2) to assist with code editing, calculations, and revisions to the manuscript. We take full responsibility for the content of this work.
+
+\textbf{Author contributions}\quad D.S.K. conceived the project, generated the code and calculations, and
+wrote the manuscript. C.V. and C.H. reviewed the code repository and manuscript and suggested extensions to the project. T.Z. supervised the project, acquired
+funding, and reviewed the manuscript. All authors discussed the results and the manuscript.
+
+\textbf{Competing interests}\quad The authors declare no competing interests.
+
+\input{refs_main.tex}
+
+\end{document}

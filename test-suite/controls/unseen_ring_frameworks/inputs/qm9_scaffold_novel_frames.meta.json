@@ -1,0 +1,595 @@
+{
+ "source": "MoleculeNet gdb9.sdf",
+ "seed": 20261012,
+ "count": 97,
+ "candidates_by_heavy": {
+  "8": 12,
+  "9": 1360
+ },
+ "training_generic_scaffolds": 242,
+ "training_exact_scaffolds": 1133,
+ "molecules": [
+  {
+   "config_id": "qm9_012148",
+   "heavy": 8,
+   "scaffold": "C1NC12CC1(CO1)C2",
+   "generic_scaffold": "C1CC12CC1(CC1)C2"
+  },
+  {
+   "config_id": "qm9_133812",
+   "heavy": 8,
+   "scaffold": "C1CC23CC2C2C1C23",
+   "generic_scaffold": "C1CC23CC2C2C1C23"
+  },
+  {
+   "config_id": "qm9_040738",
+   "heavy": 9,
+   "scaffold": "C1C2OC(C3CO3)OC12",
+   "generic_scaffold": "C1CC1C1CC2CC2C1"
+  },
+  {
+   "config_id": "qm9_040912",
+   "heavy": 9,
+   "scaffold": "C1CC2(C1)CC1CC2O1",
+   "generic_scaffold": "C1CC2(C1)CC1CC2C1"
+  },
+  {
+   "config_id": "qm9_040194",
+   "heavy": 9,
+   "scaffold": "C1CC2C1OCC21CC1",
+   "generic_scaffold": "C1CC2C1CCC21CC1"
+  },
+  {
+   "config_id": "qm9_037085",
+   "heavy": 9,
+   "scaffold": "C1C2N1C1(CC1)C21CC1",
+   "generic_scaffold": "C1C2C1C1(CC1)C21CC1"
+  },
+  {
+   "config_id": "qm9_038793",
+   "heavy": 9,
+   "scaffold": "C1C2OC3CN4C1C2C34",
+   "generic_scaffold": "C1C2CC3C4CC1C4C23"
+  },
+  {
+   "config_id": "qm9_038270",
+   "heavy": 9,
+   "scaffold": "C1CC2C3CC2(CO1)O3",
+   "generic_scaffold": "C1CCC23CC(C2)C3C1"
+  },
+  {
+   "config_id": "qm9_041091",
+   "heavy": 9,
+   "scaffold": "C1C2C3CN1C31COC21",
+   "generic_scaffold": "C1C2C3CCC34C1CC24"
+  },
+  {
+   "config_id": "qm9_040171",
+   "heavy": 9,
+   "scaffold": "C1C2CC1C1(CN1)CO2",
+   "generic_scaffold": "C1CC2(CC2)C2CC1C2"
+  },
+  {
+   "config_id": "qm9_068240",
+   "heavy": 9,
+   "scaffold": "C1C2CC1C1CC2O1",
+   "generic_scaffold": "C1C2CC1C1CC2C1"
+  },
+  {
+   "config_id": "qm9_036958",
+   "heavy": 9,
+   "scaffold": "C1CC(NCC2CO2)O1",
+   "generic_scaffold": "C1CC(CCC2CC2)C1"
+  },
+  {
+   "config_id": "qm9_041312",
+   "heavy": 9,
+   "scaffold": "C1C2CC34OCC23NC14",
+   "generic_scaffold": "C1C2CC34CCC23CC14"
+  },
+  {
+   "config_id": "qm9_041040",
+   "heavy": 9,
+   "scaffold": "C1CC23C4C2N2C4C23C1",
+   "generic_scaffold": "C1CC23C4C2C2C4C23C1"
+  },
+  {
+   "config_id": "qm9_039832",
+   "heavy": 9,
+   "scaffold": "C1C2C1C1(CO1)C1CN21",
+   "generic_scaffold": "C1C2C3CC3C3(CC3)C12"
+  },
+  {
+   "config_id": "qm9_037655",
+   "heavy": 9,
+   "scaffold": "C1C2C3C4C3C3C2N3C14",
+   "generic_scaffold": "C1C2C3C4C1C1C2C1C34"
+  },
+  {
+   "config_id": "qm9_039732",
+   "heavy": 9,
+   "scaffold": "C1C2C3OC1C1(CO1)C23",
+   "generic_scaffold": "C1C2C3CC1C1(CC1)C23"
+  },
+  {
+   "config_id": "qm9_037322",
+   "heavy": 9,
+   "scaffold": "C1C2C1C1OC1C1OC21",
+   "generic_scaffold": "C1C2C3CC3C3CC3C12"
+  },
+  {
+   "config_id": "qm9_040455",
+   "heavy": 9,
+   "scaffold": "C1CC1C12CC3C(C1)N32",
+   "generic_scaffold": "C1CC1C12CC3C(C1)C32"
+  },
+  {
+   "config_id": "qm9_039041",
+   "heavy": 9,
+   "scaffold": "C1CC2CC3(CC3C1)O2",
+   "generic_scaffold": "C1CC2CC3(C2)CC3C1"
+  },
+  {
+   "config_id": "qm9_037191",
+   "heavy": 9,
+   "scaffold": "C1OC2C3OC12C1NC31",
+   "generic_scaffold": "C1CC23CC(C4CC42)C13"
+  },
+  {
+   "config_id": "qm9_037291",
+   "heavy": 9,
+   "scaffold": "C1C2C1N1C3COC3C21",
+   "generic_scaffold": "C1CC2C1C1C3CC3C21"
+  },
+  {
+   "config_id": "qm9_040770",
+   "heavy": 9,
+   "scaffold": "C1OC2(CC2)C1N1CC1",
+   "generic_scaffold": "C1CC1C1CCC12CC2"
+  },
+  {
+   "config_id": "qm9_041289",
+   "heavy": 9,
+   "scaffold": "C1OC23CC4OC12CC43",
+   "generic_scaffold": "C1CC23CC4CC12CC43"
+  },
+  {
+   "config_id": "qm9_041243",
+   "heavy": 9,
+   "scaffold": "C1CC23OC4C(CC42)C13",
+   "generic_scaffold": "C1CC23CC4C(CC42)C13"
+  },
+  {
+   "config_id": "qm9_040341",
+   "heavy": 9,
+   "scaffold": "C1C2OC3C1C23N1CC1",
+   "generic_scaffold": "C1CC1C12C3CC1C2C3"
+  },
+  {
+   "config_id": "qm9_041121",
+   "heavy": 9,
+   "scaffold": "C1CC23CCC4C2C1N43",
+   "generic_scaffold": "C1CC23CCC4C2C1C43"
+  },
+  {
+   "config_id": "qm9_041838",
+   "heavy": 9,
+   "scaffold": "C1CC2OC3CC1C2C3",
+   "generic_scaffold": "C1CC2CC3CC1C2C3"
+  },
+  {
+   "config_id": "qm9_039236",
+   "heavy": 9,
+   "scaffold": "C1CC2CN2CC2NC12",
+   "generic_scaffold": "C1CC2CC2CC2CC12"
+  },
+  {
+   "config_id": "qm9_039963",
+   "heavy": 9,
+   "scaffold": "C1CC2(C1)CC1(CO1)C2",
+   "generic_scaffold": "C1CC2(C1)CC1(CC1)C2"
+  },
+  {
+   "config_id": "qm9_041377",
+   "heavy": 9,
+   "scaffold": "C1CC23CCC2(CO3)O1",
+   "generic_scaffold": "C1CC23CCC2(C1)CC3"
+  },
+  {
+   "config_id": "qm9_038196",
+   "heavy": 9,
+   "scaffold": "C1CCC2CC(C2)NC1",
+   "generic_scaffold": "C1CCC2CC(CC1)C2"
+  },
+  {
+   "config_id": "qm9_041716",
+   "heavy": 9,
+   "scaffold": "C1CC2C3COC2C3C1",
+   "generic_scaffold": "C1CC2C3CCC2C3C1"
+  },
+  {
+   "config_id": "qm9_038697",
+   "heavy": 9,
+   "scaffold": "C1C2OC3CN1CC3O2",
+   "generic_scaffold": "C1C2CC3CC1CC3C2"
+  },
+  {
+   "config_id": "qm9_038306",
+   "heavy": 9,
+   "scaffold": "C1OC2CC1C1CC2C1",
+   "generic_scaffold": "C1CC2CC1C1CC2C1"
+  },
+  {
+   "config_id": "qm9_041108",
+   "heavy": 9,
+   "scaffold": "C1CC23CCC1C2CO3",
+   "generic_scaffold": "C1CC23CCC1C2CC3"
+  },
+  {
+   "config_id": "qm9_040320",
+   "heavy": 9,
+   "scaffold": "C1NC1C1(C2CN2)CN1",
+   "generic_scaffold": "C1CC1C1(C2CC2)CC1"
+  },
+  {
+   "config_id": "qm9_041611",
+   "heavy": 9,
+   "scaffold": "C1CC2(CO1)C1CCC12",
+   "generic_scaffold": "C1CCC2(C1)C1CCC12"
+  },
+  {
+   "config_id": "qm9_038737",
+   "heavy": 9,
+   "scaffold": "C1C2OC3CN1C1C2C31",
+   "generic_scaffold": "C1C2CC3CC1C1C2C31"
+  },
+  {
+   "config_id": "qm9_038408",
+   "heavy": 9,
+   "scaffold": "C1C2OC3(CN4CC43)C12",
+   "generic_scaffold": "C1C2CC3(CC4CC43)C12"
+  },
+  {
+   "config_id": "qm9_037907",
+   "heavy": 9,
+   "scaffold": "C1CC2C3OC4C1C2C43",
+   "generic_scaffold": "C1CC2C3CC4C1C2C43"
+  },
+  {
+   "config_id": "qm9_036906",
+   "heavy": 9,
+   "scaffold": "C1CC1OC1CC2NC21",
+   "generic_scaffold": "C1CC1CC1CC2CC12"
+  },
+  {
+   "config_id": "qm9_038646",
+   "heavy": 9,
+   "scaffold": "C1CC2OC3OC2CC13",
+   "generic_scaffold": "C1CC2CC3CC2CC13"
+  },
+  {
+   "config_id": "qm9_041026",
+   "heavy": 9,
+   "scaffold": "C1CC23C1CC21CN3C1",
+   "generic_scaffold": "C1CC23C1CC21CC3C1"
+  },
+  {
+   "config_id": "qm9_037202",
+   "heavy": 9,
+   "scaffold": "C1NC23CNC12C1NC13",
+   "generic_scaffold": "C1C2C1C13CCC21CC3"
+  },
+  {
+   "config_id": "qm9_037770",
+   "heavy": 9,
+   "scaffold": "C1CC2C3CC4C1C4C23",
+   "generic_scaffold": "C1CC2C3CC4C1C4C23"
+  },
+  {
+   "config_id": "qm9_039894",
+   "heavy": 9,
+   "scaffold": "C1CC2OCC1C21CO1",
+   "generic_scaffold": "C1CC2CCC1C21CC1"
+  },
+  {
+   "config_id": "qm9_044055",
+   "heavy": 9,
+   "scaffold": "C1CC23COC12CO3",
+   "generic_scaffold": "C1CC23CCC12CC3"
+  },
+  {
+   "config_id": "qm9_037590",
+   "heavy": 9,
+   "scaffold": "C1C2CC3C4C1OC2C34",
+   "generic_scaffold": "C1C2CC3C4C1CC2C34"
+  },
+  {
+   "config_id": "qm9_133879",
+   "heavy": 9,
+   "scaffold": "C1C2C3C2N2C4CC12C34",
+   "generic_scaffold": "C1C2C3C2C2C4CC12C43"
+  },
+  {
+   "config_id": "qm9_038568",
+   "heavy": 9,
+   "scaffold": "C1C2CC3C4OC1C2C34",
+   "generic_scaffold": "C1C2CC3C4CC1C2C34"
+  },
+  {
+   "config_id": "qm9_038280",
+   "heavy": 9,
+   "scaffold": "C1C2OC1C13CN(C1)C23",
+   "generic_scaffold": "C1C2CC1C13CC(C1)C23"
+  },
+  {
+   "config_id": "qm9_038777",
+   "heavy": 9,
+   "scaffold": "C1C2CC3C2C3C2OC12",
+   "generic_scaffold": "C1C2CC2C2C3CC1C32"
+  },
+  {
+   "config_id": "qm9_037509",
+   "heavy": 9,
+   "scaffold": "C1C2OC3C1C1CC3C21",
+   "generic_scaffold": "C1C2CC3C1C1CC3C21"
+  },
+  {
+   "config_id": "qm9_036950",
+   "heavy": 9,
+   "scaffold": "C1CC(CC2COC2)O1",
+   "generic_scaffold": "C1CC(CC2CCC2)C1"
+  },
+  {
+   "config_id": "qm9_041104",
+   "heavy": 9,
+   "scaffold": "C1C2CC34COC23C1O4",
+   "generic_scaffold": "C1C2CC34CCC23C1C4"
+  },
+  {
+   "config_id": "qm9_039647",
+   "heavy": 9,
+   "scaffold": "C1CC(C2C3CC2O3)O1",
+   "generic_scaffold": "C1CC(C2C3CC2C3)C1"
+  },
+  {
+   "config_id": "qm9_038335",
+   "heavy": 9,
+   "scaffold": "C1CCC2(C1)C1CC2O1",
+   "generic_scaffold": "C1CCC2(C1)C1CC2C1"
+  },
+  {
+   "config_id": "qm9_038186",
+   "heavy": 9,
+   "scaffold": "C1CC(C2CC3OC32)C1",
+   "generic_scaffold": "C1CC(C2CC3CC32)C1"
+  },
+  {
+   "config_id": "qm9_040932",
+   "heavy": 9,
+   "scaffold": "C1OC2C1NC21COC1",
+   "generic_scaffold": "C1CC2(C1)CC1CCC12"
+  },
+  {
+   "config_id": "qm9_037370",
+   "heavy": 9,
+   "scaffold": "C1CC2OC(O1)C1OC21",
+   "generic_scaffold": "C1CC2CC(C1)C1CC21"
+  },
+  {
+   "config_id": "qm9_037427",
+   "heavy": 9,
+   "scaffold": "C1C2OC3C4OC4C1C23",
+   "generic_scaffold": "C1C2C1C1CC3CC2C31"
+  },
+  {
+   "config_id": "qm9_036890",
+   "heavy": 9,
+   "scaffold": "C1NC1CN1C2CCC21",
+   "generic_scaffold": "C1CC1CC1C2CCC21"
+  },
+  {
+   "config_id": "qm9_036858",
+   "heavy": 9,
+   "scaffold": "C1CN1CC12COC1C2",
+   "generic_scaffold": "C1CC1CC12CCC1C2"
+  },
+  {
+   "config_id": "qm9_040519",
+   "heavy": 9,
+   "scaffold": "C1CC2(C3CO3)OCC12",
+   "generic_scaffold": "C1CC1C12CCC1CC2"
+  },
+  {
+   "config_id": "qm9_036881",
+   "heavy": 9,
+   "scaffold": "C1OC1CC1C2CC1C2",
+   "generic_scaffold": "C1CC1CC1C2CC1C2"
+  },
+  {
+   "config_id": "qm9_039871",
+   "heavy": 9,
+   "scaffold": "C1C2CC3N2C1C31CN1",
+   "generic_scaffold": "C1C2CC3C2C1C31CC1"
+  },
+  {
+   "config_id": "qm9_040624",
+   "heavy": 9,
+   "scaffold": "C1CC1C1C2COC1C2",
+   "generic_scaffold": "C1CC1C1C2CCC1C2"
+  },
+  {
+   "config_id": "qm9_054387",
+   "heavy": 9,
+   "scaffold": "C1C23CC12C3",
+   "generic_scaffold": "C1C23CC12C3"
+  },
+  {
+   "config_id": "qm9_039989",
+   "heavy": 9,
+   "scaffold": "C1C2C3CC4(CO4)C2C13",
+   "generic_scaffold": "C1C2C3CC4(CC4)C2C13"
+  },
+  {
+   "config_id": "qm9_037611",
+   "heavy": 9,
+   "scaffold": "C1C2C3C4C1N1C2C3C41",
+   "generic_scaffold": "C1C2C3C4C1C1C2C3C41"
+  },
+  {
+   "config_id": "qm9_040333",
+   "heavy": 9,
+   "scaffold": "C1OC1C12C3C4C(C31)N42",
+   "generic_scaffold": "C1CC1C12C3C4C3C1C42"
+  },
+  {
+   "config_id": "qm9_039781",
+   "heavy": 9,
+   "scaffold": "C1C2C3CN3C1C21CO1",
+   "generic_scaffold": "C1C2C1C1CC2C12CC2"
+  },
+  {
+   "config_id": "qm9_038679",
+   "heavy": 9,
+   "scaffold": "C1C2CC3CN3CC1O2",
+   "generic_scaffold": "C1C2CC1CC1CC1C2"
+  },
+  {
+   "config_id": "qm9_038323",
+   "heavy": 9,
+   "scaffold": "C1C2CC1C21C2CC1O2",
+   "generic_scaffold": "C1C2CC1C21C2CC1C2"
+  },
+  {
+   "config_id": "qm9_037684",
+   "heavy": 9,
+   "scaffold": "C1C2C3C4C5CC1(C24)N53",
+   "generic_scaffold": "C1C2C3C4C5CC1(C24)C53"
+  },
+  {
+   "config_id": "qm9_039980",
+   "heavy": 9,
+   "scaffold": "C1C2C3C1C1(CN1)CN23",
+   "generic_scaffold": "C1C2C3CC4(CC4)C1C23"
+  },
+  {
+   "config_id": "qm9_038466",
+   "heavy": 9,
+   "scaffold": "C1C2OC34CC(C3)N1C24",
+   "generic_scaffold": "C1C2CC34CC(C3)C1C24"
+  },
+  {
+   "config_id": "qm9_037726",
+   "heavy": 9,
+   "scaffold": "C1OC2C3C4CN(C14)C23",
+   "generic_scaffold": "C1CC2C3C4CC(C14)C23"
+  },
+  {
+   "config_id": "qm9_041232",
+   "heavy": 9,
+   "scaffold": "C1OC23CC4C(C2)C4C13",
+   "generic_scaffold": "C1CC23CC4C(C2)C4C13"
+  },
+  {
+   "config_id": "qm9_041572",
+   "heavy": 9,
+   "scaffold": "C1CC2OC1C1CCC21",
+   "generic_scaffold": "C1CC2CC1C1CCC21"
+  },
+  {
+   "config_id": "qm9_038608",
+   "heavy": 9,
+   "scaffold": "C1C2OC3C4OC3C4C12",
+   "generic_scaffold": "C1C2CC2C2C3CC2C13"
+  },
+  {
+   "config_id": "qm9_041546",
+   "heavy": 9,
+   "scaffold": "C1OC2C3C4CC3N4C12",
+   "generic_scaffold": "C1CC2C1C1C3CC1C23"
+  },
+  {
+   "config_id": "qm9_041214",
+   "heavy": 9,
+   "scaffold": "C1CC23CC4(COC24)N13",
+   "generic_scaffold": "C1CC23CC4(CCC24)C13"
+  },
+  {
+   "config_id": "qm9_039697",
+   "heavy": 9,
+   "scaffold": "C1NC12C1C3C1N1C3C12",
+   "generic_scaffold": "C1CC12C1C3C1C1C3C12"
+  },
+  {
+   "config_id": "qm9_037847",
+   "heavy": 9,
+   "scaffold": "C1C2C3CC4C1C2CC34",
+   "generic_scaffold": "C1C2C3CC4C1C2CC34"
+  },
+  {
+   "config_id": "qm9_038190",
+   "heavy": 9,
+   "scaffold": "C1C2CC3(C2)C2CC13O2",
+   "generic_scaffold": "C1C2CC3(C2)C2CC13C2"
+  },
+  {
+   "config_id": "qm9_133870",
+   "heavy": 9,
+   "scaffold": "C1C2OC3C4CC3(O2)C14",
+   "generic_scaffold": "C1C2CC3C4CC3(C2)C14"
+  },
+  {
+   "config_id": "qm9_039759",
+   "heavy": 9,
+   "scaffold": "C1CN2C3C1C2C31CN1",
+   "generic_scaffold": "C1CC2C3C1C2C31CC1"
+  },
+  {
+   "config_id": "qm9_038291",
+   "heavy": 9,
+   "scaffold": "C1C2OC1C1C3CC1C23",
+   "generic_scaffold": "C1C2CC1C1C3CC1C23"
+  },
+  {
+   "config_id": "qm9_037661",
+   "heavy": 9,
+   "scaffold": "C1C2C3C4C5C(C2N45)N13",
+   "generic_scaffold": "C1C2C3C1C1C2C2C3C12"
+  },
+  {
+   "config_id": "qm9_040852",
+   "heavy": 9,
+   "scaffold": "C1CC2(C1)C1C3CN1C32",
+   "generic_scaffold": "C1CC2(C1)C1C3CC1C32"
+  },
+  {
+   "config_id": "qm9_040001",
+   "heavy": 9,
+   "scaffold": "C1C2CC1OC1(CC1)C2",
+   "generic_scaffold": "C1C2CC1CC1(CC1)C2"
+  },
+  {
+   "config_id": "qm9_037082",
+   "heavy": 9,
+   "scaffold": "N1C23C4C5C6C2N6C13C54",
+   "generic_scaffold": "C1C23C4C5C6C2C6C13C54"
+  },
+  {
+   "config_id": "qm9_038300",
+   "heavy": 9,
+   "scaffold": "C1C2CC(C2)C2CC1O2",
+   "generic_scaffold": "C1C2CC(C2)C2CC1C2"
+  },
+  {
+   "config_id": "qm9_039171",
+   "heavy": 9,
+   "scaffold": "C1CC2C3CC24C1CC34",
+   "generic_scaffold": "C1CC2C3CC24C1CC34"
+  },
+  {
+   "config_id": "qm9_133831",
+   "heavy": 9,
+   "scaffold": "C1C2C3C4C1N1C2C341",
+   "generic_scaffold": "C1C2C3C4C1C1C2C341"
+  }
+ ]
+}

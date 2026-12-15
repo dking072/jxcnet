@@ -1,0 +1,112 @@
+{
+ "note": "Model and runtime data files (not in the repository; see the Data availability statement of the paper). Verify them with sha256sum, put them in one directory under their 'filename' and point CKPT_DIR at it (test-suite/common/env.sh): the commands pass checkpoints as $CKPT_DIR/<filename>, and the molecular runtime finds the free-atom densities and the exchange tables there by file name (scripts/data_files.py).",
+ "files": {
+  "m1_joint_6k": {
+   "role": "Organic model (ωB97X-D/def2-SVPD): the trunk and the heads of the semilocal, exchange and Coulomb grids in one file; trained on 1,314 QM9 molecules for 6,000 updates.",
+   "filename": "m1_joint_6k.pt",
+   "sha256": "d4304120b84975f3517d5fd35f8a8852a0278cb19ad9452ae259ca348597d5f3",
+   "size_bytes": 202541730,
+   "training": "scripts/train_qm9_cs.py --components b97,k,jgrid --steps 6000 --warmup 100 --cosine --b97-angular 146 --b97-mode full --cell-saturation 2.2 --k-gram-iterations 64 --b97-shell-plan s0_26 --j-grid-shell-plan heavy0=6,heavy1=26,heavy2=26,heavy3=26,heavy11=26,hydrogen0=26 --reset-core --freeze core --rotation-augment --no-extension --train-ids data/manifests/qm9_m1_train1314.json --k-overlap-weight 0.1"
+  },
+  "m1pt_joint": {
+   "role": "Organic model fine-tuned on proton-transfer geometries (tests 03 and 04).",
+   "filename": "m1pt_joint.pt",
+   "sha256": "ba54b4787ef2cb2d2beaa82c106540b35086d8286a6b16866447d0a8ef8d6f0e",
+   "size_bytes": 202539723,
+   "training": "QM9_EXTRA_ROOT=<proton-transfer bank> scripts/train_qm9_cs.py --components b97,k,jgrid --freeze core --lr-trunk 2e-5 --lr-b97 1e-4 --lr-k 2e-5 --lr-jgrid 2e-5 --steps 800 --warmup 50 --cosine --b97-angular 146 --b97-mode full --cell-saturation 2.2 --b97-shell-plan s0_26 --k-gram-iterations 64 --j-grid-shell-plan heavy0=6,heavy1=26,heavy2=26,heavy3=26,heavy11=26,hydrogen0=26 --k-overlap-weight 0.1 --thc-pair-cutoff 12 --rotation-augment --no-extension --train-ids data/manifests/qm9_m1_train1314.json --extra-fraction 0.4 --seed 20261011 --init-from $CKPT_DIR/m1_joint_6k.pt"
+  },
+  "m1ctl_efo": {
+   "role": "Control of the organic model trained on the energy, force and Fock matrix of the sum of the three learned terms (controls/label_sets).",
+   "filename": "m1ctl_efo.pt",
+   "sha256": "5cf9169851c6e52c912434066fec94c94c9505b8a59f66273366d70dd06932bd",
+   "size_bytes": 202539316,
+   "training": "scripts/train_qm9_cs.py --components b97,k,jgrid --steps 6000 --warmup 100 --cosine --b97-angular 146 --b97-mode full --cell-saturation 2.2 --k-gram-iterations 64 --b97-shell-plan s0_26 --j-grid-shell-plan heavy0=6,heavy1=26,heavy2=26,heavy3=26,heavy11=26,hydrogen0=26 --reset-core --freeze core --rotation-augment --no-extension --train-ids data/manifests/qm9_m1_train1314.json --k-overlap-weight 0.1 --loss total-efo"
+  },
+  "m1ctl_ef": {
+   "role": "Control of the organic model trained on the energy and force of the sum of the three learned terms (controls/label_sets).",
+   "filename": "m1ctl_ef.pt",
+   "sha256": "dd7675faff43136e37108220e4082d7c4f5b465ea4446f6e0cd7d02340209ccb",
+   "size_bytes": 202538077,
+   "training": "scripts/train_qm9_cs.py --components b97,k,jgrid --steps 6000 --warmup 100 --cosine --b97-angular 146 --b97-mode full --cell-saturation 2.2 --k-gram-iterations 64 --b97-shell-plan s0_26 --j-grid-shell-plan heavy0=6,heavy1=26,heavy2=26,heavy3=26,heavy11=26,hydrogen0=26 --reset-core --freeze core --rotation-augment --no-extension --train-ids data/manifests/qm9_m1_train1314.json --k-overlap-weight 0.1 --loss total-ef"
+  },
+  "m1_free_atoms": {
+   "role": "Free-atom reference densities of the organic model (H, C, N, O, F; def2-SVPD, ωB97X-D).",
+   "filename": "free_atoms_hcnof_def2svpd_wb97xd_r2048.pt",
+   "sha256": "e4a6bbcbd06453c3b268739ae0dbb0952b9e1b6feb77b09fc6aa1bed3e1ea5ed",
+   "size_bytes": 268557
+  },
+  "m1_pair_ri_k0_tables": {
+   "role": "Tables of the free-atom exchange of the organic model for pairs of atoms (def2-SVPD; scripts/build_pair_ri_k0_tables.py).",
+   "filename": "pair_ri_k0_tables_etb17.pt",
+   "sha256": "f989b81e6f932beb80009833222f2a26b9d57eed8787dd8e9ee357127f5f8853",
+   "size_bytes": 3836827381
+  },
+  "m1_pair_ri_metric_extension": {
+   "role": "Continuation of the auxiliary metrics of these tables to 25-35 bohr.",
+   "filename": "pair_ri_k0_metric_ext35_etb17.pt",
+   "sha256": "9d8fc2337c6aab7b455dc8c8a74e608e934e5563aee88bd2bbd3991390ff0a3d",
+   "size_bytes": 538896609
+  },
+  "m2c2oo_xc": {
+   "role": "Water model (PBEh(40)-rVV10/DZVP-GTH): the shared trunk and the heads of the semilocal grid (827 points per atom).",
+   "filename": "m2c2oo_xc.pt",
+   "sha256": "1fd77127764f03e559e88ede7112c3eb924e46ca62864bb5402ab800151ef27e",
+   "size_bytes": 62284263
+  },
+  "m2c2oo_x": {
+   "role": "Water model: the shared trunk and the heads of the exchange grid (200 points per atom).",
+   "filename": "m2c2oo_x.pt",
+   "sha256": "340e24ea06e4898aa662efe446d1496dc92a7bb4a1f8433018f4fdbf7a00d2a8",
+   "size_bytes": 57458453
+  },
+  "m2_k0_tables": {
+   "role": "Periodic tables of the free-atom exchange of the water model (rebuilt by scripts.build_periodic_pair_ri_k0_tables).",
+   "filename": "m2_k0_tables.pt",
+   "sha256": "90f39bcbb3dfd234f7aff62aed70afc143dac2fe0f531e83ee88a5ec29bc3f1a",
+   "size_bytes": 130045781
+  },
+  "m2_rvv10_kernel": {
+   "role": "rVV10 kernel table of CP2K (data/rVV10_kernel_table.dat of CP2K, unchanged; the same file in CP2K 8.1 and 2024.2). It is CP2K's file and is distributed under the GNU General Public License, version 2 or later.",
+   "filename": "m2_rvv10_kernel.dat",
+   "sha256": "7468a396e8f4dd3ff6492db92f200f174df73305c7a3baa85c2117c4122dddb4",
+   "size_bytes": 10009940
+  },
+  "m3_joint_jlevel_w3": {
+   "role": "Transition-metal model (B3LYP-D3(BJ)/def2-TZVP): the trunk and the heads of the three grids in one file; trained on 1,314 tmQM complexes for 6,000 updates, followed by 600 updates of the Coulomb grid with the orbital-energy term.",
+   "filename": "m3_joint_jlevel_w3.pt",
+   "sha256": "50a4bb3946255356c70f617180a576336116d4c6744274913541a61ea8eaf313",
+   "size_bytes": 71527234,
+   "training": "base: scripts/train_tm_cs.py --split data/manifests/tm_wave1_split_labelled_20261014.json --components b97,k,j --steps 6000 --batch 4 --eval-every 250 --eval-limit 50 --b97-angular 146 --heavy-shells 12 --hydrogen-shells 5 --k-shells 6 --k-angular 50 --k-identity --bounded --b97-local --b97-ao-dtype float32 --becke-dtype float32 --rotation-augment --cosine --resume-replay --k-overlap-weight 0.1. Fine-tune: the same data and grid arguments with --components j --steps 600 --eval-every 150 --warmup 20 --cosine --j-level-weight 3 --lr-trunk 0 --lr-b97 0 --lr-k 0 --lr-core 0 --lr-jgrid 5e-5 --init-from <the base>. Merge: the base with the fine-tune's step-600 j_master (31 tensors), optimizer state dropped"
+  },
+  "m3_free_atoms_tm19": {
+   "role": "Free-atom reference densities of the transition-metal model, 19 elements (def2-TZVP, B3LYP).",
+   "filename": "free_atoms_tm19_def2tzvp_b3lyp5_p0v1.pt",
+   "sha256": "a856044dd8ad40c51a7c94eeeff746bf3dba7d8c8b2c18166961ff642afd8ca7",
+   "size_bytes": 1196809
+  },
+  "m3_pair_ri_k0_tables": {
+   "role": "Tables of the free-atom exchange of the transition-metal model for pairs of atoms (19 elements, def2-TZVP).",
+   "filename": "pair_ri_k0_tm19_def2tzvp_b17_f32.pt",
+   "sha256": "cff62af7f8086b6dc17f99f25a136115884ee61f93c9b341336331df3ac59f98",
+   "size_bytes": 37664381143
+  },
+  "qm9_test_references": {
+   "role": "Reference records of the 100 QM9 test molecules for test 00_qm9_test100 (ground state from PySCF; TDA roots and excited-state gradients from GPU4PySCF). An archive to unpack, not a file read from CKPT_DIR.",
+   "filename": "qm9_test_references.tar.zst",
+   "sha256": "e604da4ef8e88958d9552ee2b8926e782529d4d3047ae97db936aa493c4ed1fe",
+   "size_bytes": 493437728
+  },
+  "tmqm_test_references": {
+   "role": "Reference labels of the tmQM test and validation complexes for test 07_tmqm (closed-shell ground states from PySCF or GPU4PySCF; TDA roots and oxidized, reduced, triplet and broken-symmetry states from GPU4PySCF). An archive to unpack, not a file read from CKPT_DIR.",
+   "filename": "tmqm_test_references.tar.zst",
+   "sha256": "9748a7d8367e32220a7dfbf623671a8935048dad5a5b332aed4092d53d7d8af8",
+   "size_bytes": 953849463
+  },
+  "water_test_references": {
+   "role": "Reference records of 14 held-out configurations of 64 water molecules and the S1 references of four of them, for the control water_model_accuracy (PBEh(40)-rVV10 on GPU4PySCF). An archive to unpack, not a file read from CKPT_DIR.",
+   "filename": "water_test_references.tar.zst",
+   "sha256": "47f002522054f33cb7a3c7c6fafa0157e91c36805aa988d0e0e98ce04f4a3869",
+   "size_bytes": 2498687225
+  }
+ }
+}

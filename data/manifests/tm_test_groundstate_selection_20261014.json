@@ -1,0 +1,291 @@
+{
+ "meta": {
+  "description": "forces, gap against the teacher).",
+  "split": "data/manifests/tm_wave1_split_labelled_20261014.json",
+  "quota": [
+   2,
+   2,
+   1
+  ],
+  "bins": [
+   [
+    0,
+    40
+   ],
+   [
+    41,
+    70
+   ],
+   [
+    71,
+    1000000
+   ]
+  ],
+  "seed": "tm-groundstate-20261014",
+  "eligible": {
+   "Co": 40,
+   "Cr": 16,
+   "Cu": 37,
+   "Fe": 55,
+   "Mn": 13,
+   "Ni": 88,
+   "Sc": 5,
+   "Ti": 36,
+   "V": 17,
+   "Zn": 107
+  },
+  "transfer_excluded": 106
+ },
+ "complexes": {
+  "ICIHOR": {
+   "metal": "Ni",
+   "natoms": 25,
+   "charge": 0
+  },
+  "GALFII": {
+   "metal": "Mn",
+   "natoms": 26,
+   "charge": 0
+  },
+  "ZATJOW": {
+   "metal": "Co",
+   "natoms": 31,
+   "charge": 0
+  },
+  "XEVCEI": {
+   "metal": "Fe",
+   "natoms": 35,
+   "charge": 0
+  },
+  "VENWIV": {
+   "metal": "Ti",
+   "natoms": 37,
+   "charge": 0
+  },
+  "KOHNAX": {
+   "metal": "V",
+   "natoms": 37,
+   "charge": 0
+  },
+  "ERESEA": {
+   "metal": "Zn",
+   "natoms": 37,
+   "charge": 0
+  },
+  "MURJIV": {
+   "metal": "Zn",
+   "natoms": 38,
+   "charge": 0
+  },
+  "YOYVAM": {
+   "metal": "Co",
+   "natoms": 40,
+   "charge": 0
+  },
+  "XIRGIQ": {
+   "metal": "Cr",
+   "natoms": 40,
+   "charge": 0
+  },
+  "EBTHCU": {
+   "metal": "Cu",
+   "natoms": 40,
+   "charge": 0
+  },
+  "MATHAT": {
+   "metal": "Fe",
+   "natoms": 40,
+   "charge": 0
+  },
+  "QEJRIJ": {
+   "metal": "Mn",
+   "natoms": 40,
+   "charge": 0
+  },
+  "KAWSUY": {
+   "metal": "Ti",
+   "natoms": 40,
+   "charge": 0
+  },
+  "IXUFUE": {
+   "metal": "V",
+   "natoms": 40,
+   "charge": 0
+  },
+  "RIJWUG": {
+   "metal": "Cu",
+   "natoms": 41,
+   "charge": -1
+  },
+  "SINCRA": {
+   "metal": "Cr",
+   "natoms": 42,
+   "charge": 0
+  },
+  "EFACAT": {
+   "metal": "Fe",
+   "natoms": 42,
+   "charge": 0
+  },
+  "IXOKAJ": {
+   "metal": "Cu",
+   "natoms": 43,
+   "charge": 1
+  },
+  "EYEHOG": {
+   "metal": "Zn",
+   "natoms": 43,
+   "charge": 0
+  },
+  "PURBUC": {
+   "metal": "Cr",
+   "natoms": 44,
+   "charge": 0
+  },
+  "EGAKOP": {
+   "metal": "Mn",
+   "natoms": 44,
+   "charge": 0
+  },
+  "KUKYIA": {
+   "metal": "V",
+   "natoms": 44,
+   "charge": 0
+  },
+  "FITBUF": {
+   "metal": "Co",
+   "natoms": 46,
+   "charge": 1
+  },
+  "HOSLIM": {
+   "metal": "Co",
+   "natoms": 47,
+   "charge": 1
+  },
+  "USUROQ": {
+   "metal": "Fe",
+   "natoms": 47,
+   "charge": 0
+  },
+  "TUFZUS": {
+   "metal": "Ni",
+   "natoms": 47,
+   "charge": 0
+  },
+  "YADFIV": {
+   "metal": "Ti",
+   "natoms": 47,
+   "charge": 0
+  },
+  "YOZDOG": {
+   "metal": "Mn",
+   "natoms": 49,
+   "charge": 0
+  },
+  "ZODMUC": {
+   "metal": "Sc",
+   "natoms": 51,
+   "charge": 0
+  },
+  "PABTOC": {
+   "metal": "Cr",
+   "natoms": 53,
+   "charge": 0
+  },
+  "JAFKAF": {
+   "metal": "Ti",
+   "natoms": 55,
+   "charge": 0
+  },
+  "PAHMOD": {
+   "metal": "Ni",
+   "natoms": 56,
+   "charge": 0
+  },
+  "FIHMAN": {
+   "metal": "V",
+   "natoms": 56,
+   "charge": 0
+  },
+  "BUGBEN": {
+   "metal": "Ni",
+   "natoms": 57,
+   "charge": 0
+  },
+  "UDIZOZ": {
+   "metal": "Cu",
+   "natoms": 59,
+   "charge": 1
+  },
+  "DOQHAU": {
+   "metal": "Zn",
+   "natoms": 67,
+   "charge": 0
+  },
+  "GIJGUC": {
+   "metal": "Ti",
+   "natoms": 71,
+   "charge": 0
+  },
+  "ZADBEO": {
+   "metal": "Fe",
+   "natoms": 77,
+   "charge": 0
+  },
+  "QAYSAO": {
+   "metal": "Cu",
+   "natoms": 78,
+   "charge": 1
+  },
+  "BEPBIL": {
+   "metal": "Mn",
+   "natoms": 82,
+   "charge": 0
+  },
+  "POSBOP": {
+   "metal": "Cr",
+   "natoms": 87,
+   "charge": 0
+  },
+  "PEDQUO": {
+   "metal": "Co",
+   "natoms": 88,
+   "charge": 0
+  },
+  "VARHUV": {
+   "metal": "V",
+   "natoms": 89,
+   "charge": 0
+  },
+  "MOMKIJ": {
+   "metal": "Sc",
+   "natoms": 92,
+   "charge": 0
+  },
+  "PIXGUZ": {
+   "metal": "Sc",
+   "natoms": 93,
+   "charge": 0
+  },
+  "JOCFAL": {
+   "metal": "Sc",
+   "natoms": 93,
+   "charge": 0
+  },
+  "TENTEO": {
+   "metal": "Ni",
+   "natoms": 95,
+   "charge": 0
+  },
+  "DACHEY": {
+   "metal": "Sc",
+   "natoms": 97,
+   "charge": 0
+  },
+  "SOSSIE": {
+   "metal": "Zn",
+   "natoms": 97,
+   "charge": 0
+  }
+ }
+}

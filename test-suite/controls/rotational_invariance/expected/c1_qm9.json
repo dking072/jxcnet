@@ -1,0 +1,5970 @@
+{
+ "molecules": [
+  {
+   "id": "qm9_000121",
+   "atoms": 13,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.11506733478873242,
+     "energy_range_mha": 0.5551522775203921,
+     "force_std_mev_per_ang": 5.212458910242411,
+     "force_range_max_mev_per_ang": 43.63495252625853,
+     "roots_std_mev": [
+      1.643608931314306,
+      2.060962953296242,
+      2.1014489014242446
+     ],
+     "roots_range_mev": [
+      6.625068437096161,
+      7.738312098703318,
+      9.059218764243269
+     ],
+     "dipole_std_debye": 0.001513297805134805,
+     "dipole_norm_range_debye": 0.008309995596060049,
+     "net_force_mean_mev_per_ang": 0.06002884676909554,
+     "net_force_max_mev_per_ang": 0.12980589440857107,
+     "net_torque_mean_mev": 38.52527596035211,
+     "net_torque_max_mev": 77.32223462050746
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 4.206209835029983e-05,
+     "energy_range_mha": 0.00010897955507971346,
+     "force_std_mev_per_ang": 0.014905271390600192,
+     "force_range_max_mev_per_ang": 0.10741242479971902,
+     "roots_std_mev": [
+      0.009208186328422753,
+      0.004958325608752252,
+      0.0025587382112903616
+     ],
+     "roots_range_mev": [
+      0.023519615372606495,
+      0.012840914552725735,
+      0.007000163695010997
+     ],
+     "dipole_std_debye": 2.77471117451296e-06,
+     "dipole_norm_range_debye": 1.189901812614913e-05,
+     "net_force_mean_mev_per_ang": 0.06400472835137508,
+     "net_force_max_mev_per_ang": 0.09422586731117413,
+     "net_torque_mean_mev": 24.022508147686516,
+     "net_torque_max_mev": 24.083027965256704
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00023306709161435106,
+     "energy_range_mha": 0.000629761692835018,
+     "force_std_mev_per_ang": 0.017404980397572184,
+     "force_range_max_mev_per_ang": 0.19961872851843054,
+     "roots_std_mev": [
+      0.0008267527129105953,
+      0.00106901190850764,
+      0.000536953747980439
+     ],
+     "roots_range_mev": [
+      0.0025894242735375883,
+      0.0029547774202001165,
+      0.0014607915663873428
+     ],
+     "dipole_std_debye": 2.341648224658259e-06,
+     "dipole_norm_range_debye": 9.354814096473874e-06,
+     "net_force_mean_mev_per_ang": 0.045708878571441756,
+     "net_force_max_mev_per_ang": 0.07676293280914849,
+     "net_torque_mean_mev": 24.027784982567304,
+     "net_torque_max_mev": 24.074491116664223
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1043187167670758,
+      "force_std_mev_per_ang": 5.199221119995519,
+      "roots_std_mev": [
+       1.6498861304513202,
+       1.9810965525689948
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08063546719689202,
+      "force_std_mev_per_ang": 3.6167328413895805,
+      "roots_std_mev": [
+       1.0931082119513242,
+       1.329570721070224
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05153704712069012,
+      "force_std_mev_per_ang": 2.42562516527225,
+      "roots_std_mev": [
+       0.7495150717847223,
+       0.8678492783138203
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03196626359608108,
+      "force_std_mev_per_ang": 1.5063471775983615,
+      "roots_std_mev": [
+       0.44641629827771934,
+       0.5775926771937442
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.023292400473692104,
+      "force_std_mev_per_ang": 1.0626107949181418,
+      "roots_std_mev": [
+       0.3339407957659188,
+       0.41882150952827
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0017208214585061198,
+     "energy_range_mha": 0.007463175570592284,
+     "force_std_mev_per_ang": 0.1549219847067483,
+     "force_range_max_mev_per_ang": 1.224076515889367,
+     "roots_std_mev": [
+      0.007515806737563913,
+      0.010043840795998828,
+      0.010011098780936267
+     ],
+     "roots_range_mev": [
+      0.030042258477806172,
+      0.04668118251811393,
+      0.0366512403534216
+     ],
+     "dipole_std_debye": 1.2624973355910202e-05,
+     "dipole_norm_range_debye": 6.598751769959499e-05,
+     "net_force_mean_mev_per_ang": 0.8098562372823733,
+     "net_force_max_mev_per_ang": 1.5771120353257408,
+     "net_torque_mean_mev": 2.537520577944465,
+     "net_torque_max_mev": 4.88155219421409
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 6.507814330688532e-11,
+     "energy_range_mha": 1.7462298274040222e-10,
+     "force_std_mev_per_ang": 9.025680867078743e-09,
+     "force_range_max_mev_per_ang": 8.330567879966111e-08,
+     "roots_std_mev": [
+      2.94344861274669e-11,
+      5.1804486093069616e-11,
+      5.1234509423588495e-11
+     ],
+     "roots_range_mev": [
+      8.549250196665525e-11,
+      1.3915268937125802e-10,
+      1.318767317570746e-10
+     ],
+     "dipole_std_debye": 1.0035368464179269e-12,
+     "dipole_norm_range_debye": 2.1264101590645623e-12,
+     "net_force_mean_mev_per_ang": 0.5266745225552032,
+     "net_force_max_mev_per_ang": 0.5266745534915536,
+     "net_torque_mean_mev": 2.0028736701597043,
+     "net_torque_max_mev": 2.002873721667834
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.742931744930945e-10,
+     "energy_range_mha": 2.35741026699543e-09,
+     "force_std_mev_per_ang": 8.741607240072416e-09,
+     "force_range_max_mev_per_ang": 4.7841410832916154e-08,
+     "roots_std_mev": [
+      1.1281012407267168e-09,
+      9.87718113372756e-10,
+      8.939894351731358e-10
+     ],
+     "roots_range_mev": [
+      2.954038791358471e-09,
+      2.6839188649319112e-09,
+      2.306478563696146e-09
+     ],
+     "dipole_std_debye": 1.605735081167338e-12,
+     "dipole_norm_range_debye": 4.882094728486663e-12,
+     "net_force_mean_mev_per_ang": 0.5266745117682454,
+     "net_force_max_mev_per_ang": 0.5266745458246962,
+     "net_torque_mean_mev": 2.002873622225415,
+     "net_torque_max_mev": 2.002873712309231
+    },
+    "model_minus_teacher": {
+     "energy_mha": -10.870810994134672,
+     "force_rmse_mev_per_ang": 7.318878347362453,
+     "roots_mev": [
+      0.7570509643502482,
+      -83.67464943705015,
+      -77.17820793546633
+     ],
+     "dipole_debye": 0.005657747454605196
+    }
+   }
+  },
+  {
+   "id": "qm9_000308",
+   "atoms": 12,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.1014028909801661,
+     "energy_range_mha": 0.4606872258009389,
+     "force_std_mev_per_ang": 7.808424713848432,
+     "force_range_max_mev_per_ang": 62.64191921965472,
+     "roots_std_mev": [
+      3.3843294964983555,
+      3.5061910961241702,
+      6.930525114231163
+     ],
+     "roots_range_mev": [
+      12.316480269495514,
+      13.709824209880935,
+      28.771609084267766
+     ],
+     "dipole_std_debye": 0.0019183401913490804,
+     "dipole_norm_range_debye": 0.00801225218201651,
+     "net_force_mean_mev_per_ang": 0.10073676460842572,
+     "net_force_max_mev_per_ang": 0.1727462517060759,
+     "net_torque_mean_mev": 39.485359197657765,
+     "net_torque_max_mev": 82.67760996994626
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.2633855447167633e-05,
+     "energy_range_mha": 6.617465987801552e-05,
+     "force_std_mev_per_ang": 0.01802748552305151,
+     "force_range_max_mev_per_ang": 0.12846669073111627,
+     "roots_std_mev": [
+      0.0009540699574114639,
+      0.027176792950533057,
+      0.02626333272108532
+     ],
+     "roots_range_mev": [
+      0.002888081827222777,
+      0.07326759038642194,
+      0.06501155212390586
+     ],
+     "dipole_std_debye": 9.782171000380837e-07,
+     "dipole_norm_range_debye": 4.08601588741675e-06,
+     "net_force_mean_mev_per_ang": 0.13238451476428154,
+     "net_force_max_mev_per_ang": 0.17052262832939408,
+     "net_torque_mean_mev": 54.224185217094146,
+     "net_torque_max_mev": 54.309642199553245
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00010611946811140603,
+     "energy_range_mha": 0.00025926355738192797,
+     "force_std_mev_per_ang": 0.023955445480766096,
+     "force_range_max_mev_per_ang": 0.2248278154930432,
+     "roots_std_mev": [
+      0.0015727685207089011,
+      0.06825238238467385,
+      0.06046558799047775
+     ],
+     "roots_range_mev": [
+      0.0047419248630831135,
+      0.15571633830677456,
+      0.1561360314990452
+     ],
+     "dipole_std_debye": 1.0677449639556324e-06,
+     "dipole_norm_range_debye": 2.9888913735121037e-06,
+     "net_force_mean_mev_per_ang": 0.13646799260901016,
+     "net_force_max_mev_per_ang": 0.21823504913605435,
+     "net_torque_mean_mev": 54.186491911097754,
+     "net_torque_max_mev": 54.26287306766415
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.09696858584166165,
+      "force_std_mev_per_ang": 7.756565861569246,
+      "roots_std_mev": [
+       3.4568550002935194,
+       3.451481571855002
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.07538793855374692,
+      "force_std_mev_per_ang": 5.357242212854591,
+      "roots_std_mev": [
+       2.26701447200382,
+       2.546517252156577
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05148811666990146,
+      "force_std_mev_per_ang": 3.6097103693545827,
+      "roots_std_mev": [
+       1.5999777913604838,
+       1.6884687787184667
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.0300151788133854,
+      "force_std_mev_per_ang": 2.2474345064456904,
+      "roots_std_mev": [
+       1.010970273699727,
+       1.070240612039596
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.02112755980327694,
+      "force_std_mev_per_ang": 1.630485307671448,
+      "roots_std_mev": [
+       0.7449999274496855,
+       0.7925480274891853
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0024471809945814907,
+     "energy_range_mha": 0.009669634921010584,
+     "force_std_mev_per_ang": 0.7709822772497984,
+     "force_range_max_mev_per_ang": 13.03152285789065,
+     "roots_std_mev": [
+      0.03508948218480202,
+      0.025299594149298683,
+      0.029239054095636385
+     ],
+     "roots_range_mev": [
+      0.14791771546060772,
+      0.10864700280762918,
+      0.11711211220608675
+     ],
+     "dipole_std_debye": 5.052544721495132e-05,
+     "dipole_norm_range_debye": 0.00011349199025900703,
+     "net_force_mean_mev_per_ang": 6.117063110757979,
+     "net_force_max_mev_per_ang": 13.522718420301109,
+     "net_torque_mean_mev": 2.6305434726779304,
+     "net_torque_max_mev": 4.403787309572463
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.1346762004318837e-10,
+     "energy_range_mha": 2.3283064365386963e-10,
+     "force_std_mev_per_ang": 1.2806809437258019e-08,
+     "force_range_max_mev_per_ang": 1.0285327078918272e-07,
+     "roots_std_mev": [
+      7.476688156953827e-11,
+      5.197196966391504e-09,
+      2.6377719712185363e-09
+     ],
+     "roots_range_mev": [
+      2.0736479200422764e-10,
+      1.5870682545937598e-08,
+      8.163624443113804e-09
+     ],
+     "dipole_std_debye": 1.6051357553479843e-12,
+     "dipole_norm_range_debye": 4.487965554744733e-12,
+     "net_force_mean_mev_per_ang": 5.46140306197687,
+     "net_force_max_mev_per_ang": 5.461403098615307,
+     "net_torque_mean_mev": 2.4316287505298524,
+     "net_torque_max_mev": 2.431628828354048
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 2.52382403573473e-10,
+     "energy_range_mha": 7.566995918750763e-10,
+     "force_std_mev_per_ang": 1.4084756131233304e-08,
+     "force_range_max_mev_per_ang": 1.1445388281572377e-07,
+     "roots_std_mev": [
+      3.646892304268643e-10,
+      5.039602896670383e-09,
+      6.439857202358107e-09
+     ],
+     "roots_range_mev": [
+      9.431460057385266e-10,
+      1.4220859156921506e-08,
+      1.7689671949483454e-08
+     ],
+     "dipole_std_debye": 1.645173905149005e-12,
+     "dipole_norm_range_debye": 5.758948873335612e-12,
+     "net_force_mean_mev_per_ang": 5.46140306787763,
+     "net_force_max_mev_per_ang": 5.461403107469492,
+     "net_torque_mean_mev": 2.4316287096101936,
+     "net_torque_max_mev": 2.4316287639345986
+    },
+    "model_minus_teacher": {
+     "energy_mha": -10.447347491037817,
+     "force_rmse_mev_per_ang": 10.707550654356465,
+     "roots_mev": [
+      -35.59834230449375,
+      -1.5792773468359889,
+      3.8200295408202023
+     ],
+     "dipole_debye": 0.013184005981452978
+    }
+   }
+  },
+  {
+   "id": "qm9_000350",
+   "atoms": 9,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.11897278505071585,
+     "energy_range_mha": 0.5054290146799758,
+     "force_std_mev_per_ang": 6.890020762508102,
+     "force_range_max_mev_per_ang": 48.379367957072134,
+     "roots_std_mev": [
+      3.67998874562308,
+      1.9980111898985844,
+      2.1863388264315113
+     ],
+     "roots_range_mev": [
+      16.34356341752482,
+      7.646884461470108,
+      10.101425602426389
+     ],
+     "dipole_std_debye": 0.002028371962794533,
+     "dipole_norm_range_debye": 0.012838520176329027,
+     "net_force_mean_mev_per_ang": 0.09786947708128939,
+     "net_force_max_mev_per_ang": 0.2156966682364621,
+     "net_torque_mean_mev": 22.654360178493995,
+     "net_torque_max_mev": 45.5780739601778
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 8.238851351053907e-06,
+     "energy_range_mha": 2.1374260541051626e-05,
+     "force_std_mev_per_ang": 0.018417842997199275,
+     "force_range_max_mev_per_ang": 0.1090161421952871,
+     "roots_std_mev": [
+      0.001112023568455689,
+      0.0009457877589274396,
+      0.0012300797216509426
+     ],
+     "roots_range_mev": [
+      0.0031630416106054327,
+      0.00246790989604051,
+      0.00370382847449946
+     ],
+     "dipole_std_debye": 4.5234713380749093e-07,
+     "dipole_norm_range_debye": 1.8531987970860087e-06,
+     "net_force_mean_mev_per_ang": 0.08366491422911015,
+     "net_force_max_mev_per_ang": 0.10853370188119969,
+     "net_torque_mean_mev": 5.163006871116768,
+     "net_torque_max_mev": 5.236245035994671
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 4.262862602902003e-05,
+     "energy_range_mha": 0.00011057895608246326,
+     "force_std_mev_per_ang": 0.01951148685421563,
+     "force_range_max_mev_per_ang": 0.10123898186401448,
+     "roots_std_mev": [
+      0.0016088824887725839,
+      0.0013030070538332303,
+      0.0005189883899763207
+     ],
+     "roots_range_mev": [
+      0.003756940037419554,
+      0.0036511928346953937,
+      0.0016258713376373635
+     ],
+     "dipole_std_debye": 4.854157753459114e-07,
+     "dipole_norm_range_debye": 2.138332943601995e-06,
+     "net_force_mean_mev_per_ang": 0.07266198012318217,
+     "net_force_max_mev_per_ang": 0.08870915470876849,
+     "net_torque_mean_mev": 5.113201608982395,
+     "net_torque_max_mev": 5.18135038921089
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.10153828100330332,
+      "force_std_mev_per_ang": 6.859048721660583,
+      "roots_std_mev": [
+       3.7949613494446734,
+       1.9004459398538722
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.07598414965753213,
+      "force_std_mev_per_ang": 4.7955342631191415,
+      "roots_std_mev": [
+       2.64386502933406,
+       1.3181336722685733
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.04325545638762962,
+      "force_std_mev_per_ang": 3.148677410005674,
+      "roots_std_mev": [
+       1.9144167818166982,
+       0.994671710352594
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.031117846193839383,
+      "force_std_mev_per_ang": 2.1083697128082535,
+      "roots_std_mev": [
+       1.1112958996160134,
+       0.5986383088573133
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.022512751782800548,
+      "force_std_mev_per_ang": 1.4467720774945798,
+      "roots_std_mev": [
+       0.7411972168306911,
+       0.42069344123047553
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0008006534359732485,
+     "energy_range_mha": 0.0032470746082253754,
+     "force_std_mev_per_ang": 0.17184228710199367,
+     "force_range_max_mev_per_ang": 1.2955038208319252,
+     "roots_std_mev": [
+      0.01706500587964314,
+      0.008425841997989097,
+      0.007752394450452093
+     ],
+     "roots_range_mev": [
+      0.06221089283008041,
+      0.030301998920549522,
+      0.038421721591475944
+     ],
+     "dipole_std_debye": 1.5451712416485e-05,
+     "dipole_norm_range_debye": 0.00010032542735860517,
+     "net_force_mean_mev_per_ang": 2.68865522419468,
+     "net_force_max_mev_per_ang": 4.098000274029813,
+     "net_torque_mean_mev": 1.7769721780010064,
+     "net_torque_max_mev": 3.4646251631568177
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.1346762004318837e-10,
+     "energy_range_mha": 2.9103830456733704e-10,
+     "force_std_mev_per_ang": 2.1004173664882747e-08,
+     "force_range_max_mev_per_ang": 1.3610247151518706e-07,
+     "roots_std_mev": [
+      6.573954539198266e-11,
+      5.92178139486532e-11,
+      7.30636215990709e-11
+     ],
+     "roots_range_mev": [
+      1.7644197214394808e-10,
+      1.673470251262188e-10,
+      2.0554580260068178e-10
+     ],
+     "dipole_std_debye": 1.1361618939502904e-12,
+     "dipole_norm_range_debye": 1.7701395904623496e-12,
+     "net_force_mean_mev_per_ang": 3.1296065061514566,
+     "net_force_max_mev_per_ang": 3.1296065902716426,
+     "net_torque_mean_mev": 1.8547267371054503,
+     "net_torque_max_mev": 1.8547267911611414
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 6.263750163984767e-10,
+     "energy_range_mha": 1.6298145055770874e-09,
+     "force_std_mev_per_ang": 1.707665424609662e-08,
+     "force_range_max_mev_per_ang": 1.6633731547699426e-07,
+     "roots_std_mev": [
+      1.1746074602133452e-09,
+      4.656934382566232e-10,
+      1.3958832713796884e-10
+     ],
+     "roots_range_mev": [
+      3.575223672669381e-09,
+      1.1932570487260818e-09,
+      3.610693966038525e-10
+     ],
+     "dipole_std_debye": 1.3506915461029969e-12,
+     "dipole_norm_range_debye": 5.774936084890214e-12,
+     "net_force_mean_mev_per_ang": 3.1296064588703625,
+     "net_force_max_mev_per_ang": 3.1296065041739634,
+     "net_torque_mean_mev": 1.8547266273301806,
+     "net_torque_max_mev": 1.8547266779031164
+    },
+    "model_minus_teacher": {
+     "energy_mha": -10.891183468970667,
+     "force_rmse_mev_per_ang": 13.403309758898349,
+     "roots_mev": [
+      -32.7433835647858,
+      -20.54650579327743,
+      -60.920125105730044
+     ],
+     "dipole_debye": 0.0024574927604944985
+    }
+   }
+  },
+  {
+   "id": "qm9_000425",
+   "atoms": 13,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.07587968996440031,
+     "energy_range_mha": 0.3170502455323003,
+     "force_std_mev_per_ang": 6.8132038330983535,
+     "force_range_max_mev_per_ang": 50.29030807839817,
+     "roots_std_mev": [
+      4.301200159770681,
+      15.6347850533445,
+      3.996006027481287
+     ],
+     "roots_range_mev": [
+      18.494659112552654,
+      51.492639444379165,
+      14.821195229274963
+     ],
+     "dipole_std_debye": 0.003494418752518093,
+     "dipole_norm_range_debye": 0.01385695850025126,
+     "net_force_mean_mev_per_ang": 0.10590243627437246,
+     "net_force_max_mev_per_ang": 0.22188068629137334,
+     "net_torque_mean_mev": 43.63969803504424,
+     "net_torque_max_mev": 84.41368740055657
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.739749416386024e-05,
+     "energy_range_mha": 7.559015648439527e-05,
+     "force_std_mev_per_ang": 0.017385841497504502,
+     "force_range_max_mev_per_ang": 0.2007695278340762,
+     "roots_std_mev": [
+      0.00013427726299134314,
+      0.061447066174935144,
+      0.03139945940128375
+     ],
+     "roots_range_mev": [
+      0.0003808202709478792,
+      0.18421505267178873,
+      0.0904427213508825
+     ],
+     "dipole_std_debye": 8.778899323099444e-07,
+     "dipole_norm_range_debye": 4.201045749496757e-06,
+     "net_force_mean_mev_per_ang": 0.11632982315404161,
+     "net_force_max_mev_per_ang": 0.2123970665411069,
+     "net_torque_mean_mev": 67.59043546980635,
+     "net_torque_max_mev": 67.61362175849291
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 9.403166303405971e-05,
+     "energy_range_mha": 0.0002724793157540262,
+     "force_std_mev_per_ang": 0.012645862829453047,
+     "force_range_max_mev_per_ang": 0.09176661458783997,
+     "roots_std_mev": [
+      0.0009020038837739242,
+      0.06598169951087399,
+      0.02787852747487829
+     ],
+     "roots_range_mev": [
+      0.0026624661404639482,
+      0.17318649738263048,
+      0.08271858866100956
+     ],
+     "dipole_std_debye": 1.6148414594404492e-06,
+     "dipole_norm_range_debye": 4.943160912596056e-06,
+     "net_force_mean_mev_per_ang": 0.11420141798184494,
+     "net_force_max_mev_per_ang": 0.1566138718152049,
+     "net_torque_mean_mev": 67.59778746971948,
+     "net_torque_max_mev": 67.65184988354929
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.061995341162419434,
+      "force_std_mev_per_ang": 6.9072958679863605,
+      "roots_std_mev": [
+       3.109014336503622,
+       16.11192507683184
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.0443537284697759,
+      "force_std_mev_per_ang": 4.794017161833964,
+      "roots_std_mev": [
+       2.4309117258785156,
+       11.4250498987646
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.02862335527128784,
+      "force_std_mev_per_ang": 3.1452501654196836,
+      "roots_std_mev": [
+       1.4392082262861572,
+       6.832280676913471
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.018432351448976668,
+      "force_std_mev_per_ang": 2.0099940178619433,
+      "roots_std_mev": [
+       0.9231309586169432,
+       4.349007907191069
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.013015075172197028,
+      "force_std_mev_per_ang": 1.4311676009104835,
+      "roots_std_mev": [
+       0.7489391809959154,
+       3.203813418316739
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.003992454751059177,
+     "energy_range_mha": 0.016142273729201406,
+     "force_std_mev_per_ang": 0.42630678807162115,
+     "force_range_max_mev_per_ang": 5.531357578294887,
+     "roots_std_mev": [
+      0.03328276432494704,
+      0.0315563366239797,
+      0.02203253632538497
+     ],
+     "roots_range_mev": [
+      0.14480972109504364,
+      0.1158279340925219,
+      0.09637500621101935
+     ],
+     "dipole_std_debye": 4.140440302670026e-05,
+     "dipole_norm_range_debye": 0.00014355471400495645,
+     "net_force_mean_mev_per_ang": 3.6737472022625566,
+     "net_force_max_mev_per_ang": 6.563450912885695,
+     "net_torque_mean_mev": 2.461008373839349,
+     "net_torque_max_mev": 5.654698453532674
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.6463612699567982e-10,
+     "energy_range_mha": 4.656612873077393e-10,
+     "force_std_mev_per_ang": 1.0748588546503117e-08,
+     "force_range_max_mev_per_ang": 8.371814801122479e-08,
+     "roots_std_mev": [
+      8.206848006178603e-11,
+      3.3214516643874796e-09,
+      1.976581883388446e-09
+     ],
+     "roots_range_mev": [
+      2.191882231272757e-10,
+      9.988070814870298e-09,
+      5.235051503404975e-09
+     ],
+     "dipole_std_debye": 2.0912622171754047e-12,
+     "dipole_norm_range_debye": 1.9531043449205754e-12,
+     "net_force_mean_mev_per_ang": 3.0966867767664845,
+     "net_force_max_mev_per_ang": 3.096686834589723,
+     "net_torque_mean_mev": 2.0040739509838987,
+     "net_torque_max_mev": 2.004074055020545
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 3.80804465007878e-10,
+     "energy_range_mha": 8.731149137020111e-10,
+     "force_std_mev_per_ang": 1.1799869168693786e-08,
+     "force_range_max_mev_per_ang": 1.357370963406268e-07,
+     "roots_std_mev": [
+      6.978188411088471e-10,
+      8.962165212295955e-09,
+      4.066751469972405e-09
+     ],
+     "roots_range_mev": [
+      1.7907950677908957e-09,
+      2.494653017492965e-08,
+      1.1919837561435997e-08
+     ],
+     "dipole_std_debye": 1.7273654078395294e-12,
+     "dipole_norm_range_debye": 2.928324249751313e-12,
+     "net_force_mean_mev_per_ang": 3.0966868285642484,
+     "net_force_max_mev_per_ang": 3.0966868757027854,
+     "net_torque_mean_mev": 2.0040738988537288,
+     "net_torque_max_mev": 2.0040739400879812
+    },
+    "model_minus_teacher": {
+     "energy_mha": -12.742373686023711,
+     "force_rmse_mev_per_ang": 10.205744724233051,
+     "roots_mev": [
+      -24.98127868517318,
+      1.4686256262354747,
+      -10.598321637146777
+     ],
+     "dipole_debye": 0.00640816721308321
+    }
+   }
+  },
+  {
+   "id": "qm9_000568",
+   "atoms": 16,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.11087033976265125,
+     "energy_range_mha": 0.4035183207015507,
+     "force_std_mev_per_ang": 6.323974016774887,
+     "force_range_max_mev_per_ang": 47.040506770101956,
+     "roots_std_mev": [
+      3.865312706641562,
+      4.958550939660072,
+      2.9628780789581093
+     ],
+     "roots_range_mev": [
+      16.31140084452636,
+      19.649920425741584,
+      12.241243260441479
+     ],
+     "dipole_std_debye": 0.0029489631591820054,
+     "dipole_norm_range_debye": 0.011176808152539186,
+     "net_force_mean_mev_per_ang": 0.07669689487988605,
+     "net_force_max_mev_per_ang": 0.1637069938424062,
+     "net_torque_mean_mev": 39.675822199342726,
+     "net_torque_max_mev": 67.2869874407133
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.5321882005842274e-05,
+     "energy_range_mha": 6.637710612267256e-05,
+     "force_std_mev_per_ang": 0.01305622454136607,
+     "force_range_max_mev_per_ang": 0.12705046256223795,
+     "roots_std_mev": [
+      0.003987693811705029,
+      0.008362753069106055,
+      0.005478588394350507
+     ],
+     "roots_range_mev": [
+      0.011139803826154093,
+      0.025573581870048656,
+      0.015106183876923751
+     ],
+     "dipole_std_debye": 7.189930606268796e-07,
+     "dipole_norm_range_debye": 1.029925754902905e-06,
+     "net_force_mean_mev_per_ang": 0.08911587239319471,
+     "net_force_max_mev_per_ang": 0.1637069938424062,
+     "net_torque_mean_mev": 10.090367730663296,
+     "net_torque_max_mev": 10.208293093769333
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.0001260764049337992,
+     "energy_range_mha": 0.00034331303322687745,
+     "force_std_mev_per_ang": 0.012114916312321013,
+     "force_range_max_mev_per_ang": 0.11162689099268164,
+     "roots_std_mev": [
+      0.00557451363700459,
+      0.053998529866188624,
+      0.012102289785110397
+     ],
+     "roots_range_mev": [
+      0.016237495170571492,
+      0.14700142170113395,
+      0.036363925615660264
+     ],
+     "dipole_std_debye": 1.3459292399779643e-06,
+     "dipole_norm_range_debye": 3.382939602447621e-06,
+     "net_force_mean_mev_per_ang": 0.12033041547934206,
+     "net_force_max_mev_per_ang": 0.1637069938424062,
+     "net_torque_mean_mev": 10.076499855379197,
+     "net_torque_max_mev": 10.10876573385097
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.10461030303458675,
+      "force_std_mev_per_ang": 6.354205838163814,
+      "roots_std_mev": [
+       3.6404941181591557,
+       4.708406210769361
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.07450212929279972,
+      "force_std_mev_per_ang": 4.420237250356466,
+      "roots_std_mev": [
+       2.6991829955465687,
+       3.4584194831962223
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05083614731953083,
+      "force_std_mev_per_ang": 2.9284374483217537,
+      "roots_std_mev": [
+       1.752321810274571,
+       2.107090847082146
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.02885269844761333,
+      "force_std_mev_per_ang": 1.8572025972585444,
+      "roots_std_mev": [
+       1.0609907685891597,
+       1.3053609783451081
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.022391016013242584,
+      "force_std_mev_per_ang": 1.3273536224830293,
+      "roots_std_mev": [
+       0.7814314751326773,
+       1.0282472346208944
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.003448562231862154,
+     "energy_range_mha": 0.012713034870103002,
+     "force_std_mev_per_ang": 0.5238247417052088,
+     "force_range_max_mev_per_ang": 4.563023906169008,
+     "roots_std_mev": [
+      0.02190380410511219,
+      0.021786901667581866,
+      0.024953640629566017
+     ],
+     "roots_range_mev": [
+      0.07808929439397616,
+      0.10261178770269908,
+      0.0863399627214676
+     ],
+     "dipole_std_debye": 4.5704330568064155e-05,
+     "dipole_norm_range_debye": 0.00016759029556467908,
+     "net_force_mean_mev_per_ang": 4.201267216145885,
+     "net_force_max_mev_per_ang": 7.144689379902465,
+     "net_torque_mean_mev": 6.195034590375212,
+     "net_torque_max_mev": 14.947705818460905
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.041250292910165e-10,
+     "energy_range_mha": 2.9103830456733704e-10,
+     "force_std_mev_per_ang": 1.2153834834800214e-08,
+     "force_range_max_mev_per_ang": 1.1582415027078241e-07,
+     "roots_std_mev": [
+      6.230999909146943e-10,
+      8.672173865233056e-10,
+      1.2210411287326113e-09
+     ],
+     "roots_range_mev": [
+      1.7062120605260134e-09,
+      2.43198883254081e-09,
+      3.4269760362803936e-09
+     ],
+     "dipole_std_debye": 1.8465743518010456e-12,
+     "dipole_norm_range_debye": 5.227152044540162e-12,
+     "net_force_mean_mev_per_ang": 3.613440063350442,
+     "net_force_max_mev_per_ang": 3.613440111991886,
+     "net_torque_mean_mev": 8.607163161814618,
+     "net_torque_max_mev": 8.607163241660965
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.3188884943320384e-09,
+     "energy_range_mha": 3.2014213502407074e-09,
+     "force_std_mev_per_ang": 1.1122637778469672e-08,
+     "force_range_max_mev_per_ang": 6.933004215170513e-08,
+     "roots_std_mev": [
+      4.5504333328731305e-09,
+      2.3888984374904172e-08,
+      1.463028990159135e-08
+     ],
+     "roots_range_mev": [
+      1.3836142898071557e-08,
+      7.230664778035134e-08,
+      4.592766345012933e-08
+     ],
+     "dipole_std_debye": 2.427100594136287e-12,
+     "dipole_norm_range_debye": 2.1223023338734492e-12,
+     "net_force_mean_mev_per_ang": 3.613440055092636,
+     "net_force_max_mev_per_ang": 3.6134401162578276,
+     "net_torque_mean_mev": 8.607163133957084,
+     "net_torque_max_mev": 8.60716316589851
+    },
+    "model_minus_teacher": {
+     "energy_mha": -11.95179976775762,
+     "force_rmse_mev_per_ang": 8.674019449705817,
+     "roots_mev": [
+      7.237916499459232,
+      14.204268613078886,
+      -1.6510612756260832
+     ],
+     "dipole_debye": 0.011548482453342139
+    }
+   }
+  },
+  {
+   "id": "qm9_000587",
+   "atoms": 12,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.11367503772206314,
+     "energy_range_mha": 0.5546913174330257,
+     "force_std_mev_per_ang": 7.784705607827565,
+     "force_range_max_mev_per_ang": 68.48184088935737,
+     "roots_std_mev": [
+      3.165757854820356,
+      2.3768201881264823,
+      2.792525160474838
+     ],
+     "roots_range_mev": [
+      16.124712622450716,
+      12.173591145822684,
+      10.25432740649103
+     ],
+     "dipole_std_debye": 0.0021858707178005,
+     "dipole_norm_range_debye": 0.007691351600048968,
+     "net_force_mean_mev_per_ang": 0.08579122225466829,
+     "net_force_max_mev_per_ang": 0.18608519345875857,
+     "net_torque_mean_mev": 47.84200222893221,
+     "net_torque_max_mev": 85.26441711811324
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 8.384289309178367e-05,
+     "energy_range_mha": 0.0002443165867589414,
+     "force_std_mev_per_ang": 0.021056009729996057,
+     "force_range_max_mev_per_ang": 0.1785621471638592,
+     "roots_std_mev": [
+      0.0011433208830376757,
+      0.0003640892961303756,
+      0.0007113962891700988
+     ],
+     "roots_range_mev": [
+      0.0035432254226179793,
+      0.0010623694060996058,
+      0.0021664122759830207
+     ],
+     "dipole_std_debye": 1.6533065671049435e-06,
+     "dipole_norm_range_debye": 5.302297304776715e-06,
+     "net_force_mean_mev_per_ang": 0.07763669484899148,
+     "net_force_max_mev_per_ang": 0.12027247648260912,
+     "net_torque_mean_mev": 63.175277137054955,
+     "net_torque_max_mev": 63.31741705906606
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00020661782277039097,
+     "energy_range_mha": 0.0004877097671851516,
+     "force_std_mev_per_ang": 0.030686260629579735,
+     "force_range_max_mev_per_ang": 0.29600088262822055,
+     "roots_std_mev": [
+      0.009714355518283242,
+      0.0069686493009001585,
+      0.0031942566589190807
+     ],
+     "roots_range_mev": [
+      0.021917117190241697,
+      0.016014434472708672,
+      0.007835669648557086
+     ],
+     "dipole_std_debye": 1.78512156604823e-05,
+     "dipole_norm_range_debye": 2.781979823485159e-05,
+     "net_force_mean_mev_per_ang": 0.07638227156137598,
+     "net_force_max_mev_per_ang": 0.11547784568881625,
+     "net_torque_mean_mev": 63.17757572165285,
+     "net_torque_max_mev": 63.30463197129708
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.11125458593281018,
+      "force_std_mev_per_ang": 7.751424681732346,
+      "roots_std_mev": [
+       3.2661828090982814,
+       2.8616517949342963
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08076066964332823,
+      "force_std_mev_per_ang": 5.307606623600271,
+      "roots_std_mev": [
+       2.287653720845501,
+       1.7494521918073513
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05133480192080858,
+      "force_std_mev_per_ang": 3.606373539298788,
+      "roots_std_mev": [
+       1.596200920594148,
+       1.1657821767261696
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.029708664896679973,
+      "force_std_mev_per_ang": 2.329137257383883,
+      "roots_std_mev": [
+       0.9153361594081227,
+       0.6657120781289521
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.022154218812371052,
+      "force_std_mev_per_ang": 1.5989284149203629,
+      "roots_std_mev": [
+       0.6698279866603091,
+       0.5134596519000629
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0016263151895900018,
+     "energy_range_mha": 0.005587424384430051,
+     "force_std_mev_per_ang": 0.3494104987972579,
+     "force_range_max_mev_per_ang": 4.337334211158748,
+     "roots_std_mev": [
+      0.009755836225377495,
+      0.00886053334545165,
+      0.010489945674834316
+     ],
+     "roots_range_mev": [
+      0.040621473522151064,
+      0.03386500550095661,
+      0.04399562356866227
+     ],
+     "dipole_std_debye": 3.8180854531064436e-05,
+     "dipole_norm_range_debye": 9.375910957798439e-05,
+     "net_force_mean_mev_per_ang": 2.185793199866455,
+     "net_force_max_mev_per_ang": 5.031035212362957,
+     "net_torque_mean_mev": 3.29582602200367,
+     "net_torque_max_mev": 8.498556323628177
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.041250292910165e-10,
+     "energy_range_mha": 2.3283064365386963e-10,
+     "force_std_mev_per_ang": 1.0189230233587292e-08,
+     "force_range_max_mev_per_ang": 9.271411727240775e-08,
+     "roots_std_mev": [
+      1.6070851160366613e-10,
+      2.0624925604053583e-10,
+      2.2549269985912431e-10
+     ],
+     "roots_range_mev": [
+      3.8562575355172157e-10,
+      5.475158104673028e-10,
+      6.257323548197746e-10
+     ],
+     "dipole_std_debye": 1.6964086669775921e-12,
+     "dipole_norm_range_debye": 1.2003731342247193e-12,
+     "net_force_mean_mev_per_ang": 5.031035205213816,
+     "net_force_max_mev_per_ang": 5.031035262990505,
+     "net_torque_mean_mev": 3.789166378333081,
+     "net_torque_max_mev": 3.789166424062383
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.58260633511091e-09,
+     "energy_range_mha": 2.0139850676059723e-08,
+     "force_std_mev_per_ang": 8.843240911056576e-07,
+     "force_range_max_mev_per_ang": 1.0949929105663614e-05,
+     "roots_std_mev": [
+      1.3106982034613431e-08,
+      5.514890567202249e-09,
+      3.6942174604276585e-09
+     ],
+     "roots_range_mev": [
+      3.346031007822603e-08,
+      1.577518560225144e-08,
+      1.1272277333773673e-08
+     ],
+     "dipole_std_debye": 1.379857350929483e-11,
+     "dipole_norm_range_debye": 3.518563218563031e-11,
+     "net_force_mean_mev_per_ang": 5.031033699400583,
+     "net_force_max_mev_per_ang": 5.031035283160843,
+     "net_torque_mean_mev": 3.789164231768358,
+     "net_torque_max_mev": 3.78916661399421
+    },
+    "model_minus_teacher": {
+     "energy_mha": -11.620855424723686,
+     "force_rmse_mev_per_ang": 12.464007485391125,
+     "roots_mev": [
+      -25.471812251351,
+      -76.4356815248844,
+      -52.54181178609358
+     ],
+     "dipole_debye": 0.013565593454070242
+    }
+   }
+  },
+  {
+   "id": "qm9_001107",
+   "atoms": 19,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.11435338597382312,
+     "energy_range_mha": 0.4483550061704591,
+     "force_std_mev_per_ang": 7.364771037105523,
+     "force_range_max_mev_per_ang": 68.31580005537435,
+     "roots_std_mev": [
+      3.362951517765424,
+      2.6171121228244085,
+      3.7743333001984993
+     ],
+     "roots_range_mev": [
+      14.291708545079928,
+      11.065519849011253,
+      14.183022624307341
+     ],
+     "dipole_std_debye": 0.0029373473954221155,
+     "dipole_norm_range_debye": 0.011131489320937327,
+     "net_force_mean_mev_per_ang": 0.12061454552190791,
+     "net_force_max_mev_per_ang": 0.21572913345814287,
+     "net_torque_mean_mev": 59.605466173172545,
+     "net_torque_max_mev": 120.1653765569579
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 8.501549549518293e-05,
+     "energy_range_mha": 0.00025896821171045303,
+     "force_std_mev_per_ang": 0.018279768717829874,
+     "force_range_max_mev_per_ang": 0.13158294300278328,
+     "roots_std_mev": [
+      0.09138166536379362,
+      0.0731601563844713,
+      0.05000094781379147
+     ],
+     "roots_range_mev": [
+      0.1930706427892801,
+      0.17476104096567724,
+      0.10905742638351512
+     ],
+     "dipole_std_debye": 3.63319151540442e-05,
+     "dipole_norm_range_debye": 9.231081357796711e-05,
+     "net_force_mean_mev_per_ang": 0.09591341685379669,
+     "net_force_max_mev_per_ang": 0.15195851006444208,
+     "net_torque_mean_mev": 34.61020315665103,
+     "net_torque_max_mev": 34.71775223337387
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.0001908255553901517,
+     "energy_range_mha": 0.0005560109275393188,
+     "force_std_mev_per_ang": 0.01615546350407311,
+     "force_range_max_mev_per_ang": 0.1329529323389096,
+     "roots_std_mev": [
+      0.07665448925433216,
+      0.06693517888544133,
+      0.048060305277426774
+     ],
+     "roots_range_mev": [
+      0.19572583858644066,
+      0.19237958946359868,
+      0.13345759976982663
+     ],
+     "dipole_std_debye": 2.9237022194208685e-05,
+     "dipole_norm_range_debye": 9.232360561850506e-05,
+     "net_force_mean_mev_per_ang": 0.12642132586777918,
+     "net_force_max_mev_per_ang": 0.2243088460810448,
+     "net_torque_mean_mev": 34.66357449625766,
+     "net_torque_max_mev": 34.71775223337387
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.11110160473203749,
+      "force_std_mev_per_ang": 7.203607728234016,
+      "roots_std_mev": [
+       3.317091535630555,
+       2.634155777870498
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08376671238494758,
+      "force_std_mev_per_ang": 4.957935318807142,
+      "roots_std_mev": [
+       2.5098657741407666,
+       1.9639872527629842
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.0510325357648629,
+      "force_std_mev_per_ang": 3.3639236927172127,
+      "roots_std_mev": [
+       1.7187964974769678,
+       1.2679825788698504
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.0313414410574656,
+      "force_std_mev_per_ang": 2.1563428044541473,
+      "roots_std_mev": [
+       0.951999746549187,
+       0.7920673485962046
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.02247257828508187,
+      "force_std_mev_per_ang": 1.478295797246723,
+      "roots_std_mev": [
+       0.674050764285086,
+       0.5622321163488625
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.00254654729935531,
+     "energy_range_mha": 0.0115767004317604,
+     "force_std_mev_per_ang": 0.3694872588299372,
+     "force_range_max_mev_per_ang": 4.307578339050863,
+     "roots_std_mev": [
+      0.02295049998613794,
+      0.060500751355487284,
+      0.04238916108095574
+     ],
+     "roots_range_mev": [
+      0.0939271469542291,
+      0.2534069207695211,
+      0.17357976287894417
+     ],
+     "dipole_std_debye": 8.702914349061522e-05,
+     "dipole_norm_range_debye": 0.0004325712922028657,
+     "net_force_mean_mev_per_ang": 2.8430597802413438,
+     "net_force_max_mev_per_ang": 6.172325175622154,
+     "net_torque_mean_mev": 6.887702132809245,
+     "net_torque_max_mev": 15.793331131435965
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.5618754393652475e-10,
+     "energy_range_mha": 4.656612873077393e-10,
+     "force_std_mev_per_ang": 1.750476451598664e-08,
+     "force_range_max_mev_per_ang": 1.4733774378328235e-07,
+     "roots_std_mev": [
+      1.278530632233073e-09,
+      4.552815562441119e-09,
+      2.357368441096434e-09
+     ],
+     "roots_range_mev": [
+      3.3778633223846555e-09,
+      1.3266799214761704e-08,
+      6.2300387071445584e-09
+     ],
+     "dipole_std_debye": 2.5281428641379043e-12,
+     "dipole_norm_range_debye": 1.5929479957321746e-12,
+     "net_force_mean_mev_per_ang": 1.1725397396281392,
+     "net_force_max_mev_per_ang": 1.1725397872881989,
+     "net_torque_mean_mev": 8.445599215540156,
+     "net_torque_max_mev": 8.445599351551781
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 6.10487097973325e-10,
+     "energy_range_mha": 1.6880221664905548e-09,
+     "force_std_mev_per_ang": 1.7813213996920814e-08,
+     "force_range_max_mev_per_ang": 1.5290981991711305e-07,
+     "roots_std_mev": [
+      1.7870084431340865e-08,
+      1.5259586344686005e-08,
+      2.3737908477949313e-08
+     ],
+     "roots_range_mev": [
+      5.283527571009472e-08,
+      3.4052391129080206e-08,
+      6.470327207352966e-08
+     ],
+     "dipole_std_debye": 4.21658798086613e-12,
+     "dipole_norm_range_debye": 1.3142154031697828e-11,
+     "net_force_mean_mev_per_ang": 1.1725397368610926,
+     "net_force_max_mev_per_ang": 1.1725397872881989,
+     "net_torque_mean_mev": 8.445599254896475,
+     "net_torque_max_mev": 8.44559933261942
+    },
+    "model_minus_teacher": {
+     "energy_mha": -12.562040515604167,
+     "force_rmse_mev_per_ang": 8.960502529252313,
+     "roots_mev": [
+      9.481834931583842,
+      2.329218444489002,
+      4.501125452674795
+     ],
+     "dipole_debye": 0.014665493872832436
+    }
+   }
+  },
+  {
+   "id": "qm9_001395",
+   "atoms": 14,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.17199779658577238,
+     "energy_range_mha": 0.5755898186471313,
+     "force_std_mev_per_ang": 6.073264203717952,
+     "force_range_max_mev_per_ang": 45.42853436853554,
+     "roots_std_mev": [
+      2.490403807391889,
+      1.53518364852548,
+      2.3856075887516464
+     ],
+     "roots_range_mev": [
+      8.889025634611244,
+      7.19402807872757,
+      9.739149104567332
+     ],
+     "dipole_std_debye": 0.002106385706862424,
+     "dipole_norm_range_debye": 0.008988753320899434,
+     "net_force_mean_mev_per_ang": 0.08101899019772843,
+     "net_force_max_mev_per_ang": 0.1982369152505963,
+     "net_torque_mean_mev": 35.23989386331554,
+     "net_torque_max_mev": 102.4455367728986
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.6486554051628717e-05,
+     "energy_range_mha": 7.852568523958325e-05,
+     "force_std_mev_per_ang": 0.02692334669458926,
+     "force_range_max_mev_per_ang": 0.31079249478830206,
+     "roots_std_mev": [
+      0.011580716139601795,
+      0.008204190736557088,
+      0.00533835834843644
+     ],
+     "roots_range_mev": [
+      0.029773211915198772,
+      0.02104181105551106,
+      0.013684495261259144
+     ],
+     "dipole_std_debye": 4.1410554703958797e-05,
+     "dipole_norm_range_debye": 0.00018097232396474539,
+     "net_force_mean_mev_per_ang": 0.0703496270631175,
+     "net_force_max_mev_per_ang": 0.08670019701352558,
+     "net_torque_mean_mev": 44.121873135008684,
+     "net_torque_max_mev": 44.20328450201906
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00015712587376790315,
+     "energy_range_mha": 0.0004191754851490259,
+     "force_std_mev_per_ang": 0.022807398221837114,
+     "force_range_max_mev_per_ang": 0.31354777474174966,
+     "roots_std_mev": [
+      0.0007674333238355739,
+      0.0008570480817395081,
+      0.0009460889990398017
+     ],
+     "roots_range_mev": [
+      0.00233032649703091,
+      0.0026526675646891817,
+      0.00289726805567625
+     ],
+     "dipole_std_debye": 1.4157577612523826e-06,
+     "dipole_norm_range_debye": 4.091129151895245e-06,
+     "net_force_mean_mev_per_ang": 0.09382407720906805,
+     "net_force_max_mev_per_ang": 0.14214152955467116,
+     "net_torque_mean_mev": 44.131927738589006,
+     "net_torque_max_mev": 44.19551760302873
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.16714800961957244,
+      "force_std_mev_per_ang": 5.944236542285171,
+      "roots_std_mev": [
+       2.4427283195899028,
+       1.4276697388669366
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.12365455191123657,
+      "force_std_mev_per_ang": 4.207848505191022,
+      "roots_std_mev": [
+       1.6831059539882305,
+       1.0510795224139626
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.08074483411452274,
+      "force_std_mev_per_ang": 2.762205285622465,
+      "roots_std_mev": [
+       1.1306889079154832,
+       0.6676317275892634
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.053071743890051655,
+      "force_std_mev_per_ang": 1.7577868503178988,
+      "roots_std_mev": [
+       0.8323791508839616,
+       0.426462810906365
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03779241809016114,
+      "force_std_mev_per_ang": 1.2465376403321156,
+      "roots_std_mev": [
+       0.5302631967033874,
+       0.29876914888629735
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.001150648684963878,
+     "energy_range_mha": 0.005275311763398349,
+     "force_std_mev_per_ang": 0.17324941386818304,
+     "force_range_max_mev_per_ang": 1.3097072401802554,
+     "roots_std_mev": [
+      0.011250573248199081,
+      0.018716462106297543,
+      0.03545596548455744
+     ],
+     "roots_range_mev": [
+      0.049419402346757124,
+      0.07422727198627399,
+      0.13870318476801913
+     ],
+     "dipole_std_debye": 2.4848215725967905e-05,
+     "dipole_norm_range_debye": 9.994519839207072e-05,
+     "net_force_mean_mev_per_ang": 1.2950406009380269,
+     "net_force_max_mev_per_ang": 2.6268980792776566,
+     "net_torque_mean_mev": 2.5641307757684255,
+     "net_torque_max_mev": 5.4383243932996495
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.377444663806729e-10,
+     "energy_range_mha": 3.4924596548080444e-10,
+     "force_std_mev_per_ang": 1.2098116372764889e-08,
+     "force_range_max_mev_per_ang": 8.220956715376815e-08,
+     "roots_std_mev": [
+      1.7911781785909585e-10,
+      1.698370252340067e-10,
+      1.824696624321888e-10
+     ],
+     "roots_range_mev": [
+      5.411493475548923e-10,
+      4.6293280320242047e-10,
+      4.984030965715647e-10
+     ],
+     "dipole_std_debye": 1.899356249499864e-12,
+     "dipole_norm_range_debye": 8.526512829121202e-12,
+     "net_force_mean_mev_per_ang": 0.5663778216276528,
+     "net_force_max_mev_per_ang": 0.5663778451367296,
+     "net_torque_mean_mev": 2.593990989304796,
+     "net_torque_max_mev": 2.5939910707964557
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 8.252360205374324e-10,
+     "energy_range_mha": 2.5029294192790985e-09,
+     "force_std_mev_per_ang": 1.8635114851370664e-08,
+     "force_range_max_mev_per_ang": 2.057979315850389e-07,
+     "roots_std_mev": [
+      1.0027891602365137e-09,
+      8.202749808004458e-10,
+      7.215744339651425e-10
+     ],
+     "roots_range_mev": [
+      2.9085640562698245e-09,
+      2.241904439870268e-09,
+      2.0099832909181714e-09
+     ],
+     "dipole_std_debye": 2.8396981070331256e-12,
+     "dipole_norm_range_debye": 7.598810469744421e-12,
+     "net_force_mean_mev_per_ang": 0.5663777710410889,
+     "net_force_max_mev_per_ang": 0.5663778304086738,
+     "net_torque_mean_mev": 2.593991007449415,
+     "net_torque_max_mev": 2.593991141044281
+    },
+    "model_minus_teacher": {
+     "energy_mha": -14.687873497393866,
+     "force_rmse_mev_per_ang": 10.539084851619377,
+     "roots_mev": [
+      -7.6824926006498355,
+      -81.13270402531877,
+      -64.96563791120181
+     ],
+     "dipole_debye": 0.006607390910862359
+    }
+   }
+  },
+  {
+   "id": "qm9_001761",
+   "atoms": 16,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.10574927871080113,
+     "energy_range_mha": 0.38891371188219637,
+     "force_std_mev_per_ang": 7.562914981201844,
+     "force_range_max_mev_per_ang": 71.99712481374695,
+     "roots_std_mev": [
+      1.7101726765928023,
+      1.4003802400532699,
+      2.521779118395844
+     ],
+     "roots_range_mev": [
+      7.994432334927296,
+      6.085428391309506,
+      8.646903926700361
+     ],
+     "dipole_std_debye": 0.0031135588564362177,
+     "dipole_norm_range_debye": 0.014582837076567934,
+     "net_force_mean_mev_per_ang": 0.08579935412395119,
+     "net_force_max_mev_per_ang": 0.16520459388098685,
+     "net_torque_mean_mev": 46.61099285721306,
+     "net_torque_max_mev": 95.0087947852081
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.3699747514174188e-05,
+     "energy_range_mha": 6.814178777858615e-05,
+     "force_std_mev_per_ang": 0.013481898693068067,
+     "force_range_max_mev_per_ang": 0.08399689318719084,
+     "roots_std_mev": [
+      0.0010241427286465886,
+      0.001781044407887307,
+      0.002703106371564018
+     ],
+     "roots_range_mev": [
+      0.003018565373167803,
+      0.005477923340549751,
+      0.007670140256777813
+     ],
+     "dipole_std_debye": 1.104021681228609e-06,
+     "dipole_norm_range_debye": 2.710657223126134e-06,
+     "net_force_mean_mev_per_ang": 0.11560897868300198,
+     "net_force_max_mev_per_ang": 0.16520459388098685,
+     "net_torque_mean_mev": 25.75575507532475,
+     "net_torque_max_mev": 25.897089285779927
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.0001576269450910082,
+     "energy_range_mha": 0.0004915386671200395,
+     "force_std_mev_per_ang": 0.01218512729947757,
+     "force_range_max_mev_per_ang": 0.0836833827146819,
+     "roots_std_mev": [
+      0.0020718852321494215,
+      0.003073854963327481,
+      0.0036727840053100156
+     ],
+     "roots_range_mev": [
+      0.005847871538207983,
+      0.008621370620858215,
+      0.008843470683132182
+     ],
+     "dipole_std_debye": 1.8411624812758712e-06,
+     "dipole_norm_range_debye": 5.4275463128306e-06,
+     "net_force_mean_mev_per_ang": 0.12754484934657076,
+     "net_force_max_mev_per_ang": 0.1849351837627614,
+     "net_torque_mean_mev": 25.808986056632772,
+     "net_torque_max_mev": 25.897089285779927
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.11548814175064598,
+      "force_std_mev_per_ang": 7.641945169077678,
+      "roots_std_mev": [
+       1.4671128293805018,
+       1.4478916199793384
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.0725722996790485,
+      "force_std_mev_per_ang": 5.313688871061278,
+      "roots_std_mev": [
+       0.9579858131555912,
+       1.0612872123637378
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.0517910896832318,
+      "force_std_mev_per_ang": 3.5422112964341066,
+      "roots_std_mev": [
+       0.6871935156422029,
+       0.6478613202973271
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.030603921483162926,
+      "force_std_mev_per_ang": 2.2265684363052936,
+      "roots_std_mev": [
+       0.4020019967989966,
+       0.3887409929627068
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.023105487895287297,
+      "force_std_mev_per_ang": 1.5899960780534388,
+      "roots_std_mev": [
+       0.2923611108453428,
+       0.30031105839084116
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0012075460889715238,
+     "energy_range_mha": 0.005772093601990491,
+     "force_std_mev_per_ang": 0.19407897171237562,
+     "force_range_max_mev_per_ang": 1.590866918316145,
+     "roots_std_mev": [
+      0.008087271617887472,
+      0.005684491426048705,
+      0.0056261783575658085
+     ],
+     "roots_range_mev": [
+      0.03126080311176338,
+      0.02900472876990534,
+      0.020673591601735097
+     ],
+     "dipole_std_debye": 9.144442369922235e-05,
+     "dipole_norm_range_debye": 0.00028970704216568777,
+     "net_force_mean_mev_per_ang": 2.304095405759835,
+     "net_force_max_mev_per_ang": 4.0890994157959275,
+     "net_torque_mean_mev": 3.513143220094981,
+     "net_torque_max_mev": 5.643147021579309
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.192902071163943e-10,
+     "energy_range_mha": 3.4924596548080444e-10,
+     "force_std_mev_per_ang": 1.4124176546690428e-08,
+     "force_range_max_mev_per_ang": 1.5747694703804882e-07,
+     "roots_std_mev": [
+      3.068304086514777e-10,
+      1.9971642180178124e-10,
+      3.326694913301145e-10
+     ],
+     "roots_range_mev": [
+      7.767084753140807e-10,
+      5.720721674151719e-10,
+      9.276845958083868e-10
+     ],
+     "dipole_std_debye": 2.9580007151944178e-12,
+     "dipole_norm_range_debye": 7.1027628223419015e-12,
+     "net_force_mean_mev_per_ang": 3.3838663840566996,
+     "net_force_max_mev_per_ang": 3.383866480172451,
+     "net_torque_mean_mev": 4.835716389752499,
+     "net_torque_max_mev": 4.835716494052159
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 3.5310515407712897e-10,
+     "energy_range_mha": 8.149072527885437e-10,
+     "force_std_mev_per_ang": 1.7175157201422936e-08,
+     "force_range_max_mev_per_ang": 1.6725077500723273e-07,
+     "roots_std_mev": [
+      2.1144523864923985e-09,
+      1.6682080642190988e-09,
+      1.7725815146024824e-09
+     ],
+     "roots_range_mev": [
+      6.465597834903747e-09,
+      5.104084266349673e-09,
+      4.917637852486223e-09
+     ],
+     "dipole_std_debye": 2.0715960573711574e-12,
+     "dipole_norm_range_debye": 6.651568185134238e-12,
+     "net_force_mean_mev_per_ang": 3.3838663487765404,
+     "net_force_max_mev_per_ang": 3.3838664163673524,
+     "net_torque_mean_mev": 4.835716480010663,
+     "net_torque_max_mev": 4.835716581629046
+    },
+    "model_minus_teacher": {
+     "energy_mha": -14.263602267476472,
+     "force_rmse_mev_per_ang": 10.863779684030037,
+     "roots_mev": [
+      -20.678278994992937,
+      -66.31738657572518,
+      -51.577766800367584
+     ],
+     "dipole_debye": 0.013917344853200043
+    }
+   }
+  },
+  {
+   "id": "qm9_002222",
+   "atoms": 17,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.10873319596752332,
+     "energy_range_mha": 0.4770485867629759,
+     "force_std_mev_per_ang": 9.277850345635072,
+     "force_range_max_mev_per_ang": 110.10341565933754,
+     "roots_std_mev": [
+      3.8465246537150026,
+      10.625273647474934,
+      4.305489497629107
+     ],
+     "roots_range_mev": [
+      15.28469181283981,
+      42.245887827520164,
+      17.754702891069428
+     ],
+     "dipole_std_debye": 0.0032350521039774586,
+     "dipole_norm_range_debye": 0.012535164848941127,
+     "net_force_mean_mev_per_ang": 0.0741689316312966,
+     "net_force_max_mev_per_ang": 0.16101984525909993,
+     "net_torque_mean_mev": 52.92958426496751,
+     "net_torque_max_mev": 91.81148128901702
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.9005275906680204e-05,
+     "energy_range_mha": 8.678843732923269e-05,
+     "force_std_mev_per_ang": 0.013496013508010154,
+     "force_range_max_mev_per_ang": 0.14540858731572825,
+     "roots_std_mev": [
+      0.006392424977804169,
+      0.04815889733862858,
+      0.021247170210671767
+     ],
+     "roots_range_mev": [
+      0.01544024476697814,
+      0.12639671983015432,
+      0.06646582495159237
+     ],
+     "dipole_std_debye": 1.046336987650373e-06,
+     "dipole_norm_range_debye": 3.4578986163325e-06,
+     "net_force_mean_mev_per_ang": 0.10021682821342326,
+     "net_force_max_mev_per_ang": 0.16185463031886008,
+     "net_torque_mean_mev": 64.29079553348754,
+     "net_torque_max_mev": 64.3801867572928
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 9.752990747095174e-05,
+     "energy_range_mha": 0.00026968878228217363,
+     "force_std_mev_per_ang": 0.01270533004140174,
+     "force_range_max_mev_per_ang": 0.1080167771957008,
+     "roots_std_mev": [
+      0.028913988187258793,
+      0.04626924322995038,
+      0.04175327901775472
+     ],
+     "roots_range_mev": [
+      0.07638678770945262,
+      0.13135639767460816,
+      0.1066795500319131
+     ],
+     "dipole_std_debye": 2.367982099118694e-06,
+     "dipole_norm_range_debye": 3.433126224416938e-06,
+     "net_force_mean_mev_per_ang": 0.1267511381502008,
+     "net_force_max_mev_per_ang": 0.14619915561452396,
+     "net_torque_mean_mev": 64.28852317165044,
+     "net_torque_max_mev": 64.3801867572928
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.11600490881468035,
+      "force_std_mev_per_ang": 9.443544049572568,
+      "roots_std_mev": [
+       3.80057011320301,
+       10.107860643070863
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.07841043649498514,
+      "force_std_mev_per_ang": 6.469315253450271,
+      "roots_std_mev": [
+       2.542718623812793,
+       7.372290498368837
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05104681661296011,
+      "force_std_mev_per_ang": 4.300908471426662,
+      "roots_std_mev": [
+       1.6473314505476904,
+       5.195997416478051
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03321222991727329,
+      "force_std_mev_per_ang": 2.784619260048384,
+      "roots_std_mev": [
+       1.1890738554240319,
+       2.924921621972747
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.02159167655060732,
+      "force_std_mev_per_ang": 1.9242223603792776,
+      "roots_std_mev": [
+       0.8206821388618976,
+       2.2845490386342693
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0031613828827950397,
+     "energy_range_mha": 0.015160171780735254,
+     "force_std_mev_per_ang": 0.6509012091907038,
+     "force_range_max_mev_per_ang": 12.939202531629292,
+     "roots_std_mev": [
+      0.04543172681448597,
+      0.02810155427994553,
+      0.026658317037729518
+     ],
+     "roots_range_mev": [
+      0.1838982971976293,
+      0.10256122146438429,
+      0.12200525342814217
+     ],
+     "dipole_std_debye": 6.825676404015928e-05,
+     "dipole_norm_range_debye": 0.00024789273521919064,
+     "net_force_mean_mev_per_ang": 5.388515211431207,
+     "net_force_max_mev_per_ang": 12.03669545011929,
+     "net_torque_mean_mev": 5.338913754615768,
+     "net_torque_max_mev": 10.619010609580657
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.041250292910165e-10,
+     "energy_range_mha": 2.9103830456733704e-10,
+     "force_std_mev_per_ang": 1.396104800816717e-08,
+     "force_range_max_mev_per_ang": 1.1157662527239154e-07,
+     "roots_std_mev": [
+      1.4309470082160773e-09,
+      5.222581107983811e-09,
+      3.867927677498446e-09
+     ],
+     "roots_range_mev": [
+      3.868990461342037e-09,
+      1.6089870769064873e-08,
+      1.1072188499383628e-08
+     ],
+     "dipole_std_debye": 2.6465542306538072e-12,
+     "dipole_norm_range_debye": 7.967182469315048e-12,
+     "net_force_mean_mev_per_ang": 4.487707968129082,
+     "net_force_max_mev_per_ang": 4.4877080432066245,
+     "net_torque_mean_mev": 5.929996945370536,
+     "net_torque_max_mev": 5.929997079147378
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.038074079990312e-10,
+     "energy_range_mha": 1.7462298274040222e-09,
+     "force_std_mev_per_ang": 1.787246243106357e-08,
+     "force_range_max_mev_per_ang": 1.3473231774696615e-07,
+     "roots_std_mev": [
+      1.2961963047591018e-08,
+      1.1331448391731838e-08,
+      1.020020480329356e-08
+     ],
+     "roots_range_mev": [
+      3.530203684931621e-08,
+      3.368950274307281e-08,
+      2.850629243766889e-08
+     ],
+     "dipole_std_debye": 3.179236232425851e-12,
+     "dipole_norm_range_debye": 7.0459194034810935e-12,
+     "net_force_mean_mev_per_ang": 4.487707904172745,
+     "net_force_max_mev_per_ang": 4.4877080432066245,
+     "net_torque_mean_mev": 5.929997018874278,
+     "net_torque_max_mev": 5.929997169633506
+    },
+    "model_minus_teacher": {
+     "energy_mha": -13.431266566328759,
+     "force_rmse_mev_per_ang": 7.910757836812919,
+     "roots_mev": [
+      1.3825561674138132,
+      0.06783600484389166,
+      9.381493616850605
+     ],
+     "dipole_debye": 0.010717007513121492
+    }
+   }
+  },
+  {
+   "id": "qm9_003431",
+   "atoms": 12,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.13375705176879843,
+     "energy_range_mha": 0.6369356409995817,
+     "force_std_mev_per_ang": 8.634208526474936,
+     "force_range_max_mev_per_ang": 68.42528781807442,
+     "roots_std_mev": [
+      4.894514574788602,
+      2.0534822906839456,
+      4.576881938676044
+     ],
+     "roots_range_mev": [
+      20.589656294541783,
+      8.193643571735265,
+      21.201248576024227
+     ],
+     "dipole_std_debye": 0.002367600623027097,
+     "dipole_norm_range_debye": 0.01003484507913921,
+     "net_force_mean_mev_per_ang": 0.11122760059836737,
+     "net_force_max_mev_per_ang": 0.19970790203179872,
+     "net_torque_mean_mev": 41.80087987909507,
+     "net_torque_max_mev": 89.07224756949029
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.852591355556978e-05,
+     "energy_range_mha": 8.914654608815908e-05,
+     "force_std_mev_per_ang": 0.025086978389930986,
+     "force_range_max_mev_per_ang": 0.1923041006791948,
+     "roots_std_mev": [
+      0.0012276044876981603,
+      0.0029960906235319746,
+      0.010409498497403455
+     ],
+     "roots_range_mev": [
+      0.003023716546522337,
+      0.007931724773698079,
+      0.028165830406578607
+     ],
+     "dipole_std_debye": 1.584840137554897e-06,
+     "dipole_norm_range_debye": 5.00228324806784e-06,
+     "net_force_mean_mev_per_ang": 0.10509855983632095,
+     "net_force_max_mev_per_ang": 0.16350343327756187,
+     "net_torque_mean_mev": 65.72131524496426,
+     "net_torque_max_mev": 65.7659245504563
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.758096252046014e-05,
+     "energy_range_mha": 0.00021819159155711532,
+     "force_std_mev_per_ang": 0.025879387226370103,
+     "force_range_max_mev_per_ang": 0.14646543317650185,
+     "roots_std_mev": [
+      0.024936792929961094,
+      0.02506779808171518,
+      0.03269215903171047
+     ],
+     "roots_range_mev": [
+      0.0641081700068753,
+      0.06764096315964707,
+      0.09318100422478892
+     ],
+     "dipole_std_debye": 4.573240146787903e-05,
+     "dipole_norm_range_debye": 7.303730426322375e-05,
+     "net_force_mean_mev_per_ang": 0.17148709936952544,
+     "net_force_max_mev_per_ang": 0.26284288639728787,
+     "net_torque_mean_mev": 65.69666377053531,
+     "net_torque_max_mev": 65.7659245504563
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1366124503004109,
+      "force_std_mev_per_ang": 8.66101124496423,
+      "roots_std_mev": [
+       4.854011538591109,
+       2.0315525959554224
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.09336223957142498,
+      "force_std_mev_per_ang": 5.9947942102168374,
+      "roots_std_mev": [
+       3.6431277774589352,
+       1.410172195540827
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.06192318088867037,
+      "force_std_mev_per_ang": 3.9693418861969922,
+      "roots_std_mev": [
+       2.297748450860864,
+       0.9293968020144929
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03594219477003259,
+      "force_std_mev_per_ang": 2.58005274809388,
+      "roots_std_mev": [
+       1.3990756967029017,
+       0.5654000762401868
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.027554428770209423,
+      "force_std_mev_per_ang": 1.7793328217113407,
+      "roots_std_mev": [
+       1.0065307778535673,
+       0.40850249719137016
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0018644632435415014,
+     "energy_range_mha": 0.007206927752122283,
+     "force_std_mev_per_ang": 0.29089913464253664,
+     "force_range_max_mev_per_ang": 2.494865492888536,
+     "roots_std_mev": [
+      0.030363208298249733,
+      0.015933305946078797,
+      0.009654680646468117
+     ],
+     "roots_range_mev": [
+      0.1260677784048312,
+      0.08068679022289871,
+      0.04262405235749611
+     ],
+     "dipole_std_debye": 3.2891087653111515e-05,
+     "dipole_norm_range_debye": 0.00011571532611576174,
+     "net_force_mean_mev_per_ang": 4.184096453049484,
+     "net_force_max_mev_per_ang": 7.681339739694081,
+     "net_torque_mean_mev": 2.9343740166898296,
+     "net_torque_max_mev": 5.545741328566591
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.4257906835893972e-10,
+     "energy_range_mha": 4.0745362639427185e-10,
+     "force_std_mev_per_ang": 2.0784617577128967e-08,
+     "force_range_max_mev_per_ang": 1.8944729163195007e-07,
+     "roots_std_mev": [
+      1.8328337974981124e-10,
+      6.427621118558309e-10,
+      1.6452691282193336e-09
+     ],
+     "roots_range_mev": [
+      5.693436833098531e-10,
+      1.5616024029441178e-09,
+      5.039510142523795e-09
+     ],
+     "dipole_std_debye": 2.245641090786519e-12,
+     "dipole_norm_range_debye": 5.893951993130031e-12,
+     "net_force_mean_mev_per_ang": 3.855875117858453,
+     "net_force_max_mev_per_ang": 3.85587523864653,
+     "net_torque_mean_mev": 2.512415909757023,
+     "net_torque_max_mev": 2.512415984510862
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.1355716441070317e-09,
+     "energy_range_mha": 3.2014213502407074e-09,
+     "force_std_mev_per_ang": 1.6563559372060725e-08,
+     "force_range_max_mev_per_ang": 1.826878701649548e-07,
+     "roots_std_mev": [
+      7.129364156360292e-10,
+      1.892101594650104e-09,
+      6.511759107651034e-09
+     ],
+     "roots_range_mev": [
+      2.1345840650610626e-09,
+      4.692083166446537e-09,
+      2.027263690251857e-08
+     ],
+     "dipole_std_debye": 2.2260866603933135e-12,
+     "dipole_norm_range_debye": 5.616840326183592e-12,
+     "net_force_mean_mev_per_ang": 3.855875267240564,
+     "net_force_max_mev_per_ang": 3.85587535576898,
+     "net_torque_mean_mev": 2.5124159341686267,
+     "net_torque_max_mev": 2.5124159738451177
+    },
+    "model_minus_teacher": {
+     "energy_mha": -13.279445734553974,
+     "force_rmse_mev_per_ang": 9.827654286726078,
+     "roots_mev": [
+      -28.22638083325643,
+      -8.234359616806488,
+      -9.607439363059644
+     ],
+     "dipole_debye": 0.01937016356550945
+    }
+   }
+  },
+  {
+   "id": "qm9_005392",
+   "atoms": 15,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.17783342293983198,
+     "energy_range_mha": 0.6633300749817863,
+     "force_std_mev_per_ang": 7.705139703918837,
+     "force_range_max_mev_per_ang": 86.55512754879851,
+     "roots_std_mev": [
+      4.56660265479654,
+      1.5798558081254643,
+      4.529168863570743
+     ],
+     "roots_range_mev": [
+      18.270842657145295,
+      5.43321364032181,
+      16.619683580433957
+     ],
+     "dipole_std_debye": 0.002500405470212782,
+     "dipole_norm_range_debye": 0.013851888372559351,
+     "net_force_mean_mev_per_ang": 0.09736002310427291,
+     "net_force_max_mev_per_ang": 0.1708887581856898,
+     "net_torque_mean_mev": 55.43714545655533,
+     "net_torque_max_mev": 142.6823264829881
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 3.0719115305121396e-05,
+     "energy_range_mha": 8.457491640001535e-05,
+     "force_std_mev_per_ang": 0.018147603203665204,
+     "force_range_max_mev_per_ang": 0.10507920097477097,
+     "roots_std_mev": [
+      0.0008164974687050007,
+      0.0006729212320777422,
+      0.0006534150913841253
+     ],
+     "roots_range_mev": [
+      0.002288738375682442,
+      0.0019253276523159002,
+      0.0018902744313891162
+     ],
+     "dipole_std_debye": 1.2214664843306044e-06,
+     "dipole_norm_range_debye": 4.594316188821779e-06,
+     "net_force_mean_mev_per_ang": 0.11634888904016076,
+     "net_force_max_mev_per_ang": 0.18372267697806974,
+     "net_torque_mean_mev": 113.30799494041847,
+     "net_torque_max_mev": 113.39151398452188
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00010567798664496962,
+     "energy_range_mha": 0.00025906250812113285,
+     "force_std_mev_per_ang": 0.013167884883735737,
+     "force_range_max_mev_per_ang": 0.08948982461119215,
+     "roots_std_mev": [
+      0.001508083192919975,
+      0.0012596732450704151,
+      0.0012080076413738098
+     ],
+     "roots_range_mev": [
+      0.004246874109412602,
+      0.0033681694922051975,
+      0.003614357531660062
+     ],
+     "dipole_std_debye": 1.944771371325604e-06,
+     "dipole_norm_range_debye": 6.429533472740445e-06,
+     "net_force_mean_mev_per_ang": 0.08673907853666162,
+     "net_force_max_mev_per_ang": 0.10764564617520989,
+     "net_torque_mean_mev": 113.32827185433091,
+     "net_torque_max_mev": 113.38280972127431
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.16631008511961803,
+      "force_std_mev_per_ang": 7.214157695141119,
+      "roots_std_mev": [
+       4.356939303196306,
+       1.5280114115629628
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.11972797478915646,
+      "force_std_mev_per_ang": 4.980611364618285,
+      "roots_std_mev": [
+       3.2103937294273552,
+       1.0246541045482171
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.0804299610512961,
+      "force_std_mev_per_ang": 3.3763763500814417,
+      "roots_std_mev": [
+       2.01589955941727,
+       0.7307098546380024
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.04512577244411409,
+      "force_std_mev_per_ang": 2.1158543305843214,
+      "roots_std_mev": [
+       1.2432980524817197,
+       0.4081728664530135
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03482659838885152,
+      "force_std_mev_per_ang": 1.4867442494090473,
+      "roots_std_mev": [
+       0.9368885536122072,
+       0.3207742031389406
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0009438278305454081,
+     "energy_range_mha": 0.0036408110172487795,
+     "force_std_mev_per_ang": 0.22127887655307046,
+     "force_range_max_mev_per_ang": 1.615775298318539,
+     "roots_std_mev": [
+      0.00786762738638141,
+      0.010693356756561032,
+      0.009982002826451713
+     ],
+     "roots_range_mev": [
+      0.04005001528366847,
+      0.03766780679234216,
+      0.0467292435323543
+     ],
+     "dipole_std_debye": 5.4498282182318696e-05,
+     "dipole_norm_range_debye": 0.0003079355786859139,
+     "net_force_mean_mev_per_ang": 2.3922866184319904,
+     "net_force_max_mev_per_ang": 5.009921196159526,
+     "net_torque_mean_mev": 3.515804949707747,
+     "net_torque_max_mev": 6.344689561429651
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.4493590684128846e-10,
+     "energy_range_mha": 4.0745362639427185e-10,
+     "force_std_mev_per_ang": 1.658184153536898e-08,
+     "force_range_max_mev_per_ang": 1.2861228526617197e-07,
+     "roots_std_mev": [
+      1.6896296778005126e-10,
+      1.0830779814426802e-10,
+      2.435089477760238e-10
+     ],
+     "roots_range_mev": [
+      4.5656634029001e-10,
+      3.2378011383116245e-10,
+      7.084963726811111e-10
+     ],
+     "dipole_std_debye": 3.6227284241745115e-12,
+     "dipole_norm_range_debye": 1.4854784069484595e-11,
+     "net_force_mean_mev_per_ang": 1.8106991346973973,
+     "net_force_max_mev_per_ang": 1.8106992710164878,
+     "net_torque_mean_mev": 5.260490790604154,
+     "net_torque_max_mev": 5.2604909195612235
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.735270350417222e-10,
+     "energy_range_mha": 2.153683453798294e-09,
+     "force_std_mev_per_ang": 1.6739574411130413e-08,
+     "force_range_max_mev_per_ang": 1.1034347835447988e-07,
+     "roots_std_mev": [
+      3.2577906485925948e-09,
+      3.948633858152308e-10,
+      3.1821064723248524e-09
+     ],
+     "roots_range_mev": [
+      8.763890946283937e-09,
+      1.1868905858136714e-09,
+      8.668394002597779e-09
+     ],
+     "dipole_std_debye": 2.138965114283298e-12,
+     "dipole_norm_range_debye": 4.816591570033779e-12,
+     "net_force_mean_mev_per_ang": 1.8106991404027024,
+     "net_force_max_mev_per_ang": 1.810699182352553,
+     "net_torque_mean_mev": 5.260490868245403,
+     "net_torque_max_mev": 5.260491015182186
+    },
+    "model_minus_teacher": {
+     "energy_mha": -18.826919769026063,
+     "force_rmse_mev_per_ang": 15.608717399177884,
+     "roots_mev": [
+      -31.127488974150438,
+      -11.296558605844451,
+      -25.663027712757728
+     ],
+     "dipole_debye": 0.01828774884526471
+    }
+   }
+  },
+  {
+   "id": "qm9_005520",
+   "atoms": 19,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.13354727242874162,
+     "energy_range_mha": 0.4825420316774398,
+     "force_std_mev_per_ang": 6.918723143342098,
+     "force_range_max_mev_per_ang": 58.03424436139289,
+     "roots_std_mev": [
+      6.386182451875495,
+      3.4643467405367594,
+      8.577880650006094
+     ],
+     "roots_range_mev": [
+      25.08556375340413,
+      14.464569860899246,
+      33.76359803445666
+     ],
+     "dipole_std_debye": 0.0027253232341945275,
+     "dipole_norm_range_debye": 0.01128714974378875,
+     "net_force_mean_mev_per_ang": 0.10323256540449886,
+     "net_force_max_mev_per_ang": 0.19183003813800983,
+     "net_torque_mean_mev": 42.4192329585368,
+     "net_torque_max_mev": 84.14828088396901
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 4.0496252339652435e-05,
+     "energy_range_mha": 9.872653754428029e-05,
+     "force_std_mev_per_ang": 0.01713165382553018,
+     "force_range_max_mev_per_ang": 0.13651892331350268,
+     "roots_std_mev": [
+      0.0073873859277212225,
+      0.004684337814528853,
+      0.022791687426467713
+     ],
+     "roots_range_mev": [
+      0.022301321783743333,
+      0.010813388519636646,
+      0.05917166833023657
+     ],
+     "dipole_std_debye": 1.9083346550630887e-06,
+     "dipole_norm_range_debye": 4.288686680231635e-06,
+     "net_force_mean_mev_per_ang": 0.05316093683061116,
+     "net_force_max_mev_per_ang": 0.08489565355458686,
+     "net_torque_mean_mev": 20.930070971768565,
+     "net_torque_max_mev": 21.029888919763554
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00013993353614266454,
+     "energy_range_mha": 0.0003841827856376767,
+     "force_std_mev_per_ang": 0.03499931606049139,
+     "force_range_max_mev_per_ang": 0.321490099334099,
+     "roots_std_mev": [
+      0.07161205197706204,
+      0.05921348033329931,
+      0.12015170984144766
+     ],
+     "roots_range_mev": [
+      0.21165101928454533,
+      0.16390950316690578,
+      0.31542586879368173
+     ],
+     "dipole_std_debye": 5.435483032321965e-05,
+     "dipole_norm_range_debye": 1.5759170396201228e-05,
+     "net_force_mean_mev_per_ang": 0.09577322476405468,
+     "net_force_max_mev_per_ang": 0.14773817583239113,
+     "net_torque_mean_mev": 21.144899540715933,
+     "net_torque_max_mev": 21.256753670474897
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.12975324002209665,
+      "force_std_mev_per_ang": 6.921011086785412,
+      "roots_std_mev": [
+       6.2993384292219945,
+       3.311692803204302
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.0926331141297376,
+      "force_std_mev_per_ang": 4.846294321519469,
+      "roots_std_mev": [
+       4.44465926887673,
+       2.492812253732009
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.061323572649824014,
+      "force_std_mev_per_ang": 3.2167509477444187,
+      "roots_std_mev": [
+       2.927760993178053,
+       1.5411739261947075
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.033824677977044255,
+      "force_std_mev_per_ang": 2.0306007805356616,
+      "roots_std_mev": [
+       1.7401228629241976,
+       1.0295533187920307
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.02760400711971141,
+      "force_std_mev_per_ang": 1.4418739790277055,
+      "roots_std_mev": [
+       1.2955607080617988,
+       0.7229620850642904
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0027879071975594354,
+     "energy_range_mha": 0.012241268472280353,
+     "force_std_mev_per_ang": 0.33982675502758963,
+     "force_range_max_mev_per_ang": 3.628115825874602,
+     "roots_std_mev": [
+      0.022848063172266207,
+      0.02007907642717118,
+      0.015110641885411185
+     ],
+     "roots_range_mev": [
+      0.09208226227656269,
+      0.08839334348431294,
+      0.05893475375523849
+     ],
+     "dipole_std_debye": 0.00010823554110332981,
+     "dipole_norm_range_debye": 0.0006199078859947527,
+     "net_force_mean_mev_per_ang": 4.094465106192602,
+     "net_force_max_mev_per_ang": 8.903147142345793,
+     "net_torque_mean_mev": 4.231407596515258,
+     "net_torque_max_mev": 9.508523938628706
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.1044127145438848e-10,
+     "energy_range_mha": 2.9103830456733704e-10,
+     "force_std_mev_per_ang": 1.7826505213042315e-08,
+     "force_range_max_mev_per_ang": 1.447344573080045e-07,
+     "roots_std_mev": [
+      3.059950422211606e-09,
+      2.1223535823932114e-09,
+      4.2907736934140475e-09
+     ],
+     "roots_range_mev": [
+      9.004907042253762e-09,
+      6.008121999911964e-09,
+      1.2499185686465353e-08
+     ],
+     "dipole_std_debye": 2.5644297501457066e-12,
+     "dipole_norm_range_debye": 6.300737709352688e-12,
+     "net_force_mean_mev_per_ang": 2.181841619955806,
+     "net_force_max_mev_per_ang": 2.1818417166123982,
+     "net_torque_mean_mev": 3.727487008370717,
+     "net_torque_max_mev": 3.727487221377294
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.6908298564825245e-09,
+     "energy_range_mha": 5.122274160385132e-09,
+     "force_std_mev_per_ang": 1.9420777181949897e-08,
+     "force_range_max_mev_per_ang": 1.1351768591794098e-07,
+     "roots_std_mev": [
+      3.211229675114369e-08,
+      1.924231116712776e-08,
+      2.6724731866892538e-08
+     ],
+     "roots_range_mev": [
+      8.421011443715543e-08,
+      5.1175447879359126e-08,
+      8.322695066453889e-08
+     ],
+     "dipole_std_debye": 4.071915371958684e-12,
+     "dipole_norm_range_debye": 1.567856955375646e-11,
+     "net_force_mean_mev_per_ang": 2.1818416272922176,
+     "net_force_max_mev_per_ang": 2.1818416672393184,
+     "net_torque_mean_mev": 3.7274871362545965,
+     "net_torque_max_mev": 3.727487253302777
+    },
+    "model_minus_teacher": {
+     "energy_mha": -16.95215656457094,
+     "force_rmse_mev_per_ang": 9.396178453381731,
+     "roots_mev": [
+      8.910523777576275,
+      -4.7604774641238725,
+      -25.61955517633647
+     ],
+     "dipole_debye": 0.004285887490493922
+    }
+   }
+  },
+  {
+   "id": "qm9_005539",
+   "atoms": 15,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.12231481428459878,
+     "energy_range_mha": 0.4443655509967357,
+     "force_std_mev_per_ang": 7.760212909140189,
+     "force_range_max_mev_per_ang": 54.224407481450584,
+     "roots_std_mev": [
+      11.00916173780399,
+      1.4897240652505481,
+      4.988752405846429
+     ],
+     "roots_range_mev": [
+      43.878931931417355,
+      6.783841186840618,
+      17.74186069240659
+     ],
+     "dipole_std_debye": 0.003299081564989516,
+     "dipole_norm_range_debye": 0.013951361516930216,
+     "net_force_mean_mev_per_ang": 0.12384008040135186,
+     "net_force_max_mev_per_ang": 0.22492956318279655,
+     "net_torque_mean_mev": 47.122238934946814,
+     "net_torque_max_mev": 92.92963110363763
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.1931678418855497e-05,
+     "energy_range_mha": 5.551642971113324e-05,
+     "force_std_mev_per_ang": 0.01916142464928901,
+     "force_range_max_mev_per_ang": 0.1240741101374283,
+     "roots_std_mev": [
+      0.010411917829452264,
+      0.0010978132480270366,
+      0.03577763876436296
+     ],
+     "roots_range_mev": [
+      0.02793983137144096,
+      0.0031226402788888663,
+      0.10823201798029913
+     ],
+     "dipole_std_debye": 1.8083689560619797e-06,
+     "dipole_norm_range_debye": 6.373794716907355e-06,
+     "net_force_mean_mev_per_ang": 0.15277124807047765,
+     "net_force_max_mev_per_ang": 0.20502519112269302,
+     "net_torque_mean_mev": 43.279897395214746,
+     "net_torque_max_mev": 43.455388205871714
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.0001868117032302628,
+     "energy_range_mha": 0.000509179022628814,
+     "force_std_mev_per_ang": 0.018136905321241775,
+     "force_range_max_mev_per_ang": 0.14032329356680862,
+     "roots_std_mev": [
+      0.015621422379552835,
+      0.002038783401131775,
+      0.02592620075589147
+     ],
+     "roots_range_mev": [
+      0.04290580046654213,
+      0.00598096378325863,
+      0.07785690083892405
+     ],
+     "dipole_std_debye": 3.1968107374406976e-06,
+     "dipole_norm_range_debye": 1.123966519456232e-05,
+     "net_force_mean_mev_per_ang": 0.13761417819324223,
+     "net_force_max_mev_per_ang": 0.20502519112269302,
+     "net_torque_mean_mev": 43.360902171390116,
+     "net_torque_max_mev": 43.49966214459449
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1283878565311532,
+      "force_std_mev_per_ang": 7.767303959660277,
+      "roots_std_mev": [
+       11.58801895888664,
+       1.4629198550227587
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08600445649670896,
+      "force_std_mev_per_ang": 5.38728705316401,
+      "roots_std_mev": [
+       7.515302893333328,
+       1.033952188677434
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05591913598023648,
+      "force_std_mev_per_ang": 3.5889061082539917,
+      "roots_std_mev": [
+       5.04563679307557,
+       0.6961261685961222
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03643757034047692,
+      "force_std_mev_per_ang": 2.2384733780281842,
+      "roots_std_mev": [
+       3.2460547782716644,
+       0.45850569772758687
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.025470648821989888,
+      "force_std_mev_per_ang": 1.5738237183559134,
+      "roots_std_mev": [
+       2.486442696138583,
+       0.31687713128081113
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0020469904007266114,
+     "energy_range_mha": 0.008076850324869156,
+     "force_std_mev_per_ang": 0.4494847160222799,
+     "force_range_max_mev_per_ang": 5.345671867417735,
+     "roots_std_mev": [
+      0.019089859092778473,
+      0.006444945580674601,
+      0.014538405164797086
+     ],
+     "roots_range_mev": [
+      0.0744009258432925,
+      0.03219699926012254,
+      0.06920679722861678
+     ],
+     "dipole_std_debye": 4.8003588406607015e-05,
+     "dipole_norm_range_debye": 0.00029251024242782364,
+     "net_force_mean_mev_per_ang": 4.482129748412955,
+     "net_force_max_mev_per_ang": 9.61649215509632,
+     "net_torque_mean_mev": 7.251363732821939,
+     "net_torque_max_mev": 15.031830977953101
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.687018287623003e-10,
+     "energy_range_mha": 5.238689482212067e-10,
+     "force_std_mev_per_ang": 1.914359627359712e-08,
+     "force_range_max_mev_per_ang": 1.7154388842754997e-07,
+     "roots_std_mev": [
+      2.9509125411784315e-09,
+      6.758224966862821e-11,
+      4.4973774733369605e-09
+     ],
+     "roots_range_mev": [
+      8.34279489936307e-09,
+      1.7462298274040222e-10,
+      1.2033524399157614e-08
+     ],
+     "dipole_std_debye": 3.033332562032617e-12,
+     "dipole_norm_range_debye": 5.8619775700208265e-12,
+     "net_force_mean_mev_per_ang": 4.434497540884024,
+     "net_force_max_mev_per_ang": 4.434497672350658,
+     "net_torque_mean_mev": 4.845142388729192,
+     "net_torque_max_mev": 4.845142456395854
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 4.2455695869425475e-10,
+     "energy_range_mha": 1.2223608791828156e-09,
+     "force_std_mev_per_ang": 1.94595509270516e-08,
+     "force_range_max_mev_per_ang": 1.7866872781269194e-07,
+     "roots_std_mev": [
+      1.6379068696519314e-08,
+      1.2796433376070921e-09,
+      3.700107943424708e-08
+     ],
+     "roots_range_mev": [
+      4.4895386963617057e-08,
+      3.760760591831058e-09,
+      9.249743015971035e-08
+     ],
+     "dipole_std_debye": 2.3283406664491353e-12,
+     "dipole_norm_range_debye": 7.0889960568365495e-12,
+     "net_force_mean_mev_per_ang": 4.434497499997869,
+     "net_force_max_mev_per_ang": 4.43449766500303,
+     "net_torque_mean_mev": 4.845142478621976,
+     "net_torque_max_mev": 4.845142670959968
+    },
+    "model_minus_teacher": {
+     "energy_mha": -17.99325951941455,
+     "force_rmse_mev_per_ang": 10.902695542046379,
+     "roots_mev": [
+      4.834658741378168,
+      -15.403714895812698,
+      -6.280652764796755
+     ],
+     "dipole_debye": 0.006205594432181196
+    }
+   }
+  },
+  {
+   "id": "qm9_005833",
+   "atoms": 16,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.19679677554517538,
+     "energy_range_mha": 0.8000772200757638,
+     "force_std_mev_per_ang": 7.500559568371936,
+     "force_range_max_mev_per_ang": 54.89588555647205,
+     "roots_std_mev": [
+      5.333537865726296,
+      4.453400631310922,
+      2.600513022147451
+     ],
+     "roots_range_mev": [
+      23.077956806125712,
+      21.08577611290366,
+      11.033755045281396
+     ],
+     "dipole_std_debye": 0.002632569063934794,
+     "dipole_norm_range_debye": 0.012134371876884487,
+     "net_force_mean_mev_per_ang": 0.11498688278452147,
+     "net_force_max_mev_per_ang": 0.2585646805181383,
+     "net_torque_mean_mev": 45.188225162480215,
+     "net_torque_max_mev": 99.1996148914445
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 7.033652141517238e-05,
+     "energy_range_mha": 0.0001930351136252284,
+     "force_std_mev_per_ang": 0.018657715948420705,
+     "force_range_max_mev_per_ang": 0.1571293549701238,
+     "roots_std_mev": [
+      0.0007822337552674347,
+      0.0002974317352725896,
+      0.0008302882075468033
+     ],
+     "roots_range_mev": [
+      0.0022277555021901208,
+      0.0008420345602644375,
+      0.0022951797209316283
+     ],
+     "dipole_std_debye": 1.0446041018726645e-06,
+     "dipole_norm_range_debye": 2.445266084949438e-06,
+     "net_force_mean_mev_per_ang": 0.18427661654948677,
+     "net_force_max_mev_per_ang": 0.2564307806976143,
+     "net_torque_mean_mev": 22.76341809068692,
+     "net_torque_max_mev": 22.93146414903574
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.000292537577879074,
+     "energy_range_mha": 0.0007546942215412855,
+     "force_std_mev_per_ang": 0.023017458525874144,
+     "force_range_max_mev_per_ang": 0.26603622195608523,
+     "roots_std_mev": [
+      0.00104299093578632,
+      0.0006681627799842237,
+      0.002405874925351446
+     ],
+     "roots_range_mev": [
+      0.0025746415481080476,
+      0.0018005474121309817,
+      0.0062733502327319
+     ],
+     "dipole_std_debye": 2.153936504182491e-06,
+     "dipole_norm_range_debye": 6.330942790677696e-06,
+     "net_force_mean_mev_per_ang": 0.13018597025623027,
+     "net_force_max_mev_per_ang": 0.20155352060588916,
+     "net_torque_mean_mev": 22.7987164939292,
+     "net_torque_max_mev": 22.876282256528494
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.206247594387585,
+      "force_std_mev_per_ang": 7.353148877192765,
+      "roots_std_mev": [
+       5.474329161888418,
+       4.714708106797446
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.13993548271428272,
+      "force_std_mev_per_ang": 5.09285531614865,
+      "roots_std_mev": [
+       3.4699342367853347,
+       3.0096490531760334
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.09488634650595082,
+      "force_std_mev_per_ang": 3.476700761469771,
+      "roots_std_mev": [
+       2.4794425493108396,
+       2.1700082692173104
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.05908285708519393,
+      "force_std_mev_per_ang": 2.172843870757067,
+      "roots_std_mev": [
+       1.4169601529430385,
+       1.2202604602067348
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.041048008284622024,
+      "force_std_mev_per_ang": 1.5167358050173203,
+      "roots_std_mev": [
+       1.1232948314479658,
+       0.9513735785518506
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.002343686208665591,
+     "energy_range_mha": 0.010187387058977038,
+     "force_std_mev_per_ang": 0.3791383305001786,
+     "force_range_max_mev_per_ang": 4.751965106833353,
+     "roots_std_mev": [
+      0.04695258813797124,
+      0.04004679658899141,
+      0.05841893848254971
+     ],
+     "roots_range_mev": [
+      0.1749888556764745,
+      0.15500083183178504,
+      0.1935658385109491
+     ],
+     "dipole_std_debye": 0.00011080130330433199,
+     "dipole_norm_range_debye": 0.00028382318382158545,
+     "net_force_mean_mev_per_ang": 3.0542039280071056,
+     "net_force_max_mev_per_ang": 7.445343737361305,
+     "net_torque_mean_mev": 5.170424161219547,
+     "net_torque_max_mev": 7.646664522608139
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 8.633591336076687e-11,
+     "energy_range_mha": 1.7462298274040222e-10,
+     "force_std_mev_per_ang": 1.7906121786053008e-08,
+     "force_range_max_mev_per_ang": 1.3418417665889137e-07,
+     "roots_std_mev": [
+      1.3651012545891605e-10,
+      1.6252545627309693e-10,
+      1.0815723842038921e-10
+     ],
+     "roots_range_mev": [
+      4.083631210960448e-10,
+      4.5929482439532876e-10,
+      2.7284841053187847e-10
+     ],
+     "dipole_std_debye": 2.834984659133778e-12,
+     "dipole_norm_range_debye": 1.0609513267922921e-11,
+     "net_force_mean_mev_per_ang": 6.559792606391197,
+     "net_force_max_mev_per_ang": 6.559792698164445,
+     "net_torque_mean_mev": 4.35379799485874,
+     "net_torque_max_mev": 4.353798156854948
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.2643261359547684e-09,
+     "energy_range_mha": 3.3760443329811096e-09,
+     "force_std_mev_per_ang": 2.668901209367202e-08,
+     "force_range_max_mev_per_ang": 3.1166547387329047e-07,
+     "roots_std_mev": [
+      1.3113538247839824e-09,
+      1.5642502995128917e-09,
+      2.0953476939039844e-09
+     ],
+     "roots_range_mev": [
+      3.6961864680051804e-09,
+      3.9090082282200456e-09,
+      5.132278602104634e-09
+     ],
+     "dipole_std_debye": 4.228066352278168e-12,
+     "dipole_norm_range_debye": 1.669797633496728e-11,
+     "net_force_mean_mev_per_ang": 6.559792603634389,
+     "net_force_max_mev_per_ang": 6.559792751154233,
+     "net_torque_mean_mev": 4.353797971468352,
+     "net_torque_max_mev": 4.35379814475733
+    },
+    "model_minus_teacher": {
+     "energy_mha": -11.9571930491702,
+     "force_rmse_mev_per_ang": 11.817111040361661,
+     "roots_mev": [
+      -33.33537544236465,
+      -23.288706489820335,
+      -8.132331027979376
+     ],
+     "dipole_debye": 0.014053201931293498
+    }
+   }
+  },
+  {
+   "id": "qm9_006845",
+   "atoms": 20,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.10559621401778682,
+     "energy_range_mha": 0.5143989170319401,
+     "force_std_mev_per_ang": 7.05658124144285,
+     "force_range_max_mev_per_ang": 55.536199558471736,
+     "roots_std_mev": [
+      2.7811495036979568,
+      10.303409942551257,
+      5.0999787091997835
+     ],
+     "roots_range_mev": [
+      10.661556287845997,
+      37.036374505245476,
+      16.183647234861382
+     ],
+     "dipole_std_debye": 0.0030402158222364597,
+     "dipole_norm_range_debye": 0.01511579430144172,
+     "net_force_mean_mev_per_ang": 0.1181700504976201,
+     "net_force_max_mev_per_ang": 0.23923811073217607,
+     "net_torque_mean_mev": 49.100153649291435,
+     "net_torque_max_mev": 107.0969348603298
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 6.918395160105401e-05,
+     "energy_range_mha": 0.00018844101577997208,
+     "force_std_mev_per_ang": 0.02184635863635948,
+     "force_range_max_mev_per_ang": 0.224347751375376,
+     "roots_std_mev": [
+      0.08011217003297313,
+      0.02382277810540466,
+      0.09686338601376654
+     ],
+     "roots_range_mev": [
+      0.20224605360363057,
+      0.06847383234162407,
+      0.26070527264982957
+     ],
+     "dipole_std_debye": 4.5325192973535694e-05,
+     "dipole_norm_range_debye": 0.00015854021458627798,
+     "net_force_mean_mev_per_ang": 0.1212100520429528,
+     "net_force_max_mev_per_ang": 0.16577620501507706,
+     "net_torque_mean_mev": 21.491052827852815,
+     "net_torque_max_mev": 21.568711870153706
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.0001882146902257002,
+     "energy_range_mha": 0.000513025326654315,
+     "force_std_mev_per_ang": 0.027880104092540763,
+     "force_range_max_mev_per_ang": 0.17921620316090525,
+     "roots_std_mev": [
+      0.09715091849824367,
+      0.05285824878358132,
+      0.10383089884054048
+     ],
+     "roots_range_mev": [
+      0.20391941140587733,
+      0.15340155588000925,
+      0.26010624422360706
+     ],
+     "dipole_std_debye": 5.667072137751703e-05,
+     "dipole_norm_range_debye": 0.0001665479715271534,
+     "net_force_mean_mev_per_ang": 0.10407868600468886,
+     "net_force_max_mev_per_ang": 0.17752029192763671,
+     "net_torque_mean_mev": 21.473004157728028,
+     "net_torque_max_mev": 21.57467790401636
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1139750444031322,
+      "force_std_mev_per_ang": 6.94822643951959,
+      "roots_std_mev": [
+       2.8701870812379777,
+       9.622503612441584
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.06792773568691107,
+      "force_std_mev_per_ang": 4.899079579905366,
+      "roots_std_mev": [
+       2.1737006214348367,
+       6.949614767265696
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05075681619667862,
+      "force_std_mev_per_ang": 3.2115169631600144,
+      "roots_std_mev": [
+       1.254411799478718,
+       4.606786938171306
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03164082656843227,
+      "force_std_mev_per_ang": 2.0739478433884155,
+      "roots_std_mev": [
+       0.7772718112968107,
+       2.7817740606605064
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.020946111715962026,
+      "force_std_mev_per_ang": 1.4587155406514924,
+      "roots_std_mev": [
+       0.623227604997926,
+       2.0411441520847005
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0020830947197262037,
+     "energy_range_mha": 0.00791108887642622,
+     "force_std_mev_per_ang": 0.21325406735192065,
+     "force_range_max_mev_per_ang": 1.6168810298081269,
+     "roots_std_mev": [
+      0.030313225851470366,
+      0.0501309581896132,
+      0.032103139201031416
+     ],
+     "roots_range_mev": [
+      0.12844131942347303,
+      0.21312105561810313,
+      0.11005630993258819
+     ],
+     "dipole_std_debye": 8.16072739376712e-05,
+     "dipole_norm_range_debye": 0.00016106060995935145,
+     "net_force_mean_mev_per_ang": 2.5781499018239304,
+     "net_force_max_mev_per_ang": 5.433271217277564,
+     "net_torque_mean_mev": 4.458504414665514,
+     "net_torque_max_mev": 8.351458045288512
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 5.206251464550825e-11,
+     "energy_range_mha": 1.1641532182693481e-10,
+     "force_std_mev_per_ang": 1.9805243442647205e-08,
+     "force_range_max_mev_per_ang": 2.007169257467467e-07,
+     "roots_std_mev": [
+      3.882965113376382e-10,
+      3.4499669164574925e-09,
+      4.0933006151492435e-09
+     ],
+     "roots_range_mev": [
+      1.1950760381296277e-09,
+      8.734787115827203e-09,
+      1.028092810884118e-08
+     ],
+     "dipole_std_debye": 2.468395386252305e-12,
+     "dipole_norm_range_debye": 7.72581998376154e-12,
+     "net_force_mean_mev_per_ang": 1.6796533416794552,
+     "net_force_max_mev_per_ang": 1.6796534805799215,
+     "net_torque_mean_mev": 8.085857557823482,
+     "net_torque_max_mev": 8.085857616185349
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 8.132424762739325e-10,
+     "energy_range_mha": 2.3283064365386963e-09,
+     "force_std_mev_per_ang": 2.1788725464901358e-08,
+     "force_range_max_mev_per_ang": 2.0342295670161548e-07,
+     "roots_std_mev": [
+      1.6859134285836788e-09,
+      5.963410811372661e-08,
+      5.5044071182948415e-08
+     ],
+     "roots_range_mev": [
+      4.202775016892701e-09,
+      1.4718534657731652e-07,
+      1.4265788195189089e-07
+     ],
+     "dipole_std_debye": 6.485983592519612e-12,
+     "dipole_norm_range_debye": 1.2014833572493444e-11,
+     "net_force_mean_mev_per_ang": 1.6796533596997538,
+     "net_force_max_mev_per_ang": 1.67965346239922,
+     "net_torque_mean_mev": 8.0858576220972,
+     "net_torque_max_mev": 8.085857757200104
+    },
+    "model_minus_teacher": {
+     "energy_mha": -15.222583359388864,
+     "force_rmse_mev_per_ang": 8.977555945302896,
+     "roots_mev": [
+      -20.334343568373868,
+      17.338803596761128,
+      12.700838792196894
+     ],
+     "dipole_debye": 0.020258943586172116
+    }
+   }
+  },
+  {
+   "id": "qm9_010111",
+   "atoms": 16,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.15962693753567342,
+     "energy_range_mha": 0.70664197858423,
+     "force_std_mev_per_ang": 7.29648320916282,
+     "force_range_max_mev_per_ang": 48.34998826546524,
+     "roots_std_mev": [
+      5.320503074708469,
+      2.8522510673174586,
+      2.046851405576867
+     ],
+     "roots_range_mev": [
+      20.142282793041886,
+      11.035617895047835,
+      7.872207535164307
+     ],
+     "dipole_std_debye": 0.002211782386864504,
+     "dipole_norm_range_debye": 0.008716480086924605,
+     "net_force_mean_mev_per_ang": 0.10446882552522005,
+     "net_force_max_mev_per_ang": 0.23342238498741325,
+     "net_torque_mean_mev": 46.1355898707402,
+     "net_torque_max_mev": 77.83773627030465
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.0804656665406715e-05,
+     "energy_range_mha": 5.244568455964327e-05,
+     "force_std_mev_per_ang": 0.020113633934376866,
+     "force_range_max_mev_per_ang": 0.1669332197266158,
+     "roots_std_mev": [
+      0.0007335927456160578,
+      0.0012834584846488073,
+      0.0007429471723330599
+     ],
+     "roots_range_mev": [
+      0.002093256350235606,
+      0.003252005419199122,
+      0.002044061629931093
+     ],
+     "dipole_std_debye": 1.4806961681183497e-06,
+     "dipole_norm_range_debye": 4.1132650299147144e-06,
+     "net_force_mean_mev_per_ang": 0.0997794620227492,
+     "net_force_max_mev_per_ang": 0.1251738037403662,
+     "net_torque_mean_mev": 58.70985557746017,
+     "net_torque_max_mev": 58.82627738519852
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00016551763347391198,
+     "energy_range_mha": 0.00047972920583561063,
+     "force_std_mev_per_ang": 0.01816228521657448,
+     "force_range_max_mev_per_ang": 0.1518600935686436,
+     "roots_std_mev": [
+      0.0009439753858273655,
+      0.0019810457145725954,
+      0.0013319009594994237
+     ],
+     "roots_range_mev": [
+      0.00266382697463996,
+      0.005256060443571187,
+      0.003956499433115823
+     ],
+     "dipole_std_debye": 1.764330789466966e-06,
+     "dipole_norm_range_debye": 4.534509165488032e-06,
+     "net_force_mean_mev_per_ang": 0.09627667898805838,
+     "net_force_max_mev_per_ang": 0.1908873470027852,
+     "net_torque_mean_mev": 58.81397933097013,
+     "net_torque_max_mev": 58.949408704821316
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.15074387782465182,
+      "force_std_mev_per_ang": 7.111374908839524,
+      "roots_std_mev": [
+       5.611521982352446,
+       2.8946950905644333
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.10984837187337587,
+      "force_std_mev_per_ang": 4.9166248741108785,
+      "roots_std_mev": [
+       3.762648506013941,
+       1.9394626402412463
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.07969110060467854,
+      "force_std_mev_per_ang": 3.3583462332547334,
+      "roots_std_mev": [
+       2.229238309321335,
+       1.4221006384015082
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.04721476416870634,
+      "force_std_mev_per_ang": 2.13079044483417,
+      "roots_std_mev": [
+       1.723252237240528,
+       0.8684898890920686
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03018707238564522,
+      "force_std_mev_per_ang": 1.5210891662581476,
+      "roots_std_mev": [
+       1.1068240332743517,
+       0.5534364471561825
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0013379156581157996,
+     "energy_range_mha": 0.00496440869756043,
+     "force_std_mev_per_ang": 0.3764708620206984,
+     "force_range_max_mev_per_ang": 4.945869231474475,
+     "roots_std_mev": [
+      0.03609097675718081,
+      0.05562168867134144,
+      0.00828570467861629
+     ],
+     "roots_range_mev": [
+      0.14571047051867936,
+      0.21074374429645104,
+      0.02912170873150899
+     ],
+     "dipole_std_debye": 5.460979059850924e-05,
+     "dipole_norm_range_debye": 0.00024103436506273113,
+     "net_force_mean_mev_per_ang": 3.300565797962345,
+     "net_force_max_mev_per_ang": 5.629942434081707,
+     "net_torque_mean_mev": 5.748791080439629,
+     "net_torque_max_mev": 9.647418458812579
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.7267182672153374e-10,
+     "energy_range_mha": 4.656612873077393e-10,
+     "force_std_mev_per_ang": 1.8091502506668144e-08,
+     "force_range_max_mev_per_ang": 1.585730728947965e-07,
+     "roots_std_mev": [
+      1.0236887097312248e-10,
+      2.4307375302605734e-10,
+      1.6087210568903507e-10
+     ],
+     "roots_range_mev": [
+      2.610249794088304e-10,
+      7.203198038041592e-10,
+      4.4929038267582655e-10
+     ],
+     "dipole_std_debye": 4.42422091709077e-12,
+     "dipole_norm_range_debye": 9.976908188491507e-12,
+     "net_force_mean_mev_per_ang": 4.111001542938773,
+     "net_force_max_mev_per_ang": 4.111001636971688,
+     "net_torque_mean_mev": 6.019063229529825,
+     "net_torque_max_mev": 6.0190635094511995
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 4.4405998482277273e-10,
+     "energy_range_mha": 1.280568540096283e-09,
+     "force_std_mev_per_ang": 2.4383472708052346e-08,
+     "force_range_max_mev_per_ang": 2.282685045429389e-07,
+     "roots_std_mev": [
+      1.5262221891688549e-09,
+      2.6336428272465883e-09,
+      8.172307647682398e-10
+     ],
+     "roots_range_mev": [
+      4.521098162513226e-09,
+      8.192728273570538e-09,
+      1.964508555829525e-09
+     ],
+     "dipole_std_debye": 6.582481904293807e-12,
+     "dipole_norm_range_debye": 8.356870750958478e-12,
+     "net_force_mean_mev_per_ang": 4.111001570963666,
+     "net_force_max_mev_per_ang": 4.111001680069052,
+     "net_torque_mean_mev": 6.019063121010331,
+     "net_torque_max_mev": 6.0190631648777
+    },
+    "model_minus_teacher": {
+     "energy_mha": -14.252671299857411,
+     "force_rmse_mev_per_ang": 14.82484530182029,
+     "roots_mev": [
+      -41.84694383592515,
+      -16.785118416846807,
+      -4.5268229655331655
+     ],
+     "dipole_debye": 0.024022478016126978
+    }
+   }
+  },
+  {
+   "id": "qm9_011633",
+   "atoms": 14,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.16900505302189162,
+     "energy_range_mha": 0.5722515097004361,
+     "force_std_mev_per_ang": 8.035528584082044,
+     "force_range_max_mev_per_ang": 68.42187077997359,
+     "roots_std_mev": [
+      5.093765377913168,
+      4.203562861744667,
+      2.515323422287752
+     ],
+     "roots_range_mev": [
+      17.098461805242096,
+      15.621992915888768,
+      9.521821346915203
+     ],
+     "dipole_std_debye": 0.0031967545696678108,
+     "dipole_norm_range_debye": 0.011648943102724463,
+     "net_force_mean_mev_per_ang": 0.08853116059340126,
+     "net_force_max_mev_per_ang": 0.1686723342846795,
+     "net_torque_mean_mev": 53.20213082327648,
+     "net_torque_max_mev": 97.95451222209795
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 4.309342338405611e-05,
+     "energy_range_mha": 0.00010726129403337836,
+     "force_std_mev_per_ang": 0.018817532989049878,
+     "force_range_max_mev_per_ang": 0.1411779081177258,
+     "roots_std_mev": [
+      0.00041967870119529436,
+      0.0012760442224951751,
+      0.002913893646477925
+     ],
+     "roots_range_mev": [
+      0.0012535588639366324,
+      0.0036181565201331978,
+      0.008178710202628281
+     ],
+     "dipole_std_debye": 1.4911257960760208e-06,
+     "dipole_norm_range_debye": 3.555109396202738e-06,
+     "net_force_mean_mev_per_ang": 0.12710317706835386,
+     "net_force_max_mev_per_ang": 0.1505142514904762,
+     "net_torque_mean_mev": 73.56779673356253,
+     "net_torque_max_mev": 73.70775416067393
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00013378668756734342,
+     "energy_range_mha": 0.0003488840302452445,
+     "force_std_mev_per_ang": 0.021346621357406285,
+     "force_range_max_mev_per_ang": 0.173778693939596,
+     "roots_std_mev": [
+      0.0019233862951843147,
+      0.0016733800723496726,
+      0.0046474804168404075
+     ],
+     "roots_range_mev": [
+      0.0050533415492282074,
+      0.005112131302666967,
+      0.012091542414964351
+     ],
+     "dipole_std_debye": 3.1482667683499323e-06,
+     "dipole_norm_range_debye": 4.476070956993539e-06,
+     "net_force_mean_mev_per_ang": 0.05837412272400697,
+     "net_force_max_mev_per_ang": 0.09859939161550406,
+     "net_torque_mean_mev": 73.47306366503857,
+     "net_torque_max_mev": 73.55023274917028
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.17987878920898998,
+      "force_std_mev_per_ang": 7.977762334576146,
+      "roots_std_mev": [
+       5.164681130726016,
+       4.397628075671818
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.13015795639688127,
+      "force_std_mev_per_ang": 5.5522110382252166,
+      "roots_std_mev": [
+       3.5550552898340126,
+       3.0503886173458126
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.07819743798269528,
+      "force_std_mev_per_ang": 3.684463197636182,
+      "roots_std_mev": [
+       2.4482598303489986,
+       1.8056448816874116
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.05133996195714025,
+      "force_std_mev_per_ang": 2.3258789813591574,
+      "roots_std_mev": [
+       1.4303733442610909,
+       1.351551761997889
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03505073803974679,
+      "force_std_mev_per_ang": 1.6631523930416308,
+      "roots_std_mev": [
+       1.0508772806713376,
+       0.8451479423404841
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0060220503241690225,
+     "energy_range_mha": 0.021601285960059613,
+     "force_std_mev_per_ang": 0.9918812203641448,
+     "force_range_max_mev_per_ang": 12.269067079501554,
+     "roots_std_mev": [
+      0.0389348004183451,
+      0.03750999857556376,
+      0.047915765990474396
+     ],
+     "roots_range_mev": [
+      0.16223365005407686,
+      0.17323512916209438,
+      0.191864114949567
+     ],
+     "dipole_std_debye": 0.00010405610419630077,
+     "dipole_norm_range_debye": 0.0004920114065392056,
+     "net_force_mean_mev_per_ang": 8.17474091097797,
+     "net_force_max_mev_per_ang": 20.970098695053206,
+     "net_torque_mean_mev": 6.699555393549681,
+     "net_torque_max_mev": 14.03519368184492
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.2693524008637674e-10,
+     "energy_range_mha": 5.820766091346741e-10,
+     "force_std_mev_per_ang": 2.817673866752745e-08,
+     "force_range_max_mev_per_ang": 4.083074198746317e-07,
+     "roots_std_mev": [
+      1.257703258080043e-10,
+      1.376182997743e-10,
+      6.054144921229188e-10
+     ],
+     "roots_range_mev": [
+      3.5197444958612323e-10,
+      3.7198333302512765e-10,
+      1.520675141364336e-09
+     ],
+     "dipole_std_debye": 2.506310261515209e-12,
+     "dipole_norm_range_debye": 1.007327554702897e-11,
+     "net_force_mean_mev_per_ang": 6.351437934515504,
+     "net_force_max_mev_per_ang": 6.351438039938937,
+     "net_torque_mean_mev": 3.2848351639587983,
+     "net_torque_max_mev": 3.2848355666968962
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 6.657083730909879e-10,
+     "energy_range_mha": 1.862645149230957e-09,
+     "force_std_mev_per_ang": 2.6398487191360544e-08,
+     "force_range_max_mev_per_ang": 2.2397534538143304e-07,
+     "roots_std_mev": [
+      3.051403384059882e-09,
+      1.6373761206602728e-09,
+      1.0501570863421156e-08
+     ],
+     "roots_range_mev": [
+      9.518771548755467e-09,
+      4.887624527327716e-09,
+      2.7206624508835375e-08
+     ],
+     "dipole_std_debye": 4.065645874041621e-12,
+     "dipole_norm_range_debye": 7.199574270089215e-12,
+     "net_force_mean_mev_per_ang": 6.35143787995801,
+     "net_force_max_mev_per_ang": 6.351437962342239,
+     "net_torque_mean_mev": 3.2848352086392616,
+     "net_torque_max_mev": 3.2848354964878905
+    },
+    "model_minus_teacher": {
+     "energy_mha": -13.580104467564524,
+     "force_rmse_mev_per_ang": 13.542230488195203,
+     "roots_mev": [
+      -37.130461227730414,
+      -17.76520463865917,
+      -5.551643636097583
+     ],
+     "dipole_debye": 0.010392916421821531
+    }
+   }
+  },
+  {
+   "id": "qm9_011712",
+   "atoms": 16,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.21364417944041753,
+     "energy_range_mha": 0.8446504480671138,
+     "force_std_mev_per_ang": 9.255986904160974,
+     "force_range_max_mev_per_ang": 75.48196373936071,
+     "roots_std_mev": [
+      3.914689219206728,
+      5.22017094430974,
+      2.677310417795614
+     ],
+     "roots_range_mev": [
+      15.165528196829655,
+      22.332148655658784,
+      10.919258945194997
+     ],
+     "dipole_std_debye": 0.0031045272550981515,
+     "dipole_norm_range_debye": 0.015075597762790771,
+     "net_force_mean_mev_per_ang": 0.08453998180840623,
+     "net_force_max_mev_per_ang": 0.20072902625084654,
+     "net_torque_mean_mev": 68.23995539403714,
+     "net_torque_max_mev": 128.2812005624363
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 3.57235597134426e-05,
+     "energy_range_mha": 9.617215255275369e-05,
+     "force_std_mev_per_ang": 0.014103081038892198,
+     "force_range_max_mev_per_ang": 0.09873329585170154,
+     "roots_std_mev": [
+      0.013150008488241242,
+      0.009182064940729684,
+      0.005930660856644291
+     ],
+     "roots_range_mev": [
+      0.03559298745585693,
+      0.028773892650860944,
+      0.014435213282922632
+     ],
+     "dipole_std_debye": 1.3940499326795538e-06,
+     "dipole_norm_range_debye": 3.7608103831132667e-06,
+     "net_force_mean_mev_per_ang": 0.09123266597982081,
+     "net_force_max_mev_per_ang": 0.14843576093955707,
+     "net_torque_mean_mev": 65.52287501736596,
+     "net_torque_max_mev": 65.63624408948893
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00010749535477414195,
+     "energy_range_mha": 0.0002933371579274535,
+     "force_std_mev_per_ang": 0.012347900580356319,
+     "force_range_max_mev_per_ang": 0.08549871090070837,
+     "roots_std_mev": [
+      0.008047922358425703,
+      0.01521701421656844,
+      0.014400594388744479
+     ],
+     "roots_range_mev": [
+      0.022181800643920724,
+      0.04085268406834075,
+      0.03927934524926968
+     ],
+     "dipole_std_debye": 3.919498346875103e-06,
+     "dipole_norm_range_debye": 1.4062790897995114e-05,
+     "net_force_mean_mev_per_ang": 0.09134610674134633,
+     "net_force_max_mev_per_ang": 0.1194155311790306,
+     "net_torque_mean_mev": 65.58802550008362,
+     "net_torque_max_mev": 65.68362284291045
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.21017348741021896,
+      "force_std_mev_per_ang": 9.139648580898848,
+      "roots_std_mev": [
+       3.8860270879416934,
+       4.8463720573051035
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.13784775245633873,
+      "force_std_mev_per_ang": 6.360016190661199,
+      "roots_std_mev": [
+       2.70943676933849,
+       3.6934589683706713
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.09313189370149351,
+      "force_std_mev_per_ang": 4.286368023149658,
+      "roots_std_mev": [
+       1.8399334699945176,
+       2.519504826960471
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.058061522260166615,
+      "force_std_mev_per_ang": 2.6674000116623726,
+      "roots_std_mev": [
+       1.1289365301167305,
+       1.4877798465307046
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.043794585926178825,
+      "force_std_mev_per_ang": 1.873030456838192,
+      "roots_std_mev": [
+       0.8354473130211535,
+       1.0798276799035134
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0038886575501235286,
+     "energy_range_mha": 0.01593497284920886,
+     "force_std_mev_per_ang": 0.39354910025366113,
+     "force_range_max_mev_per_ang": 5.876171527302347,
+     "roots_std_mev": [
+      0.04020122577382308,
+      0.034734462043174145,
+      0.01799735446400991
+     ],
+     "roots_range_mev": [
+      0.16299291264567728,
+      0.14703767677565338,
+      0.06882902388224466
+     ],
+     "dipole_std_debye": 4.734432505778254e-05,
+     "dipole_norm_range_debye": 0.00021695129623289233,
+     "net_force_mean_mev_per_ang": 3.224133783502168,
+     "net_force_max_mev_per_ang": 7.8220722738949915,
+     "net_torque_mean_mev": 3.0262445883372537,
+     "net_torque_max_mev": 4.896819393233789
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.7267182672153374e-10,
+     "energy_range_mha": 4.0745362639427185e-10,
+     "force_std_mev_per_ang": 1.6369138168776017e-08,
+     "force_range_max_mev_per_ang": 2.3164822948729125e-07,
+     "roots_std_mev": [
+      1.1186907575947038e-09,
+      4.700208431227757e-10,
+      6.223195814516382e-10
+     ],
+     "roots_range_mev": [
+      3.205968823749572e-09,
+      1.44427758641541e-09,
+      1.648004399612546e-09
+     ],
+     "dipole_std_debye": 1.4488201951399126e-12,
+     "dipole_norm_range_debye": 4.9107384825219924e-12,
+     "net_force_mean_mev_per_ang": 3.6403545804040887,
+     "net_force_max_mev_per_ang": 3.6403547040516098,
+     "net_torque_mean_mev": 2.886553202071409,
+     "net_torque_max_mev": 2.8865532947766583
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 5.167057044145686e-10,
+     "energy_range_mha": 1.3969838619232178e-09,
+     "force_std_mev_per_ang": 1.98367890032652e-08,
+     "force_range_max_mev_per_ang": 2.1511498005111207e-07,
+     "roots_std_mev": [
+      1.676571133314119e-08,
+      1.8927661028814837e-08,
+      4.621495821037855e-09
+     ],
+     "roots_range_mev": [
+      4.7889443521853536e-08,
+      5.446599971037358e-08,
+      1.4123543223831803e-08
+     ],
+     "dipole_std_debye": 4.1970604081883555e-12,
+     "dipole_norm_range_debye": 8.5149665096651e-12,
+     "net_force_mean_mev_per_ang": 3.640354612358197,
+     "net_force_max_mev_per_ang": 3.6403546930338955,
+     "net_torque_mean_mev": 2.8865533435298594,
+     "net_torque_max_mev": 2.8865534341996226
+    },
+    "model_minus_teacher": {
+     "energy_mha": -17.819491860279868,
+     "force_rmse_mev_per_ang": 12.103007696682033,
+     "roots_mev": [
+      -7.914246960883491,
+      4.702399194591017,
+      -9.832569578854336
+     ],
+     "dipole_debye": 0.010668771258320714
+    }
+   }
+  },
+  {
+   "id": "qm9_012414",
+   "atoms": 20,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.12323983797449012,
+     "energy_range_mha": 0.4322175465640612,
+     "force_std_mev_per_ang": 8.193957102481257,
+     "force_range_max_mev_per_ang": 73.41472358491984,
+     "roots_std_mev": [
+      3.007514960367655,
+      3.1945996975721687,
+      4.293082098850685
+     ],
+     "roots_range_mev": [
+      11.750703355297446,
+      12.024280591651404,
+      18.070581801323897
+     ],
+     "dipole_std_debye": 0.0028812697044549684,
+     "dipole_norm_range_debye": 0.011169320649295322,
+     "net_force_mean_mev_per_ang": 0.10178924868980324,
+     "net_force_max_mev_per_ang": 0.16542216207495,
+     "net_torque_mean_mev": 52.83244879196287,
+     "net_torque_max_mev": 91.03268320743788
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.7748427064175194e-05,
+     "energy_range_mha": 7.79043766669929e-05,
+     "force_std_mev_per_ang": 0.014726761467029073,
+     "force_range_max_mev_per_ang": 0.12041448668514931,
+     "roots_std_mev": [
+      0.011331392255730585,
+      0.02499018069057209,
+      0.013199459483849981
+     ],
+     "roots_range_mev": [
+      0.03449841368001216,
+      0.057643255349830724,
+      0.038645522041406366
+     ],
+     "dipole_std_debye": 7.977701801007951e-07,
+     "dipole_norm_range_debye": 2.2595934896507686e-06,
+     "net_force_mean_mev_per_ang": 0.13340419515859145,
+     "net_force_max_mev_per_ang": 0.17842579442166237,
+     "net_torque_mean_mev": 75.69966013348383,
+     "net_torque_max_mev": 75.83031364743883
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00018068159683788638,
+     "energy_range_mha": 0.0004432409186847508,
+     "force_std_mev_per_ang": 0.013274381242005006,
+     "force_range_max_mev_per_ang": 0.13931114326845773,
+     "roots_std_mev": [
+      0.013869098784155565,
+      0.036514053399698036,
+      0.024134847438394082
+     ],
+     "roots_range_mev": [
+      0.03867516649643221,
+      0.11343684275561827,
+      0.07187406468074187
+     ],
+     "dipole_std_debye": 1.2712347687444786e-06,
+     "dipole_norm_range_debye": 1.8015008027560953e-06,
+     "net_force_mean_mev_per_ang": 0.1169394554490647,
+     "net_force_max_mev_per_ang": 0.16351688595281053,
+     "net_torque_mean_mev": 75.71223297691374,
+     "net_torque_max_mev": 75.7524483990598
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.11244029710578701,
+      "force_std_mev_per_ang": 8.320601816848782,
+      "roots_std_mev": [
+       2.8301664907237534,
+       3.1096666761845557
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08115014440147911,
+      "force_std_mev_per_ang": 5.733292741264792,
+      "roots_std_mev": [
+       1.9975257495154504,
+       2.0556630404574086
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05394462354763479,
+      "force_std_mev_per_ang": 3.760475770508937,
+      "roots_std_mev": [
+       1.3912030641176159,
+       1.4647938543013015
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03462139130770254,
+      "force_std_mev_per_ang": 2.391326903208913,
+      "roots_std_mev": [
+       0.9194416890252675,
+       1.0375098783595889
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.02434431132618757,
+      "force_std_mev_per_ang": 1.6866457681752385,
+      "roots_std_mev": [
+       0.5890988204554011,
+       0.6481186693295014
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.002297884786097454,
+     "energy_range_mha": 0.008824850374367088,
+     "force_std_mev_per_ang": 0.29156013419158633,
+     "force_range_max_mev_per_ang": 3.8738212091953557,
+     "roots_std_mev": [
+      0.03192164517511563,
+      0.02968632745936824,
+      0.030760957916367685
+     ],
+     "roots_range_mev": [
+      0.10381327323739242,
+      0.10604976187914872,
+      0.10392486899763753
+     ],
+     "dipole_std_debye": 5.9917902619282284e-05,
+     "dipole_norm_range_debye": 0.0002439793728221673,
+     "net_force_mean_mev_per_ang": 3.4020499349174065,
+     "net_force_max_mev_per_ang": 5.140064558908341,
+     "net_torque_mean_mev": 4.293039936311227,
+     "net_torque_max_mev": 8.584040722565002
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.2990183972441008e-10,
+     "energy_range_mha": 6.402842700481415e-10,
+     "force_std_mev_per_ang": 1.8334803714012334e-08,
+     "force_range_max_mev_per_ang": 2.1347085521483677e-07,
+     "roots_std_mev": [
+      1.396509434875567e-09,
+      4.771207454471774e-09,
+      1.762177517464383e-09
+     ],
+     "roots_range_mev": [
+      4.249159246683121e-09,
+      1.3286808098200709e-08,
+      4.889443516731262e-09
+     ],
+     "dipole_std_debye": 2.897652207601396e-12,
+     "dipole_norm_range_debye": 5.020872606564808e-12,
+     "net_force_mean_mev_per_ang": 5.1400645555152735,
+     "net_force_max_mev_per_ang": 5.140064713368701,
+     "net_torque_mean_mev": 8.584040705694804,
+     "net_torque_max_mev": 8.584040969574835
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.4737002669335533e-09,
+     "energy_range_mha": 4.307366907596588e-09,
+     "force_std_mev_per_ang": 2.340122785497217e-08,
+     "force_range_max_mev_per_ang": 2.0031725966873637e-07,
+     "roots_std_mev": [
+      1.0893455711106733e-08,
+      5.8682615032542936e-08,
+      2.1465677639776033e-08
+     ],
+     "roots_range_mev": [
+      3.109016688540578e-08,
+      1.3648423191625625e-07,
+      6.216487236088142e-08
+     ],
+     "dipole_std_debye": 4.283842855868344e-12,
+     "dipole_norm_range_debye": 1.2464695942071558e-11,
+     "net_force_mean_mev_per_ang": 5.140064419770582,
+     "net_force_max_mev_per_ang": 5.140064558908341,
+     "net_torque_mean_mev": 8.58404069533741,
+     "net_torque_max_mev": 8.584040980826803
+    },
+    "model_minus_teacher": {
+     "energy_mha": -15.271002174131354,
+     "force_rmse_mev_per_ang": 10.146216548256245,
+     "roots_mev": [
+      11.59522163157101,
+      11.44770378800522,
+      16.65352391479865
+     ],
+     "dipole_debye": 0.012867842973893784
+    }
+   }
+  },
+  {
+   "id": "qm9_013081",
+   "atoms": 18,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.1590967616543516,
+     "energy_range_mha": 0.6143479362362996,
+     "force_std_mev_per_ang": 7.375876919360511,
+     "force_range_max_mev_per_ang": 71.39873808573105,
+     "roots_std_mev": [
+      4.469968562970176,
+      4.631363552635819,
+      4.370735022504898
+     ],
+     "roots_range_mev": [
+      21.165263922871418,
+      16.609477170383798,
+      17.95081237685099
+     ],
+     "dipole_std_debye": 0.0035860860824465197,
+     "dipole_norm_range_debye": 0.013974978611982714,
+     "net_force_mean_mev_per_ang": 0.09878752536962335,
+     "net_force_max_mev_per_ang": 0.15689384696479536,
+     "net_torque_mean_mev": 46.60042087624995,
+     "net_torque_max_mev": 89.0898276310531
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 4.849844564284596e-05,
+     "energy_range_mha": 0.00012965127825737,
+     "force_std_mev_per_ang": 0.016051191988833244,
+     "force_range_max_mev_per_ang": 0.1245891423521357,
+     "roots_std_mev": [
+      0.003572353192890181,
+      0.0041269203522902465,
+      0.009224949755125132
+     ],
+     "roots_range_mev": [
+      0.011057761363190366,
+      0.012620429955859436,
+      0.02597238052112516
+     ],
+     "dipole_std_debye": 1.216304724220933e-06,
+     "dipole_norm_range_debye": 3.6625089308017778e-06,
+     "net_force_mean_mev_per_ang": 0.14054504603487075,
+     "net_force_max_mev_per_ang": 0.1950174426393256,
+     "net_torque_mean_mev": 88.08749977396049,
+     "net_torque_max_mev": 88.17666613825952
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00014466954843547812,
+     "energy_range_mha": 0.00035947072319686413,
+     "force_std_mev_per_ang": 0.011444670266232975,
+     "force_range_max_mev_per_ang": 0.08817821896257527,
+     "roots_std_mev": [
+      0.010313348598239975,
+      0.024889297626972038,
+      0.01718458760008802
+     ],
+     "roots_range_mev": [
+      0.025804964640883554,
+      0.06648736171791825,
+      0.0492004343032022
+     ],
+     "dipole_std_debye": 2.44943558948321e-06,
+     "dipole_norm_range_debye": 7.0044467532781596e-06,
+     "net_force_mean_mev_per_ang": 0.08512428496392398,
+     "net_force_max_mev_per_ang": 0.11656869552679004,
+     "net_torque_mean_mev": 88.17529334228438,
+     "net_torque_max_mev": 88.22184051878206
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.14818293116501552,
+      "force_std_mev_per_ang": 7.4899834684501885,
+      "roots_std_mev": [
+       4.556141176379983,
+       4.7644523234119305
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.1180445380462478,
+      "force_std_mev_per_ang": 5.1513003973090195,
+      "roots_std_mev": [
+       3.266326927621157,
+       3.2369199278830916
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.07655629151413487,
+      "force_std_mev_per_ang": 3.3622614904959662,
+      "roots_std_mev": [
+       2.032589052668348,
+       2.2475800335711487
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.04637446040305161,
+      "force_std_mev_per_ang": 2.1787303944310357,
+      "roots_std_mev": [
+       1.4260022227472648,
+       1.450749758206955
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03340055320680842,
+      "force_std_mev_per_ang": 1.583206308329125,
+      "roots_std_mev": [
+       0.9520275413023989,
+       0.9336375952751635
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.00289347457994678,
+     "energy_range_mha": 0.011233399738557637,
+     "force_std_mev_per_ang": 0.38088964694001165,
+     "force_range_max_mev_per_ang": 5.9670366122276945,
+     "roots_std_mev": [
+      0.04194389140254632,
+      0.06442361291581719,
+      0.033585879049651414
+     ],
+     "roots_range_mev": [
+      0.13827744858099322,
+      0.24852794933121913,
+      0.12561600056233146
+     ],
+     "dipole_std_debye": 7.534316493448586e-05,
+     "dipole_norm_range_debye": 0.00030814551342661645,
+     "net_force_mean_mev_per_ang": 3.280036999513052,
+     "net_force_max_mev_per_ang": 5.707796220100879,
+     "net_torque_mean_mev": 5.07216445671678,
+     "net_torque_max_mev": 11.321381256320677
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.377444663806729e-10,
+     "energy_range_mha": 2.9103830456733704e-10,
+     "force_std_mev_per_ang": 1.2690399173587815e-08,
+     "force_range_max_mev_per_ang": 9.773805231816368e-08,
+     "roots_std_mev": [
+      7.796203225472364e-10,
+      1.2616828350079854e-09,
+      1.9752418412583942e-09
+     ],
+     "roots_range_mev": [
+      2.2882886696606874e-09,
+      3.702552930917591e-09,
+      5.195943231228739e-09
+     ],
+     "dipole_std_debye": 3.8368539300816544e-12,
+     "dipole_norm_range_debye": 1.0652811965883302e-11,
+     "net_force_mean_mev_per_ang": 4.69002700033337,
+     "net_force_max_mev_per_ang": 4.690027157170503,
+     "net_torque_mean_mev": 5.746629834382954,
+     "net_torque_max_mev": 5.746629939887587
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.358148271711768e-10,
+     "energy_range_mha": 1.8044374883174896e-09,
+     "force_std_mev_per_ang": 1.6568428241367035e-08,
+     "force_range_max_mev_per_ang": 1.6268356262116868e-07,
+     "roots_std_mev": [
+      2.4605841770502234e-08,
+      2.6941152796498556e-08,
+      2.675168838472206e-08
+     ],
+     "roots_range_mev": [
+      6.019035936333239e-08,
+      8.062033884925768e-08,
+      6.85386112309061e-08
+     ],
+     "dipole_std_debye": 3.783090567091477e-12,
+     "dipole_norm_range_debye": 1.333511079337768e-11,
+     "net_force_mean_mev_per_ang": 4.690026995284257,
+     "net_force_max_mev_per_ang": 4.690027060532209,
+     "net_torque_mean_mev": 5.746629802309739,
+     "net_torque_max_mev": 5.746629939887587
+    },
+    "model_minus_teacher": {
+     "energy_mha": -18.031682762739365,
+     "force_rmse_mev_per_ang": 12.145327526680187,
+     "roots_mev": [
+      6.315334054955118,
+      5.596777607357545,
+      2.5490166225285025
+     ],
+     "dipole_debye": 0.024001739444910537
+    }
+   }
+  },
+  {
+   "id": "qm9_013231",
+   "atoms": 18,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.16883148565298925,
+     "energy_range_mha": 0.6522931110812351,
+     "force_std_mev_per_ang": 7.1129549395175635,
+     "force_range_max_mev_per_ang": 54.443425144249936,
+     "roots_std_mev": [
+      1.832778771767066,
+      1.4801640174420752,
+      1.9492027180007674
+     ],
+     "roots_range_mev": [
+      7.936625752461623,
+      5.3649832627461365,
+      6.654562842919404
+     ],
+     "dipole_std_debye": 0.0030180112182587467,
+     "dipole_norm_range_debye": 0.012428550528893911,
+     "net_force_mean_mev_per_ang": 0.09095230234481741,
+     "net_force_max_mev_per_ang": 0.14246055072490396,
+     "net_torque_mean_mev": 57.48276635026338,
+     "net_torque_max_mev": 123.24412859576833
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 7.412439074238151e-05,
+     "energy_range_mha": 0.00020702293841168284,
+     "force_std_mev_per_ang": 0.016032196201019446,
+     "force_range_max_mev_per_ang": 0.11469863285412885,
+     "roots_std_mev": [
+      0.0009738225104137521,
+      0.0011053771218981782,
+      0.0010208845276849434
+     ],
+     "roots_range_mev": [
+      0.0027527026932148146,
+      0.003228682615372236,
+      0.0029201293727965094
+     ],
+     "dipole_std_debye": 9.294091699034953e-07,
+     "dipole_norm_range_debye": 1.9302913765173457e-06,
+     "net_force_mean_mev_per_ang": 0.07992236428057467,
+     "net_force_max_mev_per_ang": 0.10172302575572507,
+     "net_torque_mean_mev": 78.81961719077893,
+     "net_torque_max_mev": 79.03329399053109
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00015339870286875204,
+     "energy_range_mha": 0.0004214643267914653,
+     "force_std_mev_per_ang": 0.013861181462524056,
+     "force_range_max_mev_per_ang": 0.10776445432003356,
+     "roots_std_mev": [
+      0.0015285203194241746,
+      0.00190637295450574,
+      0.0010324514919528994
+     ],
+     "roots_range_mev": [
+      0.004215338852191053,
+      0.00519268168045528,
+      0.0028607015910893097
+     ],
+     "dipole_std_debye": 1.1558071776783947e-06,
+     "dipole_norm_range_debye": 3.6097510882626693e-06,
+     "net_force_mean_mev_per_ang": 0.1004629583695595,
+     "net_force_max_mev_per_ang": 0.12750775323625657,
+     "net_torque_mean_mev": 78.76172722179726,
+     "net_torque_max_mev": 79.03329399053109
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.15385204539731487,
+      "force_std_mev_per_ang": 6.994243233140799,
+      "roots_std_mev": [
+       1.7169432152178534,
+       1.5343252887345102
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.11662681089147925,
+      "force_std_mev_per_ang": 4.852608444840426,
+      "roots_std_mev": [
+       1.1944822075134243,
+       1.0493448792070832
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.07360642241155818,
+      "force_std_mev_per_ang": 3.2973700234891394,
+      "roots_std_mev": [
+       0.7942521761991715,
+       0.6898395514289588
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.04919473391320267,
+      "force_std_mev_per_ang": 2.089531518744853,
+      "roots_std_mev": [
+       0.4672483533859424,
+       0.43316043184716035
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.035639678737617725,
+      "force_std_mev_per_ang": 1.442573151865664,
+      "roots_std_mev": [
+       0.33988593956756324,
+       0.32093275432238205
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0030064092410099458,
+     "energy_range_mha": 0.011878380260895938,
+     "force_std_mev_per_ang": 0.4827383730127597,
+     "force_range_max_mev_per_ang": 8.767521961330146,
+     "roots_std_mev": [
+      0.005742152802121039,
+      0.007668656674615216,
+      0.00709357957751963
+     ],
+     "roots_range_mev": [
+      0.02181937262230349,
+      0.029871450279642886,
+      0.03201937145422562
+     ],
+     "dipole_std_debye": 4.1266777562472926e-05,
+     "dipole_norm_range_debye": 0.00022565333354362949,
+     "net_force_mean_mev_per_ang": 3.9439379384624003,
+     "net_force_max_mev_per_ang": 7.901852474049591,
+     "net_torque_mean_mev": 6.4700290364914075,
+     "net_torque_max_mev": 13.61609791247213
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.192902071163943e-10,
+     "energy_range_mha": 2.9103830456733704e-10,
+     "force_std_mev_per_ang": 1.1732446798599516e-08,
+     "force_range_max_mev_per_ang": 1.057306207030706e-07,
+     "roots_std_mev": [
+      1.3882834102763579e-10,
+      8.979158886306869e-11,
+      1.3116288491748674e-10
+     ],
+     "roots_range_mev": [
+      3.601599019020796e-10,
+      2.473825588822365e-10,
+      3.54702933691442e-10
+     ],
+     "dipole_std_debye": 2.64755565471157e-12,
+     "dipole_norm_range_debye": 7.014833158791589e-12,
+     "net_force_mean_mev_per_ang": 6.473490506995165,
+     "net_force_max_mev_per_ang": 6.473490539062484,
+     "net_torque_mean_mev": 10.243590684459749,
+     "net_torque_max_mev": 10.243590869438632
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.430535424436036e-09,
+     "energy_range_mha": 4.190951585769653e-09,
+     "force_std_mev_per_ang": 1.6357637533901467e-08,
+     "force_range_max_mev_per_ang": 1.287035615860077e-07,
+     "roots_std_mev": [
+      1.2945414810742894e-09,
+      1.5340999038851258e-09,
+      1.604387167781618e-09
+     ],
+     "roots_range_mev": [
+      3.609784471336752e-09,
+      4.127286956645548e-09,
+      4.623871063813567e-09
+     ],
+     "dipole_std_debye": 3.3843848813268425e-12,
+     "dipole_norm_range_debye": 1.0873524303178783e-11,
+     "net_force_mean_mev_per_ang": 6.473490511172896,
+     "net_force_max_mev_per_ang": 6.4734905884547755,
+     "net_torque_mean_mev": 10.243590648119755,
+     "net_torque_max_mev": 10.243590762812705
+    },
+    "model_minus_teacher": {
+     "energy_mha": -16.15916149955865,
+     "force_rmse_mev_per_ang": 8.386486818973886,
+     "roots_mev": [
+      -3.2453321841828364,
+      -79.61384028861139,
+      -77.84415716583963
+     ],
+     "dipole_debye": 0.006198676022152549
+    }
+   }
+  },
+  {
+   "id": "qm9_013847",
+   "atoms": 15,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.1504812603883258,
+     "energy_range_mha": 0.6722354329540394,
+     "force_std_mev_per_ang": 7.814742222848012,
+     "force_range_max_mev_per_ang": 48.46480306868017,
+     "roots_std_mev": [
+      4.907430631699399,
+      2.0836384772037952,
+      7.480743247185013
+     ],
+     "roots_range_mev": [
+      16.700929901016934,
+      8.578991775572831,
+      29.18995728883783
+     ],
+     "dipole_std_debye": 0.002851381671056008,
+     "dipole_norm_range_debye": 0.012699493354066949,
+     "net_force_mean_mev_per_ang": 0.11925963679293565,
+     "net_force_max_mev_per_ang": 0.20566567383798667,
+     "net_torque_mean_mev": 52.965426637002736,
+     "net_torque_max_mev": 88.18118809542817
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 3.174740064107016e-05,
+     "energy_range_mha": 9.274861076846719e-05,
+     "force_std_mev_per_ang": 0.02112816638982143,
+     "force_range_max_mev_per_ang": 0.2185638861687238,
+     "roots_std_mev": [
+      0.0013482057253024731,
+      0.0025099967386949585,
+      0.008134983802986582
+     ],
+     "roots_range_mev": [
+      0.003969646428231499,
+      0.007201621900094324,
+      0.025556373011568212
+     ],
+     "dipole_std_debye": 9.772667303728639e-07,
+     "dipole_norm_range_debye": 3.1764287475866126e-06,
+     "net_force_mean_mev_per_ang": 0.1216303981426837,
+     "net_force_max_mev_per_ang": 0.18430698341155644,
+     "net_torque_mean_mev": 47.69281993331509,
+     "net_torque_max_mev": 47.91333191601052
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00014640877228222658,
+     "energy_range_mha": 0.0004102295497432351,
+     "force_std_mev_per_ang": 0.015653342548958452,
+     "force_range_max_mev_per_ang": 0.11558034552008678,
+     "roots_std_mev": [
+      0.0014359307691105246,
+      0.0025745975626626947,
+      0.018977022521815927
+     ],
+     "roots_range_mev": [
+      0.004342035437730374,
+      0.006575190368494077,
+      0.05603624995546852
+     ],
+     "dipole_std_debye": 8.903850774048993e-07,
+     "dipole_norm_range_debye": 3.686097882926731e-06,
+     "net_force_mean_mev_per_ang": 0.1234061830852469,
+     "net_force_max_mev_per_ang": 0.23557007954022377,
+     "net_torque_mean_mev": 47.82238948370862,
+     "net_torque_max_mev": 47.91333191601052
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1580916148200239,
+      "force_std_mev_per_ang": 7.73332645332784,
+      "roots_std_mev": [
+       4.986886290918926,
+       2.0420120746347497
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.10339645925886168,
+      "force_std_mev_per_ang": 5.3244910598672215,
+      "roots_std_mev": [
+       3.400892610823939,
+       1.4209240375475514
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.06947210224824342,
+      "force_std_mev_per_ang": 3.592666034423632,
+      "roots_std_mev": [
+       2.0862253156466526,
+       0.983889773815656
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.046881438593560636,
+      "force_std_mev_per_ang": 2.2741019624790892,
+      "roots_std_mev": [
+       1.5772638363724722,
+       0.5950558505863365
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03282363995924504,
+      "force_std_mev_per_ang": 1.5950094340166223,
+      "roots_std_mev": [
+       1.0057636573764686,
+       0.43197169686939857
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.002265324686720765,
+     "energy_range_mha": 0.010243125027045608,
+     "force_std_mev_per_ang": 0.43656547120227757,
+     "force_range_max_mev_per_ang": 5.346573082089229,
+     "roots_std_mev": [
+      0.024710024741822847,
+      0.04728737742491659,
+      0.04526193052859221
+     ],
+     "roots_range_mev": [
+      0.11496763540799293,
+      0.1776585066845655,
+      0.16362927145110007
+     ],
+     "dipole_std_debye": 0.00010785764691486989,
+     "dipole_norm_range_debye": 0.00034770016634189105,
+     "net_force_mean_mev_per_ang": 4.07568112331529,
+     "net_force_max_mev_per_ang": 8.050744644657984,
+     "net_torque_mean_mev": 4.859853339993586,
+     "net_torque_max_mev": 10.416553881308477
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 8.633591336076687e-11,
+     "energy_range_mha": 2.3283064365386963e-10,
+     "force_std_mev_per_ang": 1.9859944163779104e-08,
+     "force_range_max_mev_per_ang": 2.1374482628289115e-07,
+     "roots_std_mev": [
+      2.3723520332677326e-10,
+      2.119626135305356e-10,
+      2.8904108794870657e-09
+     ],
+     "roots_range_mev": [
+      6.484697223640978e-10,
+      5.920810508541763e-10,
+      7.813468982931226e-09
+     ],
+     "dipole_std_debye": 2.866855355370357e-12,
+     "dipole_norm_range_debye": 6.214140313431926e-12,
+     "net_force_mean_mev_per_ang": 3.899518413267791,
+     "net_force_max_mev_per_ang": 3.899518480923089,
+     "net_torque_mean_mev": 4.229394835810584,
+     "net_torque_max_mev": 4.2293950192509975
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 6.798096616126799e-10,
+     "energy_range_mha": 1.979060471057892e-09,
+     "force_std_mev_per_ang": 2.0980265992361717e-08,
+     "force_range_max_mev_per_ang": 1.7090457049562247e-07,
+     "roots_std_mev": [
+      1.8454431467649417e-09,
+      1.4191081640918054e-09,
+      1.2184929529921787e-08
+     ],
+     "roots_range_mev": [
+      4.230059857945889e-09,
+      3.6070559872314334e-09,
+      3.313380148028955e-08
+     ],
+     "dipole_std_debye": 1.863815077186023e-12,
+     "dipole_norm_range_debye": 4.8410164765755326e-12,
+     "net_force_mean_mev_per_ang": 3.8995184803120844,
+     "net_force_max_mev_per_ang": 3.899518563250789,
+     "net_torque_mean_mev": 4.229394768884277,
+     "net_torque_max_mev": 4.2293948885357295
+    },
+    "model_minus_teacher": {
+     "energy_mha": -14.860001493900654,
+     "force_rmse_mev_per_ang": 12.266843981550378,
+     "roots_mev": [
+      -33.0016180304905,
+      -20.51296010035711,
+      -16.62558491806066
+     ],
+     "dipole_debye": 0.017388408204891855
+    }
+   }
+  },
+  {
+   "id": "qm9_015215",
+   "atoms": 16,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.13175376108004544,
+     "energy_range_mha": 0.42795409949030727,
+     "force_std_mev_per_ang": 8.298659678966084,
+     "force_range_max_mev_per_ang": 66.2176353822479,
+     "roots_std_mev": [
+      5.801579258819871,
+      2.4509224783336037,
+      2.0438265144711263
+     ],
+     "roots_range_mev": [
+      24.495450553800765,
+      11.407677568006875,
+      7.174628641972959
+     ],
+     "dipole_std_debye": 0.0029339830420704884,
+     "dipole_norm_range_debye": 0.010571378802713749,
+     "net_force_mean_mev_per_ang": 0.08924597728938666,
+     "net_force_max_mev_per_ang": 0.1747130129509305,
+     "net_torque_mean_mev": 55.00950840259416,
+     "net_torque_max_mev": 91.32191141060532
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.0712661993147567e-05,
+     "energy_range_mha": 2.921541454270482e-05,
+     "force_std_mev_per_ang": 0.0417691071810426,
+     "force_range_max_mev_per_ang": 0.4281891188624627,
+     "roots_std_mev": [
+      0.013663435686845245,
+      0.0058350681519675355,
+      0.011049433252218235
+     ],
+     "roots_range_mev": [
+      0.03519478454381897,
+      0.01595526407891157,
+      0.028558063445416337
+     ],
+     "dipole_std_debye": 0.00010900150443111353,
+     "dipole_norm_range_debye": 0.00011134172200932824,
+     "net_force_mean_mev_per_ang": 0.09031194910422227,
+     "net_force_max_mev_per_ang": 0.15308930854607716,
+     "net_torque_mean_mev": 36.321554828816986,
+     "net_torque_max_mev": 36.41036671462537
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.0001290144650444618,
+     "energy_range_mha": 0.00035501638194546103,
+     "force_std_mev_per_ang": 0.048067995709771834,
+     "force_range_max_mev_per_ang": 0.44501096322574085,
+     "roots_std_mev": [
+      0.01581474541128189,
+      0.011346683199609488,
+      0.01503752847481441
+     ],
+     "roots_range_mev": [
+      0.03379085067263077,
+      0.030142965041704883,
+      0.036458024154853774
+     ],
+     "dipole_std_debye": 0.00012885584955148953,
+     "dipole_norm_range_debye": 0.0001527709060238358,
+     "net_force_mean_mev_per_ang": 0.08184370726151538,
+     "net_force_max_mev_per_ang": 0.13433677500412794,
+     "net_torque_mean_mev": 36.33344495623432,
+     "net_torque_max_mev": 36.46266276381635
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.13073178189330062,
+      "force_std_mev_per_ang": 8.304380837024905,
+      "roots_std_mev": [
+       5.994364253008625,
+       2.4344361830284402
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.09299892179135967,
+      "force_std_mev_per_ang": 5.725195247415396,
+      "roots_std_mev": [
+       4.082112140329468,
+       1.793127861695049
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.0609704836473681,
+      "force_std_mev_per_ang": 3.7730146777280917,
+      "roots_std_mev": [
+       2.8074575646248294,
+       1.2286588692301332
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.0385399773175081,
+      "force_std_mev_per_ang": 2.422711270806564,
+      "roots_std_mev": [
+       1.723557000657434,
+       0.7639300544511173
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.027633508455912198,
+      "force_std_mev_per_ang": 1.682872279828433,
+      "roots_std_mev": [
+       1.168344553853945,
+       0.5165085412948165
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0014249268959078698,
+     "energy_range_mha": 0.005884277343284339,
+     "force_std_mev_per_ang": 0.19538562451521715,
+     "force_range_max_mev_per_ang": 1.4111414997197826,
+     "roots_std_mev": [
+      0.07701717123911592,
+      0.02729533630477769,
+      0.03005348001861702
+     ],
+     "roots_range_mev": [
+      0.2630315562410033,
+      0.1084891268019419,
+      0.13569252334127668
+     ],
+     "dipole_std_debye": 6.0553282953359556e-05,
+     "dipole_norm_range_debye": 0.0003254440532112213,
+     "net_force_mean_mev_per_ang": 3.0007457701106177,
+     "net_force_max_mev_per_ang": 5.02155529033327,
+     "net_torque_mean_mev": 2.840952973778671,
+     "net_torque_max_mev": 4.346573489048568
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.8406878575731415e-10,
+     "energy_range_mha": 5.238689482212067e-10,
+     "force_std_mev_per_ang": 1.7154133734178385e-08,
+     "force_range_max_mev_per_ang": 1.7720725509207114e-07,
+     "roots_std_mev": [
+      1.0111519788538438e-10,
+      1.6536454577129137e-10,
+      1.7275133035576927e-10
+     ],
+     "roots_range_mev": [
+      3.192326403222978e-10,
+      4.865796654485166e-10,
+      4.420144250616431e-10
+     ],
+     "dipole_std_debye": 2.126913531495455e-12,
+     "dipole_norm_range_debye": 6.363354287941547e-12,
+     "net_force_mean_mev_per_ang": 2.547532542655571,
+     "net_force_max_mev_per_ang": 2.5475325878144712,
+     "net_torque_mean_mev": 3.043915314828598,
+     "net_torque_max_mev": 3.043915533559195
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.546835049190426e-09,
+     "energy_range_mha": 4.71482053399086e-09,
+     "force_std_mev_per_ang": 2.1023502456150307e-08,
+     "force_range_max_mev_per_ang": 2.066200011086039e-07,
+     "roots_std_mev": [
+      1.205380335550841e-09,
+      2.482722537945064e-09,
+      1.8805868949282226e-09
+     ],
+     "roots_range_mev": [
+      3.0840965337119997e-09,
+      7.59428075980395e-09,
+      5.157744453754276e-09
+     ],
+     "dipole_std_debye": 2.970869148063103e-12,
+     "dipole_norm_range_debye": 4.900524430695441e-12,
+     "net_force_mean_mev_per_ang": 2.5475324068197605,
+     "net_force_max_mev_per_ang": 2.5475325300633846,
+     "net_torque_mean_mev": 3.043915223018149,
+     "net_torque_max_mev": 3.0439153606561398
+    },
+    "model_minus_teacher": {
+     "energy_mha": -14.583313278137666,
+     "force_rmse_mev_per_ang": 15.379049353318951,
+     "roots_mev": [
+      -45.24779474384234,
+      -15.126174707045603,
+      -20.744157821040137
+     ],
+     "dipole_debye": 0.011888798654348633
+    }
+   }
+  },
+  {
+   "id": "qm9_015283",
+   "atoms": 14,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.13872144717764845,
+     "energy_range_mha": 0.5594275801558979,
+     "force_std_mev_per_ang": 8.101460172796292,
+     "force_range_max_mev_per_ang": 67.29954132849309,
+     "roots_std_mev": [
+      2.5970612574306116,
+      1.8741027816455313,
+      1.8596706790869342
+     ],
+     "roots_range_mev": [
+      8.993094764085981,
+      7.752331069405955,
+      7.237981855607359
+     ],
+     "dipole_std_debye": 0.0028949352570288222,
+     "dipole_norm_range_debye": 0.010374313784880851,
+     "net_force_mean_mev_per_ang": 0.09519447634113862,
+     "net_force_max_mev_per_ang": 0.22456675101301743,
+     "net_torque_mean_mev": 57.58006064403822,
+     "net_torque_max_mev": 122.65489371598916
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 6.0184754487005626e-05,
+     "energy_range_mha": 0.00017604604363441467,
+     "force_std_mev_per_ang": 0.016631768307599534,
+     "force_range_max_mev_per_ang": 0.09756356261755172,
+     "roots_std_mev": [
+      0.0003371897017473264,
+      0.0004727226288996657,
+      0.0004095803399966309
+     ],
+     "roots_range_mev": [
+      0.0009523355647615972,
+      0.0014605631104132044,
+      0.0011817656240964425
+     ],
+     "dipole_std_debye": 1.8383868249969753e-06,
+     "dipole_norm_range_debye": 2.9672271435465802e-06,
+     "net_force_mean_mev_per_ang": 0.0766627132779503,
+     "net_force_max_mev_per_ang": 0.114602945631933,
+     "net_torque_mean_mev": 78.78216798564276,
+     "net_torque_max_mev": 78.91912000367314
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00015743893862839789,
+     "energy_range_mha": 0.0004185952711850405,
+     "force_std_mev_per_ang": 0.021824612993959627,
+     "force_range_max_mev_per_ang": 0.18056465490585083,
+     "roots_std_mev": [
+      0.0012176342005101426,
+      0.0008577893447845171,
+      0.000854772481280277
+     ],
+     "roots_range_mev": [
+      0.0031451813638341264,
+      0.00245635439932812,
+      0.0023202326619866653
+     ],
+     "dipole_std_debye": 2.167842235549764e-06,
+     "dipole_norm_range_debye": 6.274936587669089e-06,
+     "net_force_mean_mev_per_ang": 0.07432998260114858,
+     "net_force_max_mev_per_ang": 0.11387245650026519,
+     "net_torque_mean_mev": 78.77202816736244,
+     "net_torque_max_mev": 78.82778898282459
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1297947432281324,
+      "force_std_mev_per_ang": 7.746969901349988,
+      "roots_std_mev": [
+       2.5002321496723523,
+       1.7097395892392566
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08955706581016455,
+      "force_std_mev_per_ang": 5.379496157704367,
+      "roots_std_mev": [
+       1.709101940729316,
+       1.145340444850912
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.055382245951710186,
+      "force_std_mev_per_ang": 3.6433816766336498,
+      "roots_std_mev": [
+       1.0559414244039511,
+       0.7643755183843346
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.034661850528280774,
+      "force_std_mev_per_ang": 2.338089684153425,
+      "roots_std_mev": [
+       0.7871510970422962,
+       0.48711599192768745
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.025430735493243463,
+      "force_std_mev_per_ang": 1.6364387715938429,
+      "roots_std_mev": [
+       0.522241809420872,
+       0.3751622779640902
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.002221835556035141,
+     "energy_range_mha": 0.009471399243921041,
+     "force_std_mev_per_ang": 0.35300232334329823,
+     "force_range_max_mev_per_ang": 6.816327640739473,
+     "roots_std_mev": [
+      0.016258582251240737,
+      0.03385890940513263,
+      0.008801827685011735
+     ],
+     "roots_range_mev": [
+      0.06253338223359606,
+      0.11094838436838472,
+      0.03369560603368882
+     ],
+     "dipole_std_debye": 4.040808537826579e-05,
+     "dipole_norm_range_debye": 9.777648928555038e-05,
+     "net_force_mean_mev_per_ang": 2.0674933771099924,
+     "net_force_max_mev_per_ang": 4.243483110768574,
+     "net_torque_mean_mev": 4.406717947620991,
+     "net_torque_max_mev": 8.007399888503132
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.4493590684128846e-10,
+     "energy_range_mha": 4.0745362639427185e-10,
+     "force_std_mev_per_ang": 1.4503219211703419e-08,
+     "force_range_max_mev_per_ang": 1.4193705055731698e-07,
+     "roots_std_mev": [
+      1.1486237562447627e-10,
+      1.9992795451339443e-10,
+      5.400591485996673e-11
+     ],
+     "roots_range_mev": [
+      3.1104718800634146e-10,
+      4.6202330850064754e-10,
+      1.5552359400317073e-10
+     ],
+     "dipole_std_debye": 3.1290205169029344e-12,
+     "dipole_norm_range_debye": 8.5114137959863e-12,
+     "net_force_mean_mev_per_ang": 1.0884168962317484,
+     "net_force_max_mev_per_ang": 1.0884169711528884,
+     "net_torque_mean_mev": 2.0161650136655025,
+     "net_torque_max_mev": 2.0161651140209145
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 1.3052021542726049e-09,
+     "energy_range_mha": 3.6670826375484467e-09,
+     "force_std_mev_per_ang": 1.635059975764305e-08,
+     "force_range_max_mev_per_ang": 1.1189627002750058e-07,
+     "roots_std_mev": [
+      1.7871021481794611e-09,
+      1.5735544197979355e-09,
+      1.1256589264341952e-09
+     ],
+     "roots_range_mev": [
+      4.853063728660345e-09,
+      4.329194780439138e-09,
+      3.334207576699555e-09
+     ],
+     "dipole_std_debye": 4.349753234697488e-12,
+     "dipole_norm_range_debye": 7.100986465502501e-12,
+     "net_force_mean_mev_per_ang": 1.0884168998569175,
+     "net_force_max_mev_per_ang": 1.0884169498643246,
+     "net_torque_mean_mev": 2.0161650070289108,
+     "net_torque_max_mev": 2.0161651040459776
+    },
+    "model_minus_teacher": {
+     "energy_mha": -15.148210637107695,
+     "force_rmse_mev_per_ang": 14.876619574551874,
+     "roots_mev": [
+      -14.520428832980016,
+      -65.83322681592799,
+      -8.093853917554087
+     ],
+     "dipole_debye": 0.014137508462678057
+    }
+   }
+  },
+  {
+   "id": "qm9_017263",
+   "atoms": 19,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.11811110281616309,
+     "energy_range_mha": 0.47641899180598557,
+     "force_std_mev_per_ang": 9.609792352052917,
+     "force_range_max_mev_per_ang": 113.09595760874754,
+     "roots_std_mev": [
+      5.7330757825161545,
+      9.111306047960191,
+      10.772150693611607
+     ],
+     "roots_range_mev": [
+      26.58555554310533,
+      37.672683286281426,
+      41.54632278638201
+     ],
+     "dipole_std_debye": 0.003655252234572685,
+     "dipole_norm_range_debye": 0.01910133169259698,
+     "net_force_mean_mev_per_ang": 0.08540516936979743,
+     "net_force_max_mev_per_ang": 0.19400321406857576,
+     "net_torque_mean_mev": 57.96299390713105,
+     "net_torque_max_mev": 103.0077455841838
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 5.9318522689484445e-05,
+     "energy_range_mha": 0.00017907889559864998,
+     "force_std_mev_per_ang": 0.039179853250991235,
+     "force_range_max_mev_per_ang": 0.4616590433457759,
+     "roots_std_mev": [
+      0.07652205694427193,
+      0.12055416766563957,
+      0.08708858661266729
+     ],
+     "roots_range_mev": [
+      0.1964209531661254,
+      0.31828770874744805,
+      0.20039447666295018
+     ],
+     "dipole_std_debye": 4.7337336600491035e-05,
+     "dipole_norm_range_debye": 0.0001669902111873789,
+     "net_force_mean_mev_per_ang": 0.10818634252156337,
+     "net_force_max_mev_per_ang": 0.14940252526219816,
+     "net_torque_mean_mev": 20.275184702185044,
+     "net_torque_max_mev": 20.34465427095003
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00010246408953885551,
+     "energy_range_mha": 0.00031213986221700907,
+     "force_std_mev_per_ang": 0.031258088622808974,
+     "force_range_max_mev_per_ang": 0.44097228161336943,
+     "roots_std_mev": [
+      0.05351656475761875,
+      0.06749518162747291,
+      0.07471543834310716
+     ],
+     "roots_range_mev": [
+      0.14544771713644877,
+      0.16429845469428983,
+      0.20645147392406216
+     ],
+     "dipole_std_debye": 3.510901183975341e-05,
+     "dipole_norm_range_debye": 0.00015216264296080695,
+     "net_force_mean_mev_per_ang": 0.14816778183462467,
+     "net_force_max_mev_per_ang": 0.2118627103503972,
+     "net_torque_mean_mev": 20.188027692416785,
+     "net_torque_max_mev": 20.287995515537283
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.11515283351738322,
+      "force_std_mev_per_ang": 9.531546412746067,
+      "roots_std_mev": [
+       4.9780658350720515,
+       8.438658894763867
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.07394203879665277,
+      "force_std_mev_per_ang": 6.586047900870117,
+      "roots_std_mev": [
+       3.773325920526957,
+       6.24249581431665
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.05779386443782846,
+      "force_std_mev_per_ang": 4.483263204837479,
+      "roots_std_mev": [
+       2.45620391023094,
+       4.174694295128959
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.03301162876313922,
+      "force_std_mev_per_ang": 2.7696543049800826,
+      "roots_std_mev": [
+       1.5085645522620972,
+       2.9747987476115743
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.0259938462701135,
+      "force_std_mev_per_ang": 1.9628549044311312,
+      "roots_std_mev": [
+       1.0614120641123301,
+       1.7766416578021689
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0075993961965857065,
+     "energy_range_mha": 0.032019553356803954,
+     "force_std_mev_per_ang": 0.8557835100305176,
+     "force_range_max_mev_per_ang": 11.790219859206445,
+     "roots_std_mev": [
+      0.11959232938906082,
+      0.1655382528119115,
+      0.126557663018482
+     ],
+     "roots_range_mev": [
+      0.5078383026848314,
+      0.6651155032504903,
+      0.4643253243739309
+     ],
+     "dipole_std_debye": 8.06111811575533e-05,
+     "dipole_norm_range_debye": 0.0002983948573791473,
+     "net_force_mean_mev_per_ang": 7.071718814558684,
+     "net_force_max_mev_per_ang": 12.985320463136404,
+     "net_torque_mean_mev": 5.31357720147272,
+     "net_torque_max_mev": 8.917252948737762
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 9.017492053581907e-11,
+     "energy_range_mha": 2.3283064365386963e-10,
+     "force_std_mev_per_ang": 1.594869092004838e-08,
+     "force_range_max_mev_per_ang": 1.7910258520714706e-07,
+     "roots_std_mev": [
+      6.020653569585065e-09,
+      6.519643581847295e-09,
+      3.5042069358717275e-09
+     ],
+     "roots_range_mev": [
+      1.7174897948279977e-08,
+      2.0016159396618605e-08,
+      1.0236362868454307e-08
+     ],
+     "dipole_std_debye": 3.46285112314039e-12,
+     "dipole_norm_range_debye": 1.0162093388998983e-11,
+     "net_force_mean_mev_per_ang": 5.981201474142652,
+     "net_force_max_mev_per_ang": 5.9812015614675635,
+     "net_torque_mean_mev": 4.746814826687318,
+     "net_torque_max_mev": 4.746814901945733
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 2.414460510379699e-09,
+     "energy_range_mha": 6.577465683221817e-09,
+     "force_std_mev_per_ang": 2.3102666365204877e-08,
+     "force_range_max_mev_per_ang": 1.8369257759331958e-07,
+     "roots_std_mev": [
+      2.1460780469098313e-08,
+      1.2496485499925157e-08,
+      4.2931846124445625e-08
+     ],
+     "roots_range_mev": [
+      5.445053830044344e-08,
+      3.815966920228675e-08,
+      1.3355383998714387e-07
+     ],
+     "dipole_std_debye": 3.4351757713674152e-12,
+     "dipole_norm_range_debye": 1.2932765969253524e-11,
+     "net_force_mean_mev_per_ang": 5.9812015201190025,
+     "net_force_max_mev_per_ang": 5.981201632262887,
+     "net_torque_mean_mev": 4.746814938575958,
+     "net_torque_max_mev": 4.7468151491084605
+    },
+    "model_minus_teacher": {
+     "energy_mha": -17.673871943316044,
+     "force_rmse_mev_per_ang": 10.864089451219225,
+     "roots_mev": [
+      21.746161924212597,
+      1.4139065892949962,
+      -6.034118534507307
+     ],
+     "dipole_debye": 0.01407480133746879
+    }
+   }
+  },
+  {
+   "id": "qm9_017706",
+   "atoms": 18,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.14535610771133947,
+     "energy_range_mha": 0.5576703706756234,
+     "force_std_mev_per_ang": 8.537394549563134,
+     "force_range_max_mev_per_ang": 77.6876441002095,
+     "roots_std_mev": [
+      4.627668011727187,
+      13.342175606315239,
+      6.373214981696949
+     ],
+     "roots_range_mev": [
+      21.3857365870781,
+      51.95539844023915,
+      31.39225394109053
+     ],
+     "dipole_std_debye": 0.003173940354749753,
+     "dipole_norm_range_debye": 0.013105133970847449,
+     "net_force_mean_mev_per_ang": 0.09572326404240278,
+     "net_force_max_mev_per_ang": 0.17936131691231957,
+     "net_torque_mean_mev": 67.73661280981197,
+     "net_torque_max_mev": 143.99581514001963
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 4.1385847064490264e-05,
+     "energy_range_mha": 0.00010244571603834629,
+     "force_std_mev_per_ang": 0.02802387869845246,
+     "force_range_max_mev_per_ang": 0.19436807391200261,
+     "roots_std_mev": [
+      0.11730631949641596,
+      0.09801264744550192,
+      0.051364530945703375
+     ],
+     "roots_range_mev": [
+      0.24527756101269915,
+      0.2567972238211951,
+      0.11275893296988215
+     ],
+     "dipole_std_debye": 3.964777018904541e-05,
+     "dipole_norm_range_debye": 7.916225830162382e-05,
+     "net_force_mean_mev_per_ang": 0.09069736990027216,
+     "net_force_max_mev_per_ang": 0.10313716688312219,
+     "net_torque_mean_mev": 56.46965911181543,
+     "net_torque_max_mev": 56.60161268027621
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00012562521604510076,
+     "energy_range_mha": 0.0003683063550852239,
+     "force_std_mev_per_ang": 0.013834798610015787,
+     "force_range_max_mev_per_ang": 0.09773275078185861,
+     "roots_std_mev": [
+      0.017602556693734183,
+      0.06278071446750527,
+      0.025850727599315962
+     ],
+     "roots_range_mev": [
+      0.04955623969362932,
+      0.160154409461029,
+      0.0737633571607148
+     ],
+     "dipole_std_debye": 4.784171274668531e-06,
+     "dipole_norm_range_debye": 1.0890487327497311e-05,
+     "net_force_mean_mev_per_ang": 0.10602506746950786,
+     "net_force_max_mev_per_ang": 0.15256992789869303,
+     "net_torque_mean_mev": 56.462668061098114,
+     "net_torque_max_mev": 56.654979654908246
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.143439237771875,
+      "force_std_mev_per_ang": 8.620680389534728,
+      "roots_std_mev": [
+       4.426606922061989,
+       14.205121304522981
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.09588009556691529,
+      "force_std_mev_per_ang": 5.947216054014649,
+      "roots_std_mev": [
+       3.2384717503471934,
+       9.842875125419603
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.06642492531858492,
+      "force_std_mev_per_ang": 4.001932147307033,
+      "roots_std_mev": [
+       2.038786023477215,
+       6.435884248569503
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.04078418288754192,
+      "force_std_mev_per_ang": 2.520114148921425,
+      "roots_std_mev": [
+       1.5373189984227023,
+       3.6493775836038727
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.026758786137628745,
+      "force_std_mev_per_ang": 1.7993468262778962,
+      "roots_std_mev": [
+       0.8831723153275496,
+       3.0495406294637895
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.006380381463406727,
+     "energy_range_mha": 0.02704175893450156,
+     "force_std_mev_per_ang": 0.8340200530122731,
+     "force_range_max_mev_per_ang": 9.799583166751006,
+     "roots_std_mev": [
+      0.029262448578646075,
+      0.02493383961733986,
+      0.10851215731667803
+     ],
+     "roots_range_mev": [
+      0.11502286550876306,
+      0.1055104897441197,
+      0.521927433566816
+     ],
+     "dipole_std_debye": 0.00010986051568616792,
+     "dipole_norm_range_debye": 0.0005677304038265163,
+     "net_force_mean_mev_per_ang": 7.200713232884073,
+     "net_force_max_mev_per_ang": 12.720111397580133,
+     "net_torque_mean_mev": 5.628334262853486,
+     "net_torque_max_mev": 10.917542462778739
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.377444663806729e-10,
+     "energy_range_mha": 3.4924596548080444e-10,
+     "force_std_mev_per_ang": 1.6546031637973643e-08,
+     "force_range_max_mev_per_ang": 1.551933905830083e-07,
+     "roots_std_mev": [
+      2.5381719214183132e-09,
+      3.929432173011903e-09,
+      4.060396615748346e-09
+     ],
+     "roots_range_mev": [
+      7.264134183060378e-09,
+      1.0404619388282299e-08,
+      1.161606633104384e-08
+     ],
+     "dipole_std_debye": 3.6007346886996454e-12,
+     "dipole_norm_range_debye": 1.0926148874546016e-11,
+     "net_force_mean_mev_per_ang": 8.4044420735489,
+     "net_force_max_mev_per_ang": 8.404442148495692,
+     "net_torque_mean_mev": 10.91754205939606,
+     "net_torque_max_mev": 10.917542462778739
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 2.1037057167803363e-09,
+     "energy_range_mha": 6.461050361394882e-09,
+     "force_std_mev_per_ang": 1.98979975247536e-08,
+     "force_range_max_mev_per_ang": 1.7866875623440137e-07,
+     "roots_std_mev": [
+      3.3574886205946054e-08,
+      8.441029033447577e-08,
+      5.268954661518891e-08
+     ],
+     "roots_range_mev": [
+      8.582901500631124e-08,
+      2.1961750462651253e-07,
+      1.309254002990201e-07
+     ],
+     "dipole_std_debye": 3.740450999336652e-12,
+     "dipole_norm_range_debye": 1.1254330800625212e-11,
+     "net_force_mean_mev_per_ang": 8.404442063670668,
+     "net_force_max_mev_per_ang": 8.404442143280127,
+     "net_torque_mean_mev": 10.91754217122976,
+     "net_torque_max_mev": 10.917542462778739
+    },
+    "model_minus_teacher": {
+     "energy_mha": -15.823505564412699,
+     "force_rmse_mev_per_ang": 12.510247738616476,
+     "roots_mev": [
+      -4.015380697119763,
+      -14.31830905312699,
+      -16.50517443840717
+     ],
+     "dipole_debye": 0.010902165326129485
+    }
+   }
+  },
+  {
+   "id": "qm9_018180",
+   "atoms": 13,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.1672203427382811,
+     "energy_range_mha": 0.6959670450305566,
+     "force_std_mev_per_ang": 9.113515856545902,
+     "force_range_max_mev_per_ang": 90.81336570149881,
+     "roots_std_mev": [
+      3.945393590457913,
+      2.7739676000723357,
+      2.136196111673639
+     ],
+     "roots_range_mev": [
+      15.293433319035103,
+      9.85743067545718,
+      8.23502943512267
+     ],
+     "dipole_std_debye": 0.003118077076194802,
+     "dipole_norm_range_debye": 0.020110407818751064,
+     "net_force_mean_mev_per_ang": 0.09528651019983946,
+     "net_force_max_mev_per_ang": 0.168038153089334,
+     "net_torque_mean_mev": 47.06039887746881,
+     "net_torque_max_mev": 96.16103241708885
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.504098980862029e-05,
+     "energy_range_mha": 4.36974223703146e-05,
+     "force_std_mev_per_ang": 0.016400260066862172,
+     "force_range_max_mev_per_ang": 0.09895579602741122,
+     "roots_std_mev": [
+      0.00041139949522844333,
+      0.0006407109023413928,
+      0.0012583020128114786
+     ],
+     "roots_range_mev": [
+      0.0009629412134017912,
+      0.0017653782988418243,
+      0.0036418223462533206
+     ],
+     "dipole_std_debye": 7.228617857465872e-07,
+     "dipole_norm_range_debye": 2.5796272877798287e-06,
+     "net_force_mean_mev_per_ang": 0.10612742400180067,
+     "net_force_max_mev_per_ang": 0.1670075306513671,
+     "net_torque_mean_mev": 54.0810369803861,
+     "net_torque_max_mev": 54.16350682198829
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00011805403791002697,
+     "energy_range_mha": 0.0003549977554939687,
+     "force_std_mev_per_ang": 0.014202790741046557,
+     "force_range_max_mev_per_ang": 0.08211795257769694,
+     "roots_std_mev": [
+      0.0009558644847591268,
+      0.0010697381015752473,
+      0.0004179127959773523
+     ],
+     "roots_range_mev": [
+      0.0025272800421589636,
+      0.002750574966739805,
+      0.0011486257326396299
+     ],
+     "dipole_std_debye": 1.932809556756887e-06,
+     "dipole_norm_range_debye": 7.169913649462956e-06,
+     "net_force_mean_mev_per_ang": 0.0764365362175701,
+     "net_force_max_mev_per_ang": 0.10080226842919211,
+     "net_torque_mean_mev": 54.0606170262936,
+     "net_torque_max_mev": 54.15374986457666
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.1240480147562307,
+      "force_std_mev_per_ang": 8.737209943746373,
+      "roots_std_mev": [
+       3.774847096903096,
+       2.824052927116534
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.08846317292079396,
+      "force_std_mev_per_ang": 6.111436938478029,
+      "roots_std_mev": [
+       2.5030140703835344,
+       1.7808009555047362
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.061985442034595814,
+      "force_std_mev_per_ang": 4.12581957873675,
+      "roots_std_mev": [
+       1.906422378409174,
+       1.3291491100126696
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.039754553334994946,
+      "force_std_mev_per_ang": 2.557108142120333,
+      "roots_std_mev": [
+       1.1719438028734506,
+       0.8273496748891074
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.029130411895998833,
+      "force_std_mev_per_ang": 1.8530491213590379,
+      "roots_std_mev": [
+       0.7861770983509239,
+       0.5699223210612963
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.002653583862417917,
+     "energy_range_mha": 0.009266766952350736,
+     "force_std_mev_per_ang": 0.31542012226018706,
+     "force_range_max_mev_per_ang": 2.5850672457489168,
+     "roots_std_mev": [
+      0.0243053710863901,
+      0.020388098966288844,
+      0.009024045776061508
+     ],
+     "roots_range_mev": [
+      0.0948593998373326,
+      0.08474956854206539,
+      0.03823941289738286
+     ],
+     "dipole_std_debye": 3.549294873112379e-05,
+     "dipole_norm_range_debye": 0.0001171270160185145,
+     "net_force_mean_mev_per_ang": 3.116173312222299,
+     "net_force_max_mev_per_ang": 5.767527933098026,
+     "net_torque_mean_mev": 2.9537137356265024,
+     "net_torque_max_mev": 5.672665040245848
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.3273388905207837e-10,
+     "energy_range_mha": 3.4924596548080444e-10,
+     "force_std_mev_per_ang": 1.6741315681895383e-08,
+     "force_range_max_mev_per_ang": 1.1271851008132217e-07,
+     "roots_std_mev": [
+      4.196680959893431e-10,
+      4.0945285816961587e-10,
+      2.2568190607351e-10
+     ],
+     "roots_range_mev": [
+      1.1514202924445271e-09,
+      1.002263161353767e-09,
+      5.684341886080801e-10
+     ],
+     "dipole_std_debye": 1.5726797279057295e-12,
+     "dipole_norm_range_debye": 5.027978033922409e-12,
+     "net_force_mean_mev_per_ang": 4.121297384350674,
+     "net_force_max_mev_per_ang": 4.121297581095123,
+     "net_torque_mean_mev": 3.4253699170651624,
+     "net_torque_max_mev": 3.4253699848424053
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 2.4280340427782164e-10,
+     "energy_range_mha": 6.984919309616089e-10,
+     "force_std_mev_per_ang": 2.04700069995549e-08,
+     "force_range_max_mev_per_ang": 3.035358986380743e-07,
+     "roots_std_mev": [
+      2.034572620339276e-09,
+      1.768080905308907e-09,
+      9.210121938028476e-10
+     ],
+     "roots_range_mev": [
+      5.930814950261265e-09,
+      4.722096491605043e-09,
+      2.5820554583333433e-09
+     ],
+     "dipole_std_debye": 2.475128985240763e-12,
+     "dipole_norm_range_debye": 1.0824230400885426e-11,
+     "net_force_mean_mev_per_ang": 4.121297323931033,
+     "net_force_max_mev_per_ang": 4.121297453304266,
+     "net_torque_mean_mev": 3.4253698983767458,
+     "net_torque_max_mev": 3.4253699848424053
+    },
+    "model_minus_teacher": {
+     "energy_mha": -18.709331881780145,
+     "force_rmse_mev_per_ang": 18.302440341926605,
+     "roots_mev": [
+      -7.751195968978658,
+      -8.049931313032733,
+      -17.206158907643527
+     ],
+     "dipole_debye": 0.008103207874522782
+    }
+   }
+  },
+  {
+   "id": "qm9_018826",
+   "atoms": 12,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.145286755005905,
+     "energy_range_mha": 0.5565140509279445,
+     "force_std_mev_per_ang": 11.396080198909203,
+     "force_range_max_mev_per_ang": 79.183635781867,
+     "roots_std_mev": [
+      4.784828333484457,
+      2.619652030943147,
+      2.2178004903883233
+     ],
+     "roots_range_mev": [
+      20.595097442558654,
+      9.996688858001107,
+      9.742236187175877
+     ],
+     "dipole_std_debye": 0.0024583765981666256,
+     "dipole_norm_range_debye": 0.013696567935768122,
+     "net_force_mean_mev_per_ang": 0.10483249561904062,
+     "net_force_max_mev_per_ang": 0.20367381471494472,
+     "net_torque_mean_mev": 63.293085410301465,
+     "net_torque_max_mev": 120.33251196747429
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 4.679816814415552e-05,
+     "energy_range_mha": 0.00012823514407500625,
+     "force_std_mev_per_ang": 0.02285856745418733,
+     "force_range_max_mev_per_ang": 0.1782405220695864,
+     "roots_std_mev": [
+      0.0014913035991135615,
+      0.0009177800534096729,
+      0.0016539436182474903
+     ],
+     "roots_range_mev": [
+      0.004172117365669692,
+      0.002290072213327221,
+      0.0044841333092335844
+     ],
+     "dipole_std_debye": 1.0911354049811618e-06,
+     "dipole_norm_range_debye": 2.886965925874563e-06,
+     "net_force_mean_mev_per_ang": 0.10330588635983143,
+     "net_force_max_mev_per_ang": 0.22724314475439067,
+     "net_torque_mean_mev": 68.57165802640989,
+     "net_torque_max_mev": 68.71567776671213
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 0.00017683207438325718,
+     "energy_range_mha": 0.0005045028519816697,
+     "force_std_mev_per_ang": 0.017667288004159492,
+     "force_range_max_mev_per_ang": 0.13800542642248104,
+     "roots_std_mev": [
+      0.0021163791587676664,
+      0.0026051308132550395,
+      0.004173504501986325
+     ],
+     "roots_range_mev": [
+      0.005637337147163635,
+      0.006752853813850379,
+      0.011516970383127045
+     ],
+     "dipole_std_debye": 3.0778613364400486e-06,
+     "dipole_norm_range_debye": 7.346207738123667e-06,
+     "net_force_mean_mev_per_ang": 0.07601560745293376,
+     "net_force_max_mev_per_ang": 0.10837902401067315,
+     "net_torque_mean_mev": 68.55477065703037,
+     "net_torque_max_mev": 68.57563470744292
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.147302601637904,
+      "force_std_mev_per_ang": 11.709379546408922,
+      "roots_std_mev": [
+       4.632407960274306,
+       2.60228176903857
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.101820166280644,
+      "force_std_mev_per_ang": 7.883512942800513,
+      "roots_std_mev": [
+       3.5982376880605362,
+       1.7949971643654334
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.06502071998151678,
+      "force_std_mev_per_ang": 5.273738342480413,
+      "roots_std_mev": [
+       2.1588351327207485,
+       1.157244975014778
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.042602521798762026,
+      "force_std_mev_per_ang": 3.38566991783066,
+      "roots_std_mev": [
+       1.4085110693772613,
+       0.7465683764053195
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.02993027489642015,
+      "force_std_mev_per_ang": 2.29948130069793,
+      "roots_std_mev": [
+       1.007430255177594,
+       0.5288442513405373
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.004161287987219978,
+     "energy_range_mha": 0.015190988720860332,
+     "force_std_mev_per_ang": 0.6337289613297673,
+     "force_range_max_mev_per_ang": 8.634595731015338,
+     "roots_std_mev": [
+      0.03129406364037654,
+      0.027172053291085574,
+      0.017540347964832035
+     ],
+     "roots_range_mev": [
+      0.13300311108014284,
+      0.09422761473706487,
+      0.07646271972680552
+     ],
+     "dipole_std_debye": 5.9923865320347124e-05,
+     "dipole_norm_range_debye": 0.0002837358912310961,
+     "net_force_mean_mev_per_ang": 6.211677032555324,
+     "net_force_max_mev_per_ang": 10.376822110527485,
+     "net_torque_mean_mev": 4.098616087990082,
+     "net_torque_max_mev": 8.754107365594116
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.687018287623003e-10,
+     "energy_range_mha": 4.0745362639427185e-10,
+     "force_std_mev_per_ang": 2.28827475603445e-08,
+     "force_range_max_mev_per_ang": 1.5601551694999216e-07,
+     "roots_std_mev": [
+      5.330871128713702e-10,
+      8.145671363595274e-10,
+      8.816438234070447e-10
+     ],
+     "roots_range_mev": [
+      1.4515535440295935e-09,
+      2.2528183762915432e-09,
+      2.4410837795585394e-09
+     ],
+     "dipole_std_debye": 2.673028080854202e-12,
+     "dipole_norm_range_debye": 3.127276215764141e-12,
+     "net_force_mean_mev_per_ang": 6.831737525718836,
+     "net_force_max_mev_per_ang": 6.831737638766852,
+     "net_torque_mean_mev": 4.583259094443193,
+     "net_torque_max_mev": 4.583259187413479
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 9.320498863816306e-10,
+     "energy_range_mha": 2.6193447411060333e-09,
+     "force_std_mev_per_ang": 1.7906060074957278e-08,
+     "force_range_max_mev_per_ang": 1.567462959428667e-07,
+     "roots_std_mev": [
+      1.3422876702904675e-09,
+      2.1461361335984132e-09,
+      3.5824244039609174e-09
+     ],
+     "roots_range_mev": [
+      4.070898285135627e-09,
+      5.834408511873335e-09,
+      1.0233634384348989e-08
+     ],
+     "dipole_std_debye": 2.855260966623373e-12,
+     "dipole_norm_range_debye": 7.669420654110581e-12,
+     "net_force_mean_mev_per_ang": 6.831737491360988,
+     "net_force_max_mev_per_ang": 6.83173750894307,
+     "net_torque_mean_mev": 4.583259119101224,
+     "net_torque_max_mev": 4.5832591702501775
+    },
+    "model_minus_teacher": {
+     "energy_mha": -12.328703792945817,
+     "force_rmse_mev_per_ang": 16.65190108595029,
+     "roots_mev": [
+      -26.371086098333773,
+      -8.423034880107934,
+      -4.371980472002431
+     ],
+     "dipole_debye": 0.01862393701997718
+    }
+   }
+  },
+  {
+   "id": "qm9_019335",
+   "atoms": 14,
+   "model": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.18500291519491008,
+     "energy_range_mha": 0.6555707660736516,
+     "force_std_mev_per_ang": 11.49920870444646,
+     "force_range_max_mev_per_ang": 86.85053941303444,
+     "roots_std_mev": [
+      2.096735549924857,
+      2.9434128168343414,
+      8.472150358489799
+     ],
+     "roots_range_mev": [
+      7.391185342726203,
+      11.31871498813689,
+      35.818312004192194
+     ],
+     "dipole_std_debye": 0.00282171182872239,
+     "dipole_norm_range_debye": 0.015508619725697947,
+     "net_force_mean_mev_per_ang": 0.0795999755392406,
+     "net_force_max_mev_per_ang": 0.15624066665546896,
+     "net_torque_mean_mev": 61.283696293921736,
+     "net_torque_max_mev": 108.58838439719996
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 2.5570010647139e-05,
+     "energy_range_mha": 7.012061541900039e-05,
+     "force_std_mev_per_ang": 0.016656274788598362,
+     "force_range_max_mev_per_ang": 0.11795333485088122,
+     "roots_std_mev": [
+      0.0037236381555287943,
+      0.003298887620607621,
+      0.014129371505956575
+     ],
+     "roots_range_mev": [
+      0.011721695559572254,
+      0.00762887382916233,
+      0.032352000595892605
+     ],
+     "dipole_std_debye": 1.5426451307237251e-06,
+     "dipole_norm_range_debye": 6.4867693434500495e-06,
+     "net_force_mean_mev_per_ang": 0.12797006313511933,
+     "net_force_max_mev_per_ang": 0.2282091852490248,
+     "net_torque_mean_mev": 79.35805558692107,
+     "net_torque_max_mev": 79.4569283999876
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 7.796089122705114e-05,
+     "energy_range_mha": 0.00022640015231445432,
+     "force_std_mev_per_ang": 0.013706595065831427,
+     "force_range_max_mev_per_ang": 0.11633505680856615,
+     "roots_std_mev": [
+      0.005259781754655511,
+      0.009924698699274967,
+      0.02465021592545787
+     ],
+     "roots_range_mev": [
+      0.015975104653080052,
+      0.029851735497686605,
+      0.05809085513374157
+     ],
+     "dipole_std_debye": 1.6817499379420666e-06,
+     "dipole_norm_range_debye": 4.718191131569682e-06,
+     "net_force_mean_mev_per_ang": 0.11416562974685238,
+     "net_force_max_mev_per_ang": 0.19787176846419188,
+     "net_torque_mean_mev": 79.35027074889086,
+     "net_torque_max_mev": 79.39008288268433
+    },
+    "averaging": {
+     "1": {
+      "energy_std_mha": 0.18269212260696507,
+      "force_std_mev_per_ang": 11.339803436627419,
+      "roots_std_mev": [
+       2.1611888171674356,
+       2.838073836604026
+      ]
+     },
+     "2": {
+      "energy_std_mha": 0.13236009097610937,
+      "force_std_mev_per_ang": 7.9447889273463925,
+      "roots_std_mev": [
+       1.4770668448265312,
+       2.0601089543993183
+      ]
+     },
+     "4": {
+      "energy_std_mha": 0.07771800036477693,
+      "force_std_mev_per_ang": 5.494129646838106,
+      "roots_std_mev": [
+       0.9280863164784466,
+       1.4736097625161175
+      ]
+     },
+     "8": {
+      "energy_std_mha": 0.05084410454293033,
+      "force_std_mev_per_ang": 3.36836827265469,
+      "roots_std_mev": [
+       0.607558525476112,
+       0.8217182467133255
+      ]
+     },
+     "12": {
+      "energy_std_mha": 0.03828414271370296,
+      "force_std_mev_per_ang": 2.3670405322875454,
+      "roots_std_mev": [
+       0.4308110997278892,
+       0.60087999316358
+      ]
+     }
+    }
+   },
+   "level4": {
+    "rotation": {
+     "frames": 25,
+     "energy_std_mha": 0.0029517334230674953,
+     "energy_range_mha": 0.011111057130619884,
+     "force_std_mev_per_ang": 0.5866639102696817,
+     "force_range_max_mev_per_ang": 5.773372797194867,
+     "roots_std_mev": [
+      0.03185661539525513,
+      0.033496871565509095,
+      0.04094905178846189
+     ],
+     "roots_range_mev": [
+      0.11440914594004425,
+      0.1675403217504936,
+      0.18216962198221154
+     ],
+     "dipole_std_debye": 9.668702513571047e-05,
+     "dipole_norm_range_debye": 0.00042421823285687665,
+     "net_force_mean_mev_per_ang": 8.465754144927269,
+     "net_force_max_mev_per_ang": 18.396564484479775,
+     "net_torque_mean_mev": 11.600637129021772,
+     "net_torque_max_mev": 19.975723035344156
+    },
+    "translation": {
+     "frames": 5,
+     "energy_std_mha": 1.5618754393652475e-10,
+     "energy_range_mha": 3.4924596548080444e-10,
+     "force_std_mev_per_ang": 1.5698948199964223e-08,
+     "force_range_max_mev_per_ang": 1.498040660408151e-07,
+     "roots_std_mev": [
+      5.371175717957401e-10,
+      1.1269383662611023e-09,
+      4.4067687948336285e-09
+     ],
+     "roots_range_mev": [
+      1.3797034625895321e-09,
+      3.3242031349800527e-09,
+      1.2965756468474865e-08
+     ],
+     "dipole_std_debye": 2.3427380233894646e-12,
+     "dipole_norm_range_debye": 1.0238920822303044e-11,
+     "net_force_mean_mev_per_ang": 9.443930384379986,
+     "net_force_max_mev_per_ang": 9.443930433601363,
+     "net_torque_mean_mev": 8.96084066707939,
+     "net_torque_max_mev": 8.96084070112386
+    },
+    "permutation": {
+     "frames": 5,
+     "energy_std_mha": 4.26150048564261e-10,
+     "energy_range_mha": 1.2223608791828156e-09,
+     "force_std_mev_per_ang": 2.2268458171917915e-08,
+     "force_range_max_mev_per_ang": 2.552149851453578e-07,
+     "roots_std_mev": [
+      3.0394767013814993e-09,
+      4.63558361269866e-09,
+      1.569084501784058e-08
+     ],
+     "roots_range_mev": [
+      8.5165083874017e-09,
+      1.4348188415169716e-08,
+      4.763660399476066e-08
+     ],
+     "dipole_std_debye": 2.2234088194002775e-12,
+     "dipole_norm_range_debye": 3.9603875734428584e-12,
+     "net_force_mean_mev_per_ang": 9.443930337207018,
+     "net_force_max_mev_per_ang": 9.443930411098787,
+     "net_torque_mean_mev": 8.960840700190289,
+     "net_torque_max_mev": 8.960840859257324
+    },
+    "model_minus_teacher": {
+     "energy_mha": -17.195283824264607,
+     "force_rmse_mev_per_ang": 14.169328337435868,
+     "roots_mev": [
+      -9.829029659571416,
+      -22.4747988493455,
+      -19.92540236577516
+     ],
+     "dipole_debye": 0.014098752493217273
+    }
+   }
+  }
+ ],
+ "rotation_averaged_error": {
+  "1": {
+   "force_rmse_mev_per_ang": 12.15394230056849,
+   "s1_rms_mev": 24.53708754488462
+  },
+  "2": {
+   "force_rmse_mev_per_ang": 10.937408075840068,
+   "s1_rms_mev": 24.371650464795295
+  },
+  "4": {
+   "force_rmse_mev_per_ang": 9.997605623532882,
+   "s1_rms_mev": 24.239488818119842
+  },
+  "8": {
+   "force_rmse_mev_per_ang": 9.613127713685351,
+   "s1_rms_mev": 24.064946771901248
+  },
+  "12": {
+   "force_rmse_mev_per_ang": 9.455207702482966,
+   "s1_rms_mev": 24.164640281809127
+  },
+  "24": {
+   "force_rmse_mev_per_ang": 9.300038083217512,
+   "s1_rms_mev": 24.08115646290596
+  }
+ }
+}

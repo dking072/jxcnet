@@ -1,0 +1,14 @@
+w64_compressed_oo_0000
+w64_esmd_s0_0000
+w64_esmd_s0_0002
+w64_esmd_t0_0000
+w64_hbond_defect_0000
+w64_ion_pair_0000
+w64_oh_stretch_0002
+w64_proton_shared_0005
+w64_thermal_0000
+w64_thermal_0003
+w64_thermal_0004
+w64_zenodo_density_0000
+w64_zenodo_density_0006
+w64_zenodo_near1g_0000

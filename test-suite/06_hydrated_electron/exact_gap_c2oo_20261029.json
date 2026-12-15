@@ -1,0 +1,128 @@
+{
+ "source": "scripts.hydrated_electron_exact_gap --summarize",
+ "rows": [
+  {
+   "frame": "traj_0_step280",
+   "crossed": false,
+   "model_gap_ev": 3.495,
+   "exact_s0": -1099.6958870177436,
+   "exact_s1": -1099.5649897252165,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 17.21688803091117,
+   "s1_force_max_mev_per_ang": 56.58917104084227,
+   "exact_s1_force_rms_mev_per_ang": 859.034937976169,
+   "exact_gap_ev": 3.5618967855104082,
+   "s1_model_minus_exact_ev": 0.46247824961285516,
+   "s0_model_minus_exact_ev": 0.5288964277764749
+  },
+  {
+   "frame": "traj_1_step35",
+   "crossed": true,
+   "model_gap_ev": -0.103,
+   "exact_s0": -1099.5236934320942,
+   "exact_s1": -1099.5266102027836,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 16.884759348401374,
+   "s1_force_max_mev_per_ang": 112.6137578455546,
+   "exact_s1_force_rms_mev_per_ang": 1028.964263872177,
+   "exact_gap_ev": -0.07936937381896506,
+   "s1_model_minus_exact_ev": 0.5196665793623528,
+   "s0_model_minus_exact_ev": 0.5430620219895832
+  },
+  {
+   "frame": "traj_10_step61",
+   "crossed": true,
+   "model_gap_ev": -0.283,
+   "exact_s0": -1099.5296797360977,
+   "exact_s1": -1099.5368558446428,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 20.27404929038006,
+   "s1_force_max_mev_per_ang": 238.38856717074998,
+   "exact_s1_force_rms_mev_per_ang": 924.2903207602202,
+   "exact_gap_ev": -0.19527186136335206,
+   "s1_model_minus_exact_ev": 0.5401080900485371,
+   "s0_model_minus_exact_ev": 0.6277773036208938
+  },
+  {
+   "frame": "traj_15_step33",
+   "crossed": true,
+   "model_gap_ev": -0.066,
+   "exact_s0": -1099.616294421497,
+   "exact_s1": -1099.6179862389622,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 15.450834294203766,
+   "s1_force_max_mev_per_ang": 55.69733232595899,
+   "exact_s1_force_rms_mev_per_ang": 853.9365727796741,
+   "exact_gap_ev": -0.04603669850173317,
+   "s1_model_minus_exact_ev": 0.5245286380140162,
+   "s0_model_minus_exact_ev": 0.5444901177491316
+  },
+  {
+   "frame": "traj_2_step771",
+   "crossed": true,
+   "model_gap_ev": -0.023,
+   "exact_s0": -1099.4990431676326,
+   "exact_s1": -1099.496649108497,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 18.301757784028734,
+   "s1_force_max_mev_per_ang": 115.93580619086042,
+   "exact_s1_force_rms_mev_per_ang": 1020.7361951950762,
+   "exact_gap_ev": 0.06514566783639006,
+   "s1_model_minus_exact_ev": 0.40148894272682084,
+   "s0_model_minus_exact_ev": 0.48932556443406267
+  },
+  {
+   "frame": "traj_3_step180",
+   "crossed": false,
+   "model_gap_ev": 2.13,
+   "exact_s0": -1099.58884430748,
+   "exact_s1": -1099.5072014514237,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 15.716601529465592,
+   "s1_force_max_mev_per_ang": 53.24624427039948,
+   "exact_s1_force_rms_mev_per_ang": 1002.8756329253805,
+   "exact_gap_ev": 2.2216152903737263,
+   "s1_model_minus_exact_ev": 0.41468607125692575,
+   "s0_model_minus_exact_ev": 0.5064994903938601
+  },
+  {
+   "frame": "traj_5_step62",
+   "crossed": true,
+   "model_gap_ev": -0.048,
+   "exact_s0": -1099.6026337932562,
+   "exact_s1": -1099.601062189583,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 17.083466556670594,
+   "s1_force_max_mev_per_ang": 111.970692419458,
+   "exact_s1_force_rms_mev_per_ang": 972.1070912951027,
+   "exact_gap_ev": 0.042765514578571515,
+   "s1_model_minus_exact_ev": 0.46152804967977984,
+   "s0_model_minus_exact_ev": 0.5524145091478123
+  },
+  {
+   "frame": "traj_9_step487",
+   "crossed": true,
+   "model_gap_ev": -0.036,
+   "exact_s0": -1099.5370649903816,
+   "exact_s1": -1099.5350475057098,
+   "exact_s1_converged": true,
+   "s1_force_rmse_mev_per_ang": 18.13655069403052,
+   "s1_force_max_mev_per_ang": 68.09220353732903,
+   "exact_s1_force_rms_mev_per_ang": 907.5458137339265,
+   "exact_gap_ev": 0.05489855464961245,
+   "s1_model_minus_exact_ev": 0.40772879086412,
+   "s0_model_minus_exact_ev": 0.4982856158895601
+  }
+ ],
+ "model_minus_exact_gap_ev": {
+  "mean": -0.06995548490808227,
+  "sd": 0.03080383379104072,
+  "min": -0.0916152903737264,
+  "max": -0.019963301498266833
+ },
+ "s1_force_rmse_mev_per_ang": {
+  "mean": 17.383113441011478,
+  "min": 15.450834294203766,
+  "max": 20.27404929038006
+ }
+}

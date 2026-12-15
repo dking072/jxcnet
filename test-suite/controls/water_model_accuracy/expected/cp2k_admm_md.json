@@ -1,0 +1,78 @@
+[
+ {
+  "setting": "deposited",
+  "seconds_per_step": [
+   1233.366182,
+   111.732207,
+   106.663778,
+   101.397353,
+   100.338252
+  ],
+  "scf_cycles": [
+   186,
+   11,
+   9,
+   8,
+   7,
+   7
+  ],
+  "steady_seconds_per_step": 100.8678025
+ },
+ {
+  "setting": "deposited_admm",
+  "seconds_per_step": [
+   666.274268,
+   58.446665,
+   55.073221,
+   52.204187,
+   51.988346
+  ],
+  "scf_cycles": [
+   176,
+   11,
+   9,
+   8,
+   7,
+   7
+  ],
+  "steady_seconds_per_step": 52.0962665
+ },
+ {
+  "setting": "plain900",
+  "seconds_per_step": [
+   1570.756902,
+   130.740365,
+   123.596676,
+   115.974302,
+   115.970371
+  ],
+  "scf_cycles": [
+   181,
+   11,
+   9,
+   8,
+   7,
+   7
+  ],
+  "steady_seconds_per_step": 115.9723365
+ },
+ {
+  "setting": "plain900_admm",
+  "seconds_per_step": [
+   1139.448027,
+   81.788169,
+   76.112367,
+   70.384989,
+   70.704844
+  ],
+  "scf_cycles": [
+   182,
+   11,
+   9,
+   8,
+   7,
+   7
+  ],
+  "steady_seconds_per_step": 70.5449165
+ }
+]

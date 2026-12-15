@@ -1,0 +1,333 @@
+{
+ "ids": [
+  2,
+  9,
+  29,
+  32
+ ],
+ "window_fs": 60.0,
+ "runs": [
+  {
+   "engine": "model",
+   "trajectory": 2,
+   "whole": {
+    "slope_mha_per_ps": 1.707617851489885,
+    "fluctuation_mha": 0.3490477390920339,
+    "span_fs": 385.5,
+    "points": 772
+   },
+   "window": {
+    "slope_mha_per_ps": 4.674308106091143,
+    "fluctuation_mha": 0.27376209204202123,
+    "span_fs": 60.0,
+    "points": 121
+   }
+  },
+  {
+   "engine": "model",
+   "trajectory": 9,
+   "whole": {
+    "slope_mha_per_ps": 3.9998301816793265,
+    "fluctuation_mha": 0.27968865373737717,
+    "span_fs": 243.5,
+    "points": 488
+   },
+   "window": {
+    "slope_mha_per_ps": -3.895023156271027,
+    "fluctuation_mha": 0.2641311804858791,
+    "span_fs": 60.0,
+    "points": 121
+   }
+  },
+  {
+   "engine": "model",
+   "trajectory": 29,
+   "whole": {
+    "slope_mha_per_ps": 0.18284922398042275,
+    "fluctuation_mha": 0.21567634728313892,
+    "span_fs": 23.5,
+    "points": 48
+   },
+   "window": {
+    "slope_mha_per_ps": 0.18284922398042275,
+    "fluctuation_mha": 0.21567634728313892,
+    "span_fs": 23.5,
+    "points": 48
+   }
+  },
+  {
+   "engine": "model",
+   "trajectory": 32,
+   "whole": {
+    "slope_mha_per_ps": 5.762805479043388,
+    "fluctuation_mha": 0.2067362404009561,
+    "span_fs": 405.5,
+    "points": 812
+   },
+   "window": {
+    "slope_mha_per_ps": 2.4294463442995413,
+    "fluctuation_mha": 0.21864482784590425,
+    "span_fs": 60.0,
+    "points": 121
+   }
+  },
+  {
+   "engine": "exact",
+   "trajectory": 2,
+   "whole": {
+    "slope_mha_per_ps": -18.81974912477243,
+    "fluctuation_mha": 0.3070919224511738,
+    "span_fs": 49.0,
+    "points": 99
+   },
+   "window": {
+    "slope_mha_per_ps": -18.81974912477243,
+    "fluctuation_mha": 0.3070919224511738,
+    "span_fs": 49.0,
+    "points": 99
+   }
+  },
+  {
+   "engine": "exact",
+   "trajectory": 9,
+   "whole": {
+    "slope_mha_per_ps": -13.27999050504191,
+    "fluctuation_mha": 0.25472794660876796,
+    "span_fs": 54.0,
+    "points": 109
+   },
+   "window": {
+    "slope_mha_per_ps": -13.27999050504191,
+    "fluctuation_mha": 0.25472794660876796,
+    "span_fs": 54.0,
+    "points": 109
+   }
+  },
+  {
+   "engine": "exact",
+   "trajectory": 29,
+   "whole": {
+    "slope_mha_per_ps": 32.800831453322814,
+    "fluctuation_mha": 0.4049152261010567,
+    "span_fs": 49.0,
+    "points": 99
+   },
+   "window": {
+    "slope_mha_per_ps": 32.800831453322814,
+    "fluctuation_mha": 0.4049152261010567,
+    "span_fs": 49.0,
+    "points": 99
+   }
+  },
+  {
+   "engine": "exact",
+   "trajectory": 32,
+   "whole": {
+    "slope_mha_per_ps": -33.74235837646634,
+    "fluctuation_mha": 0.224862943236434,
+    "span_fs": 51.0,
+    "points": 103
+   },
+   "window": {
+    "slope_mha_per_ps": -33.74235837646634,
+    "fluctuation_mha": 0.224862943236434,
+    "span_fs": 51.0,
+    "points": 103
+   }
+  },
+  {
+   "engine": "cp2k_teacher",
+   "trajectory": 2,
+   "whole": {
+    "slope_mha_per_ps": -9.060977356266452,
+    "fluctuation_mha": 0.309158440046874,
+    "span_fs": 89.5,
+    "points": 180
+   },
+   "window": {
+    "slope_mha_per_ps": -12.464198177969099,
+    "fluctuation_mha": 0.3107878880027846,
+    "span_fs": 59.5,
+    "points": 120
+   }
+  },
+  {
+   "engine": "cp2k_teacher",
+   "trajectory": 9,
+   "whole": {
+    "slope_mha_per_ps": -10.5681288136195,
+    "fluctuation_mha": 0.32095737328207763,
+    "span_fs": 89.5,
+    "points": 180
+   },
+   "window": {
+    "slope_mha_per_ps": -8.474962654901216,
+    "fluctuation_mha": 0.3168793095531489,
+    "span_fs": 59.5,
+    "points": 120
+   }
+  },
+  {
+   "engine": "cp2k_teacher",
+   "trajectory": 29,
+   "whole": {
+    "slope_mha_per_ps": -20.745950612800257,
+    "fluctuation_mha": 0.35551372186243413,
+    "span_fs": 89.5,
+    "points": 180
+   },
+   "window": {
+    "slope_mha_per_ps": -16.972423221534015,
+    "fluctuation_mha": 0.35450065595692787,
+    "span_fs": 59.5,
+    "points": 120
+   }
+  },
+  {
+   "engine": "cp2k_teacher",
+   "trajectory": 32,
+   "whole": {
+    "slope_mha_per_ps": -19.989283678571656,
+    "fluctuation_mha": 0.22915834225241957,
+    "span_fs": 89.5,
+    "points": 180
+   },
+   "window": {
+    "slope_mha_per_ps": -17.905078713550836,
+    "fluctuation_mha": 0.2410513513432384,
+    "span_fs": 59.5,
+    "points": 120
+   }
+  },
+  {
+   "engine": "cp2k_deposited",
+   "trajectory": 2,
+   "whole": {
+    "slope_mha_per_ps": -13.22976967287407,
+    "fluctuation_mha": 0.2868285028500864,
+    "span_fs": 58.0,
+    "points": 117
+   },
+   "window": {
+    "slope_mha_per_ps": -13.22976967287407,
+    "fluctuation_mha": 0.2868285028500864,
+    "span_fs": 58.0,
+    "points": 117
+   }
+  },
+  {
+   "engine": "cp2k_deposited",
+   "trajectory": 9,
+   "whole": {
+    "slope_mha_per_ps": -0.5901043168811391,
+    "fluctuation_mha": 0.31460579408859096,
+    "span_fs": 67.5,
+    "points": 136
+   },
+   "window": {
+    "slope_mha_per_ps": 0.8856802006316852,
+    "fluctuation_mha": 0.3242193332644462,
+    "span_fs": 59.5,
+    "points": 120
+   }
+  },
+  {
+   "engine": "cp2k_deposited",
+   "trajectory": 29,
+   "whole": {
+    "slope_mha_per_ps": -16.017331174198645,
+    "fluctuation_mha": 0.3592797155813959,
+    "span_fs": 56.0,
+    "points": 113
+   },
+   "window": {
+    "slope_mha_per_ps": -16.017331174198645,
+    "fluctuation_mha": 0.3592797155813959,
+    "span_fs": 56.0,
+    "points": 113
+   }
+  },
+  {
+   "engine": "cp2k_deposited",
+   "trajectory": 32,
+   "whole": {
+    "slope_mha_per_ps": -16.330243327020845,
+    "fluctuation_mha": 0.207913211027407,
+    "span_fs": 65.5,
+    "points": 132
+   },
+   "window": {
+    "slope_mha_per_ps": -16.82109774204565,
+    "fluctuation_mha": 0.2160230426040542,
+    "span_fs": 59.5,
+    "points": 120
+   }
+  }
+ ],
+ "summary": {
+  "model": {
+   "whole": {
+    "n": 4,
+    "median_slope_mha_per_ps": 2.853724016584606,
+    "median_abs_slope_mha_per_ps": 2.853724016584606,
+    "median_fluctuation_mha": 0.24768250051025803
+   },
+   "window": {
+    "n": 4,
+    "median_slope_mha_per_ps": 1.306147784139982,
+    "median_abs_slope_mha_per_ps": 3.1622347502852843,
+    "median_fluctuation_mha": 0.24138800416589168
+   }
+  },
+  "exact": {
+   "whole": {
+    "n": 4,
+    "median_slope_mha_per_ps": -16.04986981490717,
+    "median_abs_slope_mha_per_ps": 25.81029028904762,
+    "median_fluctuation_mha": 0.2809099345299709
+   },
+   "window": {
+    "n": 4,
+    "median_slope_mha_per_ps": -16.04986981490717,
+    "median_abs_slope_mha_per_ps": 25.81029028904762,
+    "median_fluctuation_mha": 0.2809099345299709
+   }
+  },
+  "cp2k_teacher": {
+   "whole": {
+    "n": 4,
+    "median_slope_mha_per_ps": -15.278706246095577,
+    "median_abs_slope_mha_per_ps": 15.278706246095577,
+    "median_fluctuation_mha": 0.3150579066644758
+   },
+   "window": {
+    "n": 4,
+    "median_slope_mha_per_ps": -14.718310699751557,
+    "median_abs_slope_mha_per_ps": 14.718310699751557,
+    "median_fluctuation_mha": 0.3138335987779668
+   }
+  },
+  "cp2k_deposited": {
+   "whole": {
+    "n": 4,
+    "median_slope_mha_per_ps": -14.623550423536358,
+    "median_abs_slope_mha_per_ps": 14.623550423536358,
+    "median_fluctuation_mha": 0.30071714846933867
+   },
+   "window": {
+    "n": 4,
+    "median_slope_mha_per_ps": -14.623550423536358,
+    "median_abs_slope_mha_per_ps": 14.623550423536358,
+    "median_fluctuation_mha": 0.3055239180572663
+   }
+  }
+ },
+ "s0": {
+  "nocarry_tol1e-5": {
+   "slope_mha_per_ps": -0.2962949904290673,
+   "fluctuation_mha": 0.17160905848311198,
+   "span_fs": 300.0,
+   "points": 601
+  }
+ }
+}

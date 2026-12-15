@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# environments
+.venv/
+venv/
+
+# model files, generated data and run directories
+*.pt
+*.ckpt
+*.h5
+*.npz
+runs/
+wandb/
+
+# the EquiformerV3 trunk (cloned at installation)
+/third_party/
+
+# GTH-PBE0 potentials written by scripts/write_gth_pbe0_potentials.py
+/data/pseudopotentials/
+
+# TeX build products
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+tex/paper/*.log
+
+# editor and OS files
+/.vscode/
+.DS_Store

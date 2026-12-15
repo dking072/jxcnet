@@ -1,0 +1,3 @@
+molecule,state,teacher_ev,model_ev,model_overlap,ten_root_overlap,source
+carbon_monoxide,^3\Sigma^+,12.516831478798792,12.604292621069218,0.9944002553883983,1.4311972465141773e-06,triplet_co_cyclazine_r30.rows.jsonl (28 roots)
+cyclazine,^3E'',5.170145343777113,5.202138288421719,0.999692825627917,5.343000689864653e-05,triplet_co_cyclazine_r30.rows.jsonl (30 roots)

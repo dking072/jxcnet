@@ -1,0 +1,848 @@
+{
+ "subsets": {
+  "G21IP": {
+   "model_teacher": {
+    "n": 15,
+    "md": -0.10948560717624786,
+    "mad": 1.6808481520766085,
+    "rms": 2.067412486621091,
+    "max": 4.262214098806965
+   },
+   "model_ref": {
+    "n": 15,
+    "md": 1.915287756982775,
+    "mad": 4.978736390948135,
+    "rms": 6.268196196942586,
+    "max": 11.199392902891475
+   },
+   "teacher_ref_same": {
+    "n": 15,
+    "md": 2.024773364159023,
+    "mad": 4.72178759156039,
+    "rms": 5.806232060458053,
+    "max": 13.147042572307441
+   },
+   "teacher_ref_all": {
+    "n": 15,
+    "md": 2.024773364159023,
+    "mad": 4.72178759156039,
+    "rms": 5.806232060458053,
+    "max": 13.147042572307441
+   }
+  },
+  "G21EA": {
+   "model_teacher": {
+    "n": 12,
+    "md": 1.131780304738254,
+    "mad": 1.5801334450475772,
+    "rms": 2.036029253217402,
+    "max": 4.916096643605854
+   },
+   "model_ref": {
+    "n": 12,
+    "md": -2.7147978232578134,
+    "mad": 5.9142751815378665,
+    "rms": 6.980949611615346,
+    "max": 14.002823128129664
+   },
+   "teacher_ref_same": {
+    "n": 12,
+    "md": -3.8465781279960676,
+    "mad": 5.186261733715751,
+    "rms": 6.762495705976074,
+    "max": 12.855395934909222
+   },
+   "teacher_ref_all": {
+    "n": 12,
+    "md": -3.8465781279960676,
+    "mad": 5.186261733715751,
+    "rms": 6.762495705976074,
+    "max": 12.855395934909222
+   }
+  },
+  "DIPCS10": {
+   "model_teacher": {
+    "n": 6,
+    "md": -1.8634470718596958,
+    "mad": 2.00814516951012,
+    "rms": 2.270596874356988,
+    "max": 3.3792253285535025
+   },
+   "model_ref": {
+    "n": 6,
+    "md": -3.2445801891400188,
+    "mad": 5.109114607327854,
+    "rms": 6.308066537170124,
+    "max": 11.204206808853655
+   },
+   "teacher_ref_same": {
+    "n": 6,
+    "md": -1.3811331172803232,
+    "mad": 4.5909430620648095,
+    "rms": 5.274541996792721,
+    "max": 8.553195981594513
+   },
+   "teacher_ref_all": {
+    "n": 6,
+    "md": -1.3811331172803232,
+    "mad": 4.5909430620648095,
+    "rms": 5.274541996792721,
+    "max": 8.553195981594513
+   }
+  }
+ },
+ "reactions": [
+  {
+   "id": "G21IP/h",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 314.9,
+   "teacher": 314.9356684624218,
+   "model": 315.5286465349324
+  },
+  {
+   "id": "G21IP/c+,c",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 259.6,
+   "teacher": 265.1144634411245,
+   "model": 263.1680789623659
+  },
+  {
+   "id": "G21IP/n+,n",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 335.3,
+   "teacher": 338.28476932467674,
+   "model": 335.40005010542654
+  },
+  {
+   "id": "G21IP/o+,o",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 313.8,
+   "teacher": 320.7371788040845,
+   "model": 324.9993929028915
+  },
+  {
+   "id": "G21IP/f+,f",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 401.7,
+   "teacher": 407.7304818096974,
+   "model": 411.02734060880033
+  },
+  {
+   "id": "G21IP/IP_59,8",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 296.339,
+   "teacher": 291.0285800500949,
+   "model": 290.0273976953774,
+   "teacher_gpu": 291.02858005277903
+  },
+  {
+   "id": "G21IP/IP_60,11",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 235.69,
+   "teacher": 234.09899581760828,
+   "model": 233.94947978549868,
+   "teacher_gpu": 234.0989958149063
+  },
+  {
+   "id": "G21IP/IP_61,12",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 300.917,
+   "teacher": 304.98192617183736,
+   "model": 306.98106992210904,
+   "teacher_gpu": 304.98187394139325
+  },
+  {
+   "id": "G21IP/IP_62,13",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 292.648,
+   "teacher": 292.5105711263865,
+   "model": 293.679916022072,
+   "teacher_gpu": 292.51057112569094
+  },
+  {
+   "id": "G21IP/IP_63,14",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 371.311,
+   "teacher": 373.4966833783072,
+   "model": 372.3862021080197,
+   "teacher_gpu": 373.496491988381
+  },
+  {
+   "id": "G21IP/IP_71,25",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 264.585,
+   "teacher": 258.0271665842796,
+   "model": 256.85768546234544,
+   "teacher_gpu": 258.02713666639994
+  },
+  {
+   "id": "G21IP/IP_72,26",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 243.709,
+   "teacher": 237.0780797161205,
+   "model": 236.51257230203828,
+   "teacher_gpu": 237.0780797189741
+  },
+  {
+   "id": "G21IP/IP_73,30",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 322.986,
+   "teacher": 324.44665094879315,
+   "model": 323.266628951871,
+   "teacher_gpu": 324.4466509460644
+  },
+  {
+   "id": "G21IP/IP_74,34",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 359.365,
+   "teacher": 367.6033422546455,
+   "model": 368.06802172502046,
+   "teacher_gpu": 367.60334225930933
+  },
+  {
+   "id": "G21IP/IP_75,37",
+   "subset": "G21IP",
+   "kind": "adiabatic",
+   "reference": 277.727,
+   "teacher": 290.8740425723074,
+   "model": 287.45383326597295,
+   "teacher_gpu": 290.8740436382811
+  },
+  {
+   "id": "G21EA/EA_c,EA_c-",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 29.2,
+   "teacher": 16.344604065090778,
+   "model": 15.197176871870335
+  },
+  {
+   "id": "G21EA/EA_o,EA_o-",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 33.7,
+   "teacher": 35.75298088542401,
+   "model": 40.66907752902986
+  },
+  {
+   "id": "G21EA/EA_f,EA_f-",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 78.4,
+   "teacher": 80.80825841152456,
+   "model": 82.9055586033431
+  },
+  {
+   "id": "G21EA/EA_8n,EA_8",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 27.9,
+   "teacher": 21.701048072118077,
+   "model": 20.792838327363224,
+   "teacher_gpu": 21.70106522380435
+  },
+  {
+   "id": "G21EA/EA_9n,EA_9",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 13.4,
+   "teacher": 6.707356711802191,
+   "model": 7.071199384948604,
+   "teacher_gpu": 6.707356726199408
+  },
+  {
+   "id": "G21EA/EA_10n,EA_10",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 1.2,
+   "teacher": -6.097066193172466,
+   "model": -4.869815748189115,
+   "teacher_gpu": -6.0970661932705585
+  },
+  {
+   "id": "G21EA/EA_11n,EA_11",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 8.3,
+   "teacher": -4.417994095625423,
+   "model": -2.6346756261605875,
+   "teacher_gpu": -4.418004272665094
+  },
+  {
+   "id": "G21EA/EA_12n,EA_12",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 16.8,
+   "teacher": 8.573782590395972,
+   "model": 9.468838761393457,
+   "teacher_gpu": 8.573782575994295
+  },
+  {
+   "id": "G21EA/EA_13n,EA_13",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 41.7,
+   "teacher": 41.49122967911997,
+   "model": 43.36417162479548,
+   "teacher_gpu": 41.49145225035837
+  },
+  {
+   "id": "G21EA/EA_20n,EA_20",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 9.5,
+   "teacher": 9.660670250938804,
+   "model": 12.776346209961803,
+   "teacher_gpu": 9.660672154028783
+  },
+  {
+   "id": "G21EA/EA_21n,EA_21",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": -0.2,
+   "teacher": 2.433371483536531,
+   "model": 2.1296530393148414,
+   "teacher_gpu": 2.43335004981309
+  },
+  {
+   "id": "G21EA/EA_22n,EA_22",
+   "subset": "G21EA",
+   "kind": "adiabatic",
+   "reference": 89.5,
+   "teacher": 90.2828206028942,
+   "model": 89.95205714323525,
+   "teacher_gpu": 90.2828206082625
+  },
+  {
+   "id": "DIPCS10/c4h4,c4h4_2+",
+   "subset": "DIPCS10",
+   "kind": "adiabatic",
+   "reference": 529.2,
+   "teacher": 522.8233366522878,
+   "model": 521.274622663781,
+   "teacher_gpu": 522.8233366722094
+  },
+  {
+   "id": "DIPCS10/c2h6,c2h6_2+",
+   "subset": "DIPCS10",
+   "kind": "adiabatic",
+   "reference": 667.1,
+   "teacher": 665.8655452865898,
+   "model": 666.2996395795411,
+   "teacher_gpu": 665.8655452896575
+  },
+  {
+   "id": "DIPCS10/c2h4,c2h4_2+",
+   "subset": "DIPCS10",
+   "kind": "adiabatic",
+   "reference": 655.8,
+   "teacher": 647.2468040184054,
+   "model": 644.5957931911463,
+   "teacher_gpu": 647.2468040187889
+  },
+  {
+   "id": "DIPCS10/n2h2,n2h2_2+",
+   "subset": "DIPCS10",
+   "kind": "adiabatic",
+   "reference": 626.9,
+   "teacher": 632.7514695651586,
+   "model": 631.6705028594445,
+   "teacher_gpu": 632.7514695649
+  },
+  {
+   "id": "DIPCS10/nh3,nh3_2+",
+   "subset": "DIPCS10",
+   "kind": "adiabatic",
+   "reference": 776.5,
+   "teacher": 774.7480855046815,
+   "model": 771.368860176128,
+   "teacher_gpu": 774.748085501391
+  },
+  {
+   "id": "DIPCS10/ch2o,ch2o_2+",
+   "subset": "DIPCS10",
+   "kind": "adiabatic",
+   "reference": 747.6,
+   "teacher": 751.3779602691949,
+   "model": 748.423100395119,
+   "teacher_gpu": 751.3779602658241
+  }
+ ],
+ "timing": {
+  "species": 75,
+  "gpu": [
+   "NVIDIA GeForce RTX 3090"
+  ],
+  "model_s_median": 0.7018454857170582,
+  "teacher_s_median": 6.310589264146984,
+  "ratio_median": 8.862185271228011,
+  "ratio_min": 0.46895250519963005,
+  "ratio_total": 5.141944676170671,
+  "rows": [
+   {
+    "species": "G21IP/IP_59",
+    "atoms": 5,
+    "model_s": 0.5259905895218253,
+    "teacher_s": 6.221337814815342
+   },
+   {
+    "species": "G21IP/8",
+    "atoms": 5,
+    "model_s": 0.5112813096493483,
+    "teacher_s": 6.743496809154749
+   },
+   {
+    "species": "G21IP/IP_59@8",
+    "atoms": 5,
+    "model_s": 0.5569788394495845,
+    "teacher_s": 25.158325891010463
+   },
+   {
+    "species": "G21IP/IP_60",
+    "atoms": 4,
+    "model_s": 6.486889222636819,
+    "teacher_s": 6.250473812222481
+   },
+   {
+    "species": "G21IP/11",
+    "atoms": 4,
+    "model_s": 0.7544371364638209,
+    "teacher_s": 6.2463080463930964
+   },
+   {
+    "species": "G21IP/IP_60@11",
+    "atoms": 4,
+    "model_s": 0.48496792186051607,
+    "teacher_s": 6.737756551243365
+   },
+   {
+    "species": "G21IP/IP_61",
+    "atoms": 2,
+    "model_s": 1.1107014873996377,
+    "teacher_s": 5.868110504001379
+   },
+   {
+    "species": "G21IP/12",
+    "atoms": 2,
+    "model_s": 0.476346155628562,
+    "teacher_s": 5.862969354726374
+   },
+   {
+    "species": "G21IP/IP_61@12",
+    "atoms": 2,
+    "model_s": 0.49947600439190865,
+    "teacher_s": 5.885393821634352
+   },
+   {
+    "species": "G21IP/IP_62",
+    "atoms": 3,
+    "model_s": 0.8059475310146809,
+    "teacher_s": 7.142456338740885
+   },
+   {
+    "species": "G21IP/13",
+    "atoms": 3,
+    "model_s": 6.037175604142249,
+    "teacher_s": 6.189840783365071
+   },
+   {
+    "species": "G21IP/IP_62@13",
+    "atoms": 3,
+    "model_s": 0.5058669010177255,
+    "teacher_s": 6.635760584846139
+   },
+   {
+    "species": "G21IP/IP_63",
+    "atoms": 2,
+    "model_s": 1.1707178298383951,
+    "teacher_s": 5.889325315132737
+   },
+   {
+    "species": "G21IP/14",
+    "atoms": 2,
+    "model_s": 0.4650307269766927,
+    "teacher_s": 5.376059904694557
+   },
+   {
+    "species": "G21IP/IP_63@14",
+    "atoms": 2,
+    "model_s": 0.6356618097051978,
+    "teacher_s": 5.88447745051235
+   },
+   {
+    "species": "G21IP/IP_71",
+    "atoms": 4,
+    "model_s": 13.76278957631439,
+    "teacher_s": 6.8323853658512235
+   },
+   {
+    "species": "G21IP/25",
+    "atoms": 4,
+    "model_s": 0.8663616795092821,
+    "teacher_s": 6.276314087212086
+   },
+   {
+    "species": "G21IP/IP_71@25",
+    "atoms": 4,
+    "model_s": 1.0178450206294656,
+    "teacher_s": 6.797325816936791
+   },
+   {
+    "species": "G21IP/IP_72",
+    "atoms": 6,
+    "model_s": 6.410482496954501,
+    "teacher_s": 9.013131421990693
+   },
+   {
+    "species": "G21IP/26",
+    "atoms": 6,
+    "model_s": 0.5552247166633606,
+    "teacher_s": 7.546030148863792
+   },
+   {
+    "species": "G21IP/IP_72@26",
+    "atoms": 6,
+    "model_s": 0.5225744787603617,
+    "teacher_s": 7.38218401465565
+   },
+   {
+    "species": "G21IP/IP_73",
+    "atoms": 2,
+    "model_s": 1.5070928512141109,
+    "teacher_s": 5.168743081390858
+   },
+   {
+    "species": "G21IP/30",
+    "atoms": 2,
+    "model_s": 0.7268301201984286,
+    "teacher_s": 3.757686444558203
+   },
+   {
+    "species": "G21IP/IP_73@30",
+    "atoms": 2,
+    "model_s": 0.7001056736335158,
+    "teacher_s": 5.163280338048935
+   },
+   {
+    "species": "G21IP/IP_74",
+    "atoms": 2,
+    "model_s": 1.1727248737588525,
+    "teacher_s": 3.1844083899632096
+   },
+   {
+    "species": "G21IP/34",
+    "atoms": 2,
+    "model_s": 0.48343485314399004,
+    "teacher_s": 3.2890437161549926
+   },
+   {
+    "species": "G21IP/IP_74@34",
+    "atoms": 2,
+    "model_s": 0.5551794311031699,
+    "teacher_s": 3.1754867704585195
+   },
+   {
+    "species": "G21IP/IP_75",
+    "atoms": 2,
+    "model_s": 6.918803584761918,
+    "teacher_s": 3.2445902740582824
+   },
+   {
+    "species": "G21IP/37",
+    "atoms": 2,
+    "model_s": 0.5467320857569575,
+    "teacher_s": 3.610235532745719
+   },
+   {
+    "species": "G21IP/IP_75@37",
+    "atoms": 2,
+    "model_s": 1.193108662031591,
+    "teacher_s": 3.616382323205471
+   },
+   {
+    "species": "G21EA/EA_8n",
+    "atoms": 2,
+    "model_s": 1.1757769091054797,
+    "teacher_s": 5.868458308279514
+   },
+   {
+    "species": "G21EA/EA_8",
+    "atoms": 2,
+    "model_s": 0.4858260750770569,
+    "teacher_s": 7.147265130653977
+   },
+   {
+    "species": "G21EA/EA_8n@EA_8",
+    "atoms": 2,
+    "model_s": 0.7222659960389137,
+    "teacher_s": 6.504420256242156
+   },
+   {
+    "species": "G21EA/EA_9n",
+    "atoms": 3,
+    "model_s": 0.7534543331712484,
+    "teacher_s": 5.9839648101478815
+   },
+   {
+    "species": "G21EA/EA_9",
+    "atoms": 3,
+    "model_s": 0.5399684812873602,
+    "teacher_s": 7.29180646315217
+   },
+   {
+    "species": "G21EA/EA_9n@EA_9",
+    "atoms": 3,
+    "model_s": 0.5768783232197165,
+    "teacher_s": 6.653462143614888
+   },
+   {
+    "species": "G21EA/EA_10n",
+    "atoms": 4,
+    "model_s": 0.7748971069231629,
+    "teacher_s": 6.0963521506637335
+   },
+   {
+    "species": "G21EA/EA_10",
+    "atoms": 4,
+    "model_s": 0.770328258164227,
+    "teacher_s": 7.622603208757937
+   },
+   {
+    "species": "G21EA/EA_10n@EA_10",
+    "atoms": 4,
+    "model_s": 0.5183227704837918,
+    "teacher_s": 6.757607139647007
+   },
+   {
+    "species": "G21EA/EA_11n",
+    "atoms": 2,
+    "model_s": 0.5940880123525858,
+    "teacher_s": 5.871093709953129
+   },
+   {
+    "species": "G21EA/EA_11",
+    "atoms": 2,
+    "model_s": 1.0326014505699277,
+    "teacher_s": 6.510809909552336
+   },
+   {
+    "species": "G21EA/EA_11n@EA_11",
+    "atoms": 2,
+    "model_s": 0.5142917670309544,
+    "teacher_s": 6.509212460368872
+   },
+   {
+    "species": "G21EA/EA_12n",
+    "atoms": 3,
+    "model_s": 0.733011950738728,
+    "teacher_s": 6.632409683428705
+   },
+   {
+    "species": "G21EA/EA_12",
+    "atoms": 3,
+    "model_s": 0.5088607398793101,
+    "teacher_s": 6.8282805271446705
+   },
+   {
+    "species": "G21EA/EA_12n@EA_12",
+    "atoms": 3,
+    "model_s": 0.5782313579693437,
+    "teacher_s": 6.638591410592198
+   },
+   {
+    "species": "G21EA/EA_13n",
+    "atoms": 2,
+    "model_s": 0.7018454857170582,
+    "teacher_s": 6.5220604026690125
+   },
+   {
+    "species": "G21EA/EA_13",
+    "atoms": 2,
+    "model_s": 0.5349240293726325,
+    "teacher_s": 6.698268497362733
+   },
+   {
+    "species": "G21EA/EA_13n@EA_13",
+    "atoms": 2,
+    "model_s": 0.8062780303880572,
+    "teacher_s": 5.876179744489491
+   },
+   {
+    "species": "G21EA/EA_20n",
+    "atoms": 2,
+    "model_s": 0.4891638923436403,
+    "teacher_s": 3.6096003763377666
+   },
+   {
+    "species": "G21EA/EA_20",
+    "atoms": 2,
+    "model_s": 1.2437562979757786,
+    "teacher_s": 3.9944886807352304
+   },
+   {
+    "species": "G21EA/EA_20n@EA_20",
+    "atoms": 2,
+    "model_s": 0.4745035581290722,
+    "teacher_s": 3.981576232239604
+   },
+   {
+    "species": "G21EA/EA_21n",
+    "atoms": 2,
+    "model_s": 2.5914126252755523,
+    "teacher_s": 4.8369850888848305
+   },
+   {
+    "species": "G21EA/EA_21",
+    "atoms": 2,
+    "model_s": 0.5860397787764668,
+    "teacher_s": 4.413915642537177
+   },
+   {
+    "species": "G21EA/EA_21n@EA_21",
+    "atoms": 2,
+    "model_s": 0.9113652594387531,
+    "teacher_s": 5.18256332911551
+   },
+   {
+    "species": "G21EA/EA_22n",
+    "atoms": 2,
+    "model_s": 1.3704835446551442,
+    "teacher_s": 5.1732718190178275
+   },
+   {
+    "species": "G21EA/EA_22",
+    "atoms": 2,
+    "model_s": 0.4479303527623415,
+    "teacher_s": 4.111175919882953
+   },
+   {
+    "species": "G21EA/EA_22n@EA_22",
+    "atoms": 2,
+    "model_s": 0.5713559091091156,
+    "teacher_s": 5.151679901406169
+   },
+   {
+    "species": "DIPCS10/c4h4",
+    "atoms": 8,
+    "model_s": 1.8822404658421874,
+    "teacher_s": 8.918424205854535
+   },
+   {
+    "species": "DIPCS10/c4h4_2+",
+    "atoms": 8,
+    "model_s": 1.2611752413213253,
+    "teacher_s": 8.910593835636973
+   },
+   {
+    "species": "DIPCS10/c4h4_2+@c4h4",
+    "atoms": 8,
+    "model_s": 1.351101940497756,
+    "teacher_s": 8.942605387419462
+   },
+   {
+    "species": "DIPCS10/c2h6",
+    "atoms": 8,
+    "model_s": 0.8726340681314468,
+    "teacher_s": 7.1688591949641705
+   },
+   {
+    "species": "DIPCS10/c2h6_2+",
+    "atoms": 8,
+    "model_s": 0.6998475752770901,
+    "teacher_s": 8.084370468743145
+   },
+   {
+    "species": "DIPCS10/c2h6_2+@c2h6",
+    "atoms": 8,
+    "model_s": 0.8018845273181796,
+    "teacher_s": 8.037755193188787
+   },
+   {
+    "species": "DIPCS10/c2h4",
+    "atoms": 6,
+    "model_s": 0.9345213938504457,
+    "teacher_s": 7.569692822173238
+   },
+   {
+    "species": "DIPCS10/c2h4_2+",
+    "atoms": 6,
+    "model_s": 0.7486482178792357,
+    "teacher_s": 7.551951198838651
+   },
+   {
+    "species": "DIPCS10/c2h4_2+@c2h4",
+    "atoms": 6,
+    "model_s": 0.5904564820230007,
+    "teacher_s": 6.717101376503706
+   },
+   {
+    "species": "DIPCS10/n2h2",
+    "atoms": 4,
+    "model_s": 0.7097508572041988,
+    "teacher_s": 7.8676667949184775
+   },
+   {
+    "species": "DIPCS10/n2h2_2+",
+    "atoms": 4,
+    "model_s": 1.3045767107978463,
+    "teacher_s": 6.310589264146984
+   },
+   {
+    "species": "DIPCS10/n2h2_2+@n2h2",
+    "atoms": 4,
+    "model_s": 0.4311356879770756,
+    "teacher_s": 7.062964505515993
+   },
+   {
+    "species": "DIPCS10/nh3",
+    "atoms": 4,
+    "model_s": 0.6077990317717195,
+    "teacher_s": 6.249424006789923
+   },
+   {
+    "species": "DIPCS10/nh3_2+",
+    "atoms": 4,
+    "model_s": 0.49531355779618025,
+    "teacher_s": 5.571088272146881
+   },
+   {
+    "species": "DIPCS10/nh3_2+@nh3",
+    "atoms": 4,
+    "model_s": 0.5577702959999442,
+    "teacher_s": 6.253366121090949
+   },
+   {
+    "species": "DIPCS10/ch2o",
+    "atoms": 4,
+    "model_s": 1.0271434029564261,
+    "teacher_s": 7.924716353416443
+   },
+   {
+    "species": "DIPCS10/ch2o_2+",
+    "atoms": 4,
+    "model_s": 0.5007289806380868,
+    "teacher_s": 8.693275026977062
+   },
+   {
+    "species": "DIPCS10/ch2o_2+@ch2o",
+    "atoms": 4,
+    "model_s": 0.6060125324875116,
+    "teacher_s": 8.728469771333039
+   }
+  ]
+ }
+}

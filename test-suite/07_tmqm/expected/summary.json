@@ -1,0 +1,1806 @@
+{
+ "hard": {
+  "ground": {
+   "n": 50,
+   "failed": [],
+   "pooled": 19.95,
+   "median": 19.0,
+   "max": 30.2,
+   "worst": "GIJGUC",
+   "bins": {
+    "<=40": [
+     15,
+     20.16
+    ],
+    "41-60": [
+     21,
+     18.72
+    ],
+    "61-70": [
+     1,
+     19.26
+    ],
+    ">70": [
+     13,
+     20.93
+    ]
+   },
+   "gap_ev": {
+    "n": 50,
+    "mae": 0.0135,
+    "max": 0.0628,
+    "mse": 0.0104
+   },
+   "energy_mha": {
+    "n": 50,
+    "mae": 20.2506,
+    "max": 41.5929,
+    "mse": 20.2506
+   },
+   "relaxation_mha": {
+    "n": 50,
+    "mae": 3.9767,
+    "max": 7.1599,
+    "mse": 3.9767
+   }
+  },
+  "transfer": {
+   "failed": [],
+   "S1": {
+    "n": 80,
+    "mae": 0.0237,
+    "max": 0.0975,
+    "mse": -0.0125
+   },
+   "S_all": {
+    "n": 800,
+    "mae": 0.0217,
+    "max": 0.1475,
+    "mse": -0.0095
+   },
+   "T1": {
+    "n": 80,
+    "mae": 0.0268,
+    "max": 0.1146,
+    "mse": 0.0226
+   },
+   "T_all": {
+    "n": 400,
+    "mae": 0.0277,
+    "max": 0.1174,
+    "mse": 0.0215
+   },
+   "gap": {
+    "n": 80,
+    "mae": 0.017,
+    "max": 0.155,
+    "mse": 0.0073
+   }
+  },
+  "validation": {
+   "failed": [],
+   "T1": {
+    "n": 44,
+    "mae": 0.0231,
+    "max": 0.0897,
+    "mse": 0.0171
+   },
+   "T_all": {
+    "n": 78,
+    "mae": 0.0224,
+    "max": 0.0897,
+    "mse": 0.0165
+   },
+   "gap": {
+    "n": 44,
+    "mae": 0.0134,
+    "max": 0.0687,
+    "mse": 0.0034
+   }
+  },
+  "dscf_teacher": {
+   "ox": {
+    "labels": 46,
+    "converged": 46,
+    "other": 0,
+    "all": {
+     "n": 46,
+     "mae": 0.01890805922037036,
+     "rmse": 0.023565978073601595,
+     "max": 0.06485586166239443,
+     "mse": 0.017705221755401613
+    },
+    "same_solution": {
+     "n": 46,
+     "mae": 0.01890805922037036,
+     "rmse": 0.023565978073601595,
+     "max": 0.06485586166239443,
+     "mse": 0.017705221755401613
+    }
+   },
+   "red": {
+    "labels": 37,
+    "converged": 37,
+    "other": 0,
+    "all": {
+     "n": 37,
+     "mae": 0.01019310853418976,
+     "rmse": 0.012373916843544086,
+     "max": 0.024568665441113968,
+     "mse": 0.0035693575788328154
+    },
+    "same_solution": {
+     "n": 37,
+     "mae": 0.01019310853418976,
+     "rmse": 0.012373916843544086,
+     "max": 0.024568665441113968,
+     "mse": 0.0035693575788328154
+    }
+   },
+   "triplet": {
+    "labels": 46,
+    "converged": 46,
+    "other": 0,
+    "all": {
+     "n": 46,
+     "mae": 0.02952421188533594,
+     "rmse": 0.03433271758639738,
+     "max": 0.07997573105108469,
+     "mse": 0.025382230339139084
+    },
+    "same_solution": {
+     "n": 46,
+     "mae": 0.02952421188533594,
+     "rmse": 0.03433271758639738,
+     "max": 0.07997573105108469,
+     "mse": 0.025382230339139084
+    }
+   },
+   "bs": {
+    "labels": 16,
+    "converged": 16,
+    "other": 0,
+    "all": {
+     "n": 16,
+     "mae": 0.02683093363397071,
+     "rmse": 0.0459911395630694,
+     "max": 0.11572621112813186,
+     "mse": 0.026178223862495777
+    },
+    "same_solution": {
+     "n": 16,
+     "mae": 0.02683093363397071,
+     "rmse": 0.0459911395630694,
+     "max": 0.11572621112813186,
+     "mse": 0.026178223862495777
+    }
+   }
+  },
+  "dscf_parent": {
+   "ox": {
+    "labels": 46,
+    "converged": 46,
+    "other": 2,
+    "all": {
+     "n": 46,
+     "mae": 0.02736001109997865,
+     "rmse": 0.05062601725267156,
+     "max": 0.2785766181739575,
+     "mse": 0.014049345738065662
+    },
+    "same_solution": {
+     "n": 44,
+     "mae": 0.019481437246412544,
+     "rmse": 0.023937785810441998,
+     "max": 0.06286803577891309,
+     "mse": 0.018228315194137944
+    }
+   },
+   "red": {
+    "labels": 37,
+    "converged": 37,
+    "other": 0,
+    "all": {
+     "n": 37,
+     "mae": 0.010186710704046534,
+     "rmse": 0.012368454177958298,
+     "max": 0.024613913661842568,
+     "mse": 0.003561499961866467
+    },
+    "same_solution": {
+     "n": 37,
+     "mae": 0.010186710704046534,
+     "rmse": 0.012368454177958298,
+     "max": 0.024613913661842568,
+     "mse": 0.003561499961866467
+    }
+   },
+   "triplet": {
+    "labels": 46,
+    "converged": 43,
+    "other": 6,
+    "all": {
+     "n": 43,
+     "mae": 0.07202602604034213,
+     "rmse": 0.22140561396720326,
+     "max": 1.3803680536644218,
+     "mse": 0.045358156332511654
+    },
+    "same_solution": {
+     "n": 37,
+     "mae": 0.028246237904314242,
+     "rmse": 0.03305369842337976,
+     "max": 0.0799649387755248,
+     "mse": 0.02263083667523282
+    }
+   },
+   "bs": {
+    "labels": 15,
+    "converged": 15,
+    "other": 6,
+    "all": {
+     "n": 15,
+     "mae": 0.13113147541619966,
+     "rmse": 0.20494754360492273,
+     "max": 0.4760085083640665,
+     "mse": -0.09000910890341633
+    },
+    "same_solution": {
+     "n": 9,
+     "mae": 0.034842387228978484,
+     "rmse": 0.04767624779751431,
+     "max": 0.09925252839938437,
+     "mse": 0.03369489029232706
+    }
+   }
+  },
+  "species": {
+   "n": 122,
+   "converged": 122,
+   "rost61_mha": [
+    14.3,
+    12.5
+   ],
+   "mor41_mha": [
+    5.7,
+    5.8
+   ]
+  },
+  "uks_forces": {
+   "ox": {
+    "n": 46,
+    "pooled": 21.44,
+    "median": 20.5,
+    "max": 41.6
+   },
+   "red": {
+    "n": 36,
+    "pooled": 22.81,
+    "median": 20.6,
+    "max": 40.9
+   },
+   "triplet": {
+    "n": 46,
+    "pooled": 30.65,
+    "median": 21.6,
+    "max": 101.2
+   },
+   "all": {
+    "n": 128,
+    "pooled": 25.49,
+    "median": 20.9,
+    "max": 101.2
+   },
+   "unconverged": [
+    [
+     "GUYJES",
+     "red",
+     3.1485600880125453e-06
+    ]
+   ]
+  }
+ },
+ "smooth": {
+  "ground": {
+   "n": 50,
+   "failed": [],
+   "pooled": 17.5,
+   "median": 15.6,
+   "max": 29.4,
+   "worst": "GIJGUC",
+   "bins": {
+    "<=40": [
+     15,
+     16.12
+    ],
+    "41-60": [
+     21,
+     15.21
+    ],
+    "61-70": [
+     1,
+     17.42
+    ],
+    ">70": [
+     13,
+     19.87
+    ]
+   },
+   "gap_ev": {
+    "n": 50,
+    "mae": 0.0132,
+    "max": 0.0607,
+    "mse": 0.0104
+   },
+   "energy_mha": {
+    "n": 50,
+    "mae": 19.5338,
+    "max": 40.9959,
+    "mse": 19.5338
+   },
+   "relaxation_mha": {
+    "n": 50,
+    "mae": 3.5745,
+    "max": 6.3689,
+    "mse": 3.2599
+   }
+  },
+  "transfer": {
+   "failed": [],
+   "S1": {
+    "n": 80,
+    "mae": 0.0239,
+    "max": 0.0975,
+    "mse": -0.0123
+   },
+   "S_all": {
+    "n": 800,
+    "mae": 0.0225,
+    "max": 0.1822,
+    "mse": -0.0086
+   },
+   "T1": {
+    "n": 80,
+    "mae": 0.0268,
+    "max": 0.1147,
+    "mse": 0.0226
+   },
+   "T_all": {
+    "n": 400,
+    "mae": 0.0279,
+    "max": 0.1174,
+    "mse": 0.0217
+   },
+   "gap": {
+    "n": 80,
+    "mae": 0.0179,
+    "max": 0.1537,
+    "mse": 0.0081
+   }
+  },
+  "validation": {
+   "failed": [],
+   "T1": {
+    "n": 44,
+    "mae": 0.0229,
+    "max": 0.0904,
+    "mse": 0.0176
+   },
+   "T_all": {
+    "n": 78,
+    "mae": 0.0219,
+    "max": 0.0904,
+    "mse": 0.0173
+   },
+   "gap": {
+    "n": 44,
+    "mae": 0.0131,
+    "max": 0.0667,
+    "mse": 0.0039
+   }
+  },
+  "dscf_teacher": {
+   "ox": {
+    "labels": 46,
+    "converged": 46,
+    "other": 0,
+    "all": {
+     "n": 46,
+     "mae": 0.019049316401086026,
+     "rmse": 0.023453731343962465,
+     "max": 0.06317159915545023,
+     "mse": 0.017567080243847434
+    },
+    "same_solution": {
+     "n": 46,
+     "mae": 0.019049316401086026,
+     "rmse": 0.023453731343962465,
+     "max": 0.06317159915545023,
+     "mse": 0.017567080243847434
+    }
+   },
+   "red": {
+    "labels": 37,
+    "converged": 37,
+    "other": 0,
+    "all": {
+     "n": 37,
+     "mae": 0.01130886003655574,
+     "rmse": 0.01472808734870206,
+     "max": 0.04397233044634359,
+     "mse": 0.004905540893404777
+    },
+    "same_solution": {
+     "n": 37,
+     "mae": 0.01130886003655574,
+     "rmse": 0.01472808734870206,
+     "max": 0.04397233044634359,
+     "mse": 0.004905540893404777
+    }
+   },
+   "triplet": {
+    "labels": 46,
+    "converged": 46,
+    "other": 0,
+    "all": {
+     "n": 46,
+     "mae": 0.029608374387855414,
+     "rmse": 0.034485678760139395,
+     "max": 0.08010365083336657,
+     "mse": 0.025274286031934937
+    },
+    "same_solution": {
+     "n": 46,
+     "mae": 0.029608374387855414,
+     "rmse": 0.034485678760139395,
+     "max": 0.08010365083336657,
+     "mse": 0.025274286031934937
+    }
+   },
+   "bs": {
+    "labels": 16,
+    "converged": 16,
+    "other": 0,
+    "all": {
+     "n": 16,
+     "mae": 0.026863194268239958,
+     "rmse": 0.046015580046523105,
+     "max": 0.11581754316933746,
+     "mse": 0.0261811054539419
+    },
+    "same_solution": {
+     "n": 16,
+     "mae": 0.026863194268239958,
+     "rmse": 0.046015580046523105,
+     "max": 0.11581754316933746,
+     "mse": 0.0261811054539419
+    }
+   }
+  },
+  "dscf_parent": {
+   "ox": {
+    "labels": 46,
+    "converged": 46,
+    "other": 1,
+    "all": {
+     "n": 46,
+     "mae": 0.025078793846043154,
+     "rmse": 0.047284434604794326,
+     "max": 0.27844248147856554,
+     "mse": 0.011483648230454615
+    },
+    "same_solution": {
+     "n": 45,
+     "mae": 0.019448489676431546,
+     "rmse": 0.023719378518761106,
+     "max": 0.06322598140814062,
+     "mse": 0.017926451112877287
+    }
+   },
+   "red": {
+    "labels": 37,
+    "converged": 37,
+    "other": 1,
+    "all": {
+     "n": 37,
+     "mae": 0.012829899053696775,
+     "rmse": 0.020871711344580792,
+     "max": 0.10012662684051754,
+     "mse": 0.006430194351629316
+    },
+    "same_solution": {
+     "n": 36,
+     "mae": 0.010404989948507309,
+     "rmse": 0.013009512515682662,
+     "max": 0.030679165262958885,
+     "mse": 0.0038275156713824215
+    }
+   },
+   "triplet": {
+    "labels": 46,
+    "converged": 45,
+    "other": 5,
+    "all": {
+     "n": 45,
+     "mae": 0.06472343537737506,
+     "rmse": 0.21028944751656448,
+     "max": 1.3806522475524508,
+     "mse": 0.054919111724448626
+    },
+    "same_solution": {
+     "n": 40,
+     "mae": 0.028647069400368236,
+     "rmse": 0.033738128722858154,
+     "max": 0.0801066778113051,
+     "mse": 0.02197015238653644
+    }
+   },
+   "bs": {
+    "labels": 16,
+    "converged": 16,
+    "other": 5,
+    "all": {
+     "n": 16,
+     "mae": 0.13019425061726814,
+     "rmse": 0.20048476274710686,
+     "max": 0.4758990745696078,
+     "mse": -0.07713359053148602
+    },
+    "same_solution": {
+     "n": 11,
+     "mae": 0.03912532664005052,
+     "rmse": 0.05551908024525992,
+     "max": 0.1158548599921374,
+     "mse": 0.03805381530290527
+    }
+   }
+  },
+  "species": {
+   "n": 122,
+   "converged": 122,
+   "rost61_mha": [
+    14.0,
+    12.3
+   ],
+   "mor41_mha": [
+    5.8,
+    5.8
+   ]
+  },
+  "uks_forces": {
+   "ox": {
+    "n": 46,
+    "pooled": 18.33,
+    "median": 16.7,
+    "max": 38.6
+   },
+   "red": {
+    "n": 36,
+    "pooled": 20.27,
+    "median": 17.1,
+    "max": 56.8
+   },
+   "triplet": {
+    "n": 46,
+    "pooled": 28.69,
+    "median": 18.5,
+    "max": 101.0
+   },
+   "all": {
+    "n": 128,
+    "pooled": 23.08,
+    "median": 17.2,
+    "max": 101.0
+   },
+   "unconverged": [
+    [
+     "GUYJES",
+     "red",
+     2.7010352076851526e-06
+    ]
+   ]
+  }
+ },
+ "paired_ground": {
+  "ICIHOR": {
+   "metal": "Ni",
+   "natoms": 25,
+   "force_rmse": [
+    28.42,
+    23.99
+   ],
+   "relaxation_mha": [
+    1.3,
+    1.46
+   ],
+   "gap_error_ev": [
+    0.0097,
+    0.0096
+   ],
+   "near_null": [
+    12,
+    "25 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.62
+   ]
+  },
+  "GALFII": {
+   "metal": "Mn",
+   "natoms": 26,
+   "force_rmse": [
+    19.13,
+    15.63
+   ],
+   "relaxation_mha": [
+    2.66,
+    2.03
+   ],
+   "gap_error_ev": [
+    0.0117,
+    0.0121
+   ],
+   "near_null": [
+    21,
+    "33 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.65
+   ]
+  },
+  "ZATJOW": {
+   "metal": "Co",
+   "natoms": 31,
+   "force_rmse": [
+    16.38,
+    16.81
+   ],
+   "relaxation_mha": [
+    2.39,
+    2.01
+   ],
+   "gap_error_ev": [
+    0.051,
+    0.051
+   ],
+   "near_null": [
+    37,
+    "51 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.41
+   ]
+  },
+  "XEVCEI": {
+   "metal": "Fe",
+   "natoms": 35,
+   "force_rmse": [
+    19.6,
+    14.14
+   ],
+   "relaxation_mha": [
+    4.88,
+    4.35
+   ],
+   "gap_error_ev": [
+    -0.0087,
+    -0.0067
+   ],
+   "near_null": [
+    36,
+    "57 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.04
+   ]
+  },
+  "VENWIV": {
+   "metal": "Ti",
+   "natoms": 37,
+   "force_rmse": [
+    28.93,
+    26.43
+   ],
+   "relaxation_mha": [
+    2.49,
+    2.44
+   ],
+   "gap_error_ev": [
+    0.0354,
+    0.0355
+   ],
+   "near_null": [
+    29,
+    "49 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.7
+   ]
+  },
+  "ERESEA": {
+   "metal": "Zn",
+   "natoms": 37,
+   "force_rmse": [
+    18.32,
+    15.55
+   ],
+   "relaxation_mha": [
+    4.92,
+    4.51
+   ],
+   "gap_error_ev": [
+    0.0123,
+    0.0123
+   ],
+   "near_null": [
+    35,
+    "53 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.22
+   ]
+  },
+  "KOHNAX": {
+   "metal": "V",
+   "natoms": 37,
+   "force_rmse": [
+    17.64,
+    10.78
+   ],
+   "relaxation_mha": [
+    2.85,
+    2.57
+   ],
+   "gap_error_ev": [
+    0.0074,
+    0.0074
+   ],
+   "near_null": [
+    37,
+    "54 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.75
+   ]
+  },
+  "MURJIV": {
+   "metal": "Zn",
+   "natoms": 38,
+   "force_rmse": [
+    24.27,
+    10.98
+   ],
+   "relaxation_mha": [
+    5.53,
+    4.32
+   ],
+   "gap_error_ev": [
+    0.0003,
+    0.0004
+   ],
+   "near_null": [
+    41,
+    "56 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.13
+   ]
+  },
+  "YOYVAM": {
+   "metal": "Co",
+   "natoms": 40,
+   "force_rmse": [
+    22.29,
+    19.6
+   ],
+   "relaxation_mha": [
+    4.95,
+    4.79
+   ],
+   "gap_error_ev": [
+    0.0124,
+    0.013
+   ],
+   "near_null": [
+    30,
+    "50 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.5
+   ]
+  },
+  "MATHAT": {
+   "metal": "Fe",
+   "natoms": 40,
+   "force_rmse": [
+    18.96,
+    13.48
+   ],
+   "relaxation_mha": [
+    5.52,
+    4.55
+   ],
+   "gap_error_ev": [
+    -0.0051,
+    -0.0079
+   ],
+   "near_null": [
+    47,
+    "68 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.02
+   ]
+  },
+  "QEJRIJ": {
+   "metal": "Mn",
+   "natoms": 40,
+   "force_rmse": [
+    17.56,
+    15.22
+   ],
+   "relaxation_mha": [
+    4.37,
+    4.08
+   ],
+   "gap_error_ev": [
+    -0.0036,
+    -0.003
+   ],
+   "near_null": [
+    49,
+    "70 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.96
+   ]
+  },
+  "IXUFUE": {
+   "metal": "V",
+   "natoms": 40,
+   "force_rmse": [
+    15.76,
+    10.29
+   ],
+   "relaxation_mha": [
+    3.76,
+    3.1
+   ],
+   "gap_error_ev": [
+    0.0009,
+    0.0009
+   ],
+   "near_null": [
+    51,
+    "70 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.71
+   ]
+  },
+  "XIRGIQ": {
+   "metal": "Cr",
+   "natoms": 40,
+   "force_rmse": [
+    17.11,
+    14.97
+   ],
+   "relaxation_mha": [
+    3.19,
+    3.0
+   ],
+   "gap_error_ev": [
+    0.0184,
+    0.0198
+   ],
+   "near_null": [
+    38,
+    "58 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.21
+   ]
+  },
+  "KAWSUY": {
+   "metal": "Ti",
+   "natoms": 40,
+   "force_rmse": [
+    17.11,
+    16.23
+   ],
+   "relaxation_mha": [
+    2.56,
+    2.39
+   ],
+   "gap_error_ev": [
+    0.0097,
+    0.01
+   ],
+   "near_null": [
+    40,
+    "57 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.65
+   ]
+  },
+  "EBTHCU": {
+   "metal": "Cu",
+   "natoms": 40,
+   "force_rmse": [
+    18.15,
+    12.28
+   ],
+   "relaxation_mha": [
+    4.08,
+    3.78
+   ],
+   "gap_error_ev": [
+    0.0141,
+    0.0148
+   ],
+   "near_null": [
+    46,
+    "67 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.93
+   ]
+  },
+  "RIJWUG": {
+   "metal": "Cu",
+   "natoms": 41,
+   "force_rmse": [
+    21.78,
+    18.46
+   ],
+   "relaxation_mha": [
+    4.12,
+    4.14
+   ],
+   "gap_error_ev": [
+    -0.0077,
+    -0.0063
+   ],
+   "near_null": [
+    43,
+    "64 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.19
+   ]
+  },
+  "EFACAT": {
+   "metal": "Fe",
+   "natoms": 42,
+   "force_rmse": [
+    19.1,
+    16.1
+   ],
+   "relaxation_mha": [
+    3.93,
+    3.36
+   ],
+   "gap_error_ev": [
+    0.0201,
+    0.0207
+   ],
+   "near_null": [
+    51,
+    "71 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.92
+   ]
+  },
+  "SINCRA": {
+   "metal": "Cr",
+   "natoms": 42,
+   "force_rmse": [
+    15.59,
+    20.34
+   ],
+   "relaxation_mha": [
+    0.8,
+    0.27
+   ],
+   "gap_error_ev": [
+    0.0234,
+    0.0234
+   ],
+   "near_null": [
+    19,
+    "41 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.31
+   ]
+  },
+  "IXOKAJ": {
+   "metal": "Cu",
+   "natoms": 43,
+   "force_rmse": [
+    19.63,
+    17.1
+   ],
+   "relaxation_mha": [
+    3.72,
+    3.54
+   ],
+   "gap_error_ev": [
+    0.0207,
+    0.019
+   ],
+   "near_null": [
+    39,
+    "58 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.96
+   ]
+  },
+  "EYEHOG": {
+   "metal": "Zn",
+   "natoms": 43,
+   "force_rmse": [
+    17.42,
+    10.8
+   ],
+   "relaxation_mha": [
+    3.57,
+    2.98
+   ],
+   "gap_error_ev": [
+    -0.0077,
+    -0.0066
+   ],
+   "near_null": [
+    45,
+    "64 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.67
+   ]
+  },
+  "PURBUC": {
+   "metal": "Cr",
+   "natoms": 44,
+   "force_rmse": [
+    25.46,
+    20.77
+   ],
+   "relaxation_mha": [
+    3.45,
+    2.5
+   ],
+   "gap_error_ev": [
+    0.0071,
+    0.0066
+   ],
+   "near_null": [
+    34,
+    "56 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.76
+   ]
+  },
+  "KUKYIA": {
+   "metal": "V",
+   "natoms": 44,
+   "force_rmse": [
+    18.95,
+    13.04
+   ],
+   "relaxation_mha": [
+    3.42,
+    3.08
+   ],
+   "gap_error_ev": [
+    0.0021,
+    0.0022
+   ],
+   "near_null": [
+    49,
+    "68 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.78
+   ]
+  },
+  "EGAKOP": {
+   "metal": "Mn",
+   "natoms": 44,
+   "force_rmse": [
+    20.48,
+    16.54
+   ],
+   "relaxation_mha": [
+    4.33,
+    3.86
+   ],
+   "gap_error_ev": [
+    0.0032,
+    0.0035
+   ],
+   "near_null": [
+    44,
+    "66 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.07
+   ]
+  },
+  "FITBUF": {
+   "metal": "Co",
+   "natoms": 46,
+   "force_rmse": [
+    19.59,
+    15.82
+   ],
+   "relaxation_mha": [
+    4.44,
+    3.96
+   ],
+   "gap_error_ev": [
+    -0.0248,
+    -0.0225
+   ],
+   "near_null": [
+    43,
+    "65 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.11
+   ]
+  },
+  "USUROQ": {
+   "metal": "Fe",
+   "natoms": 47,
+   "force_rmse": [
+    17.48,
+    15.36
+   ],
+   "relaxation_mha": [
+    4.1,
+    3.83
+   ],
+   "gap_error_ev": [
+    0.0023,
+    0.0024
+   ],
+   "near_null": [
+    41,
+    "64 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.26
+   ]
+  },
+  "YADFIV": {
+   "metal": "Ti",
+   "natoms": 47,
+   "force_rmse": [
+    14.4,
+    12.04
+   ],
+   "relaxation_mha": [
+    2.6,
+    2.16
+   ],
+   "gap_error_ev": [
+    0.0087,
+    0.009
+   ],
+   "near_null": [
+    41,
+    "55 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.61
+   ]
+  },
+  "TUFZUS": {
+   "metal": "Ni",
+   "natoms": 47,
+   "force_rmse": [
+    16.61,
+    13.56
+   ],
+   "relaxation_mha": [
+    3.66,
+    3.11
+   ],
+   "gap_error_ev": [
+    -0.0139,
+    -0.0131
+   ],
+   "near_null": [
+    37,
+    "53 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.72
+   ]
+  },
+  "HOSLIM": {
+   "metal": "Co",
+   "natoms": 47,
+   "force_rmse": [
+    17.82,
+    13.42
+   ],
+   "relaxation_mha": [
+    4.08,
+    3.8
+   ],
+   "gap_error_ev": [
+    0.008,
+    0.0072
+   ],
+   "near_null": [
+    42,
+    "65 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.03
+   ]
+  },
+  "YOZDOG": {
+   "metal": "Mn",
+   "natoms": 49,
+   "force_rmse": [
+    17.62,
+    13.57
+   ],
+   "relaxation_mha": [
+    2.77,
+    2.72
+   ],
+   "gap_error_ev": [
+    0.0185,
+    0.0192
+   ],
+   "near_null": [
+    39,
+    "60 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.84
+   ]
+  },
+  "ZODMUC": {
+   "metal": "Sc",
+   "natoms": 51,
+   "force_rmse": [
+    20.68,
+    17.69
+   ],
+   "relaxation_mha": [
+    3.84,
+    3.16
+   ],
+   "gap_error_ev": [
+    -0.0047,
+    -0.0035
+   ],
+   "near_null": [
+    45,
+    "67 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.86
+   ]
+  },
+  "PABTOC": {
+   "metal": "Cr",
+   "natoms": 53,
+   "force_rmse": [
+    17.26,
+    12.47
+   ],
+   "relaxation_mha": [
+    3.03,
+    2.61
+   ],
+   "gap_error_ev": [
+    0.0266,
+    0.0248
+   ],
+   "near_null": [
+    30,
+    "53 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.21
+   ]
+  },
+  "JAFKAF": {
+   "metal": "Ti",
+   "natoms": 55,
+   "force_rmse": [
+    17.89,
+    13.09
+   ],
+   "relaxation_mha": [
+    3.84,
+    3.15
+   ],
+   "gap_error_ev": [
+    0.0265,
+    0.0253
+   ],
+   "near_null": [
+    47,
+    "68 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.91
+   ]
+  },
+  "FIHMAN": {
+   "metal": "V",
+   "natoms": 56,
+   "force_rmse": [
+    20.08,
+    14.16
+   ],
+   "relaxation_mha": [
+    5.81,
+    5.34
+   ],
+   "gap_error_ev": [
+    0.0038,
+    0.0042
+   ],
+   "near_null": [
+    59,
+    "81 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.33
+   ]
+  },
+  "PAHMOD": {
+   "metal": "Ni",
+   "natoms": 56,
+   "force_rmse": [
+    19.41,
+    14.46
+   ],
+   "relaxation_mha": [
+    3.83,
+    3.27
+   ],
+   "gap_error_ev": [
+    0.0163,
+    0.0154
+   ],
+   "near_null": [
+    43,
+    "66 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.01
+   ]
+  },
+  "BUGBEN": {
+   "metal": "Ni",
+   "natoms": 57,
+   "force_rmse": [
+    16.47,
+    14.08
+   ],
+   "relaxation_mha": [
+    2.64,
+    2.22
+   ],
+   "gap_error_ev": [
+    0.0628,
+    0.0607
+   ],
+   "near_null": [
+    29,
+    "48 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.62
+   ]
+  },
+  "UDIZOZ": {
+   "metal": "Cu",
+   "natoms": 59,
+   "force_rmse": [
+    17.73,
+    14.58
+   ],
+   "relaxation_mha": [
+    4.93,
+    4.46
+   ],
+   "gap_error_ev": [
+    -0.0021,
+    -0.0004
+   ],
+   "near_null": [
+    53,
+    "79 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.11
+   ]
+  },
+  "DOQHAU": {
+   "metal": "Zn",
+   "natoms": 67,
+   "force_rmse": [
+    19.26,
+    17.42
+   ],
+   "relaxation_mha": [
+    7.09,
+    6.37
+   ],
+   "gap_error_ev": [
+    0.0087,
+    0.0088
+   ],
+   "near_null": [
+    78,
+    "111 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.18
+   ]
+  },
+  "GIJGUC": {
+   "metal": "Ti",
+   "natoms": 71,
+   "force_rmse": [
+    30.22,
+    29.39
+   ],
+   "relaxation_mha": [
+    4.64,
+    4.0
+   ],
+   "gap_error_ev": [
+    0.0208,
+    0.0208
+   ],
+   "near_null": [
+    73,
+    "107 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.41
+   ]
+  },
+  "ZADBEO": {
+   "metal": "Fe",
+   "natoms": 77,
+   "force_rmse": [
+    17.53,
+    15.39
+   ],
+   "relaxation_mha": [
+    4.51,
+    4.27
+   ],
+   "gap_error_ev": [
+    0.0011,
+    0.0007
+   ],
+   "near_null": [
+    94,
+    "132 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    0.88
+   ]
+  },
+  "QAYSAO": {
+   "metal": "Cu",
+   "natoms": 78,
+   "force_rmse": [
+    15.28,
+    12.09
+   ],
+   "relaxation_mha": [
+    6.34,
+    5.62
+   ],
+   "gap_error_ev": [
+    0.0056,
+    0.0049
+   ],
+   "near_null": [
+    92,
+    "132 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.27
+   ]
+  },
+  "BEPBIL": {
+   "metal": "Mn",
+   "natoms": 82,
+   "force_rmse": [
+    22.93,
+    19.02
+   ],
+   "relaxation_mha": [
+    5.56,
+    5.23
+   ],
+   "gap_error_ev": [
+    0.0136,
+    0.014
+   ],
+   "near_null": [
+    93,
+    "137 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.43
+   ]
+  },
+  "POSBOP": {
+   "metal": "Cr",
+   "natoms": 87,
+   "force_rmse": [
+    20.93,
+    17.02
+   ],
+   "relaxation_mha": [
+    6.65,
+    4.85
+   ],
+   "gap_error_ev": [
+    0.0084,
+    0.0059
+   ],
+   "near_null": [
+    95,
+    "128 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    2.17
+   ]
+  },
+  "PEDQUO": {
+   "metal": "Co",
+   "natoms": 88,
+   "force_rmse": [
+    18.17,
+    16.11
+   ],
+   "relaxation_mha": [
+    6.37,
+    5.22
+   ],
+   "gap_error_ev": [
+    0.0382,
+    0.0393
+   ],
+   "near_null": [
+    75,
+    "109 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.03
+   ]
+  },
+  "VARHUV": {
+   "metal": "V",
+   "natoms": 89,
+   "force_rmse": [
+    19.16,
+    18.08
+   ],
+   "relaxation_mha": [
+    5.41,
+    4.82
+   ],
+   "gap_error_ev": [
+    0.0324,
+    0.0326
+   ],
+   "near_null": [
+    79,
+    "118 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.21
+   ]
+  },
+  "MOMKIJ": {
+   "metal": "Sc",
+   "natoms": 92,
+   "force_rmse": [
+    23.66,
+    29.01
+   ],
+   "relaxation_mha": [
+    0.12,
+    -3.38
+   ],
+   "gap_error_ev": [
+    0.0035,
+    0.0035
+   ],
+   "near_null": [
+    84,
+    "123 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    4.37
+   ]
+  },
+  "PIXGUZ": {
+   "metal": "Sc",
+   "natoms": 93,
+   "force_rmse": [
+    20.22,
+    17.27
+   ],
+   "relaxation_mha": [
+    2.41,
+    1.76
+   ],
+   "gap_error_ev": [
+    0.0068,
+    0.0065
+   ],
+   "near_null": [
+    100,
+    "139 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.83
+   ]
+  },
+  "JOCFAL": {
+   "metal": "Sc",
+   "natoms": 93,
+   "force_rmse": [
+    23.54,
+    23.93
+   ],
+   "relaxation_mha": [
+    0.4,
+    -2.59
+   ],
+   "gap_error_ev": [
+    0.0039,
+    0.0041
+   ],
+   "near_null": [
+    79,
+    "120 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    4.09
+   ]
+  },
+  "TENTEO": {
+   "metal": "Ni",
+   "natoms": 95,
+   "force_rmse": [
+    15.47,
+    11.93
+   ],
+   "relaxation_mha": [
+    7.16,
+    6.07
+   ],
+   "gap_error_ev": [
+    0.0061,
+    0.006
+   ],
+   "near_null": [
+    95,
+    "126 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.3
+   ]
+  },
+  "DACHEY": {
+   "metal": "Sc",
+   "natoms": 97,
+   "force_rmse": [
+    21.35,
+    23.91
+   ],
+   "relaxation_mha": [
+    2.96,
+    -1.9
+   ],
+   "gap_error_ev": [
+    0.0125,
+    0.0129
+   ],
+   "near_null": [
+    89,
+    "126 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    5.15
+   ]
+  },
+  "SOSSIE": {
+   "metal": "Zn",
+   "natoms": 97,
+   "force_rmse": [
+    20.68,
+    15.96
+   ],
+   "relaxation_mha": [
+    6.84,
+    5.72
+   ],
+   "gap_error_ev": [
+    0.0017,
+    0.0016
+   ],
+   "near_null": [
+    82,
+    "110 softened"
+   ],
+   "smooth_penalty_mha": [
+    null,
+    1.45
+   ]
+  }
+ }
+}

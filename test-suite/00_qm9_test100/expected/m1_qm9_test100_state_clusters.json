@@ -1,0 +1,8350 @@
+{
+ "molecules": 100,
+ "bins": [
+  [
+   0.0,
+   0.1
+  ],
+  [
+   0.1,
+   0.2
+  ],
+  [
+   0.2,
+   Infinity
+  ]
+ ],
+ "pairs": {
+  "12_0_0.1": {
+   "molecules": 7,
+   "state_lower_rmse": 445.2376720352239,
+   "state_upper_rmse": 421.9980380611929,
+   "average_rmse": 20.012583009681837,
+   "half_difference_rmse": 433.31162098967684,
+   "teacher_half_difference_scale": 461.81180917723736,
+   "gap_error_rms_ev": 0.017822187611746514
+  },
+  "12_0.1_0.2": {
+   "molecules": 10,
+   "state_lower_rmse": 25.39504124093963,
+   "state_upper_rmse": 214.96762745480572,
+   "average_rmse": 107.32647121882214,
+   "half_difference_rmse": 109.1284704479263,
+   "teacher_half_difference_scale": 578.9908415064077,
+   "gap_error_rms_ev": 0.014662125427141974
+  },
+  "12_0.2_inf": {
+   "molecules": 83,
+   "state_lower_rmse": 21.026809843645466,
+   "state_upper_rmse": 66.91350912464199,
+   "average_rmse": 35.02322205744263,
+   "half_difference_rmse": 35.11618052269141,
+   "teacher_half_difference_scale": 586.7751215018396,
+   "gap_error_rms_ev": 0.030958709078279117
+  },
+  "23_0_0.1": {
+   "molecules": 20,
+   "state_lower_rmse": 111.18761276413406,
+   "state_upper_rmse": 93.04768354512277,
+   "average_rmse": 57.25641452022744,
+   "half_difference_rmse": 85.04105666640119,
+   "teacher_half_difference_scale": 543.5369025707807,
+   "gap_error_rms_ev": 0.02266320447075263
+  },
+  "23_0.1_0.2": {
+   "molecules": 18,
+   "state_lower_rmse": 170.30417589934947,
+   "state_upper_rmse": 103.9014880615403,
+   "average_rmse": 90.22928262651409,
+   "half_difference_rmse": 108.43519876767013,
+   "teacher_half_difference_scale": 377.3385046375625,
+   "gap_error_rms_ev": 0.019366096431372742
+  },
+  "23_0.2_inf": {
+   "molecules": 62,
+   "state_lower_rmse": 145.6356283572693,
+   "state_upper_rmse": 43.7945614636894,
+   "average_rmse": 73.39589528763625,
+   "half_difference_rmse": 78.59320890085287,
+   "teacher_half_difference_scale": 575.5497999126361,
+   "gap_error_rms_ev": 0.021798197414983816
+  }
+ },
+ "states": {
+  "S2_total_gap_ge_0.1": {
+   "molecules": 73,
+   "rmse": 91.0760428105419
+  },
+  "S1_total_gap_ge_0.1": {
+   "molecules": 93,
+   "rmse": 24.412516710475657
+  },
+  "S2_total_gap_ge_0.2": {
+   "molecules": 48,
+   "rmse": 27.586264497482734
+  },
+  "S1_total_gap_ge_0.2": {
+   "molecules": 83,
+   "rmse": 24.04796282072105
+  }
+ },
+ "rows": [
+  {
+   "config_id": "qm9_000121",
+   "atoms": 13,
+   "teacher_roots_ev": [
+    6.735064243769078,
+    6.968581961148144,
+    6.978044682565855,
+    7.715660613809176
+   ],
+   "model_roots_ev": [
+    6.7358009850164136,
+    6.884895792337286,
+    6.900860141656557,
+    7.753849856933583
+   ],
+   "excitation_rmse": {
+    "1": 24.639811514430367,
+    "2": 40.20186761386672,
+    "3": 44.397846790924056
+   },
+   "total_rmse": {
+    "1": 26.832313197483124,
+    "2": 44.62688519057884,
+    "3": 47.92038961471756
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.23351771737906546,
+     "model_gap_ev": 0.1490948073208722,
+     "sum_force_rmse_mev_per_ang": 48.3983516095081,
+     "half_difference_force_rmse_mev_per_ang": 22.935891653157285,
+     "teacher_half_difference_scale_mev_per_ang": 59.78197112229335
+    },
+    "23": {
+     "teacher_gap_ev": 0.009462721417711428,
+     "model_gap_ev": 0.015964349319271598,
+     "sum_force_rmse_mev_per_ang": 76.6345561036373,
+     "half_difference_force_rmse_mev_per_ang": 18.040667458723156,
+     "teacher_half_difference_scale_mev_per_ang": 33.54029808514185
+    }
+   }
+  },
+  {
+   "config_id": "qm9_000308",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    6.004832800883435,
+    8.174943739852447,
+    8.31617522175585,
+    8.585892880756898
+   ],
+   "model_roots_ev": [
+    5.969218066638758,
+    8.173352204810124,
+    8.319948807595589,
+    8.56581563800746
+   ],
+   "excitation_rmse": {
+    "1": 20.674714713945786,
+    "2": 268.0117185629535,
+    "3": 294.82235440437995
+   },
+   "total_rmse": {
+    "1": 17.95925728319635,
+    "2": 272.5553890316904,
+    "3": 290.59808288721683
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 2.170110938969012,
+     "model_gap_ev": 2.2041341381713657,
+     "sum_force_rmse_mev_per_ang": 260.95177565256427,
+     "half_difference_force_rmse_mev_per_ang": 138.22049505673485,
+     "teacher_half_difference_scale_mev_per_ang": 637.3772044471955
+    },
+    "23": {
+     "teacher_gap_ev": 0.14123148190340373,
+     "model_gap_ev": 0.14659660278546482,
+     "sum_force_rmse_mev_per_ang": 39.64296096143586,
+     "half_difference_force_rmse_mev_per_ang": 281.0380043399066,
+     "teacher_half_difference_scale_mev_per_ang": 111.74996860395281
+    }
+   }
+  },
+  {
+   "config_id": "qm9_000350",
+   "atoms": 9,
+   "teacher_roots_ev": [
+    5.297701361354833,
+    6.643537975281217,
+    7.193726567462441,
+    7.473315115969742
+   ],
+   "model_roots_ev": [
+    5.264932052780799,
+    6.622962140948084,
+    7.132783502007316,
+    7.456878107255063
+   ],
+   "excitation_rmse": {
+    "1": 22.042095573899037,
+    "2": 20.282452858118138,
+    "3": 68.18288375290581
+   },
+   "total_rmse": {
+    "1": 24.037824753134196,
+    "2": 27.75147924517849,
+    "3": 74.46667330789785
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.3458366139263838,
+     "model_gap_ev": 1.3580300881672844,
+     "sum_force_rmse_mev_per_ang": 37.08459637339788,
+     "half_difference_force_rmse_mev_per_ang": 10.237143818999678,
+     "teacher_half_difference_scale_mev_per_ang": 1357.300732020238
+    },
+    "23": {
+     "teacher_gap_ev": 0.5501885921812244,
+     "model_gap_ev": 0.5098213610592319,
+     "sum_force_rmse_mev_per_ang": 85.60325868542608,
+     "half_difference_force_rmse_mev_per_ang": 26.42276085141428,
+     "teacher_half_difference_scale_mev_per_ang": 135.34746831899523
+    }
+   }
+  },
+  {
+   "config_id": "qm9_000425",
+   "atoms": 13,
+   "teacher_roots_ev": [
+    6.102964746179989,
+    6.939315472875641,
+    7.460767533311016,
+    7.635518344071611
+   ],
+   "model_roots_ev": [
+    6.077973504708181,
+    6.940858518055463,
+    7.450230879685216,
+    7.646364001247418
+   ],
+   "excitation_rmse": {
+    "1": 14.769208713717504,
+    "2": 22.45169010453077,
+    "3": 121.00439220922904
+   },
+   "total_rmse": {
+    "1": 10.668329182673077,
+    "2": 24.304512836238683,
+    "3": 123.5694758477641
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8363507266956525,
+     "model_gap_ev": 0.8628850133472818,
+     "sum_force_rmse_mev_per_ang": 28.93645771668027,
+     "half_difference_force_rmse_mev_per_ang": 12.319671707976257,
+     "teacher_half_difference_scale_mev_per_ang": 940.1751949398679
+    },
+    "23": {
+     "teacher_gap_ev": 0.521452060435375,
+     "model_gap_ev": 0.5093723616297527,
+     "sum_force_rmse_mev_per_ang": 123.89609281360464,
+     "half_difference_force_rmse_mev_per_ang": 61.11882040434087,
+     "teacher_half_difference_scale_mev_per_ang": 445.39649344710216
+    }
+   }
+  },
+  {
+   "config_id": "qm9_000568",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    7.195464901798337,
+    8.461621764001585,
+    8.719393173027235,
+    8.792807649234756
+   ],
+   "model_roots_ev": [
+    7.202791843146344,
+    8.475901252381291,
+    8.717860535510745,
+    8.809660616231435
+   ],
+   "excitation_rmse": {
+    "1": 22.95262087555267,
+    "2": 25.993724641185544,
+    "3": 30.99940379984889
+   },
+   "total_rmse": {
+    "1": 23.827299594114212,
+    "2": 28.579418668825383,
+    "3": 33.85898380484848
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.266156862203248,
+     "model_gap_ev": 1.273109409234947,
+     "sum_force_rmse_mev_per_ang": 28.361799760584855,
+     "half_difference_force_rmse_mev_per_ang": 20.00375818376234,
+     "teacher_half_difference_scale_mev_per_ang": 429.1343816775097
+    },
+    "23": {
+     "teacher_gap_ev": 0.25777140902565066,
+     "model_gap_ev": 0.2419592831294537,
+     "sum_force_rmse_mev_per_ang": 34.64415512854661,
+     "half_difference_force_rmse_mev_per_ang": 22.76541251968061,
+     "teacher_half_difference_scale_mev_per_ang": 519.6815373273471
+    }
+   }
+  },
+  {
+   "config_id": "qm9_000587",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    6.190063545099399,
+    6.598704704758294,
+    6.7657637295478885,
+    7.285996534712466
+   ],
+   "model_roots_ev": [
+    6.1645762362586956,
+    6.522258044233851,
+    6.713217089015934,
+    7.350924676909683
+   ],
+   "excitation_rmse": {
+    "1": 15.688304084007815,
+    "2": 44.07353883237571,
+    "3": 45.23808763158069
+   },
+   "total_rmse": {
+    "1": 25.473262677279152,
+    "2": 51.93717507092858,
+    "3": 53.0340209642922
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.40864115965889525,
+     "model_gap_ev": 0.3576818079751556,
+     "sum_force_rmse_mev_per_ang": 54.50230187321613,
+     "half_difference_force_rmse_mev_per_ang": 18.752989834978685,
+     "teacher_half_difference_scale_mev_per_ang": 170.34224777465033
+    },
+    "23": {
+     "teacher_gap_ev": 0.16705902478959445,
+     "model_gap_ev": 0.19095904478208325,
+     "sum_force_rmse_mev_per_ang": 88.07849093946051,
+     "half_difference_force_rmse_mev_per_ang": 7.4179213626587215,
+     "teacher_half_difference_scale_mev_per_ang": 161.48005306682242
+    }
+   }
+  },
+  {
+   "config_id": "qm9_001107",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    7.434445029358962,
+    7.486121380995551,
+    8.445378460927998,
+    8.596677623449672
+   ],
+   "model_roots_ev": [
+    7.443899943383497,
+    7.488440025019648,
+    8.44987942148228,
+    8.599891269316963
+   ],
+   "excitation_rmse": {
+    "1": 35.89867489984571,
+    "2": 37.05560476646891,
+    "3": 21.31309490372431
+   },
+   "total_rmse": {
+    "1": 37.271918973284215,
+    "2": 35.135649875393504,
+    "3": 19.404608377539187
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.05167635163658968,
+     "model_gap_ev": 0.04454008163615164,
+     "sum_force_rmse_mev_per_ang": 39.98784794135699,
+     "half_difference_force_rmse_mev_per_ang": 30.514903839624175,
+     "teacher_half_difference_scale_mev_per_ang": 528.746915084069
+    },
+    "23": {
+     "teacher_gap_ev": 0.9592570799324465,
+     "model_gap_ev": 0.9614393964626311,
+     "sum_force_rmse_mev_per_ang": 54.86867518752899,
+     "half_difference_force_rmse_mev_per_ang": 12.690155644566229,
+     "teacher_half_difference_scale_mev_per_ang": 379.462124437353
+    }
+   }
+  },
+  {
+   "config_id": "qm9_001395",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    6.650157625607218,
+    6.926680058209162,
+    6.98305032256275,
+    7.738175975408951
+   ],
+   "model_roots_ev": [
+    6.642449325616705,
+    6.845528297468454,
+    6.918072354199125,
+    7.73880101760094
+   ],
+   "excitation_rmse": {
+    "1": 21.730580823520242,
+    "2": 35.531131005588264,
+    "3": 41.248439800982446
+   },
+   "total_rmse": {
+    "1": 22.254250658177224,
+    "2": 38.07622456153468,
+    "3": 44.85686420968452
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.2765224326019444,
+     "model_gap_ev": 0.20307897185174895,
+     "sum_force_rmse_mev_per_ang": 42.81777062564486,
+     "half_difference_force_rmse_mev_per_ang": 20.223732009555675,
+     "teacher_half_difference_scale_mev_per_ang": 81.50284423351304
+    },
+    "23": {
+     "teacher_gap_ev": 0.05637026435358816,
+     "model_gap_ev": 0.07254405673067055,
+     "sum_force_rmse_mev_per_ang": 72.94898609315254,
+     "half_difference_force_rmse_mev_per_ang": 12.310925443322233,
+     "teacher_half_difference_scale_mev_per_ang": 64.85446005692287
+    }
+   }
+  },
+  {
+   "config_id": "qm9_001761",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    7.2285449179026156,
+    7.700798466329053,
+    7.949288822377585,
+    8.031156610219561
+   ],
+   "model_roots_ev": [
+    7.207863982048818,
+    7.634481600279708,
+    7.897714574414219,
+    8.029131337418686
+   ],
+   "excitation_rmse": {
+    "1": 13.004429541307031,
+    "2": 57.48841144019121,
+    "3": 45.39511760961084
+   },
+   "total_rmse": {
+    "1": 19.558848232482536,
+    "2": 65.7733565382816,
+    "3": 53.72847945346778
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.47225354842643785,
+     "model_gap_ev": 0.42661761823088984,
+     "sum_force_rmse_mev_per_ang": 62.66646925765025,
+     "half_difference_force_rmse_mev_per_ang": 27.48171622189483,
+     "teacher_half_difference_scale_mev_per_ang": 171.11200931144901
+    },
+    "23": {
+     "teacher_gap_ev": 0.24849035604853142,
+     "model_gap_ev": 0.2632329741345112,
+     "sum_force_rmse_mev_per_ang": 102.29481143268339,
+     "half_difference_force_rmse_mev_per_ang": 8.170677134821222,
+     "teacher_half_difference_scale_mev_per_ang": 265.0269671286277
+    }
+   }
+  },
+  {
+   "config_id": "qm9_002222",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    6.9142105897467765,
+    7.360360917554105,
+    7.596241025687434,
+    7.815587077548532
+   ],
+   "model_roots_ev": [
+    6.9157224111903455,
+    7.360509859720472,
+    7.605783701273625,
+    7.817147021275077
+   ],
+   "excitation_rmse": {
+    "1": 18.61257920596593,
+    "2": 37.074164621281476,
+    "3": 18.39028984049571
+   },
+   "total_rmse": {
+    "1": 19.88561980749761,
+    "2": 38.64396614630059,
+    "3": 21.062684614572532
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.4461503278073282,
+     "model_gap_ev": 0.44478744853012664,
+     "sum_force_rmse_mev_per_ang": 39.13562647102029,
+     "half_difference_force_rmse_mev_per_ang": 21.853182347482278,
+     "teacher_half_difference_scale_mev_per_ang": 266.8074173941267
+    },
+    "23": {
+     "teacher_gap_ev": 0.2358801081333297,
+     "model_gap_ev": 0.24527384155315257,
+     "sum_force_rmse_mev_per_ang": 48.502221437122074,
+     "half_difference_force_rmse_mev_per_ang": 16.377785268703256,
+     "teacher_half_difference_scale_mev_per_ang": 330.8236955693138
+    }
+   }
+  },
+  {
+   "config_id": "qm9_003431",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    5.522839542842109,
+    6.876455292737675,
+    7.400296498711684,
+    7.9150097144516005
+   ],
+   "model_roots_ev": [
+    5.494655029037902,
+    6.868195568146774,
+    7.390651270634137,
+    7.899280257436409
+   ],
+   "excitation_rmse": {
+    "1": 16.36207900522024,
+    "2": 22.775778125392737,
+    "3": 24.810666484497823
+   },
+   "total_rmse": {
+    "1": 17.49339821675988,
+    "2": 23.531705889379154,
+    "3": 28.70597136921604
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.3536157498955657,
+     "model_gap_ev": 1.3735405391088724,
+     "sum_force_rmse_mev_per_ang": 31.858793741735344,
+     "half_difference_force_rmse_mev_per_ang": 11.810214419115548,
+     "teacher_half_difference_scale_mev_per_ang": 421.6678653458668
+    },
+    "23": {
+     "teacher_gap_ev": 0.5238412059740094,
+     "model_gap_ev": 0.5224557024873633,
+     "sum_force_rmse_mev_per_ang": 30.519698909715203,
+     "half_difference_force_rmse_mev_per_ang": 18.28358867744878,
+     "teacher_half_difference_scale_mev_per_ang": 598.3623664851027
+    }
+   }
+  },
+  {
+   "config_id": "qm9_005392",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    4.49566740280701,
+    4.7765737330210225,
+    5.342959013569813,
+    5.931152085242026
+   ],
+   "model_roots_ev": [
+    4.464572380400135,
+    4.765319340808339,
+    5.317300133785027,
+    5.907974569877601
+   ],
+   "excitation_rmse": {
+    "1": 8.162909782843581,
+    "2": 10.259367289234165,
+    "3": 10.67842741911346
+   },
+   "total_rmse": {
+    "1": 15.66745312836033,
+    "2": 15.777403028943839,
+    "3": 19.19863590752363
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.28090633021401246,
+     "model_gap_ev": 0.3007469604082038,
+     "sum_force_rmse_mev_per_ang": 14.41895063060395,
+     "half_difference_force_rmse_mev_per_ang": 5.828149133916972,
+     "teacher_half_difference_scale_mev_per_ang": 445.5061671078549
+    },
+    "23": {
+     "teacher_gap_ev": 0.5663852805487908,
+     "model_gap_ev": 0.5519807929766882,
+     "sum_force_rmse_mev_per_ang": 13.867420602528949,
+     "half_difference_force_rmse_mev_per_ang": 7.846360692606475,
+     "teacher_half_difference_scale_mev_per_ang": 999.6223603293942
+    }
+   }
+  },
+  {
+   "config_id": "qm9_005520",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    5.865601411227469,
+    6.4391694967132045,
+    6.490180174766551,
+    6.656143155679017
+   ],
+   "model_roots_ev": [
+    5.874543943570685,
+    6.434439387484876,
+    6.46464837748167,
+    6.642918061238565
+   ],
+   "excitation_rmse": {
+    "1": 30.47896708726697,
+    "2": 112.79103481480423,
+    "3": 138.83419554060208,
+    "4": 63.94000832350805,
+    "5": 72.00063081238532
+   },
+   "total_rmse": {
+    "1": 28.76444343383992,
+    "2": 116.62808254255998,
+    "3": 136.76013639484842,
+    "4": 65.97093106143915,
+    "5": 67.70177213276048
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5735680854857357,
+     "model_gap_ev": 0.5598954439141917,
+     "sum_force_rmse_mev_per_ang": 104.16407243051273,
+     "half_difference_force_rmse_mev_per_ang": 64.131536612834,
+     "teacher_half_difference_scale_mev_per_ang": 232.22879499691265
+    },
+    "23": {
+     "teacher_gap_ev": 0.05101067805334658,
+     "model_gap_ev": 0.03020898999679389,
+     "sum_force_rmse_mev_per_ang": 75.16167291783401,
+     "half_difference_force_rmse_mev_per_ang": 120.77274702534672,
+     "teacher_half_difference_scale_mev_per_ang": 165.43883251777805
+    },
+    "34": {
+     "teacher_gap_ev": 0.1659629809124663,
+     "model_gap_ev": 0.1782696837568949,
+     "sum_force_rmse_mev_per_ang": 115.85002300425559,
+     "half_difference_force_rmse_mev_per_ang": 91.24868382824253,
+     "teacher_half_difference_scale_mev_per_ang": 325.0128024768953
+    },
+    "45": {
+     "teacher_gap_ev": 0.11357816565139967,
+     "model_gap_ev": 0.134624467555982,
+     "sum_force_rmse_mev_per_ang": 86.23439258232372,
+     "half_difference_force_rmse_mev_per_ang": 52.69834091207486,
+     "teacher_half_difference_scale_mev_per_ang": 354.5201366894486
+    }
+   }
+  },
+  {
+   "config_id": "qm9_005539",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    5.968240793397708,
+    6.228973999875598,
+    6.413082061347926,
+    6.579410084683717
+   ],
+   "model_roots_ev": [
+    5.973045824389765,
+    6.213613284710757,
+    6.406749487851961,
+    6.563470676589962
+   ],
+   "excitation_rmse": {
+    "1": 30.86643225475485,
+    "2": 18.170036082776083,
+    "3": 36.613582159588034,
+    "4": 25.679861561778768,
+    "5": 33.51398071913624
+   },
+   "total_rmse": {
+    "1": 33.80632808486928,
+    "2": 19.57556202419214,
+    "3": 38.35458946317403,
+    "4": 25.888614388704042,
+    "5": 37.935053036607925
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.26073320647789,
+     "model_gap_ev": 0.24056746032099152,
+     "sum_force_rmse_mev_per_ang": 34.62865562572959,
+     "half_difference_force_rmse_mev_per_ang": 18.483978956978778,
+     "teacher_half_difference_scale_mev_per_ang": 529.4875262218059
+    },
+    "23": {
+     "teacher_gap_ev": 0.18410806147232783,
+     "model_gap_ev": 0.19313620314120428,
+     "sum_force_rmse_mev_per_ang": 42.68120590818071,
+     "half_difference_force_rmse_mev_per_ang": 19.491818038833983,
+     "teacher_half_difference_scale_mev_per_ang": 629.0992301979738
+    },
+    "34": {
+     "teacher_gap_ev": 0.1663280233357911,
+     "model_gap_ev": 0.15672118873800134,
+     "sum_force_rmse_mev_per_ang": 40.47300173035444,
+     "half_difference_force_rmse_mev_per_ang": 24.299976891515637,
+     "teacher_half_difference_scale_mev_per_ang": 725.6452985285872
+    },
+    "45": {
+     "teacher_gap_ev": 0.3335091981421776,
+     "model_gap_ev": 0.3452629154777096,
+     "sum_force_rmse_mev_per_ang": 32.14024755903108,
+     "half_difference_force_rmse_mev_per_ang": 25.160926422698118,
+     "teacher_half_difference_scale_mev_per_ang": 420.26700180700294
+    }
+   }
+  },
+  {
+   "config_id": "qm9_005833",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    2.657601675613035,
+    4.375235657487189,
+    5.172108998524901,
+    6.290494298257567
+   ],
+   "model_roots_ev": [
+    2.624279686993194,
+    4.351952770099047,
+    5.164069921721397,
+    6.270654282482176
+   ],
+   "excitation_rmse": {
+    "1": 19.779097735671158,
+    "2": 18.575619972001395,
+    "3": 15.859675535408838
+   },
+   "total_rmse": {
+    "1": 17.29894094308011,
+    "2": 17.740283706728157,
+    "3": 14.514996922259979
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.7176339818741542,
+     "model_gap_ev": 1.7276730831058527,
+     "sum_force_rmse_mev_per_ang": 35.170453048858796,
+     "half_difference_force_rmse_mev_per_ang": 7.674176853267631,
+     "teacher_half_difference_scale_mev_per_ang": 563.832179577158
+    },
+    "23": {
+     "teacher_gap_ev": 0.7968733410377116,
+     "model_gap_ev": 0.81211715162235,
+     "sum_force_rmse_mev_per_ang": 29.804134265380004,
+     "half_difference_force_rmse_mev_per_ang": 8.730399640860163,
+     "teacher_half_difference_scale_mev_per_ang": 322.5085069284629
+    }
+   }
+  },
+  {
+   "config_id": "qm9_006845",
+   "atoms": 20,
+   "teacher_roots_ev": [
+    6.787507905415331,
+    7.068499691202414,
+    7.5380411076417815,
+    7.627412421488164
+   ],
+   "model_roots_ev": [
+    6.7673276395850746,
+    7.085827381984577,
+    7.550896703594441,
+    7.596783946833124
+   ],
+   "excitation_rmse": {
+    "1": 21.96708551509631,
+    "2": 28.7489705106835,
+    "3": 15.78698310739001
+   },
+   "total_rmse": {
+    "1": 22.685132738991683,
+    "2": 30.89537047043165,
+    "3": 19.192228366013858
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.2809917857870827,
+     "model_gap_ev": 0.31849974239950285,
+     "sum_force_rmse_mev_per_ang": 33.78951932698923,
+     "half_difference_force_rmse_mev_per_ang": 19.21184977139389,
+     "teacher_half_difference_scale_mev_per_ang": 321.17890417107003
+    },
+    "23": {
+     "teacher_gap_ev": 0.46954141643936786,
+     "model_gap_ev": 0.4650693216098638,
+     "sum_force_rmse_mev_per_ang": 39.91994819740767,
+     "half_difference_force_rmse_mev_per_ang": 11.80955141009411,
+     "teacher_half_difference_scale_mev_per_ang": 494.7071402469065
+    }
+   }
+  },
+  {
+   "config_id": "qm9_010111",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    4.471753889568249,
+    6.055717488030065,
+    6.67035300785254,
+    6.8728364838559735
+   ],
+   "model_roots_ev": [
+    4.4299402303048225,
+    6.038974434594079,
+    6.665786951139462,
+    6.814539144850332
+   ],
+   "excitation_rmse": {
+    "1": 17.57127013484386,
+    "2": 16.920865411130876,
+    "3": 62.77558562137888
+   },
+   "total_rmse": {
+    "1": 14.567585438525127,
+    "2": 19.39370567075622,
+    "3": 66.88900361310753
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.583963598461816,
+     "model_gap_ev": 1.609034204289256,
+     "sum_force_rmse_mev_per_ang": 29.605596163918236,
+     "half_difference_force_rmse_mev_per_ang": 8.854929652536958,
+     "teacher_half_difference_scale_mev_per_ang": 418.6452239973599
+    },
+    "23": {
+     "teacher_gap_ev": 0.6146355198224756,
+     "model_gap_ev": 0.6268125165453835,
+     "sum_force_rmse_mev_per_ang": 59.136856073937835,
+     "half_difference_force_rmse_mev_per_ang": 35.203025176920924,
+     "teacher_half_difference_scale_mev_per_ang": 1225.8624132415157
+    }
+   }
+  },
+  {
+   "config_id": "qm9_011633",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    4.103787322480037,
+    5.165223672087327,
+    6.116681165329647,
+    7.311727919143975
+   ],
+   "model_roots_ev": [
+    4.066634688969753,
+    5.147427141193527,
+    6.11113265593779,
+    7.318757381338388
+   ],
+   "excitation_rmse": {
+    "1": 22.446089057959163,
+    "2": 12.638194683498272,
+    "3": 13.291526681525601
+   },
+   "total_rmse": {
+    "1": 21.947744491607693,
+    "2": 18.375019678999575,
+    "3": 17.744814351309294
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.0614363496072903,
+     "model_gap_ev": 1.0807924522237737,
+     "sum_force_rmse_mev_per_ang": 25.568764836441407,
+     "half_difference_force_rmse_mev_per_ang": 12.97439808286336,
+     "teacher_half_difference_scale_mev_per_ang": 870.9421512248351
+    },
+    "23": {
+     "teacher_gap_ev": 0.9514574932423194,
+     "model_gap_ev": 0.9637055147442632,
+     "sum_force_rmse_mev_per_ang": 19.083421337744763,
+     "half_difference_force_rmse_mev_per_ang": 8.783511866183277,
+     "teacher_half_difference_scale_mev_per_ang": 833.8251951897234
+    }
+   }
+  },
+  {
+   "config_id": "qm9_011712",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    6.219584588344286,
+    6.777264647698438,
+    6.812719811660869,
+    6.905606856624453
+   ],
+   "model_roots_ev": [
+    6.211904948397444,
+    6.78219590498169,
+    6.803007706045819,
+    6.884144571490401
+   ],
+   "excitation_rmse": {
+    "1": 16.232754217845887,
+    "2": 371.23836314928144,
+    "3": 194.45018416894746,
+    "4": 204.7869273637881,
+    "5": 69.81482200668685
+   },
+   "total_rmse": {
+    "1": 20.488679399657045,
+    "2": 371.31168634104193,
+    "3": 198.40306697894937,
+    "4": 202.7454488614132,
+    "5": 70.51903407688023
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5576800593541513,
+     "model_gap_ev": 0.5702909565842464,
+     "sum_force_rmse_mev_per_ang": 374.00591462648674,
+     "half_difference_force_rmse_mev_per_ang": 184.58224792143113,
+     "teacher_half_difference_scale_mev_per_ang": 483.59772106341586
+    },
+    "23": {
+     "teacher_gap_ev": 0.03545516396243098,
+     "model_gap_ev": 0.020811801064128943,
+     "sum_force_rmse_mev_per_ang": 284.5784580652083,
+     "half_difference_force_rmse_mev_per_ang": 259.9387879864311,
+     "teacher_half_difference_scale_mev_per_ang": 660.1325318325049
+    },
+    "34": {
+     "teacher_gap_ev": 0.09288704496358413,
+     "model_gap_ev": 0.08113686544458165,
+     "sum_force_rmse_mev_per_ang": 305.8993665645683,
+     "half_difference_force_rmse_mev_per_ang": 128.37707838655803,
+     "teacher_half_difference_scale_mev_per_ang": 180.43293935479898
+    },
+    "45": {
+     "teacher_gap_ev": 0.384759942922444,
+     "model_gap_ev": 0.4099606840590946,
+     "sum_force_rmse_mev_per_ang": 234.7535550864714,
+     "half_difference_force_rmse_mev_per_ang": 98.12537688604895,
+     "teacher_half_difference_scale_mev_per_ang": 871.694089482276
+    }
+   }
+  },
+  {
+   "config_id": "qm9_012414",
+   "atoms": 20,
+   "teacher_roots_ev": [
+    7.381599251437393,
+    7.852615114048707,
+    7.993989733813797,
+    8.45042351325466
+   ],
+   "model_roots_ev": [
+    7.393226866325246,
+    7.864070669221357,
+    8.01072988233888,
+    8.448724794515579
+   ],
+   "excitation_rmse": {
+    "1": 12.903167267181352,
+    "2": 22.804209135419246,
+    "3": 21.858655042728337
+   },
+   "total_rmse": {
+    "1": 15.1947753523139,
+    "2": 23.327355842206615,
+    "3": 26.34985217026993
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.47101586261131345,
+     "model_gap_ev": 0.4708438028961117,
+     "sum_force_rmse_mev_per_ang": 32.735561963362926,
+     "half_difference_force_rmse_mev_per_ang": 8.680874705011364,
+     "teacher_half_difference_scale_mev_per_ang": 82.9790545035316
+    },
+    "23": {
+     "teacher_gap_ev": 0.1413746197650907,
+     "model_gap_ev": 0.14665921311752328,
+     "sum_force_rmse_mev_per_ang": 25.597450875317904,
+     "half_difference_force_rmse_mev_per_ang": 18.305982750343876,
+     "teacher_half_difference_scale_mev_per_ang": 170.10201081237213
+    }
+   }
+  },
+  {
+   "config_id": "qm9_013081",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    6.609578802979609,
+    7.08111995733455,
+    7.178864091307907,
+    7.391511997696452
+   ],
+   "model_roots_ev": [
+    6.616031504562255,
+    7.086871175495094,
+    7.181520032353488,
+    7.390910961290592
+   ],
+   "excitation_rmse": {
+    "1": 20.397567193420606,
+    "2": 23.384316664570456,
+    "3": 31.085149692309887
+   },
+   "total_rmse": {
+    "1": 26.86289889147915,
+    "2": 28.13002290029587,
+    "3": 27.229504057623338
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.4715411543549406,
+     "model_gap_ev": 0.47083967093283974,
+     "sum_force_rmse_mev_per_ang": 40.49341899779928,
+     "half_difference_force_rmse_mev_per_ang": 8.456610497514667,
+     "teacher_half_difference_scale_mev_per_ang": 201.6282023181497
+    },
+    "23": {
+     "teacher_gap_ev": 0.09774413397335735,
+     "model_gap_ev": 0.09464885685839342,
+     "sum_force_rmse_mev_per_ang": 34.18971761720456,
+     "half_difference_force_rmse_mev_per_ang": 21.548136832335736,
+     "teacher_half_difference_scale_mev_per_ang": 265.96766978946334
+    }
+   }
+  },
+  {
+   "config_id": "qm9_013231",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    6.737689724279921,
+    6.976318864769442,
+    6.990528351104787,
+    7.314942237661418
+   ],
+   "model_roots_ev": [
+    6.734422029659722,
+    6.8966830293633254,
+    6.912663538455967,
+    7.322141874656463
+   ],
+   "excitation_rmse": {
+    "1": 28.41584432957415,
+    "2": 31.339657150403628,
+    "3": 44.19366897349773
+   },
+   "total_rmse": {
+    "1": 31.095481195887523,
+    "2": 33.65097283116297,
+    "3": 45.14845474732454
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.23862914048952089,
+     "model_gap_ev": 0.1622609997036033,
+     "sum_force_rmse_mev_per_ang": 40.445088848818486,
+     "half_difference_force_rmse_mev_per_ang": 22.042365041812396,
+     "teacher_half_difference_scale_mev_per_ang": 53.784748357270395
+    },
+    "23": {
+     "teacher_gap_ev": 0.014209486335345467,
+     "model_gap_ev": 0.015980509092641704,
+     "sum_force_rmse_mev_per_ang": 69.82248379858386,
+     "half_difference_force_rmse_mev_per_ang": 15.774423376817595,
+     "teacher_half_difference_scale_mev_per_ang": 36.18432971582911
+    }
+   }
+  },
+  {
+   "config_id": "qm9_013847",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    5.6440890392618615,
+    6.498405522409265,
+    6.9725514377341415,
+    7.469584443182423
+   ],
+   "model_roots_ev": [
+    5.6110729142565265,
+    6.477925554210069,
+    6.955908741966461,
+    7.458533797528495
+   ],
+   "excitation_rmse": {
+    "1": 16.677782697273642,
+    "2": 12.896306411625002,
+    "3": 19.21817823403559
+   },
+   "total_rmse": {
+    "1": 15.976697260680396,
+    "2": 13.067814357521966,
+    "3": 19.584740440382927
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8543164831474037,
+     "model_gap_ev": 0.8668526399535423,
+     "sum_force_rmse_mev_per_ang": 27.32819520169457,
+     "half_difference_force_rmse_mev_per_ang": 5.960202524622761,
+     "teacher_half_difference_scale_mev_per_ang": 829.502032540406
+    },
+    "23": {
+     "teacher_gap_ev": 0.4741459153248764,
+     "model_gap_ev": 0.4779831877563918,
+     "sum_force_rmse_mev_per_ang": 24.486632874780582,
+     "half_difference_force_rmse_mev_per_ang": 10.85945438144884,
+     "teacher_half_difference_scale_mev_per_ang": 400.6181696216549
+    }
+   }
+  },
+  {
+   "config_id": "qm9_015215",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    4.286569840479773,
+    6.231272927333905,
+    6.438779044783773,
+    6.58827637294757
+   ],
+   "model_roots_ev": [
+    4.241300663667697,
+    6.216140223340914,
+    6.418030552922593,
+    6.545721686807557
+   ],
+   "excitation_rmse": {
+    "1": 19.197039567092943,
+    "2": 15.580110121488884,
+    "3": 174.00450097030728
+   },
+   "total_rmse": {
+    "1": 21.837539291571836,
+    "2": 25.797157256826686,
+    "3": 181.69266114028744
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.9447030868541324,
+     "model_gap_ev": 1.9748395596732173,
+     "sum_force_rmse_mev_per_ang": 27.513705081442513,
+     "half_difference_force_rmse_mev_per_ang": 10.788053019056651,
+     "teacher_half_difference_scale_mev_per_ang": 994.6414114153686
+    },
+    "23": {
+     "teacher_gap_ev": 0.20750611744986802,
+     "model_gap_ev": 0.20189032958167896,
+     "sum_force_rmse_mev_per_ang": 181.0044505701544,
+     "half_difference_force_rmse_mev_per_ang": 84.08032060542364,
+     "teacher_half_difference_scale_mev_per_ang": 184.479003783962
+    }
+   }
+  },
+  {
+   "config_id": "qm9_015283",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    6.273655050591524,
+    6.644815991346336,
+    6.700607640792555,
+    6.779079650702592
+   ],
+   "model_roots_ev": [
+    6.259121697146078,
+    6.578975920540407,
+    6.692503471916561,
+    6.734072211267682
+   ],
+   "excitation_rmse": {
+    "1": 18.000091109611564,
+    "2": 170.50437525623892,
+    "3": 33.93231333553874,
+    "4": 110.71540909048527,
+    "5": 43.28479754403275
+   },
+   "total_rmse": {
+    "1": 29.21481884727984,
+    "2": 175.44218333516812,
+    "3": 34.25740831414615,
+    "4": 108.05200467277923,
+    "5": 45.86980799849926
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.37116094075481243,
+     "model_gap_ev": 0.3198542233943291,
+     "sum_force_rmse_mev_per_ang": 173.0582427181087,
+     "half_difference_force_rmse_mev_per_ang": 84.91515640665921,
+     "teacher_half_difference_scale_mev_per_ang": 191.1344814714832
+    },
+    "23": {
+     "teacher_gap_ev": 0.05579164944621873,
+     "model_gap_ev": 0.113527551376154,
+     "sum_force_rmse_mev_per_ang": 157.99711007481648,
+     "half_difference_force_rmse_mev_per_ang": 94.18492574139637,
+     "teacher_half_difference_scale_mev_per_ang": 1578.8320023102315
+    },
+    "34": {
+     "teacher_gap_ev": 0.07847200991003689,
+     "model_gap_ev": 0.0415687393511206,
+     "sum_force_rmse_mev_per_ang": 130.65691236975078,
+     "half_difference_force_rmse_mev_per_ang": 49.364406830105445,
+     "teacher_half_difference_scale_mev_per_ang": 1657.6275807852471
+    },
+    "45": {
+     "teacher_gap_ev": 0.17034176248067023,
+     "model_gap_ev": 0.13757514472215426,
+     "sum_force_rmse_mev_per_ang": 148.61727189167718,
+     "half_difference_force_rmse_mev_per_ang": 39.29331212966823,
+     "teacher_half_difference_scale_mev_per_ang": 1698.5593433428894
+    }
+   }
+  },
+  {
+   "config_id": "qm9_017263",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    7.302600665815127,
+    7.436021326357427,
+    7.713566398790976,
+    7.881776513871646
+   ],
+   "model_roots_ev": [
+    7.324468929184703,
+    7.4375907349494295,
+    7.707710599403114,
+    7.886780631582464
+   ],
+   "excitation_rmse": {
+    "1": 26.888041555441013,
+    "2": 26.335083100927765,
+    "3": 28.625641019223618
+   },
+   "total_rmse": {
+    "1": 29.238789353903393,
+    "2": 27.32049924279198,
+    "3": 28.44418548264634
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.13342066054230006,
+     "model_gap_ev": 0.11312180576472652,
+     "sum_force_rmse_mev_per_ang": 32.68688657716756,
+     "half_difference_force_rmse_mev_per_ang": 21.00341762149181,
+     "teacher_half_difference_scale_mev_per_ang": 139.7483031084737
+    },
+    "23": {
+     "teacher_gap_ev": 0.27754507243354976,
+     "model_gap_ev": 0.27011986445368485,
+     "sum_force_rmse_mev_per_ang": 47.01330041543473,
+     "half_difference_force_rmse_mev_per_ang": 14.280033573459676,
+     "teacher_half_difference_scale_mev_per_ang": 146.12394593225312
+    }
+   }
+  },
+  {
+   "config_id": "qm9_017706",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    7.155651338548742,
+    8.27709699126294,
+    8.322415338120775,
+    8.512883816974462
+   ],
+   "model_roots_ev": [
+    7.151877099936805,
+    8.262994568493411,
+    8.306016391197497,
+    8.502870337106556
+   ],
+   "excitation_rmse": {
+    "1": 19.97287291821797,
+    "2": 46.88152503176152,
+    "3": 24.011470705410158,
+    "4": 39.1239322165746,
+    "5": 54.003718424227564
+   },
+   "total_rmse": {
+    "1": 24.830394718442882,
+    "2": 47.60952329877656,
+    "3": 28.281513192277686,
+    "4": 42.28192405143382,
+    "5": 55.62488853592784
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.1214456527141987,
+     "model_gap_ev": 1.111117468556606,
+     "sum_force_rmse_mev_per_ang": 57.81310684744951,
+     "half_difference_force_rmse_mev_per_ang": 21.512965628123656,
+     "teacher_half_difference_scale_mev_per_ang": 326.0327752995319
+    },
+    "23": {
+     "teacher_gap_ev": 0.04531834685783487,
+     "model_gap_ev": 0.04302182270408572,
+     "sum_force_rmse_mev_per_ang": 59.41278724531563,
+     "half_difference_force_rmse_mev_per_ang": 22.46651364377529,
+     "teacher_half_difference_scale_mev_per_ang": 530.5991649785597
+    },
+    "34": {
+     "teacher_gap_ev": 0.19046847885368656,
+     "model_gap_ev": 0.19685394590905858,
+     "sum_force_rmse_mev_per_ang": 49.09444910083872,
+     "half_difference_force_rmse_mev_per_ang": 21.237941652458602,
+     "teacher_half_difference_scale_mev_per_ang": 574.2116125337911
+    },
+    "45": {
+     "teacher_gap_ev": 0.08883901443216757,
+     "model_gap_ev": 0.07316579928723499,
+     "sum_force_rmse_mev_per_ang": 56.42016797227948,
+     "half_difference_force_rmse_mev_per_ang": 37.7853542971365,
+     "teacher_half_difference_scale_mev_per_ang": 206.30441593138465
+    }
+   }
+  },
+  {
+   "config_id": "qm9_018180",
+   "atoms": 13,
+   "teacher_roots_ev": [
+    4.846951524792792,
+    5.784822000456635,
+    6.427084975318124,
+    6.8178891659877685
+   ],
+   "model_roots_ev": [
+    4.839248174243309,
+    5.776804930790751,
+    6.409848102588164,
+    6.782870441295519
+   ],
+   "excitation_rmse": {
+    "1": 13.443145747641703,
+    "2": 19.709462285906444,
+    "3": 13.213844930455842
+   },
+   "total_rmse": {
+    "1": 20.23759392238702,
+    "2": 30.18566623708361,
+    "3": 25.185704481376025
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.9378704756638427,
+     "model_gap_ev": 0.9375567565474423,
+     "sum_force_rmse_mev_per_ang": 24.957753918505645,
+     "half_difference_force_rmse_mev_per_ang": 11.352011514783703,
+     "teacher_half_difference_scale_mev_per_ang": 391.0643443753396
+    },
+    "23": {
+     "teacher_gap_ev": 0.642262974861489,
+     "model_gap_ev": 0.6330431717974125,
+     "sum_force_rmse_mev_per_ang": 27.225558494890773,
+     "half_difference_force_rmse_mev_per_ang": 9.809512825985356,
+     "teacher_half_difference_scale_mev_per_ang": 1086.7341524687452
+    }
+   }
+  },
+  {
+   "config_id": "qm9_018826",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    5.415674570306448,
+    6.07705156127681,
+    6.878962000445853,
+    7.433164458652764
+   ],
+   "model_roots_ev": [
+    5.389322123207616,
+    6.068600701369522,
+    6.874648397361602,
+    7.4191535483729565
+   ],
+   "excitation_rmse": {
+    "1": 14.407168670122855,
+    "2": 22.120312297161593,
+    "3": 18.144650465340863
+   },
+   "total_rmse": {
+    "1": 19.283018746081776,
+    "2": 28.704329260035003,
+    "3": 21.17454713580543
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.6613769909703615,
+     "model_gap_ev": 0.679278578161906,
+     "sum_force_rmse_mev_per_ang": 29.005277703210286,
+     "half_difference_force_rmse_mev_per_ang": 11.752056370975131,
+     "teacher_half_difference_scale_mev_per_ang": 736.7292744792702
+    },
+    "23": {
+     "teacher_gap_ev": 0.8019104391690428,
+     "model_gap_ev": 0.8060476959920804,
+     "sum_force_rmse_mev_per_ang": 32.68458433833003,
+     "half_difference_force_rmse_mev_per_ang": 11.924670434621016,
+     "teacher_half_difference_scale_mev_per_ang": 874.6231882080971
+    }
+   }
+  },
+  {
+   "config_id": "qm9_019335",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    5.87556213590028,
+    6.006276294197005,
+    6.8172884199190085,
+    7.346702990971385
+   ],
+   "model_roots_ev": [
+    5.8658545292364055,
+    5.983900810295706,
+    6.79751919815691,
+    7.337999177424676
+   ],
+   "excitation_rmse": {
+    "1": 40.83738697076439,
+    "2": 61.25986848079306,
+    "3": 31.23233977825124
+   },
+   "total_rmse": {
+    "1": 35.7891529613997,
+    "2": 68.48882560237412,
+    "3": 32.970170586580885
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.13071415829672528,
+     "model_gap_ev": 0.11804628105930082,
+     "sum_force_rmse_mev_per_ang": 46.870552922890674,
+     "half_difference_force_rmse_mev_per_ang": 46.486768521995984,
+     "teacher_half_difference_scale_mev_per_ang": 519.7067383468749
+    },
+    "23": {
+     "teacher_gap_ev": 0.8110121257220033,
+     "model_gap_ev": 0.8136183878612036,
+     "sum_force_rmse_mev_per_ang": 56.15630309494889,
+     "half_difference_force_rmse_mev_per_ang": 39.69549940271765,
+     "teacher_half_difference_scale_mev_per_ang": 600.2876570189461
+    }
+   }
+  },
+  {
+   "config_id": "qm9_019873",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    6.630158015314862,
+    6.838691224582976,
+    7.06456991682504,
+    7.372925208052314
+   ],
+   "model_roots_ev": [
+    6.626687922311542,
+    6.833763437563837,
+    7.039903814935187,
+    7.358623403657028
+   ],
+   "excitation_rmse": {
+    "1": 24.267337597907776,
+    "2": 19.507937084197696,
+    "3": 30.79518373690755
+   },
+   "total_rmse": {
+    "1": 22.659651988127834,
+    "2": 21.278113607431056,
+    "3": 31.84283306142298
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.20853320926811403,
+     "model_gap_ev": 0.20707551525229473,
+     "sum_force_rmse_mev_per_ang": 40.78237407407327,
+     "half_difference_force_rmse_mev_per_ang": 8.302477516170171,
+     "teacher_half_difference_scale_mev_per_ang": 345.6849978325043
+    },
+    "23": {
+     "teacher_gap_ev": 0.22587869224206436,
+     "model_gap_ev": 0.20614037737134971,
+     "sum_force_rmse_mev_per_ang": 39.24819830734787,
+     "half_difference_force_rmse_mev_per_ang": 16.71365333319527,
+     "teacher_half_difference_scale_mev_per_ang": 634.1363299489428
+    }
+   }
+  },
+  {
+   "config_id": "qm9_021562",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    5.694818057698527,
+    5.803178226883032,
+    6.113624455764592,
+    6.226934808170594
+   ],
+   "model_roots_ev": [
+    5.680975544952366,
+    5.775018115258439,
+    6.0618152266372345,
+    6.2324558953186076
+   ],
+   "excitation_rmse": {
+    "1": 17.345368995805426,
+    "2": 17.338169197551395,
+    "3": 65.93172023044032
+   },
+   "total_rmse": {
+    "1": 20.312533892051555,
+    "2": 20.75596296488627,
+    "3": 71.13248248989541
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.10836016918450575,
+     "model_gap_ev": 0.09404257030607344,
+     "sum_force_rmse_mev_per_ang": 23.86306327448085,
+     "half_difference_force_rmse_mev_per_ang": 12.584733654365317,
+     "teacher_half_difference_scale_mev_per_ang": 869.1799506990218
+    },
+    "23": {
+     "teacher_gap_ev": 0.3104462288815597,
+     "model_gap_ev": 0.28679711137879504,
+     "sum_force_rmse_mev_per_ang": 61.00462203162431,
+     "half_difference_force_rmse_mev_per_ang": 37.32842006472617,
+     "teacher_half_difference_scale_mev_per_ang": 172.32238622220387
+    }
+   }
+  },
+  {
+   "config_id": "qm9_023657",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    5.123107664970424,
+    5.968706774254756,
+    6.230512358521252,
+    6.952024589226779
+   ],
+   "model_roots_ev": [
+    5.117130222654086,
+    5.941041344483656,
+    6.246567359219488,
+    6.944731168048132
+   ],
+   "excitation_rmse": {
+    "1": 6.328426367421063,
+    "2": 37.545088013562605,
+    "3": 50.07229268772427
+   },
+   "total_rmse": {
+    "1": 12.17040049508558,
+    "2": 40.54178811960078,
+    "3": 51.83342151737844
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8455991092843327,
+     "model_gap_ev": 0.8239111218295703,
+     "sum_force_rmse_mev_per_ang": 38.323174489252516,
+     "half_difference_force_rmse_mev_per_ang": 18.912294450531178,
+     "teacher_half_difference_scale_mev_per_ang": 320.8710117518052
+    },
+    "23": {
+     "teacher_gap_ev": 0.2618055842664955,
+     "model_gap_ev": 0.30552601473583163,
+     "sum_force_rmse_mev_per_ang": 32.24433138688395,
+     "half_difference_force_rmse_mev_per_ang": 41.21298142368308,
+     "teacher_half_difference_scale_mev_per_ang": 208.35987638953807
+    }
+   }
+  },
+  {
+   "config_id": "qm9_023906",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    9.320972358560681,
+    9.633697340827828,
+    9.909401362666726,
+    10.033137160467888
+   ],
+   "model_roots_ev": [
+    9.339049528608777,
+    9.646110443279763,
+    9.921967832679135,
+    10.041815203405084
+   ],
+   "excitation_rmse": {
+    "1": 16.483387353905055,
+    "2": 15.834328271021636,
+    "3": 22.587657132155005
+   },
+   "total_rmse": {
+    "1": 18.376341335135596,
+    "2": 17.260953493042546,
+    "3": 22.949999882004565
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.31272498226714696,
+     "model_gap_ev": 0.30706091467098595,
+     "sum_force_rmse_mev_per_ang": 28.126227070896487,
+     "half_difference_force_rmse_mev_per_ang": 7.965101563430865,
+     "teacher_half_difference_scale_mev_per_ang": 967.7125067882318
+    },
+    "23": {
+     "teacher_gap_ev": 0.275704021838898,
+     "model_gap_ev": 0.27585738939937166,
+     "sum_force_rmse_mev_per_ang": 35.777157865679804,
+     "half_difference_force_rmse_mev_per_ang": 7.775785942314143,
+     "teacher_half_difference_scale_mev_per_ang": 1117.11819628769
+    }
+   }
+  },
+  {
+   "config_id": "qm9_027669",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    5.131180065903267,
+    5.172282874431499,
+    5.565040445373002,
+    5.58390787511068
+   ],
+   "model_roots_ev": [
+    5.167509736316113,
+    5.17127579254932,
+    5.5337489556109265,
+    5.590983334451866
+   ],
+   "excitation_rmse": {
+    "1": 1240.2596021156005,
+    "2": 1169.0156715734154,
+    "3": 38.96333924407179
+   },
+   "total_rmse": {
+    "1": 1255.915923491328,
+    "2": 1153.5962603610963,
+    "3": 55.83516532410666
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.04110280852823145,
+     "model_gap_ev": 0.003766056233207138,
+     "sum_force_rmse_mev_per_ang": 80.7742134850135,
+     "half_difference_force_rmse_mev_per_ang": 1204.4872942962347,
+     "teacher_half_difference_scale_mev_per_ang": 724.8314087766508
+    },
+    "23": {
+     "teacher_gap_ev": 0.39275757094150343,
+     "model_gap_ev": 0.3624731630616065,
+     "sum_force_rmse_mev_per_ang": 1132.1059010117087,
+     "half_difference_force_rmse_mev_per_ang": 603.0273197113567,
+     "teacher_half_difference_scale_mev_per_ang": 330.8048856981831
+    }
+   }
+  },
+  {
+   "config_id": "qm9_027710",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    4.712871609531897,
+    5.0980105877530315,
+    5.18691248282855,
+    5.661077864601466
+   ],
+   "model_roots_ev": [
+    4.70588239258695,
+    5.073663694452564,
+    5.217370918634838,
+    5.661999319325363
+   ],
+   "excitation_rmse": {
+    "1": 28.834238726412334,
+    "2": 26.894451429581224,
+    "3": 44.29731064397081
+   },
+   "total_rmse": {
+    "1": 42.28888312304172,
+    "2": 40.79228122706211,
+    "3": 52.16046837807075
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.38513897822113474,
+     "model_gap_ev": 0.3677813018656133,
+     "sum_force_rmse_mev_per_ang": 51.85000463498282,
+     "half_difference_force_rmse_mev_per_ang": 10.259467586233962,
+     "teacher_half_difference_scale_mev_per_ang": 431.77750711597525
+    },
+    "23": {
+     "teacher_gap_ev": 0.08890189507551849,
+     "model_gap_ev": 0.14370722418227455,
+     "sum_force_rmse_mev_per_ang": 51.545513803977755,
+     "half_difference_force_rmse_mev_per_ang": 26.048927533859455,
+     "teacher_half_difference_scale_mev_per_ang": 435.8138384008144
+    }
+   }
+  },
+  {
+   "config_id": "qm9_035706",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    6.5486215118123825,
+    6.79099077014149,
+    6.814230312537494,
+    7.239418576202153
+   ],
+   "model_roots_ev": [
+    6.542443905204183,
+    6.7179871573507235,
+    6.752546904872561,
+    7.247509635977444
+   ],
+   "excitation_rmse": {
+    "1": 27.08992160765411,
+    "2": 35.48724643195952,
+    "3": 48.72335440325451
+   },
+   "total_rmse": {
+    "1": 28.66438607025745,
+    "2": 41.42712286233749,
+    "3": 54.56557237752056
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.2423692583291075,
+     "model_gap_ev": 0.17554325214654032,
+     "sum_force_rmse_mev_per_ang": 45.766975532140464,
+     "half_difference_force_rmse_mev_per_ang": 21.74741924173639,
+     "teacher_half_difference_scale_mev_per_ang": 66.6052667832895
+    },
+    "23": {
+     "teacher_gap_ev": 0.023239542396003898,
+     "model_gap_ev": 0.0345597475218371,
+     "sum_force_rmse_mev_per_ang": 75.84946377907654,
+     "half_difference_force_rmse_mev_per_ang": 19.451726733648005,
+     "teacher_half_difference_scale_mev_per_ang": 54.66282096831397
+    }
+   }
+  },
+  {
+   "config_id": "qm9_036992",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    7.1875453391397865,
+    7.585188684103671,
+    7.75913212410622,
+    8.098960604498103
+   ],
+   "model_roots_ev": [
+    7.189530342412594,
+    7.583998622744629,
+    7.755693228003827,
+    8.098693882144929
+   ],
+   "excitation_rmse": {
+    "1": 15.632861193993651,
+    "2": 15.212605812899834,
+    "3": 17.523215294173436
+   },
+   "total_rmse": {
+    "1": 18.20519400078614,
+    "2": 17.84590368318118,
+    "3": 19.534554001426145
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.39764334496388454,
+     "model_gap_ev": 0.3944682803320356,
+     "sum_force_rmse_mev_per_ang": 20.220203299154498,
+     "half_difference_force_rmse_mev_per_ang": 11.64863541363917,
+     "teacher_half_difference_scale_mev_per_ang": 406.4263714314834
+    },
+    "23": {
+     "teacher_gap_ev": 0.17394344000254858,
+     "model_gap_ev": 0.17169460525919789,
+     "sum_force_rmse_mev_per_ang": 30.005038875606704,
+     "half_difference_force_rmse_mev_per_ang": 6.645873565653084,
+     "teacher_half_difference_scale_mev_per_ang": 243.5760785572289
+    }
+   }
+  },
+  {
+   "config_id": "qm9_040247",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    6.730242386487049,
+    7.00997781153001,
+    7.226539242604405,
+    7.366170986752438
+   ],
+   "model_roots_ev": [
+    6.717212064482512,
+    7.004190700701631,
+    7.2138252622120875,
+    7.352033166293336
+   ],
+   "excitation_rmse": {
+    "1": 37.00588862571176,
+    "2": 29.401800332689636,
+    "3": 46.18314164314024
+   },
+   "total_rmse": {
+    "1": 38.13107903897251,
+    "2": 36.118312371814355,
+    "3": 45.38164435274404
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.27973542504296134,
+     "model_gap_ev": 0.28697863621911956,
+     "sum_force_rmse_mev_per_ang": 37.73445151095864,
+     "half_difference_force_rmse_mev_per_ang": 27.58584093666067,
+     "teacher_half_difference_scale_mev_per_ang": 126.80744492359152
+    },
+    "23": {
+     "teacher_gap_ev": 0.2165614310743944,
+     "model_gap_ev": 0.20963456151045623,
+     "sum_force_rmse_mev_per_ang": 36.34761587317622,
+     "half_difference_force_rmse_mev_per_ang": 34.18167524421321,
+     "teacher_half_difference_scale_mev_per_ang": 140.07902902767364
+    }
+   }
+  },
+  {
+   "config_id": "qm9_041314",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    6.617124099618538,
+    6.742445990988179,
+    7.390944105454788,
+    7.500579512232167
+   ],
+   "model_roots_ev": [
+    6.608751641535389,
+    6.74579283608965,
+    7.401016845604044,
+    7.503361204111118
+   ],
+   "excitation_rmse": {
+    "1": 41.546641379478615,
+    "2": 26.68733563680375,
+    "3": 20.51549504915692
+   },
+   "total_rmse": {
+    "1": 41.17337527966736,
+    "2": 33.699107322041094,
+    "3": 25.566620185009707
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.12532189136964078,
+     "model_gap_ev": 0.13704119455426067,
+     "sum_force_rmse_mev_per_ang": 51.84955910288936,
+     "half_difference_force_rmse_mev_per_ang": 23.38962273877468,
+     "teacher_half_difference_scale_mev_per_ang": 504.8532349672808
+    },
+    "23": {
+     "teacher_gap_ev": 0.6484981144666095,
+     "model_gap_ev": 0.6552240095143942,
+     "sum_force_rmse_mev_per_ang": 41.10372047309619,
+     "half_difference_force_rmse_mev_per_ang": 12.007112520047936,
+     "teacher_half_difference_scale_mev_per_ang": 381.5128605703491
+    }
+   }
+  },
+  {
+   "config_id": "qm9_041542",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    6.564109561275599,
+    6.873190584414789,
+    7.03345817777733,
+    7.082638790591562
+   ],
+   "model_roots_ev": [
+    6.577443340509736,
+    6.869898789419013,
+    7.033912708649847,
+    7.077916139379354
+   ],
+   "excitation_rmse": {
+    "1": 22.12500392068251,
+    "2": 39.97544329691106,
+    "3": 81.1624619535412,
+    "4": 83.17827716830668,
+    "5": 33.67929343977175
+   },
+   "total_rmse": {
+    "1": 30.748154257651397,
+    "2": 39.183550737062035,
+    "3": 88.32011017301052,
+    "4": 80.86350879792829,
+    "5": 42.52574445883058
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.30908102313919006,
+     "model_gap_ev": 0.2924554489092772,
+     "sum_force_rmse_mev_per_ang": 37.428388294006034,
+     "half_difference_force_rmse_mev_per_ang": 26.3354299388801,
+     "teacher_half_difference_scale_mev_per_ang": 197.32176085237757
+    },
+    "23": {
+     "teacher_gap_ev": 0.16026759336254148,
+     "model_gap_ev": 0.1640139192308343,
+     "sum_force_rmse_mev_per_ang": 75.67803221931555,
+     "half_difference_force_rmse_mev_per_ang": 51.583907455962915,
+     "teacher_half_difference_scale_mev_per_ang": 243.72574081746052
+    },
+    "34": {
+     "teacher_gap_ev": 0.04918061281423203,
+     "model_gap_ev": 0.04400343072950719,
+     "sum_force_rmse_mev_per_ang": 50.66349867123864,
+     "half_difference_force_rmse_mev_per_ang": 78.17472729163296,
+     "teacher_half_difference_scale_mev_per_ang": 194.12138397629658
+    },
+    "45": {
+     "teacher_gap_ev": 0.4235909567255369,
+     "model_gap_ev": 0.416422266343492,
+     "sum_force_rmse_mev_per_ang": 76.7520561641668,
+     "half_difference_force_rmse_mev_per_ang": 50.53455024325531,
+     "teacher_half_difference_scale_mev_per_ang": 191.78984690741532
+    }
+   }
+  },
+  {
+   "config_id": "qm9_045512",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    5.593010028068907,
+    6.300148535162526,
+    6.524716828237946,
+    6.742260967418701
+   ],
+   "model_roots_ev": [
+    5.564975155523436,
+    6.292481808438558,
+    6.51667065819395,
+    6.736887432803179
+   ],
+   "excitation_rmse": {
+    "1": 13.818691649050793,
+    "2": 32.56027686397358,
+    "3": 42.38894990397769
+   },
+   "total_rmse": {
+    "1": 18.321054366433323,
+    "2": 36.26230394652357,
+    "3": 41.67057958334514
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.7071385070936191,
+     "model_gap_ev": 0.727506652915122,
+     "sum_force_rmse_mev_per_ang": 41.28759272662543,
+     "half_difference_force_rmse_mev_per_ang": 14.120821714233083,
+     "teacher_half_difference_scale_mev_per_ang": 666.1676100654823
+    },
+    "23": {
+     "teacher_gap_ev": 0.22456829307542048,
+     "model_gap_ev": 0.2241888497553921,
+     "sum_force_rmse_mev_per_ang": 45.262358673944455,
+     "half_difference_force_rmse_mev_per_ang": 30.27089482536109,
+     "teacher_half_difference_scale_mev_per_ang": 516.0039057661801
+    }
+   }
+  },
+  {
+   "config_id": "qm9_046652",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    4.360434493833315,
+    5.904225614109552,
+    6.915460707743427,
+    7.0547669954224235
+   ],
+   "model_roots_ev": [
+    4.332859397420391,
+    5.90311837805506,
+    6.907504218104894,
+    7.042080575382525
+   ],
+   "excitation_rmse": {
+    "1": 15.420033591678195,
+    "2": 13.230614713086295,
+    "3": 28.37657217557822
+   },
+   "total_rmse": {
+    "1": 20.703637669291805,
+    "2": 18.94959736245376,
+    "3": 33.121886995312
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.5437911202762367,
+     "model_gap_ev": 1.5702589806346694,
+     "sum_force_rmse_mev_per_ang": 24.08095160557907,
+     "half_difference_force_rmse_mev_per_ang": 7.8383826947750785,
+     "teacher_half_difference_scale_mev_per_ang": 354.86958991416435
+    },
+    "23": {
+     "teacher_gap_ev": 1.011235093633875,
+     "model_gap_ev": 1.0043858400498333,
+     "sum_force_rmse_mev_per_ang": 34.27113838928214,
+     "half_difference_force_rmse_mev_per_ang": 14.018265778498986,
+     "teacher_half_difference_scale_mev_per_ang": 1212.8143707133713
+    }
+   }
+  },
+  {
+   "config_id": "qm9_048193",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    4.284957336442972,
+    5.1338335094803655,
+    5.331968435786162,
+    5.376879309053615
+   ],
+   "model_roots_ev": [
+    4.2571677952990195,
+    5.133555014857837,
+    5.270681529508521,
+    5.308858993625432
+   ],
+   "excitation_rmse": {
+    "1": 21.423002345189516,
+    "2": 25.517796737077706,
+    "3": 39.201776248990114,
+    "4": 21.7783874591392,
+    "5": 24.090142921477902
+   },
+   "total_rmse": {
+    "1": 30.652988921612305,
+    "2": 33.12830420941624,
+    "3": 53.132985729014806,
+    "4": 36.282271871943244,
+    "5": 33.760535453719015
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8488761730373939,
+     "model_gap_ev": 0.8763872195588176,
+     "sum_force_rmse_mev_per_ang": 24.895247608904047,
+     "half_difference_force_rmse_mev_per_ang": 20.002703605294055,
+     "teacher_half_difference_scale_mev_per_ang": 1515.494149925092
+    },
+    "23": {
+     "teacher_gap_ev": 0.1981349263057961,
+     "model_gap_ev": 0.13712651465068415,
+     "sum_force_rmse_mev_per_ang": 33.50667341326543,
+     "half_difference_force_rmse_mev_per_ang": 28.51831542867744,
+     "teacher_half_difference_scale_mev_per_ang": 87.96073250258632
+    },
+    "34": {
+     "teacher_gap_ev": 0.04491087326745369,
+     "model_gap_ev": 0.038177464116910365,
+     "sum_force_rmse_mev_per_ang": 54.5424010980277,
+     "half_difference_force_rmse_mev_per_ang": 16.180863120167746,
+     "teacher_half_difference_scale_mev_per_ang": 86.01884062399057
+    },
+    "45": {
+     "teacher_gap_ev": 0.8575706014492548,
+     "model_gap_ev": 0.9190085224313833,
+     "sum_force_rmse_mev_per_ang": 23.867368169086628,
+     "half_difference_force_rmse_mev_per_ang": 19.618964226460317,
+     "teacher_half_difference_scale_mev_per_ang": 1613.4888486273912
+    }
+   }
+  },
+  {
+   "config_id": "qm9_048622",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    4.1318171750947785,
+    5.694086496034611,
+    5.949724154045611,
+    6.5557101866246175
+   ],
+   "model_roots_ev": [
+    4.0861802515041905,
+    5.670747342248712,
+    5.935305889400194,
+    6.532065398269409
+   ],
+   "excitation_rmse": {
+    "1": 19.367118134552832,
+    "2": 21.833003594722683,
+    "3": 14.093773696029228
+   },
+   "total_rmse": {
+    "1": 18.258728204830533,
+    "2": 21.244413453134328,
+    "3": 15.020234960763272
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.5622693209398326,
+     "model_gap_ev": 1.584567090744521,
+     "sum_force_rmse_mev_per_ang": 35.526421112079625,
+     "half_difference_force_rmse_mev_per_ang": 10.504808715262039,
+     "teacher_half_difference_scale_mev_per_ang": 551.2650649552215
+    },
+    "23": {
+     "teacher_gap_ev": 0.2556376580109996,
+     "model_gap_ev": 0.2645585471514824,
+     "sum_force_rmse_mev_per_ang": 31.911557740588137,
+     "half_difference_force_rmse_mev_per_ang": 9.114294932868193,
+     "teacher_half_difference_scale_mev_per_ang": 399.71317598614263
+    }
+   }
+  },
+  {
+   "config_id": "qm9_049025",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    4.034797462666936,
+    5.724969858120968,
+    5.862043760980696,
+    6.970170356829669
+   ],
+   "model_roots_ev": [
+    3.987689872770825,
+    5.710800766726176,
+    5.843102560721025,
+    6.962577659060916
+   ],
+   "excitation_rmse": {
+    "1": 17.685807846043303,
+    "2": 17.177917735454976,
+    "3": 13.177320302891944
+   },
+   "total_rmse": {
+    "1": 17.336893643677445,
+    "2": 19.259037591862977,
+    "3": 16.748013056899442
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.6901723954540318,
+     "model_gap_ev": 1.7231108939553508,
+     "sum_force_rmse_mev_per_ang": 30.791842048810757,
+     "half_difference_force_rmse_mev_per_ang": 8.179238611074087,
+     "teacher_half_difference_scale_mev_per_ang": 529.6946345935804
+    },
+    "23": {
+     "teacher_gap_ev": 0.1370739028597283,
+     "model_gap_ev": 0.13230179399484943,
+     "sum_force_rmse_mev_per_ang": 26.116644785866086,
+     "half_difference_force_rmse_mev_per_ang": 7.990089506867676,
+     "teacher_half_difference_scale_mev_per_ang": 556.4219651352273
+    }
+   }
+  },
+  {
+   "config_id": "qm9_050927",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    5.691343461631002,
+    6.417747072773333,
+    6.78345686523424,
+    6.915658982015436
+   ],
+   "model_roots_ev": [
+    5.659071018196634,
+    6.395436237407827,
+    6.707320063192726,
+    6.863500506083144
+   ],
+   "excitation_rmse": {
+    "1": 21.56392199711106,
+    "2": 17.05937182335082,
+    "3": 41.23192229506117
+   },
+   "total_rmse": {
+    "1": 26.37740088310877,
+    "2": 25.123508150193455,
+    "3": 48.98353324520932
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.7264036111423309,
+     "model_gap_ev": 0.7363652192111925,
+     "sum_force_rmse_mev_per_ang": 28.495837297839124,
+     "half_difference_force_rmse_mev_per_ang": 13.229106682848363,
+     "teacher_half_difference_scale_mev_per_ang": 1595.1018364090055
+    },
+    "23": {
+     "teacher_gap_ev": 0.3657097924609074,
+     "model_gap_ev": 0.31188382578489904,
+     "sum_force_rmse_mev_per_ang": 50.44293179053586,
+     "half_difference_force_rmse_mev_per_ang": 18.958492811151466,
+     "teacher_half_difference_scale_mev_per_ang": 170.48003231443457
+    }
+   }
+  },
+  {
+   "config_id": "qm9_051079",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    5.041560458166863,
+    5.683851284890403,
+    7.132531138181488,
+    7.604998300081741
+   ],
+   "model_roots_ev": [
+    5.020572120470676,
+    5.6413755859287615,
+    7.129874727124705,
+    7.605594948364819
+   ],
+   "excitation_rmse": {
+    "1": 13.149453564283343,
+    "2": 20.506114647163084,
+    "3": 14.701767360219947
+   },
+   "total_rmse": {
+    "1": 14.56765083739804,
+    "2": 24.97055835752295,
+    "3": 22.007259769722488
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.6422908267235394,
+     "model_gap_ev": 0.6208034654580858,
+     "sum_force_rmse_mev_per_ang": 24.102598436443547,
+     "half_difference_force_rmse_mev_per_ang": 12.307340112055385,
+     "teacher_half_difference_scale_mev_per_ang": 1136.4472665288215
+    },
+    "23": {
+     "teacher_gap_ev": 1.4486798532910852,
+     "model_gap_ev": 1.4884991411959438,
+     "sum_force_rmse_mev_per_ang": 29.242331246588368,
+     "half_difference_force_rmse_mev_per_ang": 10.224620605896039,
+     "teacher_half_difference_scale_mev_per_ang": 760.1283580630428
+    }
+   }
+  },
+  {
+   "config_id": "qm9_053598",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    6.675014872276156,
+    6.909590183792024,
+    6.9202759075415,
+    7.069011392547577
+   ],
+   "model_roots_ev": [
+    6.668426205005171,
+    6.824839032265297,
+    6.838985190178619,
+    7.124703745799747
+   ],
+   "excitation_rmse": {
+    "1": 23.878258858408923,
+    "2": 87.21078607793585,
+    "3": 77.31030205073345,
+    "4": 104.23642351058945,
+    "5": 77.27483798535079
+   },
+   "total_rmse": {
+    "1": 30.31589579343984,
+    "2": 85.99985196082851,
+    "3": 75.84114214718805,
+    "4": 103.10752089599876,
+    "5": 82.95850137981196
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.23457531151586775,
+     "model_gap_ev": 0.15641282726012573,
+     "sum_force_rmse_mev_per_ang": 94.60658539689553,
+     "half_difference_force_rmse_mev_per_ang": 43.01563351974855,
+     "teacher_half_difference_scale_mev_per_ang": 77.8115219614423
+    },
+    "23": {
+     "teacher_gap_ev": 0.010685723749475962,
+     "model_gap_ev": 0.014146157913321744,
+     "sum_force_rmse_mev_per_ang": 159.2692554573983,
+     "half_difference_force_rmse_mev_per_ang": 21.204435202689663,
+     "teacher_half_difference_scale_mev_per_ang": 41.11438878183022
+    },
+    "34": {
+     "teacher_gap_ev": 0.14873548500607736,
+     "model_gap_ev": 0.2857185556211279,
+     "sum_force_rmse_mev_per_ang": 96.47790409258506,
+     "half_difference_force_rmse_mev_per_ang": 78.06446630960076,
+     "teacher_half_difference_scale_mev_per_ang": 608.172855869625
+    },
+    "45": {
+     "teacher_gap_ev": 0.004579833422426738,
+     "model_gap_ev": 0.008748752144554395,
+     "sum_force_rmse_mev_per_ang": 116.91911485583154,
+     "half_difference_force_rmse_mev_per_ang": 70.71630951416233,
+     "teacher_half_difference_scale_mev_per_ang": 139.77552647530348
+    }
+   }
+  },
+  {
+   "config_id": "qm9_053664",
+   "atoms": 23,
+   "teacher_roots_ev": [
+    6.680886957750132,
+    6.9206810477429315,
+    6.935125174260896,
+    7.0625267390202975
+   ],
+   "model_roots_ev": [
+    6.675016221115652,
+    6.836535423895186,
+    6.852430669458494,
+    7.1262764250709845
+   ],
+   "excitation_rmse": {
+    "1": 22.31933636131713,
+    "2": 75.8357362707413,
+    "3": 74.28931021570452,
+    "4": 62.100392182575725,
+    "5": 65.93379779781976
+   },
+   "total_rmse": {
+    "1": 25.620192427562934,
+    "2": 73.31964172440725,
+    "3": 71.14924273797375,
+    "4": 66.04236710220198,
+    "5": 70.10279654885043
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.23979408999279972,
+     "model_gap_ev": 0.1615192027795338,
+     "sum_force_rmse_mev_per_ang": 83.23435200453676,
+     "half_difference_force_rmse_mev_per_ang": 37.317777228336325,
+     "teacher_half_difference_scale_mev_per_ang": 67.65830463844884
+    },
+    "23": {
+     "teacher_gap_ev": 0.014444126517964229,
+     "model_gap_ev": 0.015895245563307903,
+     "sum_force_rmse_mev_per_ang": 145.89880236025598,
+     "half_difference_force_rmse_mev_per_ang": 17.702121948683008,
+     "teacher_half_difference_scale_mev_per_ang": 36.80721801343433
+    },
+    "34": {
+     "teacher_gap_ev": 0.1274015647594018,
+     "model_gap_ev": 0.27384575561249047,
+     "sum_force_rmse_mev_per_ang": 52.32000714777067,
+     "half_difference_force_rmse_mev_per_ang": 63.27190825154361,
+     "teacher_half_difference_scale_mev_per_ang": 581.3678839979999
+    },
+    "45": {
+     "teacher_gap_ev": 0.02718066189379975,
+     "model_gap_ev": 0.023586598074206044,
+     "sum_force_rmse_mev_per_ang": 126.28386774491777,
+     "half_difference_force_rmse_mev_per_ang": 10.72186492559833,
+     "teacher_half_difference_scale_mev_per_ang": 145.71091313786192
+    }
+   }
+  },
+  {
+   "config_id": "qm9_054452",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    4.521968610151493,
+    5.526868691937012,
+    6.33335466785404,
+    6.995765359342665
+   ],
+   "model_roots_ev": [
+    4.483052256759096,
+    5.512273835230429,
+    6.33066230482168,
+    6.9743792915275735
+   ],
+   "excitation_rmse": {
+    "1": 16.4966853812002,
+    "2": 16.171391963234488,
+    "3": 40.327850273093375
+   },
+   "total_rmse": {
+    "1": 20.10226171215258,
+    "2": 19.927625139876426,
+    "3": 45.12317661631448
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.004900081785519,
+     "model_gap_ev": 1.0292215784713337,
+     "sum_force_rmse_mev_per_ang": 25.812646971892825,
+     "half_difference_force_rmse_mev_per_ang": 10.012696308864202,
+     "teacher_half_difference_scale_mev_per_ang": 606.273548451234
+    },
+    "23": {
+     "teacher_gap_ev": 0.8064859759170284,
+     "model_gap_ev": 0.8183884695912509,
+     "sum_force_rmse_mev_per_ang": 46.7156742676528,
+     "half_difference_force_rmse_mev_per_ang": 19.958360585690436,
+     "teacher_half_difference_scale_mev_per_ang": 502.04504349913066
+    }
+   }
+  },
+  {
+   "config_id": "qm9_056827",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    6.467490818394303,
+    6.512088634605946,
+    6.8441796915203525,
+    7.017663139797453
+   ],
+   "model_roots_ev": [
+    6.4546274796113465,
+    6.509259482754632,
+    6.771317904808829,
+    6.962714732909675
+   ],
+   "excitation_rmse": {
+    "1": 319.37429321091315,
+    "2": 309.95623568088223,
+    "3": 67.77044422206113
+   },
+   "total_rmse": {
+    "1": 325.6105805534851,
+    "2": 304.12438757661414,
+    "3": 74.66150773349939
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.044597816211642716,
+     "model_gap_ev": 0.054632003143285424,
+     "sum_force_rmse_mev_per_ang": 20.29602384189125,
+     "half_difference_force_rmse_mev_per_ang": 314.5368364035742,
+     "teacher_half_difference_scale_mev_per_ang": 519.196187830261
+    },
+    "23": {
+     "teacher_gap_ev": 0.33209105691440666,
+     "model_gap_ev": 0.2620584220541966,
+     "sum_force_rmse_mev_per_ang": 254.43441964204584,
+     "half_difference_force_rmse_mev_per_ang": 184.79348500180652,
+     "teacher_half_difference_scale_mev_per_ang": 794.40648519819
+    }
+   }
+  },
+  {
+   "config_id": "qm9_056909",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    7.035404522476776,
+    7.543177276457528,
+    7.720024732926117,
+    7.890770091404474
+   ],
+   "model_roots_ev": [
+    7.036273666120731,
+    7.535543574742452,
+    7.691387844301137,
+    7.8484880411484035
+   ],
+   "excitation_rmse": {
+    "1": 34.7067504042046,
+    "2": 70.24006051666451,
+    "3": 273.92658862600354,
+    "4": 339.201377185714,
+    "5": 142.37290467478368
+   },
+   "total_rmse": {
+    "1": 44.100477072263224,
+    "2": 63.24829868687821,
+    "3": 283.20705649686255,
+    "4": 348.020117546795,
+    "5": 142.88347304792347
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5077727539807517,
+     "model_gap_ev": 0.4992699086217218,
+     "sum_force_rmse_mev_per_ang": 51.815314612097,
+     "half_difference_force_rmse_mev_per_ang": 48.96841436492077,
+     "teacher_half_difference_scale_mev_per_ang": 835.5001238716836
+    },
+    "23": {
+     "teacher_gap_ev": 0.17684745646858868,
+     "model_gap_ev": 0.1558442695586848,
+     "sum_force_rmse_mev_per_ang": 216.53108502414972,
+     "half_difference_force_rmse_mev_per_ang": 168.11690377055584,
+     "teacher_half_difference_scale_mev_per_ang": 303.37508720820733
+    },
+    "34": {
+     "teacher_gap_ev": 0.17074535847835737,
+     "model_gap_ev": 0.15710019684726628,
+     "sum_force_rmse_mev_per_ang": 604.5088679857175,
+     "half_difference_force_rmse_mev_per_ang": 60.736580840041924,
+     "teacher_half_difference_scale_mev_per_ang": 288.5649296414718
+    },
+    "45": {
+     "teacher_gap_ev": 0.06791460410476713,
+     "model_gap_ev": 0.0852647915104594,
+     "sum_force_rmse_mev_per_ang": 341.88820446264907,
+     "half_difference_force_rmse_mev_per_ang": 196.06611907067602,
+     "teacher_half_difference_scale_mev_per_ang": 276.7855877112709
+    }
+   }
+  },
+  {
+   "config_id": "qm9_059390",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    6.590965763613483,
+    7.176902505830675,
+    7.382566021351564,
+    7.6252653676391855
+   ],
+   "model_roots_ev": [
+    6.594670936682111,
+    7.166432903946234,
+    7.350909719515542,
+    7.628931888643307
+   ],
+   "excitation_rmse": {
+    "1": 38.27838757765074,
+    "2": 34.92576239028648,
+    "3": 65.73611459939784
+   },
+   "total_rmse": {
+    "1": 43.69386535673054,
+    "2": 33.95065607984226,
+    "3": 72.31081477665316
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5859367422171919,
+     "model_gap_ev": 0.5717619672641225,
+     "sum_force_rmse_mev_per_ang": 25.210261638667372,
+     "half_difference_force_rmse_mev_per_ang": 34.40396189498067,
+     "teacher_half_difference_scale_mev_per_ang": 299.1186069455364
+    },
+    "23": {
+     "teacher_gap_ev": 0.20566351552088857,
+     "model_gap_ev": 0.18447681556930817,
+     "sum_force_rmse_mev_per_ang": 41.95332102424605,
+     "half_difference_force_rmse_mev_per_ang": 48.275278708083064,
+     "teacher_half_difference_scale_mev_per_ang": 226.4670126391614
+    }
+   }
+  },
+  {
+   "config_id": "qm9_063531",
+   "atoms": 22,
+   "teacher_roots_ev": [
+    6.569112014325315,
+    7.390815793277879,
+    7.512999178357081,
+    7.719221969616511
+   ],
+   "model_roots_ev": [
+    6.578733170162773,
+    7.394379122561484,
+    7.506216052160832,
+    7.721920764032886
+   ],
+   "excitation_rmse": {
+    "1": 31.685130573569744,
+    "2": 34.02509522457242,
+    "3": 40.247278230559836
+   },
+   "total_rmse": {
+    "1": 34.56221537356511,
+    "2": 40.24593680016424,
+    "3": 39.530442303871716
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8217037789525641,
+     "model_gap_ev": 0.815645952398711,
+     "sum_force_rmse_mev_per_ang": 47.59159722024851,
+     "half_difference_force_rmse_mev_per_ang": 22.68451610149754,
+     "teacher_half_difference_scale_mev_per_ang": 288.38557264281883
+    },
+    "23": {
+     "teacher_gap_ev": 0.12218338507920201,
+     "model_gap_ev": 0.11183692959934799,
+     "sum_force_rmse_mev_per_ang": 49.543662290680366,
+     "half_difference_force_rmse_mev_per_ang": 27.841185978894867,
+     "teacher_half_difference_scale_mev_per_ang": 92.45925920717075
+    }
+   }
+  },
+  {
+   "config_id": "qm9_068762",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    5.797476510582464,
+    7.408830136136766,
+    7.621329486828898,
+    7.689476780441272
+   ],
+   "model_roots_ev": [
+    5.757579577080329,
+    7.403605678482394,
+    7.621348317811539,
+    7.692970810833378
+   ],
+   "excitation_rmse": {
+    "1": 17.25997546816206,
+    "2": 53.74889955577953,
+    "3": 35.18933449679729
+   },
+   "total_rmse": {
+    "1": 17.84339434440844,
+    "2": 55.762168251582416,
+    "3": 37.740445782483455
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.611353625554302,
+     "model_gap_ev": 1.6460261014020645,
+     "sum_force_rmse_mev_per_ang": 46.246394110438935,
+     "half_difference_force_rmse_mev_per_ang": 32.538334872192,
+     "teacher_half_difference_scale_mev_per_ang": 769.7576102438264
+    },
+    "23": {
+     "teacher_gap_ev": 0.21249935069213244,
+     "model_gap_ev": 0.2177426393291455,
+     "sum_force_rmse_mev_per_ang": 62.34959643219939,
+     "half_difference_force_rmse_mev_per_ang": 33.041620557682236,
+     "teacher_half_difference_scale_mev_per_ang": 550.7992419984811
+    }
+   }
+  },
+  {
+   "config_id": "qm9_070304",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    7.350774994948278,
+    7.754472871550355,
+    8.007221746288,
+    8.101110585054347
+   ],
+   "model_roots_ev": [
+    7.355515440785226,
+    7.755831830225851,
+    7.984433891254682,
+    8.089038308615711
+   ],
+   "excitation_rmse": {
+    "1": 32.845008506243374,
+    "2": 24.86949792741447,
+    "3": 52.934470870764706
+   },
+   "total_rmse": {
+    "1": 32.360880233978,
+    "2": 26.292360437910297,
+    "3": 56.16147387354317
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.40369787660207734,
+     "model_gap_ev": 0.40031638944062564,
+     "sum_force_rmse_mev_per_ang": 52.51756751757673,
+     "half_difference_force_rmse_mev_per_ang": 12.61425903403084,
+     "teacher_half_difference_scale_mev_per_ang": 629.6723351640719
+    },
+    "23": {
+     "teacher_gap_ev": 0.2527488747376445,
+     "model_gap_ev": 0.2286020610288304,
+     "sum_force_rmse_mev_per_ang": 59.283283533237345,
+     "half_difference_force_rmse_mev_per_ang": 28.8383102858715,
+     "teacher_half_difference_scale_mev_per_ang": 814.5226510694332
+    }
+   }
+  },
+  {
+   "config_id": "qm9_070760",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    7.110157738355787,
+    7.459607495317828,
+    7.673003421531012,
+    7.910233240661388
+   ],
+   "model_roots_ev": [
+    7.119293807302271,
+    7.469043075920477,
+    7.676532028194595,
+    7.924880547579251
+   ],
+   "excitation_rmse": {
+    "1": 19.481841775747128,
+    "2": 22.8655362697636,
+    "3": 20.383195972246416
+   },
+   "total_rmse": {
+    "1": 23.408066235855458,
+    "2": 25.93270130932141,
+    "3": 22.47445923451589
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.3494497569620405,
+     "model_gap_ev": 0.349749268618206,
+     "sum_force_rmse_mev_per_ang": 30.63347129400619,
+     "half_difference_force_rmse_mev_per_ang": 14.716829246117689,
+     "teacher_half_difference_scale_mev_per_ang": 426.91334424268155
+    },
+    "23": {
+     "teacher_gap_ev": 0.2133959262131846,
+     "model_gap_ev": 0.2074889522741179,
+     "sum_force_rmse_mev_per_ang": 30.06327941353556,
+     "half_difference_force_rmse_mev_per_ang": 15.59498384735812,
+     "teacher_half_difference_scale_mev_per_ang": 381.1178168958096
+    }
+   }
+  },
+  {
+   "config_id": "qm9_071583",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    6.695313274828117,
+    6.899563218428781,
+    7.335571336862951,
+    7.650919020277654
+   ],
+   "model_roots_ev": [
+    6.672098564820983,
+    6.9199343906652775,
+    7.297582210816826,
+    7.6304958705017825
+   ],
+   "excitation_rmse": {
+    "1": 14.258406095215534,
+    "2": 25.246419506710385,
+    "3": 16.049108016768876
+   },
+   "total_rmse": {
+    "1": 15.748926597806777,
+    "2": 30.4313150163362,
+    "3": 21.418419537440858
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.20424994360066417,
+     "model_gap_ev": 0.24783582584429453,
+     "sum_force_rmse_mev_per_ang": 27.88918864056121,
+     "half_difference_force_rmse_mev_per_ang": 15.02964438651963,
+     "teacher_half_difference_scale_mev_per_ang": 306.5155053766654
+    },
+    "23": {
+     "teacher_gap_ev": 0.4360081184341693,
+     "model_gap_ev": 0.3776478201515481,
+     "sum_force_rmse_mev_per_ang": 30.088423422816312,
+     "half_difference_force_rmse_mev_per_ang": 14.871095353190714,
+     "teacher_half_difference_scale_mev_per_ang": 452.83758032814
+    }
+   }
+  },
+  {
+   "config_id": "qm9_072987",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    6.663890576459692,
+    7.329495249527016,
+    7.429205503055352,
+    7.6427086592222935
+   ],
+   "model_roots_ev": [
+    6.6464843787176235,
+    7.31899341628826,
+    7.388174784180758,
+    7.614300760935879
+   ],
+   "excitation_rmse": {
+    "1": 14.083405455611185,
+    "2": 137.38147038927158,
+    "3": 222.20823032631927
+   },
+   "total_rmse": {
+    "1": 24.755457515108173,
+    "2": 143.88666078794287,
+    "3": 225.50718998616767
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.6656046730673237,
+     "model_gap_ev": 0.6725090375706362,
+     "sum_force_rmse_mev_per_ang": 141.66104900220196,
+     "half_difference_force_rmse_mev_per_ang": 67.22382134832606,
+     "teacher_half_difference_scale_mev_per_ang": 798.217573569864
+    },
+    "23": {
+     "teacher_gap_ev": 0.09971025352833607,
+     "model_gap_ev": 0.06918136789249818,
+     "sum_force_rmse_mev_per_ang": 209.07702092262,
+     "half_difference_force_rmse_mev_per_ang": 152.30490092596173,
+     "teacher_half_difference_scale_mev_per_ang": 539.1648548665141
+    }
+   }
+  },
+  {
+   "config_id": "qm9_074467",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    5.889659339084732,
+    5.95619174405894,
+    6.286223729288928,
+    6.660685500309902
+   ],
+   "model_roots_ev": [
+    5.8733956111517,
+    5.932179987426475,
+    6.280491385597642,
+    6.631358708257935
+   ],
+   "excitation_rmse": {
+    "1": 9.728151357698868,
+    "2": 14.08729570625497,
+    "3": 36.09882155611244
+   },
+   "total_rmse": {
+    "1": 12.54565621627865,
+    "2": 19.31692797030155,
+    "3": 34.90611098781008
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.06653240497420843,
+     "model_gap_ev": 0.05878437627477506,
+     "sum_force_rmse_mev_per_ang": 18.092879313370673,
+     "half_difference_force_rmse_mev_per_ang": 8.04402536761508,
+     "teacher_half_difference_scale_mev_per_ang": 406.3692619098246
+    },
+    "23": {
+     "teacher_gap_ev": 0.33003198522998733,
+     "model_gap_ev": 0.34831139817116696,
+     "sum_force_rmse_mev_per_ang": 39.70901470415528,
+     "half_difference_force_rmse_mev_per_ang": 18.88350991828728,
+     "teacher_half_difference_scale_mev_per_ang": 399.99340293579945
+    }
+   }
+  },
+  {
+   "config_id": "qm9_074950",
+   "atoms": 23,
+   "teacher_roots_ev": [
+    6.712476815886041,
+    7.049152505283474,
+    7.572089067528116,
+    7.711592685517281
+   ],
+   "model_roots_ev": [
+    6.722563406081673,
+    7.023067200238181,
+    7.585630108804319,
+    7.708258216820607
+   ],
+   "excitation_rmse": {
+    "1": 25.922144378543962,
+    "2": 22.77503916085069,
+    "3": 31.432352151210928
+   },
+   "total_rmse": {
+    "1": 24.45569915659165,
+    "2": 20.90579638014327,
+    "3": 30.180088755930665
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.336675689397433,
+     "model_gap_ev": 0.30050379415650763,
+     "sum_force_rmse_mev_per_ang": 34.2037627155312,
+     "half_difference_force_rmse_mev_per_ang": 17.402748145195066,
+     "teacher_half_difference_scale_mev_per_ang": 237.01070625621867
+    },
+    "23": {
+     "teacher_gap_ev": 0.5229365622446416,
+     "model_gap_ev": 0.5625629085661386,
+     "sum_force_rmse_mev_per_ang": 41.81631513766026,
+     "half_difference_force_rmse_mev_per_ang": 17.781915879482153,
+     "teacher_half_difference_scale_mev_per_ang": 274.34101478993347
+    }
+   }
+  },
+  {
+   "config_id": "qm9_076464",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    7.155079080544564,
+    7.354839724435485,
+    7.487612688860328,
+    7.754472843503858
+   ],
+   "model_roots_ev": [
+    7.1548096508252925,
+    7.341009010982274,
+    7.46877989074756,
+    7.748775297984222
+   ],
+   "excitation_rmse": {
+    "1": 23.19126293387869,
+    "2": 61.257741155444265,
+    "3": 74.4636224803068
+   },
+   "total_rmse": {
+    "1": 28.87964892811617,
+    "2": 60.482809409961085,
+    "3": 78.16443352272759
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.1997606438909214,
+     "model_gap_ev": 0.1861993601569818,
+     "sum_force_rmse_mev_per_ang": 71.17680833759452,
+     "half_difference_force_rmse_mev_per_ang": 29.641832815907087,
+     "teacher_half_difference_scale_mev_per_ang": 410.0527761010892
+    },
+    "23": {
+     "teacher_gap_ev": 0.1327729644248432,
+     "model_gap_ev": 0.12777087976528545,
+     "sum_force_rmse_mev_per_ang": 42.48673825221299,
+     "half_difference_force_rmse_mev_per_ang": 64.78726904531872,
+     "teacher_half_difference_scale_mev_per_ang": 231.44075850804106
+    }
+   }
+  },
+  {
+   "config_id": "qm9_077003",
+   "atoms": 20,
+   "teacher_roots_ev": [
+    7.364874926577666,
+    7.742190725047167,
+    7.764972419818881,
+    8.000946156729276
+   ],
+   "model_roots_ev": [
+    7.372012173238717,
+    7.741546978562753,
+    7.775609671133583,
+    7.9694030514051155
+   ],
+   "excitation_rmse": {
+    "1": 28.452474040792104,
+    "2": 154.3620030361961,
+    "3": 170.04048505528226
+   },
+   "total_rmse": {
+    "1": 31.76094904338236,
+    "2": 156.16842142184316,
+    "3": 168.08565877238345
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.3773157984695015,
+     "model_gap_ev": 0.3695348053240357,
+     "sum_force_rmse_mev_per_ang": 155.43591533053828,
+     "half_difference_force_rmse_mev_per_ang": 79.23701588609778,
+     "teacher_half_difference_scale_mev_per_ang": 1119.0945638466342
+    },
+    "23": {
+     "teacher_gap_ev": 0.0227816947717141,
+     "model_gap_ev": 0.03406269257082961,
+     "sum_force_rmse_mev_per_ang": 43.06990463691488,
+     "half_difference_force_rmse_mev_per_ang": 160.95633910546334,
+     "teacher_half_difference_scale_mev_per_ang": 919.2758605265716
+    }
+   }
+  },
+  {
+   "config_id": "qm9_078822",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    7.55600036856385,
+    7.761423521426365,
+    7.875296269987189,
+    7.937812294727395
+   ],
+   "model_roots_ev": [
+    7.550794464223334,
+    7.70962265727232,
+    7.810511846450676,
+    7.938216627982361
+   ],
+   "excitation_rmse": {
+    "1": 28.327320169675755,
+    "2": 177.1288353593665,
+    "3": 151.05237855670498,
+    "4": 72.0041109181088,
+    "5": 131.11860412758062
+   },
+   "total_rmse": {
+    "1": 34.15604984770127,
+    "2": 187.0728415360811,
+    "3": 159.8041282289291,
+    "4": 71.82407261996738,
+    "5": 136.50736943971245
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.20542315286251522,
+     "model_gap_ev": 0.15882819304898543,
+     "sum_force_rmse_mev_per_ang": 175.17328309725337,
+     "half_difference_force_rmse_mev_per_ang": 91.7448140992875,
+     "teacher_half_difference_scale_mev_per_ang": 400.41883691835454
+    },
+    "23": {
+     "teacher_gap_ev": 0.11387274856082374,
+     "model_gap_ev": 0.1008891891783561,
+     "sum_force_rmse_mev_per_ang": 324.14540356151696,
+     "half_difference_force_rmse_mev_per_ang": 28.77780445390468,
+     "teacher_half_difference_scale_mev_per_ang": 351.8860863367791
+    },
+    "34": {
+     "teacher_gap_ev": 0.0625160247402059,
+     "model_gap_ev": 0.12770478153168519,
+     "sum_force_rmse_mev_per_ang": 116.99763562745726,
+     "half_difference_force_rmse_mev_per_ang": 102.8522962445122,
+     "teacher_half_difference_scale_mev_per_ang": 1304.5751465083108
+    },
+    "45": {
+     "teacher_gap_ev": 0.17157921432415524,
+     "model_gap_ev": 0.14298623988876447,
+     "sum_force_rmse_mev_per_ang": 101.4582424252805,
+     "half_difference_force_rmse_mev_per_ang": 92.8164663717032,
+     "teacher_half_difference_scale_mev_per_ang": 578.5576100376672
+    }
+   }
+  },
+  {
+   "config_id": "qm9_080153",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    3.446142338489149,
+    4.757335988891075,
+    5.0278960280978415,
+    6.27466547345819
+   ],
+   "model_roots_ev": [
+    3.4203084406765396,
+    4.757793130390418,
+    5.0079020644162355,
+    6.271491003787765
+   ],
+   "excitation_rmse": {
+    "1": 17.039609914318927,
+    "2": 18.52238317752748,
+    "3": 13.232621660139648
+   },
+   "total_rmse": {
+    "1": 18.738646688776274,
+    "2": 17.759682596734248,
+    "3": 18.843947343867914
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.311193650401926,
+     "model_gap_ev": 1.3374846897138783,
+     "sum_force_rmse_mev_per_ang": 29.27785997504593,
+     "half_difference_force_rmse_mev_per_ang": 10.120040569289005,
+     "teacher_half_difference_scale_mev_per_ang": 451.62382369614176
+    },
+    "23": {
+     "teacher_gap_ev": 0.2705600392067664,
+     "model_gap_ev": 0.2501089340258176,
+     "sum_force_rmse_mev_per_ang": 21.790518521141284,
+     "half_difference_force_rmse_mev_per_ang": 11.848367099846488,
+     "teacher_half_difference_scale_mev_per_ang": 570.0998516571574
+    }
+   }
+  },
+  {
+   "config_id": "qm9_080188",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    6.44587045075837,
+    6.8890526791992235,
+    6.934540991626065,
+    7.051893630585377
+   ],
+   "model_roots_ev": [
+    6.450108343676931,
+    6.8608411551033,
+    6.942903767942316,
+    7.053018014970368
+   ],
+   "excitation_rmse": {
+    "1": 32.35996582831173,
+    "2": 10.488262755759457,
+    "3": 33.44665883173485,
+    "4": 22.25661773465873,
+    "5": 25.863624242031435
+   },
+   "total_rmse": {
+    "1": 31.798045134582903,
+    "2": 17.433954044082082,
+    "3": 28.119963028499583,
+    "4": 25.79939722482036,
+    "5": 31.83566659589866
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.4431822284408531,
+     "model_gap_ev": 0.4107328114263691,
+     "sum_force_rmse_mev_per_ang": 32.87761352428575,
+     "half_difference_force_rmse_mev_per_ang": 17.55993036030048,
+     "teacher_half_difference_scale_mev_per_ang": 1082.5301375464485
+    },
+    "23": {
+     "teacher_gap_ev": 0.04548831242684148,
+     "model_gap_ev": 0.0820626128390165,
+     "sum_force_rmse_mev_per_ang": 36.94825239076529,
+     "half_difference_force_rmse_mev_per_ang": 16.524163598719174,
+     "teacher_half_difference_scale_mev_per_ang": 941.8043231277907
+    },
+    "34": {
+     "teacher_gap_ev": 0.11735263895931247,
+     "model_gap_ev": 0.11011424702805162,
+     "sum_force_rmse_mev_per_ang": 43.74798897514116,
+     "half_difference_force_rmse_mev_per_ang": 18.125848260269866,
+     "teacher_half_difference_scale_mev_per_ang": 447.85490690203255
+    },
+    "45": {
+     "teacher_gap_ev": 0.1288958925838548,
+     "model_gap_ev": 0.13549319362778167,
+     "sum_force_rmse_mev_per_ang": 27.203640242439526,
+     "half_difference_force_rmse_mev_per_ang": 19.928184446904396,
+     "teacher_half_difference_scale_mev_per_ang": 372.86470624366814
+    }
+   }
+  },
+  {
+   "config_id": "qm9_088191",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    6.6047844576218075,
+    6.876584811086955,
+    7.006535342469745,
+    7.277928614223171
+   ],
+   "model_roots_ev": [
+    6.579934495760112,
+    6.87284401766833,
+    6.9877639044883,
+    7.267788612655204
+   ],
+   "excitation_rmse": {
+    "1": 18.901280065724148,
+    "2": 31.000722543515806,
+    "3": 52.952478934994915
+   },
+   "total_rmse": {
+    "1": 20.33756268102346,
+    "2": 34.14048709419904,
+    "3": 53.779150342024124
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.27180035346514764,
+     "model_gap_ev": 0.29290952190821784,
+     "sum_force_rmse_mev_per_ang": 30.29544796504446,
+     "half_difference_force_rmse_mev_per_ang": 20.729159445592963,
+     "teacher_half_difference_scale_mev_per_ang": 292.92173378294626
+    },
+    "23": {
+     "teacher_gap_ev": 0.12995053138279022,
+     "model_gap_ev": 0.11491988681997078,
+     "sum_force_rmse_mev_per_ang": 54.569894867462644,
+     "half_difference_force_rmse_mev_per_ang": 33.734797395702316,
+     "teacher_half_difference_scale_mev_per_ang": 301.9901172232072
+    }
+   }
+  },
+  {
+   "config_id": "qm9_090323",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    6.0843556904939735,
+    6.64741360608442,
+    7.002664986318709,
+    7.355381159622862
+   ],
+   "model_roots_ev": [
+    6.0622886160610125,
+    6.64120982004514,
+    6.9965715667698305,
+    7.360833098746131
+   ],
+   "excitation_rmse": {
+    "1": 9.560861017173886,
+    "2": 23.1397860284109,
+    "3": 32.909028166489826
+   },
+   "total_rmse": {
+    "1": 14.670784991334061,
+    "2": 29.655892008674787,
+    "3": 29.832222190554628
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5630579155904467,
+     "model_gap_ev": 0.5789212039841276,
+     "sum_force_rmse_mev_per_ang": 25.679223141832946,
+     "half_difference_force_rmse_mev_per_ang": 12.189103950790056,
+     "teacher_half_difference_scale_mev_per_ang": 339.879019067812
+    },
+    "23": {
+     "teacher_gap_ev": 0.3552513802342885,
+     "model_gap_ev": 0.35536174672469034,
+     "sum_force_rmse_mev_per_ang": 31.508767893918638,
+     "half_difference_force_rmse_mev_per_ang": 23.68599380654148,
+     "teacher_half_difference_scale_mev_per_ang": 341.999474583308
+    }
+   }
+  },
+  {
+   "config_id": "qm9_091755",
+   "atoms": 23,
+   "teacher_roots_ev": [
+    7.405920770484322,
+    8.237442162254816,
+    8.307128300333208,
+    8.362245062121712
+   ],
+   "model_roots_ev": [
+    7.416219681677302,
+    8.246604791579072,
+    8.31439981662388,
+    8.371585666435854
+   ],
+   "excitation_rmse": {
+    "1": 16.905883646139138,
+    "2": 23.23792543096488,
+    "3": 28.562825131072113,
+    "4": 32.75382783861932,
+    "5": 28.40074341673223
+   },
+   "total_rmse": {
+    "1": 16.189243521189965,
+    "2": 24.719323648028407,
+    "3": 27.382091832265413,
+    "4": 34.73889117039412,
+    "5": 30.08921209535592
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8315213917704938,
+     "model_gap_ev": 0.8303851099017701,
+     "sum_force_rmse_mev_per_ang": 35.16995735967563,
+     "half_difference_force_rmse_mev_per_ang": 10.182021652186219,
+     "teacher_half_difference_scale_mev_per_ang": 110.20738661771641
+    },
+    "23": {
+     "teacher_gap_ev": 0.06968613807839219,
+     "model_gap_ev": 0.06779502504480739,
+     "sum_force_rmse_mev_per_ang": 41.41709122709088,
+     "half_difference_force_rmse_mev_per_ang": 15.78208533348342,
+     "teacher_half_difference_scale_mev_per_ang": 136.40863936853253
+    },
+    "34": {
+     "teacher_gap_ev": 0.05511676178850422,
+     "model_gap_ev": 0.057185849811974165,
+     "sum_force_rmse_mev_per_ang": 25.290503320058583,
+     "half_difference_force_rmse_mev_per_ang": 28.007529688096128,
+     "teacher_half_difference_scale_mev_per_ang": 99.99505525490916
+    },
+    "45": {
+     "teacher_gap_ev": 0.15183666161071407,
+     "model_gap_ev": 0.14780690753406311,
+     "sum_force_rmse_mev_per_ang": 36.671637756066666,
+     "half_difference_force_rmse_mev_per_ang": 24.566348495949562,
+     "teacher_half_difference_scale_mev_per_ang": 116.21695587101986
+    }
+   }
+  },
+  {
+   "config_id": "qm9_092217",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    7.27531359642774,
+    7.280112981169992,
+    7.720373982877502,
+    7.899713854822356
+   ],
+   "model_roots_ev": [
+    7.280944499537839,
+    7.296272098435696,
+    7.72092638360428,
+    7.906626291976958
+   ],
+   "excitation_rmse": {
+    "1": 212.2707297374079,
+    "2": 205.77561823846986,
+    "3": 21.691123997928436
+   },
+   "total_rmse": {
+    "1": 214.30781588916173,
+    "2": 204.59132224575745,
+    "3": 25.137031651726787
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.004799384742252499,
+     "model_gap_ev": 0.015327598897856731,
+     "sum_force_rmse_mev_per_ang": 22.09873949104308,
+     "half_difference_force_rmse_mev_per_ang": 208.75618628094554,
+     "teacher_half_difference_scale_mev_per_ang": 157.0818545909199
+    },
+    "23": {
+     "teacher_gap_ev": 0.44026100170751015,
+     "model_gap_ev": 0.42465428516858417,
+     "sum_force_rmse_mev_per_ang": 208.3297684181516,
+     "half_difference_force_rmse_mev_per_ang": 102.74595786973242,
+     "teacher_half_difference_scale_mev_per_ang": 157.65000499974812
+    }
+   }
+  },
+  {
+   "config_id": "qm9_095085",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    7.357477952930144,
+    7.526452502459757,
+    8.054536022358468,
+    8.317781907611042
+   ],
+   "model_roots_ev": [
+    7.36312597580628,
+    7.528716242887082,
+    8.058906906163127,
+    8.320258635365866
+   ],
+   "excitation_rmse": {
+    "1": 16.972963066402386,
+    "2": 19.914193685773718,
+    "3": 18.193340016217014
+   },
+   "total_rmse": {
+    "1": 19.86689248350856,
+    "2": 23.690055805601837,
+    "3": 22.374325332871276
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.16897454952961333,
+     "model_gap_ev": 0.16559026708080182,
+     "sum_force_rmse_mev_per_ang": 35.87366405028551,
+     "half_difference_force_rmse_mev_per_ang": 4.538540470878031,
+     "teacher_half_difference_scale_mev_per_ang": 257.55265382779083
+    },
+    "23": {
+     "teacher_gap_ev": 0.5280835198987104,
+     "model_gap_ev": 0.5301906632760449,
+     "sum_force_rmse_mev_per_ang": 28.13376606659914,
+     "half_difference_force_rmse_mev_per_ang": 12.880573251123772,
+     "teacher_half_difference_scale_mev_per_ang": 420.14363655488614
+    }
+   }
+  },
+  {
+   "config_id": "qm9_096244",
+   "atoms": 23,
+   "teacher_roots_ev": [
+    5.673540621823025,
+    6.5683856020377265,
+    6.871625501105563,
+    7.139059756412352
+   ],
+   "model_roots_ev": [
+    5.650215088750612,
+    6.566371223254947,
+    6.863428561538158,
+    7.105267585119943
+   ],
+   "excitation_rmse": {
+    "1": 10.01605789933623,
+    "2": 13.76052643168499,
+    "3": 30.187294819723686
+   },
+   "total_rmse": {
+    "1": 11.713218087237136,
+    "2": 19.38954891746182,
+    "3": 33.989303076125665
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.8948449802147014,
+     "model_gap_ev": 0.9161561345043348,
+     "sum_force_rmse_mev_per_ang": 16.876109244465425,
+     "half_difference_force_rmse_mev_per_ang": 8.581141296598942,
+     "teacher_half_difference_scale_mev_per_ang": 234.57155891725645
+    },
+    "23": {
+     "teacher_gap_ev": 0.30323989906783666,
+     "model_gap_ev": 0.2970573382832109,
+     "sum_force_rmse_mev_per_ang": 34.63832241607032,
+     "half_difference_force_rmse_mev_per_ang": 15.822739432699347,
+     "teacher_half_difference_scale_mev_per_ang": 212.02237065046546
+    }
+   }
+  },
+  {
+   "config_id": "qm9_096369",
+   "atoms": 22,
+   "teacher_roots_ev": [
+    7.221162165910635,
+    7.5794809931091365,
+    7.763293664610899,
+    8.015133189599299
+   ],
+   "model_roots_ev": [
+    7.222103431275971,
+    7.586573922402899,
+    7.756590611874912,
+    8.022114088363399
+   ],
+   "excitation_rmse": {
+    "1": 22.500435008396952,
+    "2": 23.199108611693806,
+    "3": 18.993932399858913
+   },
+   "total_rmse": {
+    "1": 25.729655904388633,
+    "2": 23.578252635802162,
+    "3": 20.227235553739142
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.3583188271985014,
+     "model_gap_ev": 0.3644704911269283,
+     "sum_force_rmse_mev_per_ang": 32.09909968949006,
+     "half_difference_force_rmse_mev_per_ang": 16.267945713985377,
+     "teacher_half_difference_scale_mev_per_ang": 274.1475049679495
+    },
+    "23": {
+     "teacher_gap_ev": 0.18381267150176228,
+     "model_gap_ev": 0.17001668947201232,
+     "sum_force_rmse_mev_per_ang": 30.27131896699281,
+     "half_difference_force_rmse_mev_per_ang": 14.84573562318262,
+     "teacher_half_difference_scale_mev_per_ang": 209.77535389103298
+    }
+   }
+  },
+  {
+   "config_id": "qm9_096727",
+   "atoms": 20,
+   "teacher_roots_ev": [
+    5.277544979934532,
+    5.877417714394522,
+    6.9923599262078,
+    7.334867392897448
+   ],
+   "model_roots_ev": [
+    5.239441007485661,
+    5.841612698822362,
+    6.971935221217295,
+    7.323601163002232
+   ],
+   "excitation_rmse": {
+    "1": 23.040455472511404,
+    "2": 35.552057495097706,
+    "3": 19.858247803551734
+   },
+   "total_rmse": {
+    "1": 25.563197836824827,
+    "2": 38.068545228093235,
+    "3": 25.681134814360053
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5998727344599892,
+     "model_gap_ev": 0.602171691336701,
+     "sum_force_rmse_mev_per_ang": 24.144180785000547,
+     "half_difference_force_rmse_mev_per_ang": 27.41660671587677,
+     "teacher_half_difference_scale_mev_per_ang": 277.9817989759794
+    },
+    "23": {
+     "teacher_gap_ev": 1.1149422118132781,
+     "model_gap_ev": 1.1303225223949331,
+     "sum_force_rmse_mev_per_ang": 48.51570708003092,
+     "half_difference_force_rmse_mev_per_ang": 15.514700790287897,
+     "teacher_half_difference_scale_mev_per_ang": 558.1603941746516
+    }
+   }
+  },
+  {
+   "config_id": "qm9_098744",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    4.27093149985207,
+    5.8702134152489585,
+    7.0842297974649755,
+    7.435339374892988
+   ],
+   "model_roots_ev": [
+    4.219420701448436,
+    5.840761593136386,
+    7.073247086389435,
+    7.419160867109499
+   ],
+   "excitation_rmse": {
+    "1": 16.735117780827924,
+    "2": 19.21822636428258,
+    "3": 9.720034867932544
+   },
+   "total_rmse": {
+    "1": 17.96256527135084,
+    "2": 21.340094448988356,
+    "3": 14.745183851692605
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.5992819153968885,
+     "model_gap_ev": 1.6213408916879501,
+     "sum_force_rmse_mev_per_ang": 27.498857935536613,
+     "half_difference_force_rmse_mev_per_ang": 11.64711976944464,
+     "teacher_half_difference_scale_mev_per_ang": 975.7408533542614
+    },
+    "23": {
+     "teacher_gap_ev": 1.214016382216017,
+     "model_gap_ev": 1.2324854932530487,
+     "sum_force_rmse_mev_per_ang": 23.892465026885983,
+     "half_difference_force_rmse_mev_per_ang": 9.444425866407801,
+     "teacher_half_difference_scale_mev_per_ang": 375.79886639500563
+    }
+   }
+  },
+  {
+   "config_id": "qm9_099426",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    6.590452837894652,
+    6.755805854575848,
+    6.882279797605702,
+    6.885577252770052
+   ],
+   "model_roots_ev": [
+    6.57857660921333,
+    6.7289912362295645,
+    6.822983549425321,
+    6.841037223531226
+   ],
+   "excitation_rmse": {
+    "1": 27.716399336661524,
+    "2": 742.9891759317982,
+    "3": 51.89845969929683,
+    "4": 543.8940051366513,
+    "5": 79.17447260519234
+   },
+   "total_rmse": {
+    "1": 35.224264138386836,
+    "2": 749.0836312896147,
+    "3": 48.94158845728703,
+    "4": 537.6522742927193,
+    "5": 79.02112180744682
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.16535301668119562,
+     "model_gap_ev": 0.1504146270162341,
+     "sum_force_rmse_mev_per_ang": 738.8315609850163,
+     "half_difference_force_rmse_mev_per_ang": 374.07557831955825,
+     "teacher_half_difference_scale_mev_per_ang": 968.8813019013957
+    },
+    "23": {
+     "teacher_gap_ev": 0.12647394302985404,
+     "model_gap_ev": 0.09399231319575652,
+     "sum_force_rmse_mev_per_ang": 719.8609228778438,
+     "half_difference_force_rmse_mev_per_ang": 384.46488235448874,
+     "teacher_half_difference_scale_mev_per_ang": 900.6285483384013
+    },
+    "34": {
+     "teacher_gap_ev": 0.0032974551643496497,
+     "model_gap_ev": 0.018053674105904527,
+     "sum_force_rmse_mev_per_ang": 569.8467868059106,
+     "half_difference_force_rmse_mev_per_ang": 260.9132602286024,
+     "teacher_half_difference_scale_mev_per_ang": 300.90285046215666
+    },
+    "45": {
+     "teacher_gap_ev": 0.29847886162463944,
+     "model_gap_ev": 0.3349019339310155,
+     "sum_force_rmse_mev_per_ang": 610.1624198033567,
+     "half_difference_force_rmse_mev_per_ang": 240.76980361514842,
+     "teacher_half_difference_scale_mev_per_ang": 917.135116611744
+    }
+   }
+  },
+  {
+   "config_id": "qm9_100694",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    6.667901063329825,
+    6.934042710659164,
+    6.9689413067607795,
+    7.147412899265915
+   ],
+   "model_roots_ev": [
+    6.657148006896409,
+    6.853115697560672,
+    6.896429007843874,
+    7.172021051153991
+   ],
+   "excitation_rmse": {
+    "1": 22.657810932451078,
+    "2": 98.3253527058388,
+    "3": 63.83483287894252,
+    "4": 78.17078325576179,
+    "5": 60.59795768503283
+   },
+   "total_rmse": {
+    "1": 25.49558926807325,
+    "2": 101.15251291969226,
+    "3": 66.38289514106971,
+    "4": 76.61400651123495,
+    "5": 60.017523258964935
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.26614164732933965,
+     "model_gap_ev": 0.19596769066426312,
+     "sum_force_rmse_mev_per_ang": 105.88775553306985,
+     "half_difference_force_rmse_mev_per_ang": 47.82856361559856,
+     "teacher_half_difference_scale_mev_per_ang": 128.4232411870568
+    },
+    "23": {
+     "teacher_gap_ev": 0.034898596101615276,
+     "model_gap_ev": 0.04331331028320218,
+     "sum_force_rmse_mev_per_ang": 156.38938687071294,
+     "half_difference_force_rmse_mev_per_ang": 27.51309425084135,
+     "teacher_half_difference_scale_mev_per_ang": 88.79298786673391
+    },
+    "34": {
+     "teacher_gap_ev": 0.17847159250513567,
+     "model_gap_ev": 0.2755920433101169,
+     "sum_force_rmse_mev_per_ang": 43.72837437123854,
+     "half_difference_force_rmse_mev_per_ang": 67.93184776276225,
+     "teacher_half_difference_scale_mev_per_ang": 609.9214201136319
+    },
+    "45": {
+     "teacher_gap_ev": 0.14763046267441293,
+     "model_gap_ev": 0.14465968665506246,
+     "sum_force_rmse_mev_per_ang": 136.19032028541068,
+     "half_difference_force_rmse_mev_per_ang": 15.951209369432624,
+     "teacher_half_difference_scale_mev_per_ang": 138.70355738092053
+    }
+   }
+  },
+  {
+   "config_id": "qm9_102084",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    4.219832613819977,
+    6.900660807242015,
+    7.148801341876452,
+    7.476702386240054
+   ],
+   "model_roots_ev": [
+    4.184279251882245,
+    6.909256538419783,
+    7.147187523212115,
+    7.481324430943441
+   ],
+   "excitation_rmse": {
+    "1": 16.09209537192501,
+    "2": 11.516880264848407,
+    "3": 9.881301637019243
+   },
+   "total_rmse": {
+    "1": 16.693313211867494,
+    "2": 12.21916872947141,
+    "3": 12.907200594635952
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 2.6808281934220375,
+     "model_gap_ev": 2.7249772865375377,
+     "sum_force_rmse_mev_per_ang": 24.37633046353376,
+     "half_difference_force_rmse_mev_per_ang": 6.8735478852003,
+     "teacher_half_difference_scale_mev_per_ang": 545.7562317484357
+    },
+    "23": {
+     "teacher_gap_ev": 0.24814053463443742,
+     "model_gap_ev": 0.23793098479233254,
+     "sum_force_rmse_mev_per_ang": 17.90982359294575,
+     "half_difference_force_rmse_mev_per_ang": 5.911757882026116,
+     "teacher_half_difference_scale_mev_per_ang": 652.3645530108472
+    }
+   }
+  },
+  {
+   "config_id": "qm9_103933",
+   "atoms": 23,
+   "teacher_roots_ev": [
+    7.340340919497806,
+    7.588456931135138,
+    8.021500036250318,
+    8.142881631820526
+   ],
+   "model_roots_ev": [
+    7.3331555718751344,
+    7.582782301342213,
+    7.98751420719111,
+    8.13471617980143
+   ],
+   "excitation_rmse": {
+    "1": 15.021542658387563,
+    "2": 15.792535392972972,
+    "3": 39.69873904178778
+   },
+   "total_rmse": {
+    "1": 20.614902549895877,
+    "2": 18.61732983386102,
+    "3": 39.48041284719418
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.24811601163733155,
+     "model_gap_ev": 0.24962672946707887,
+     "sum_force_rmse_mev_per_ang": 28.864642552793736,
+     "half_difference_force_rmse_mev_per_ang": 5.406806965565987,
+     "teacher_half_difference_scale_mev_per_ang": 200.4385727298116
+    },
+    "23": {
+     "teacher_gap_ev": 0.4330431051151802,
+     "model_gap_ev": 0.4047319058488963,
+     "sum_force_rmse_mev_per_ang": 50.788892635397076,
+     "half_difference_force_rmse_mev_per_ang": 16.365180232452744,
+     "teacher_half_difference_scale_mev_per_ang": 165.298928434568
+    }
+   }
+  },
+  {
+   "config_id": "qm9_105452",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    6.494126994649357,
+    7.125502461899567,
+    7.284882474917044,
+    7.415397609290059
+   ],
+   "model_roots_ev": [
+    6.5043107422013255,
+    7.1189447448777825,
+    7.276159790735468,
+    7.4106865528712245
+   ],
+   "excitation_rmse": {
+    "1": 18.298528822304167,
+    "2": 25.209135479550042,
+    "3": 29.119230517355728,
+    "4": 17.791095200469865,
+    "5": 11.639448911048738
+   },
+   "total_rmse": {
+    "1": 22.684422148043478,
+    "2": 24.448845613480145,
+    "3": 34.151758035586276,
+    "4": 22.604690316878298,
+    "5": 15.043288672311359
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.6313754672502094,
+     "model_gap_ev": 0.614634002676457,
+     "sum_force_rmse_mev_per_ang": 31.394782394693703,
+     "half_difference_force_rmse_mev_per_ang": 15.451868622951725,
+     "teacher_half_difference_scale_mev_per_ang": 305.31593127096147
+    },
+    "23": {
+     "teacher_gap_ev": 0.1593800130174774,
+     "model_gap_ev": 0.15721504585768553,
+     "sum_force_rmse_mev_per_ang": 28.74242480540221,
+     "half_difference_force_rmse_mev_per_ang": 23.13402910975637,
+     "teacher_half_difference_scale_mev_per_ang": 242.42818683787047
+    },
+    "34": {
+     "teacher_gap_ev": 0.13051513437301487,
+     "model_gap_ev": 0.13452676213575643,
+     "sum_force_rmse_mev_per_ang": 41.498038751130174,
+     "half_difference_force_rmse_mev_per_ang": 12.316838966632881,
+     "teacher_half_difference_scale_mev_per_ang": 252.79547060139257
+    },
+    "45": {
+     "teacher_gap_ev": 0.29511896060409093,
+     "model_gap_ev": 0.29178587187469773,
+     "sum_force_rmse_mev_per_ang": 20.707932096517816,
+     "half_difference_force_rmse_mev_per_ang": 10.899325977511156,
+     "teacher_half_difference_scale_mev_per_ang": 906.2162028540395
+    }
+   }
+  },
+  {
+   "config_id": "qm9_109131",
+   "atoms": 18,
+   "teacher_roots_ev": [
+    5.844934128003625,
+    6.250850592970344,
+    6.55407534916875,
+    7.013144935071806
+   ],
+   "model_roots_ev": [
+    5.825247771051702,
+    6.2419606084720245,
+    6.5216488777434565,
+    7.031115926598404
+   ],
+   "excitation_rmse": {
+    "1": 18.94579790255052,
+    "2": 32.33608659296271,
+    "3": 14.568259007850596
+   },
+   "total_rmse": {
+    "1": 20.76960499971165,
+    "2": 33.55295361971082,
+    "3": 17.03155135226903
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.40591646496671885,
+     "model_gap_ev": 0.41671283742032283,
+     "sum_force_rmse_mev_per_ang": 46.230537957474006,
+     "half_difference_force_rmse_mev_per_ang": 12.960216711018951,
+     "teacher_half_difference_scale_mev_per_ang": 390.70339395684874
+    },
+    "23": {
+     "teacher_gap_ev": 0.3032247561984063,
+     "model_gap_ev": 0.279688269271432,
+     "sum_force_rmse_mev_per_ang": 38.23370575181166,
+     "half_difference_force_rmse_mev_per_ang": 16.231890507721896,
+     "teacher_half_difference_scale_mev_per_ang": 1088.633046247619
+    }
+   }
+  },
+  {
+   "config_id": "qm9_109428",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    5.913999792150372,
+    7.398322814884933,
+    8.10351021322891,
+    8.165981917265576
+   ],
+   "model_roots_ev": [
+    5.878502959923537,
+    7.394316625592511,
+    8.110228422627758,
+    8.155088339585292
+   ],
+   "excitation_rmse": {
+    "1": 14.264727772711018,
+    "2": 15.35455583698525,
+    "3": 76.68643759824896
+   },
+   "total_rmse": {
+    "1": 13.879490088069707,
+    "2": 16.505769085384316,
+    "3": 78.18757355597846
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.4843230227345607,
+     "model_gap_ev": 1.5158136656689738,
+     "sum_force_rmse_mev_per_ang": 20.08568628664025,
+     "half_difference_force_rmse_mev_per_ang": 10.897877008344027,
+     "teacher_half_difference_scale_mev_per_ang": 439.0535194089224
+    },
+    "23": {
+     "teacher_gap_ev": 0.7051873983439769,
+     "model_gap_ev": 0.7159117970352469,
+     "sum_force_rmse_mev_per_ang": 86.86563301016967,
+     "half_difference_force_rmse_mev_per_ang": 34.23268173348745,
+     "teacher_half_difference_scale_mev_per_ang": 539.1691371631308
+    }
+   }
+  },
+  {
+   "config_id": "qm9_109802",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    7.014285078811941,
+    7.356529746685975,
+    7.531477564498139,
+    7.712689164117454
+   ],
+   "model_roots_ev": [
+    7.006933575215718,
+    7.354280757303408,
+    7.531260232059609,
+    7.713801940049384
+   ],
+   "excitation_rmse": {
+    "1": 10.830041484368742,
+    "2": 33.49775718820709,
+    "3": 19.222074372782593,
+    "4": 22.254156847415054,
+    "5": 27.697777546482815
+   },
+   "total_rmse": {
+    "1": 16.10369656679134,
+    "2": 34.78024184055148,
+    "3": 22.02790064908305,
+    "4": 27.09420436939611,
+    "5": 30.363574220982905
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.3422446678740343,
+     "model_gap_ev": 0.3473471820876899,
+     "sum_force_rmse_mev_per_ang": 39.30671091691112,
+     "half_difference_force_rmse_mev_per_ang": 15.278756062592558,
+     "teacher_half_difference_scale_mev_per_ang": 430.84039875740496
+    },
+    "23": {
+     "teacher_gap_ev": 0.1749478178121633,
+     "model_gap_ev": 0.17697947475620168,
+     "sum_force_rmse_mev_per_ang": 32.701137552666516,
+     "half_difference_force_rmse_mev_per_ang": 21.87356488108028,
+     "teacher_half_difference_scale_mev_per_ang": 294.5898496938294
+    },
+    "34": {
+     "teacher_gap_ev": 0.18121159961931532,
+     "model_gap_ev": 0.18254170798977487,
+     "sum_force_rmse_mev_per_ang": 31.75128264734866,
+     "half_difference_force_rmse_mev_per_ang": 13.428768843535579,
+     "teacher_half_difference_scale_mev_per_ang": 209.11382696296386
+    },
+    "45": {
+     "teacher_gap_ev": 0.0664881650131619,
+     "model_gap_ev": 0.06895342938251225,
+     "sum_force_rmse_mev_per_ang": 37.526229081163386,
+     "half_difference_force_rmse_mev_per_ang": 16.70786406872257,
+     "teacher_half_difference_scale_mev_per_ang": 416.6032815279276
+    }
+   }
+  },
+  {
+   "config_id": "qm9_110674",
+   "atoms": 20,
+   "teacher_roots_ev": [
+    7.258891239259433,
+    7.449162874334909,
+    7.538011000423012,
+    7.841205445489451
+   ],
+   "model_roots_ev": [
+    7.267340820192758,
+    7.465143233725585,
+    7.542227810702374,
+    7.852876172190963
+   ],
+   "excitation_rmse": {
+    "1": 19.932656276436383,
+    "2": 69.23953339480269,
+    "3": 82.7836972763055
+   },
+   "total_rmse": {
+    "1": 24.404015413729343,
+    "2": 62.79643377201268,
+    "3": 91.78158146084955
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.19027163507547584,
+     "model_gap_ev": 0.1978024135328269,
+     "sum_force_rmse_mev_per_ang": 72.23366314830737,
+     "half_difference_force_rmse_mev_per_ang": 35.934473177249906,
+     "teacher_half_difference_scale_mev_per_ang": 480.3714056527313
+    },
+    "23": {
+     "teacher_gap_ev": 0.08884812608810311,
+     "model_gap_ev": 0.07708457697678917,
+     "sum_force_rmse_mev_per_ang": 51.60943484797297,
+     "half_difference_force_rmse_mev_per_ang": 71.8174304636465,
+     "teacher_half_difference_scale_mev_per_ang": 266.75971896804964
+    }
+   }
+  },
+  {
+   "config_id": "qm9_111782",
+   "atoms": 17,
+   "teacher_roots_ev": [
+    4.202415040829378,
+    6.268238787096427,
+    7.186714371759574,
+    7.243682272320721
+   ],
+   "model_roots_ev": [
+    4.179059342217732,
+    6.268706655882198,
+    7.189004514182031,
+    7.246256236937852
+   ],
+   "excitation_rmse": {
+    "1": 14.755054005169349,
+    "2": 8.871872732828939,
+    "3": 17.771150055062375
+   },
+   "total_rmse": {
+    "1": 17.62749533609991,
+    "2": 12.207907014512609,
+    "3": 20.311132513588944
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 2.065823746267049,
+     "model_gap_ev": 2.089647313664466,
+     "sum_force_rmse_mev_per_ang": 19.18111788066483,
+     "half_difference_force_rmse_mev_per_ang": 7.498803334766083,
+     "teacher_half_difference_scale_mev_per_ang": 435.8115682950517
+    },
+    "23": {
+     "teacher_gap_ev": 0.9184755846631463,
+     "model_gap_ev": 0.9202978582998327,
+     "sum_force_rmse_mev_per_ang": 20.30150927302762,
+     "half_difference_force_rmse_mev_per_ang": 9.706911472905368,
+     "teacher_half_difference_scale_mev_per_ang": 591.6041925155641
+    }
+   }
+  },
+  {
+   "config_id": "qm9_113563",
+   "atoms": 23,
+   "teacher_roots_ev": [
+    6.642655497279334,
+    6.730597178266907,
+    7.267580682961564,
+    7.470311424083978
+   ],
+   "model_roots_ev": [
+    6.643469194505793,
+    6.713845484630364,
+    7.272649515163259,
+    7.478906280612869
+   ],
+   "excitation_rmse": {
+    "1": 55.52949287235347,
+    "2": 58.46841781987448,
+    "3": 16.769753592047834
+   },
+   "total_rmse": {
+    "1": 56.09523027948859,
+    "2": 58.48403880543894,
+    "3": 18.48892069151954
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.08794168098757371,
+     "model_gap_ev": 0.07037629012457103,
+     "sum_force_rmse_mev_per_ang": 33.803900355579174,
+     "half_difference_force_rmse_mev_per_ang": 54.45515871519983,
+     "teacher_half_difference_scale_mev_per_ang": 190.7166733265267
+    },
+    "23": {
+     "teacher_gap_ev": 0.5369835046946569,
+     "model_gap_ev": 0.5588040305328947,
+     "sum_force_rmse_mev_per_ang": 65.06252701887328,
+     "half_difference_force_rmse_mev_per_ang": 28.13551409568172,
+     "teacher_half_difference_scale_mev_per_ang": 247.61006536072222
+    }
+   }
+  },
+  {
+   "config_id": "qm9_114804",
+   "atoms": 20,
+   "teacher_roots_ev": [
+    6.510353475507119,
+    6.876203539409503,
+    7.189253489429921,
+    7.52665421567984
+   ],
+   "model_roots_ev": [
+    6.537883867304998,
+    6.875116732097679,
+    7.186470914587444,
+    7.534234348732608
+   ],
+   "excitation_rmse": {
+    "1": 19.489309980306412,
+    "2": 16.254943596200174,
+    "3": 15.179150257652028
+   },
+   "total_rmse": {
+    "1": 21.100950144709106,
+    "2": 21.023691238392928,
+    "3": 22.785344823112464
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.36585006390238384,
+     "model_gap_ev": 0.33723286479268033,
+     "sum_force_rmse_mev_per_ang": 32.94409704537548,
+     "half_difference_force_rmse_mev_per_ang": 7.120380248152543,
+     "teacher_half_difference_scale_mev_per_ang": 196.70375072906504
+    },
+    "23": {
+     "teacher_gap_ev": 0.31304995002041824,
+     "model_gap_ev": 0.3113541824897652,
+     "sum_force_rmse_mev_per_ang": 25.273528837650435,
+     "half_difference_force_rmse_mev_per_ang": 9.360933818435337,
+     "teacher_half_difference_scale_mev_per_ang": 337.34964383248223
+    }
+   }
+  },
+  {
+   "config_id": "qm9_115978",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    5.6401282028075865,
+    5.813235802528692,
+    6.197193237287631,
+    6.806479152661969
+   ],
+   "model_roots_ev": [
+    5.6204114727109795,
+    5.768290316395757,
+    6.1681065209203085,
+    6.816732034313898
+   ],
+   "excitation_rmse": {
+    "1": 15.171655658207866,
+    "2": 47.13583052695118,
+    "3": 31.41810855043712
+   },
+   "total_rmse": {
+    "1": 14.697802944705483,
+    "2": 51.723474234963845,
+    "3": 36.182975752623584
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.17310759972110557,
+     "model_gap_ev": 0.14787884368477755,
+     "sum_force_rmse_mev_per_ang": 38.269543616503675,
+     "half_difference_force_rmse_mev_per_ang": 29.32308536434184,
+     "teacher_half_difference_scale_mev_per_ang": 231.04540159365715
+    },
+    "23": {
+     "teacher_gap_ev": 0.38395743475893873,
+     "model_gap_ev": 0.39981620452455147,
+     "sum_force_rmse_mev_per_ang": 77.47253218771206,
+     "half_difference_force_rmse_mev_per_ang": 10.195279362638109,
+     "teacher_half_difference_scale_mev_per_ang": 315.79261081331265
+    }
+   }
+  },
+  {
+   "config_id": "qm9_119224",
+   "atoms": 21,
+   "teacher_roots_ev": [
+    4.357754148658876,
+    6.659986642047781,
+    6.98224762282547,
+    7.313994445924539
+   ],
+   "model_roots_ev": [
+    4.32176746265781,
+    6.646732751755806,
+    6.973789875959564,
+    7.314649907726177
+   ],
+   "excitation_rmse": {
+    "1": 16.234529087384352,
+    "2": 9.131472230526276,
+    "3": 9.98528004047245
+   },
+   "total_rmse": {
+    "1": 18.771750187752048,
+    "2": 15.617839852150242,
+    "3": 16.196068751536426
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 2.302232493388905,
+     "model_gap_ev": 2.324965289097996,
+     "sum_force_rmse_mev_per_ang": 16.43542972880758,
+     "half_difference_force_rmse_mev_per_ang": 10.292765532176352,
+     "teacher_half_difference_scale_mev_per_ang": 424.2380394724502
+    },
+    "23": {
+     "teacher_gap_ev": 0.3222609807776893,
+     "model_gap_ev": 0.32705712420375743,
+     "sum_force_rmse_mev_per_ang": 16.35658976145161,
+     "half_difference_force_rmse_mev_per_ang": 4.965913222727438,
+     "teacher_half_difference_scale_mev_per_ang": 798.9210984588373
+    }
+   }
+  },
+  {
+   "config_id": "qm9_120482",
+   "atoms": 25,
+   "teacher_roots_ev": [
+    7.030838622232858,
+    8.017192900093466,
+    8.251792914623074,
+    8.427518818133766
+   ],
+   "model_roots_ev": [
+    7.025805692047633,
+    8.0333763918388,
+    8.253323192433799,
+    8.435872287611163
+   ],
+   "excitation_rmse": {
+    "1": 15.068735173417027,
+    "2": 17.048905822396126,
+    "3": 25.154632593116904
+   },
+   "total_rmse": {
+    "1": 17.421986991469353,
+    "2": 19.73599824165926,
+    "3": 28.95566059621299
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.9863542778606078,
+     "model_gap_ev": 1.0075706997911675,
+     "sum_force_rmse_mev_per_ang": 23.42514713857491,
+     "half_difference_force_rmse_mev_per_ang": 11.030938542018214,
+     "teacher_half_difference_scale_mev_per_ang": 290.4552513605652
+    },
+    "23": {
+     "teacher_gap_ev": 0.2346000145296081,
+     "model_gap_ev": 0.2199468005949985,
+     "sum_force_rmse_mev_per_ang": 30.562597744623318,
+     "half_difference_force_rmse_mev_per_ang": 15.106034227847577,
+     "teacher_half_difference_scale_mev_per_ang": 655.766070137324
+    }
+   }
+  },
+  {
+   "config_id": "qm9_123161",
+   "atoms": 25,
+   "teacher_roots_ev": [
+    7.458555443938351,
+    8.256684113405871,
+    8.369399419134512,
+    8.410741834288993
+   ],
+   "model_roots_ev": [
+    7.4698940539545475,
+    8.248023212990464,
+    8.368195334941298,
+    8.411251899759923
+   ],
+   "excitation_rmse": {
+    "1": 21.402008050529716,
+    "2": 33.13273247831048,
+    "3": 42.728414819593134,
+    "4": 48.34046793091948,
+    "5": 149.02673877075918
+   },
+   "total_rmse": {
+    "1": 29.505453611720714,
+    "2": 35.17824030712524,
+    "3": 45.37963522759889,
+    "4": 54.72263817241053,
+    "5": 147.05824200973896
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.7981286694675207,
+     "model_gap_ev": 0.7781291590359167,
+     "sum_force_rmse_mev_per_ang": 43.817050558553504,
+     "half_difference_force_rmse_mev_per_ang": 17.260604714910947,
+     "teacher_half_difference_scale_mev_per_ang": 543.0772569807764
+    },
+    "23": {
+     "teacher_gap_ev": 0.1127153057286403,
+     "model_gap_ev": 0.1201721219508336,
+     "sum_force_rmse_mev_per_ang": 55.57808188644413,
+     "half_difference_force_rmse_mev_per_ang": 26.258653824847656,
+     "teacher_half_difference_scale_mev_per_ang": 541.9556203251437
+    },
+    "34": {
+     "teacher_gap_ev": 0.04134241515448167,
+     "model_gap_ev": 0.04305656481862563,
+     "sum_force_rmse_mev_per_ang": 32.929945013826966,
+     "half_difference_force_rmse_mev_per_ang": 42.54601998700141,
+     "teacher_half_difference_scale_mev_per_ang": 75.15766288365924
+    },
+    "45": {
+     "teacher_gap_ev": 0.0238518601272677,
+     "model_gap_ev": 0.03912503363890707,
+     "sum_force_rmse_mev_per_ang": 152.05108385827458,
+     "half_difference_force_rmse_mev_per_ang": 80.57916497826946,
+     "teacher_half_difference_scale_mev_per_ang": 88.35790290611735
+    }
+   }
+  },
+  {
+   "config_id": "qm9_124290",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    3.8650660894321316,
+    5.698703194838143,
+    5.767137334882954,
+    6.945034230891436
+   ],
+   "model_roots_ev": [
+    3.82897103332443,
+    5.6914330627226315,
+    5.749825203456895,
+    6.935905729494322
+   ],
+   "excitation_rmse": {
+    "1": 16.85286229773145,
+    "2": 18.35833355367769,
+    "3": 19.95289963120349
+   },
+   "total_rmse": {
+    "1": 18.76598448702632,
+    "2": 19.386676562387017,
+    "3": 22.687203212887518
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.8336371054060114,
+     "model_gap_ev": 1.8624620293982015,
+     "sum_force_rmse_mev_per_ang": 23.166623720059317,
+     "half_difference_force_rmse_mev_per_ang": 13.279705403377339,
+     "teacher_half_difference_scale_mev_per_ang": 465.340703459064
+    },
+    "23": {
+     "teacher_gap_ev": 0.06843414004481119,
+     "model_gap_ev": 0.0583921407342638,
+     "sum_force_rmse_mev_per_ang": 32.70265797600618,
+     "half_difference_force_rmse_mev_per_ang": 10.010362011764316,
+     "teacher_half_difference_scale_mev_per_ang": 465.33473199550605
+    }
+   }
+  },
+  {
+   "config_id": "qm9_128100",
+   "atoms": 19,
+   "teacher_roots_ev": [
+    5.7363892107521774,
+    6.157977552206033,
+    6.406642360967996,
+    6.8683251814051625
+   ],
+   "model_roots_ev": [
+    5.70220296731574,
+    6.1347115691269005,
+    6.386869194913938,
+    6.824647922383853
+   ],
+   "excitation_rmse": {
+    "1": 17.329487860061352,
+    "2": 28.84174508674974,
+    "3": 32.33925913717553
+   },
+   "total_rmse": {
+    "1": 22.265236053156052,
+    "2": 29.039082428983946,
+    "3": 35.568580223024796
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.42158834145385526,
+     "model_gap_ev": 0.43250860181116035,
+     "sum_force_rmse_mev_per_ang": 23.132017305859396,
+     "half_difference_force_rmse_mev_per_ang": 20.791973172618526,
+     "teacher_half_difference_scale_mev_per_ang": 401.2218991467243
+    },
+    "23": {
+     "teacher_gap_ev": 0.24866480876196295,
+     "model_gap_ev": 0.2521576257870377,
+     "sum_force_rmse_mev_per_ang": 53.35353889491715,
+     "half_difference_force_rmse_mev_per_ang": 15.072721799408455,
+     "teacher_half_difference_scale_mev_per_ang": 338.1565299885922
+    }
+   }
+  },
+  {
+   "config_id": "qm9_132007",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    4.463331179304622,
+    5.520159269716672,
+    5.613244888415857,
+    5.6496907931337645
+   ],
+   "model_roots_ev": [
+    4.434900195802406,
+    5.494521479172776,
+    5.598264432325162,
+    5.635830350128522
+   ],
+   "excitation_rmse": {
+    "1": 14.985537452373322,
+    "2": 18.68411485326096,
+    "3": 26.601325692451898,
+    "4": 10.510753434838657,
+    "5": 52.25534687684494
+   },
+   "total_rmse": {
+    "1": 16.051277110276562,
+    "2": 18.913284440858035,
+    "3": 32.41837682322539,
+    "4": 22.515252502343753,
+    "5": 51.253657556010694
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.0568280904120497,
+     "model_gap_ev": 1.0596212833703698,
+     "sum_force_rmse_mev_per_ang": 31.805725618021324,
+     "half_difference_force_rmse_mev_per_ang": 5.824963070350694,
+     "teacher_half_difference_scale_mev_per_ang": 699.3617757519039
+    },
+    "23": {
+     "teacher_gap_ev": 0.09308561869918552,
+     "model_gap_ev": 0.10374295315238591,
+     "sum_force_rmse_mev_per_ang": 40.23797589844377,
+     "half_difference_force_rmse_mev_per_ang": 11.117088743099005,
+     "teacher_half_difference_scale_mev_per_ang": 246.89958197503037
+    },
+    "34": {
+     "teacher_gap_ev": 0.03644590471790732,
+     "model_gap_ev": 0.03756591780336027,
+     "sum_force_rmse_mev_per_ang": 27.60567987008233,
+     "half_difference_force_rmse_mev_per_ang": 14.78292403111001,
+     "teacher_half_difference_scale_mev_per_ang": 591.8381446021982
+    },
+    "45": {
+     "teacher_gap_ev": 0.5689735800001028,
+     "model_gap_ev": 0.6007785428267871,
+     "sum_force_rmse_mev_per_ang": 54.048479789748534,
+     "half_difference_force_rmse_mev_per_ang": 26.2724012149245,
+     "teacher_half_difference_scale_mev_per_ang": 514.0854858297128
+    }
+   }
+  },
+  {
+   "config_id": "qm9_132532",
+   "atoms": 16,
+   "teacher_roots_ev": [
+    4.9401253051992615,
+    5.517074500507807,
+    6.138638702533477,
+    6.261183748018699
+   ],
+   "model_roots_ev": [
+    4.9286193729752865,
+    5.4865148734900355,
+    6.100024572726886,
+    6.2385196417873425
+   ],
+   "excitation_rmse": {
+    "1": 5.483266642424133,
+    "2": 9.111227789610593,
+    "3": 16.74714958659233
+   },
+   "total_rmse": {
+    "1": 14.004481041364263,
+    "2": 16.78715058370776,
+    "3": 21.662225558359243
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.5769491953085453,
+     "model_gap_ev": 0.557895500514749,
+     "sum_force_rmse_mev_per_ang": 11.035052967222901,
+     "half_difference_force_rmse_mev_per_ang": 5.108546168499701,
+     "teacher_half_difference_scale_mev_per_ang": 430.0525825061579
+    },
+    "23": {
+     "teacher_gap_ev": 0.6215642020256702,
+     "model_gap_ev": 0.6135096992368503,
+     "sum_force_rmse_mev_per_ang": 20.521104175636278,
+     "half_difference_force_rmse_mev_per_ang": 8.744244759160551,
+     "teacher_half_difference_scale_mev_per_ang": 603.6330607103575
+    }
+   }
+  },
+  {
+   "config_id": "qm9_133128",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    5.340911091702964,
+    5.441677028769225,
+    5.703822321308284,
+    6.584583861160209
+   ],
+   "model_roots_ev": [
+    5.302612650723469,
+    5.414478356767055,
+    5.690074500313384,
+    6.539623076190577
+   ],
+   "excitation_rmse": {
+    "1": 9.297002581831569,
+    "2": 8.815484099914853,
+    "3": 4.878789296693596
+   },
+   "total_rmse": {
+    "1": 11.170972275208426,
+    "2": 13.624785083665364,
+    "3": 11.45860254635257
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.10076593706626102,
+     "model_gap_ev": 0.11186570604358614,
+     "sum_force_rmse_mev_per_ang": 13.854542872104068,
+     "half_difference_force_rmse_mev_per_ang": 5.83835755264052,
+     "teacher_half_difference_scale_mev_per_ang": 771.3510206135778
+    },
+    "23": {
+     "teacher_gap_ev": 0.26214529253905905,
+     "model_gap_ev": 0.2755961435463288,
+     "sum_force_rmse_mev_per_ang": 9.671244562120668,
+     "half_difference_force_rmse_mev_per_ang": 5.232057875597765,
+     "teacher_half_difference_scale_mev_per_ang": 754.8542510867727
+    }
+   }
+  },
+  {
+   "config_id": "qm9_133531",
+   "atoms": 12,
+   "teacher_roots_ev": [
+    4.274180618160127,
+    6.213638601347147,
+    6.594872960833587,
+    6.763980041754281
+   ],
+   "model_roots_ev": [
+    4.2330188088370875,
+    6.203991314154305,
+    6.545794424533667,
+    6.721959422394335
+   ],
+   "excitation_rmse": {
+    "1": 20.807319820357428,
+    "2": 15.707299537005442,
+    "3": 122.3015762904209
+   },
+   "total_rmse": {
+    "1": 20.43239050193725,
+    "2": 22.216612034601063,
+    "3": 129.23779866770698
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 1.9394579831870198,
+     "model_gap_ev": 1.9709725053172171,
+     "sum_force_rmse_mev_per_ang": 31.05528829366265,
+     "half_difference_force_rmse_mev_per_ang": 9.93600400942452,
+     "teacher_half_difference_scale_mev_per_ang": 1064.5421145746163
+    },
+    "23": {
+     "teacher_gap_ev": 0.3812343594864407,
+     "model_gap_ev": 0.3418031103793622,
+     "sum_force_rmse_mev_per_ang": 136.64840899117786,
+     "half_difference_force_rmse_mev_per_ang": 54.16641478793252,
+     "teacher_half_difference_scale_mev_per_ang": 120.79315266016154
+    }
+   }
+  },
+  {
+   "config_id": "qm9_133555",
+   "atoms": 15,
+   "teacher_roots_ev": [
+    6.935423435748192,
+    7.367636539646857,
+    7.85865711764232,
+    8.206428478434598
+   ],
+   "model_roots_ev": [
+    6.936335446356698,
+    7.363212461022402,
+    7.84672395862658,
+    8.203228942252805
+   ],
+   "excitation_rmse": {
+    "1": 18.19415610477446,
+    "2": 26.932575252480607,
+    "3": 18.89837462100095
+   },
+   "total_rmse": {
+    "1": 19.014808216923527,
+    "2": 30.826166870708047,
+    "3": 20.787211429779862
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.43221310389866474,
+     "model_gap_ev": 0.4268770146657044,
+     "sum_force_rmse_mev_per_ang": 36.607034392697116,
+     "half_difference_force_rmse_mev_per_ang": 13.898802872574636,
+     "teacher_half_difference_scale_mev_per_ang": 279.528415374053
+    },
+    "23": {
+     "teacher_gap_ev": 0.49102057799546284,
+     "model_gap_ev": 0.48351149760417744,
+     "sum_force_rmse_mev_per_ang": 37.2950499868659,
+     "half_difference_force_rmse_mev_per_ang": 13.91135860160342,
+     "teacher_half_difference_scale_mev_per_ang": 498.4653121156851
+    }
+   }
+  },
+  {
+   "config_id": "qm9_133591",
+   "atoms": 14,
+   "teacher_roots_ev": [
+    8.003098105392272,
+    8.023409031485535,
+    8.409703064090293,
+    8.683707722549244
+   ],
+   "model_roots_ev": [
+    7.990267146155382,
+    7.996494391201555,
+    8.405703255828582,
+    8.667205827899965
+   ],
+   "excitation_rmse": {
+    "1": 160.06576591475732,
+    "2": 169.82938814306425,
+    "3": 71.16844422839768
+   },
+   "total_rmse": {
+    "1": 161.75820745730542,
+    "2": 169.2322060135851,
+    "3": 75.56751409427362
+   },
+   "pairs": {
+    "12": {
+     "teacher_gap_ev": 0.020310926093262793,
+     "model_gap_ev": 0.006227245046172669,
+     "sum_force_rmse_mev_per_ang": 45.094758006451734,
+     "half_difference_force_rmse_mev_per_ang": 163.47217178329655,
+     "teacher_half_difference_scale_mev_per_ang": 438.39359176399535
+    },
+    "23": {
+     "teacher_gap_ev": 0.3862940326047575,
+     "model_gap_ev": 0.4092088646270273,
+     "sum_force_rmse_mev_per_ang": 159.59445992397906,
+     "half_difference_force_rmse_mev_per_ang": 102.88773666410599,
+     "teacher_half_difference_scale_mev_per_ang": 488.22758410417094
+    }
+   }
+  }
+ ],
+ "clusters": {
+  "gap_ev": 0.2,
+  "pooled": {
+   "S1": {
+    "isolated": {
+     "molecules": 83,
+     "rmse": 24.047962820721047
+    },
+    "clustered": {
+     "molecules": 17,
+     "state_rmse": 291.69094416931046,
+     "cluster_average_rmse": 26.294859445762526
+    },
+    "incomplete": []
+   },
+   "S2": {
+    "isolated": {
+     "molecules": 48,
+     "rmse": 27.586264497482734
+    },
+    "clustered": {
+     "molecules": 46,
+     "state_rmse": 207.32150259853898,
+     "cluster_average_rmse": 30.79117241706624
+    },
+    "incomplete": [
+     "qm9_015283",
+     "qm9_017706",
+     "qm9_056909",
+     "qm9_078822",
+     "qm9_091755",
+     "qm9_123161"
+    ]
+   }
+  },
+  "rows": [
+   {
+    "config_id": "qm9_000121",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.234,
+     0.009,
+     0.738,
+     0.036
+    ],
+    "state_rmse": 26.832313197483128,
+    "sq_state": 28078.94822958526,
+    "count": 39
+   },
+   {
+    "config_id": "qm9_000121",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.234,
+     0.009,
+     0.738,
+     0.036
+    ],
+    "state_rmse": 44.626885190578705,
+    "sq_state": 77670.79639071063,
+    "count": 39,
+    "average_rmse": 42.64382286994769,
+    "sq_average": 70921.32952957548
+   },
+   {
+    "config_id": "qm9_000308",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.17,
+     0.141,
+     0.27,
+     0.169
+    ],
+    "state_rmse": 17.959257283196226,
+    "sq_state": 11611.257197905325,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_000308",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.17,
+     0.141,
+     0.27,
+     0.169
+    ],
+    "state_rmse": 272.5553890316904,
+    "sq_state": 2674311.84324778,
+    "count": 36,
+    "average_rmse": 19.608239355270662,
+    "sq_average": 13841.389822089066
+   },
+   {
+    "config_id": "qm9_000350",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.346,
+     0.55,
+     0.28,
+     0.356
+    ],
+    "state_rmse": 24.037824753133958,
+    "sq_state": 15601.05950928425,
+    "count": 27
+   },
+   {
+    "config_id": "qm9_000350",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.346,
+     0.55,
+     0.28,
+     0.356
+    ],
+    "state_rmse": 27.75147924517849,
+    "sq_state": 20793.90420798046,
+    "count": 27
+   },
+   {
+    "config_id": "qm9_000425",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.836,
+     0.521,
+     0.175,
+     0.311
+    ],
+    "state_rmse": 10.668329182673071,
+    "sq_state": 4438.716654445082,
+    "count": 39
+   },
+   {
+    "config_id": "qm9_000425",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.836,
+     0.521,
+     0.175,
+     0.311
+    ],
+    "state_rmse": 24.30451283623867,
+    "sq_state": 23037.664424068724,
+    "count": 39
+   },
+   {
+    "config_id": "qm9_000568",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.266,
+     0.258,
+     0.073,
+     0.052
+    ],
+    "state_rmse": 23.827299594114248,
+    "sq_state": 27251.5298854885,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_000568",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.266,
+     0.258,
+     0.073,
+     0.052
+    ],
+    "state_rmse": 28.579418668825383,
+    "sq_state": 39205.59222950424,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_000587",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.409,
+     0.167,
+     0.52,
+     0.235
+    ],
+    "state_rmse": 25.473262677278996,
+    "sq_state": 23359.93601132358,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_000587",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.409,
+     0.167,
+     0.52,
+     0.235
+    ],
+    "state_rmse": 51.937175070928404,
+    "sq_state": 97108.92555653764,
+    "count": 36,
+    "average_rmse": 51.96165133684675,
+    "sq_average": 97200.475547473
+   },
+   {
+    "config_id": "qm9_001107",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.052,
+     0.959,
+     0.151,
+     0.206
+    ],
+    "state_rmse": 37.27191897328423,
+    "sq_state": 79184.1688052107,
+    "count": 57,
+    "average_rmse": 19.511421314633672,
+    "sq_average": 21699.647017877047
+   },
+   {
+    "config_id": "qm9_001107",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.052,
+     0.959,
+     0.151,
+     0.206
+    ],
+    "state_rmse": 35.135649875393504,
+    "sq_state": 70367.29185347565,
+    "count": 57,
+    "average_rmse": 19.511421314633672,
+    "sq_average": 21699.647017877047
+   },
+   {
+    "config_id": "qm9_001395",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.277,
+     0.056,
+     0.755,
+     0.148
+    ],
+    "state_rmse": 22.254250658177206,
+    "sq_state": 20800.570238993187,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_001395",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.277,
+     0.056,
+     0.755,
+     0.148
+    ],
+    "state_rmse": 38.07622456153468,
+    "sq_state": 60891.5528281375,
+    "count": 42,
+    "average_rmse": 39.741787661379895,
+    "sq_average": 66335.20683393271
+   },
+   {
+    "config_id": "qm9_001761",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.472,
+     0.248,
+     0.082,
+     0.535
+    ],
+    "state_rmse": 19.558848232482568,
+    "sq_state": 18362.330120701747,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_001761",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.472,
+     0.248,
+     0.082,
+     0.535
+    ],
+    "state_rmse": 65.77335653828163,
+    "sq_state": 207654.45265497192,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_002222",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.446,
+     0.236,
+     0.219,
+     0.212
+    ],
+    "state_rmse": 19.88561980749762,
+    "sq_state": 20167.33163154543,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_002222",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.446,
+     0.236,
+     0.219,
+     0.212
+    ],
+    "state_rmse": 38.64396614630059,
+    "sq_state": 76161.16209533773,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_003431",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.354,
+     0.524,
+     0.515,
+     0.154
+    ],
+    "state_rmse": 17.49339821675988,
+    "sq_state": 11016.683322124956,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_003431",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.354,
+     0.524,
+     0.515,
+     0.154
+    ],
+    "state_rmse": 23.531705889379186,
+    "sq_state": 19934.682554312745,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_005392",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.281,
+     0.566,
+     0.588,
+     0.172
+    ],
+    "state_rmse": 15.667453128360343,
+    "sq_state": 11046.108938821575,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_005392",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.281,
+     0.566,
+     0.588,
+     0.172
+    ],
+    "state_rmse": 15.777403028943839,
+    "sq_state": 11201.690085197679,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_005520",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.574,
+     0.051,
+     0.166,
+     0.114,
+     0.205
+    ],
+    "state_rmse": 28.764443433839922,
+    "sq_state": 47161.41274533887,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_005520",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.574,
+     0.051,
+     0.166,
+     0.114,
+     0.205
+    ],
+    "state_rmse": 116.62808254255998,
+    "sq_state": 775320.2493405886,
+    "count": 57,
+    "average_rmse": 22.38108163715632,
+    "sq_average": 28552.030469196183
+   },
+   {
+    "config_id": "qm9_005539",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.261,
+     0.184,
+     0.166,
+     0.334,
+     0.071
+    ],
+    "state_rmse": 33.80632808486927,
+    "sq_state": 51429.05183618195,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_005539",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.261,
+     0.184,
+     0.166,
+     0.334,
+     0.071
+    ],
+    "state_rmse": 19.575562024192173,
+    "sq_state": 17244.118285334764,
+    "count": 45,
+    "average_rmse": 18.688529975651978,
+    "sq_average": 15716.751869287915
+   },
+   {
+    "config_id": "qm9_005833",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.718,
+     0.797,
+     1.118,
+     0.093
+    ],
+    "state_rmse": 17.298940943080126,
+    "sq_state": 14364.161172104346,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_005833",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.718,
+     0.797,
+     1.118,
+     0.093
+    ],
+    "state_rmse": 17.74028370672809,
+    "sq_state": 15106.4479677697,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_006845",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.281,
+     0.47,
+     0.089,
+     0.366
+    ],
+    "state_rmse": 22.68513273899167,
+    "sq_state": 30876.9148431403,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_006845",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.281,
+     0.47,
+     0.089,
+     0.366
+    ],
+    "state_rmse": 30.89537047043161,
+    "sq_state": 57271.434990313064,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_010111",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.584,
+     0.615,
+     0.202,
+     0.057
+    ],
+    "state_rmse": 14.567585438525063,
+    "sq_state": 10186.298184418918,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_010111",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.584,
+     0.615,
+     0.202,
+     0.057
+    ],
+    "state_rmse": 19.39370567075619,
+    "sq_state": 18053.559342908204,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_011633",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.061,
+     0.951,
+     1.195,
+     0.303
+    ],
+    "state_rmse": 21.947744491607754,
+    "sq_state": 20231.546507293737,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_011633",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.061,
+     0.951,
+     1.195,
+     0.303
+    ],
+    "state_rmse": 18.375019678999525,
+    "sq_state": 14180.936624552032,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_011712",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.558,
+     0.035,
+     0.093,
+     0.385,
+     0.096
+    ],
+    "state_rmse": 20.488679399657048,
+    "sq_state": 20149.727210012697,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_011712",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.558,
+     0.035,
+     0.093,
+     0.385,
+     0.096
+    ],
+    "state_rmse": 371.3116863410419,
+    "sq_state": 6617873.683844558,
+    "count": 48,
+    "average_rmse": 33.189524765481444,
+    "sq_average": 52874.1385996083
+   },
+   {
+    "config_id": "qm9_012414",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.471,
+     0.141,
+     0.456,
+     0.072
+    ],
+    "state_rmse": 15.194775352313892,
+    "sq_state": 13852.871880437144,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_012414",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.471,
+     0.141,
+     0.456,
+     0.072
+    ],
+    "state_rmse": 23.327355842206618,
+    "sq_state": 32649.93183533587,
+    "count": 60,
+    "average_rmse": 16.85618923529625,
+    "sq_average": 17047.866932167028
+   },
+   {
+    "config_id": "qm9_013081",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.472,
+     0.098,
+     0.213,
+     0.08
+    ],
+    "state_rmse": 26.862898891479155,
+    "sq_state": 38967.22819010693,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_013081",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.472,
+     0.098,
+     0.213,
+     0.08
+    ],
+    "state_rmse": 28.13002290029588,
+    "sq_state": 42730.10217204321,
+    "count": 54,
+    "average_rmse": 17.379581089674875,
+    "sq_average": 16310.691298039568
+   },
+   {
+    "config_id": "qm9_013231",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.239,
+     0.014,
+     0.324,
+     0.413
+    ],
+    "state_rmse": 31.09548119588753,
+    "sq_state": 52214.163343404936,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_013231",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.239,
+     0.014,
+     0.324,
+     0.413
+    ],
+    "state_rmse": 33.65097283116297,
+    "sq_state": 61148.95051411808,
+    "count": 54,
+    "average_rmse": 36.558898183702844,
+    "sq_average": 72173.86396594293
+   },
+   {
+    "config_id": "qm9_013847",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.854,
+     0.474,
+     0.497,
+     0.139
+    ],
+    "state_rmse": 15.976697260680387,
+    "sq_state": 11486.468491174448,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_013847",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.854,
+     0.474,
+     0.497,
+     0.139
+    ],
+    "state_rmse": 13.06781435752199,
+    "sq_state": 7684.549743719602,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_015215",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.945,
+     0.208,
+     0.149,
+     0.255
+    ],
+    "state_rmse": 21.83753929157183,
+    "sq_state": 22890.149870925292,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_015215",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.945,
+     0.208,
+     0.149,
+     0.255
+    ],
+    "state_rmse": 25.797157256826846,
+    "sq_state": 31943.679481605788,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_015283",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.371,
+     0.056,
+     0.078,
+     0.17,
+     0.043
+    ],
+    "state_rmse": 29.214818847279854,
+    "sq_state": 35847.23689173388,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_015283",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "complete": false,
+    "gaps_ev": [
+     0.371,
+     0.056,
+     0.078,
+     0.17,
+     0.043
+    ],
+    "state_rmse": 175.44218333516824,
+    "sq_state": 1292758.307123253,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_017263",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.133,
+     0.278,
+     0.168,
+     0.29
+    ],
+    "state_rmse": 29.238789353903403,
+    "sq_state": 48729.6877642703,
+    "count": 57,
+    "average_rmse": 18.960872582660144,
+    "sq_average": 20492.33727846477
+   },
+   {
+    "config_id": "qm9_017263",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.133,
+     0.278,
+     0.168,
+     0.29
+    ],
+    "state_rmse": 27.320499242791968,
+    "sq_state": 42545.3516958976,
+    "count": 57,
+    "average_rmse": 18.960872582660144,
+    "sq_average": 20492.33727846477
+   },
+   {
+    "config_id": "qm9_017706",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.121,
+     0.045,
+     0.19,
+     0.089,
+     0.132
+    ],
+    "state_rmse": 24.830394718442882,
+    "sq_state": 33293.61910117852,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_017706",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "complete": false,
+    "gaps_ev": [
+     1.121,
+     0.045,
+     0.19,
+     0.089,
+     0.132
+    ],
+    "state_rmse": 47.609523298776594,
+    "sq_state": 122400.00227178459,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_018180",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.938,
+     0.642,
+     0.391,
+     0.623
+    ],
+    "state_rmse": 20.237593922387155,
+    "sq_state": 15972.84810293022,
+    "count": 39
+   },
+   {
+    "config_id": "qm9_018180",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.938,
+     0.642,
+     0.391,
+     0.623
+    ],
+    "state_rmse": 30.185666237083588,
+    "sq_state": 35535.803400887715,
+    "count": 39
+   },
+   {
+    "config_id": "qm9_018826",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.661,
+     0.802,
+     0.554,
+     0.292
+    ],
+    "state_rmse": 19.28301874608179,
+    "sq_state": 13386.053230622705,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_018826",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.661,
+     0.802,
+     0.554,
+     0.292
+    ],
+    "state_rmse": 28.704329260034967,
+    "sq_state": 29661.786657665987,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_019335",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.131,
+     0.811,
+     0.529,
+     0.152
+    ],
+    "state_rmse": 35.789152961399715,
+    "sq_state": 53796.26572716758,
+    "count": 42,
+    "average_rmse": 28.71883882446854,
+    "sq_average": 34640.41154388367
+   },
+   {
+    "config_id": "qm9_019335",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.131,
+     0.811,
+     0.529,
+     0.152
+    ],
+    "state_rmse": 68.4888256023741,
+    "sq_state": 197010.20776048143,
+    "count": 42,
+    "average_rmse": 28.71883882446854,
+    "sq_average": 34640.41154388367
+   },
+   {
+    "config_id": "qm9_019873",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.209,
+     0.226,
+     0.308,
+     0.098
+    ],
+    "state_rmse": 22.659651988127823,
+    "sq_state": 27726.830724045518,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_019873",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.209,
+     0.226,
+     0.308,
+     0.098
+    ],
+    "state_rmse": 21.278113607431056,
+    "sq_state": 24448.9384093001,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_021562",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.108,
+     0.31,
+     0.113,
+     0.204
+    ],
+    "state_rmse": 20.312533892051558,
+    "sq_state": 14853.565192166758,
+    "count": 36,
+    "average_rmse": 16.227414911390618,
+    "sq_average": 9479.843809431213
+   },
+   {
+    "config_id": "qm9_021562",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.108,
+     0.31,
+     0.113,
+     0.204
+    ],
+    "state_rmse": 20.755962964886322,
+    "sq_state": 15509.159949590372,
+    "count": 36,
+    "average_rmse": 16.227414911390618,
+    "sq_average": 9479.843809431213
+   },
+   {
+    "config_id": "qm9_023657",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.846,
+     0.262,
+     0.722,
+     0.091
+    ],
+    "state_rmse": 12.170400495085586,
+    "sq_state": 6220.983224852737,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_023657",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.846,
+     0.262,
+     0.722,
+     0.091
+    ],
+    "state_rmse": 40.54178811960079,
+    "sq_state": 69032.73652525335,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_023906",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.313,
+     0.276,
+     0.124,
+     0.169
+    ],
+    "state_rmse": 18.376341335135635,
+    "sq_state": 17222.185964136137,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_023906",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.313,
+     0.276,
+     0.124,
+     0.169
+    ],
+    "state_rmse": 17.260953493042557,
+    "sq_state": 15194.96628993788,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_027669",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.041,
+     0.393,
+     0.019,
+     0.749
+    ],
+    "state_rmse": 1255.915923491328,
+    "sq_state": 66247641.88892114,
+    "count": 42,
+    "average_rmse": 57.1395421580019,
+    "sq_average": 137126.94567709524
+   },
+   {
+    "config_id": "qm9_027669",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.041,
+     0.393,
+     0.019,
+     0.749
+    ],
+    "state_rmse": 1153.5962603610965,
+    "sq_state": 55892941.94060248,
+    "count": 42,
+    "average_rmse": 57.1395421580019,
+    "sq_average": 137126.94567709524
+   },
+   {
+    "config_id": "qm9_027710",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.385,
+     0.089,
+     0.474,
+     0.179
+    ],
+    "state_rmse": 42.28888312304178,
+    "sq_state": 85840.7825181258,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_027710",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.385,
+     0.089,
+     0.474,
+     0.179
+    ],
+    "state_rmse": 40.792281227062134,
+    "sq_state": 79872.48996997082,
+    "count": 48,
+    "average_rmse": 38.90778468249587,
+    "sq_average": 72663.15402717411
+   },
+   {
+    "config_id": "qm9_035706",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.242,
+     0.023,
+     0.425,
+     0.38
+    ],
+    "state_rmse": 28.66438607025745,
+    "sq_state": 46833.880640731855,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_035706",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.242,
+     0.023,
+     0.425,
+     0.38
+    ],
+    "state_rmse": 41.4271228623375,
+    "sq_state": 97823.77099311876,
+    "count": 57,
+    "average_rmse": 44.367042112905196,
+    "sq_average": 112200.76227335328
+   },
+   {
+    "config_id": "qm9_036992",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.398,
+     0.174,
+     0.34,
+     0.08
+    ],
+    "state_rmse": 18.205194000786157,
+    "sq_state": 18891.45805055684,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_036992",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.398,
+     0.174,
+     0.34,
+     0.08
+    ],
+    "state_rmse": 17.84590368318119,
+    "sq_state": 18153.147861354657,
+    "count": 57,
+    "average_rmse": 17.48913673402323,
+    "sq_average": 17434.58451097756
+   },
+   {
+    "config_id": "qm9_040247",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.28,
+     0.217,
+     0.14,
+     0.317
+    ],
+    "state_rmse": 38.13107903897251,
+    "sq_state": 91600.68888661124,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_040247",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.28,
+     0.217,
+     0.14,
+     0.317
+    ],
+    "state_rmse": 36.11831237181436,
+    "sq_state": 82185.54678104137,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_041314",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.125,
+     0.648,
+     0.11,
+     0.143
+    ],
+    "state_rmse": 41.173375279667376,
+    "sq_state": 86457.58842793657,
+    "count": 51,
+    "average_rmse": 29.468014545421596,
+    "sq_average": 44286.55794370812
+   },
+   {
+    "config_id": "qm9_041314",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.125,
+     0.648,
+     0.11,
+     0.143
+    ],
+    "state_rmse": 33.69910732204109,
+    "sq_state": 57917.1215494246,
+    "count": 51,
+    "average_rmse": 29.468014545421596,
+    "sq_average": 44286.55794370812
+   },
+   {
+    "config_id": "qm9_041542",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.309,
+     0.16,
+     0.049,
+     0.424,
+     0.037
+    ],
+    "state_rmse": 30.748154257651386,
+    "sq_state": 51054.24547362555,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_041542",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.309,
+     0.16,
+     0.049,
+     0.424,
+     0.037
+    ],
+    "state_rmse": 39.18355073706202,
+    "sq_state": 82908.93501165134,
+    "count": 54,
+    "average_rmse": 26.29665151529302,
+    "sq_average": 37341.749569505184
+   },
+   {
+    "config_id": "qm9_045512",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.707,
+     0.225,
+     0.218,
+     0.4
+    ],
+    "state_rmse": 18.32105436643332,
+    "sq_state": 16111.729588694663,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_045512",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.707,
+     0.225,
+     0.218,
+     0.4
+    ],
+    "state_rmse": 36.26230394652356,
+    "sq_state": 63117.82500048279,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_046652",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.544,
+     1.011,
+     0.139,
+     0.395
+    ],
+    "state_rmse": 20.703637669291798,
+    "sq_state": 18002.905735135366,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_046652",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.544,
+     1.011,
+     0.139,
+     0.395
+    ],
+    "state_rmse": 18.949597362453748,
+    "sq_state": 15081.66408836279,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_048193",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.849,
+     0.198,
+     0.045,
+     0.858,
+     0.274
+    ],
+    "state_rmse": 30.652988921612305,
+    "sq_state": 33825.806273825525,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_048193",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.849,
+     0.198,
+     0.045,
+     0.858,
+     0.274
+    ],
+    "state_rmse": 33.12830420941624,
+    "sq_state": 39509.443432498534,
+    "count": 36,
+    "average_rmse": 34.443439003214095,
+    "sq_average": 42708.61765325267
+   },
+   {
+    "config_id": "qm9_048622",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.562,
+     0.256,
+     0.606,
+     0.843
+    ],
+    "state_rmse": 18.258728204830533,
+    "sq_state": 16002.295471577954,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_048622",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.562,
+     0.256,
+     0.606,
+     0.843
+    ],
+    "state_rmse": 21.244413453134328,
+    "sq_state": 21663.60494245031,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_049025",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.69,
+     0.137,
+     1.108,
+     0.396
+    ],
+    "state_rmse": 17.33689364367743,
+    "sq_state": 15328.961941821328,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_049025",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.69,
+     0.137,
+     1.108,
+     0.396
+    ],
+    "state_rmse": 19.259037591862963,
+    "sq_state": 18916.436977204332,
+    "count": 51,
+    "average_rmse": 16.182141540342442,
+    "sq_average": 13354.946946415504
+   },
+   {
+    "config_id": "qm9_050927",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.726,
+     0.366,
+     0.132,
+     0.959
+    ],
+    "state_rmse": 26.37740088310864,
+    "sq_state": 31309.52748066992,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_050927",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.726,
+     0.366,
+     0.132,
+     0.959
+    ],
+    "state_rmse": 25.123508150193487,
+    "sq_state": 28403.579779777738,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_051079",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.642,
+     1.449,
+     0.472,
+     0.105
+    ],
+    "state_rmse": 14.56765083739804,
+    "sq_state": 9549.740291415474,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_051079",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.642,
+     1.449,
+     0.472,
+     0.105
+    ],
+    "state_rmse": 24.970558357522947,
+    "sq_state": 28058.795310890662,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_053598",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.235,
+     0.011,
+     0.149,
+     0.005,
+     0.537
+    ],
+    "state_rmse": 30.315895793439818,
+    "sq_state": 57900.37287879823,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_053598",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.235,
+     0.011,
+     0.149,
+     0.005,
+     0.537
+    ],
+    "state_rmse": 85.99985196082841,
+    "sq_state": 465946.39584891725,
+    "count": 63,
+    "average_rmse": 23.667760951236236,
+    "sq_average": 35290.26323202635
+   },
+   {
+    "config_id": "qm9_053664",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.24,
+     0.014,
+     0.127,
+     0.027,
+     0.793
+    ],
+    "state_rmse": 25.620192427562916,
+    "sq_state": 45291.20394174929,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_053664",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.24,
+     0.014,
+     0.127,
+     0.027,
+     0.793
+    ],
+    "state_rmse": 73.31964172440725,
+    "sq_state": 370928.1205190854,
+    "count": 69,
+    "average_rmse": 23.140253229765733,
+    "sq_average": 36947.521048100156
+   },
+   {
+    "config_id": "qm9_054452",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.005,
+     0.806,
+     0.662,
+     0.038
+    ],
+    "state_rmse": 20.10226171215258,
+    "sq_state": 21821.450000969282,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_054452",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.005,
+     0.806,
+     0.662,
+     0.038
+    ],
+    "state_rmse": 19.927625139876433,
+    "sq_state": 21443.953160633504,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_056827",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.045,
+     0.332,
+     0.173,
+     0.238
+    ],
+    "state_rmse": 325.6105805534851,
+    "sq_state": 5407134.758587257,
+    "count": 51,
+    "average_rmse": 17.98680596563262,
+    "sq_average": 16499.784631111183
+   },
+   {
+    "config_id": "qm9_056827",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.045,
+     0.332,
+     0.173,
+     0.238
+    ],
+    "state_rmse": 304.1243875766142,
+    "sq_state": 4717073.799061383,
+    "count": 51,
+    "average_rmse": 17.98680596563262,
+    "sq_average": 16499.784631111183
+   },
+   {
+    "config_id": "qm9_056909",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.508,
+     0.177,
+     0.171,
+     0.068,
+     0.071
+    ],
+    "state_rmse": 44.10047707226323,
+    "sq_state": 122525.68091407653,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_056909",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "complete": false,
+    "gaps_ev": [
+     0.508,
+     0.177,
+     0.171,
+     0.068,
+     0.071
+    ],
+    "state_rmse": 63.24829868687821,
+    "sq_state": 252021.87906742725,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_059390",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.586,
+     0.206,
+     0.243,
+     0.149
+    ],
+    "state_rmse": 43.6938653567305,
+    "sq_state": 120276.69379816188,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_059390",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.586,
+     0.206,
+     0.243,
+     0.149
+    ],
+    "state_rmse": 33.95065607984232,
+    "sq_state": 72616.76403985925,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_063531",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.822,
+     0.122,
+     0.206,
+     0.313
+    ],
+    "state_rmse": 34.56221537356513,
+    "sq_state": 78840.08428089431,
+    "count": 66
+   },
+   {
+    "config_id": "qm9_063531",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.822,
+     0.122,
+     0.206,
+     0.313
+    ],
+    "state_rmse": 40.245936800164245,
+    "sq_state": 106902.53830890576,
+    "count": 66,
+    "average_rmse": 28.56683412840597,
+    "sq_average": 53860.22479991075
+   },
+   {
+    "config_id": "qm9_068762",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.611,
+     0.212,
+     0.068,
+     0.202
+    ],
+    "state_rmse": 17.843394344408384,
+    "sq_state": 16237.722808233322,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_068762",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.611,
+     0.212,
+     0.068,
+     0.202
+    ],
+    "state_rmse": 55.76216825158238,
+    "sq_state": 158580.38981400686,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_070304",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.404,
+     0.253,
+     0.094,
+     0.121
+    ],
+    "state_rmse": 32.36088023397802,
+    "sq_state": 59691.914462518565,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_070304",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.404,
+     0.253,
+     0.094,
+     0.121
+    ],
+    "state_rmse": 26.292360437910304,
+    "sq_state": 39403.428391628484,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_070760",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.349,
+     0.213,
+     0.237,
+     0.102
+    ],
+    "state_rmse": 23.408066235855422,
+    "sq_state": 34520.06658883826,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_070760",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.349,
+     0.213,
+     0.237,
+     0.102
+    ],
+    "state_rmse": 25.932701309321395,
+    "sq_state": 42367.81482350421,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_071583",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.204,
+     0.436,
+     0.315,
+     0.114
+    ],
+    "state_rmse": 15.748926597806772,
+    "sq_state": 15625.807405935651,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_071583",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.204,
+     0.436,
+     0.315,
+     0.114
+    ],
+    "state_rmse": 30.431315016336182,
+    "sq_state": 58342.09081827975,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_072987",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.666,
+     0.1,
+     0.214,
+     0.208
+    ],
+    "state_rmse": 24.755457515108162,
+    "sq_state": 29415.96848555161,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_072987",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.666,
+     0.1,
+     0.214,
+     0.208
+    ],
+    "state_rmse": 143.8866607879428,
+    "sq_state": 993761.8153298169,
+    "count": 48,
+    "average_rmse": 112.1679504048015,
+    "sq_average": 603919.1567046725
+   },
+   {
+    "config_id": "qm9_074467",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.067,
+     0.33,
+     0.374,
+     0.365
+    ],
+    "state_rmse": 12.54565621627863,
+    "sq_state": 8499.248454440733,
+    "count": 54,
+    "average_rmse": 14.162000350889693,
+    "sq_average": 10830.361712684387
+   },
+   {
+    "config_id": "qm9_074467",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.067,
+     0.33,
+     0.374,
+     0.365
+    ],
+    "state_rmse": 19.316927970301563,
+    "sq_state": 20149.76013533022,
+    "count": 54,
+    "average_rmse": 14.162000350889693,
+    "sq_average": 10830.361712684387
+   },
+   {
+    "config_id": "qm9_074950",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.337,
+     0.523,
+     0.14,
+     0.043
+    ],
+    "state_rmse": 24.455699156591596,
+    "sq_state": 41267.60426540232,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_074950",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.337,
+     0.523,
+     0.14,
+     0.043
+    ],
+    "state_rmse": 20.90579638014334,
+    "sq_state": 30156.610237872992,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_076464",
+    "state": 1,
+    "cluster": [
+     1,
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.2,
+     0.133,
+     0.267,
+     0.127
+    ],
+    "state_rmse": 28.87964892811618,
+    "sq_state": 52544.14969930824,
+    "count": 63,
+    "average_rmse": 23.621770412953243,
+    "sq_average": 35153.24635886321
+   },
+   {
+    "config_id": "qm9_076464",
+    "state": 2,
+    "cluster": [
+     1,
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.2,
+     0.133,
+     0.267,
+     0.127
+    ],
+    "state_rmse": 60.48280940996107,
+    "sq_state": 230464.72474966556,
+    "count": 63,
+    "average_rmse": 23.621770412953243,
+    "sq_average": 35153.24635886321
+   },
+   {
+    "config_id": "qm9_077003",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.377,
+     0.023,
+     0.236,
+     0.024
+    ],
+    "state_rmse": 31.76094904338236,
+    "sq_state": 60525.47304817987,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_077003",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.377,
+     0.023,
+     0.236,
+     0.024
+    ],
+    "state_rmse": 156.16842142184325,
+    "sq_state": 1463314.5509634255,
+    "count": 60,
+    "average_rmse": 20.34057936577448,
+    "sq_average": 24824.35013612223
+   },
+   {
+    "config_id": "qm9_078822",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.205,
+     0.114,
+     0.063,
+     0.172,
+     0.064
+    ],
+    "state_rmse": 34.15604984770125,
+    "sq_state": 62998.33002472723,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_078822",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "complete": false,
+    "gaps_ev": [
+     0.205,
+     0.114,
+     0.063,
+     0.172,
+     0.064
+    ],
+    "state_rmse": 187.0728415360811,
+    "sq_state": 1889797.394180721,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_080153",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.311,
+     0.271,
+     1.247,
+     0.835
+    ],
+    "state_rmse": 18.738646688776246,
+    "sq_state": 17907.98086606603,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_080153",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.311,
+     0.271,
+     1.247,
+     0.835
+    ],
+    "state_rmse": 17.759682596734276,
+    "sq_state": 16085.722622774065,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_080188",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.443,
+     0.045,
+     0.117,
+     0.129,
+     0.215
+    ],
+    "state_rmse": 31.798045134582896,
+    "sq_state": 51566.89939342952,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_080188",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.443,
+     0.045,
+     0.117,
+     0.129,
+     0.215
+    ],
+    "state_rmse": 17.433954044082085,
+    "sq_state": 15501.08043416947,
+    "count": 51,
+    "average_rmse": 16.246085613079686,
+    "sq_average": 13460.70018512325
+   },
+   {
+    "config_id": "qm9_088191",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.272,
+     0.13,
+     0.271,
+     0.279
+    ],
+    "state_rmse": 20.33756268102345,
+    "sq_state": 23576.137980859785,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_088191",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.272,
+     0.13,
+     0.271,
+     0.279
+    ],
+    "state_rmse": 34.14048709419904,
+    "sq_state": 66437.65296466275,
+    "count": 57,
+    "average_rmse": 29.847083273588364,
+    "sq_average": 50778.357656609536
+   },
+   {
+    "config_id": "qm9_090323",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.563,
+     0.355,
+     0.353,
+     0.23
+    ],
+    "state_rmse": 14.670784991334056,
+    "sq_state": 12268.220138931296,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_090323",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.563,
+     0.355,
+     0.353,
+     0.23
+    ],
+    "state_rmse": 29.655892008674765,
+    "sq_state": 50129.90005732025,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_091755",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.832,
+     0.07,
+     0.055,
+     0.152,
+     0.031
+    ],
+    "state_rmse": 16.18924352118996,
+    "sq_state": 18084.32079939899,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_091755",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "complete": false,
+    "gaps_ev": [
+     0.832,
+     0.07,
+     0.055,
+     0.152,
+     0.031
+    ],
+    "state_rmse": 24.719323648028407,
+    "sq_state": 42162.10235150236,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_092217",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.005,
+     0.44,
+     0.179,
+     0.196
+    ],
+    "state_rmse": 214.3078158891617,
+    "sq_state": 2617886.877217422,
+    "count": 57,
+    "average_rmse": 17.708168571601938,
+    "sq_average": 17874.016347135424
+   },
+   {
+    "config_id": "qm9_092217",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.005,
+     0.44,
+     0.179,
+     0.196
+    ],
+    "state_rmse": 204.59132224575745,
+    "sq_state": 2385883.72088124,
+    "count": 57,
+    "average_rmse": 17.708168571601938,
+    "sq_average": 17874.016347135424
+   },
+   {
+    "config_id": "qm9_095085",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.169,
+     0.528,
+     0.263,
+     0.278
+    ],
+    "state_rmse": 19.86689248350854,
+    "sq_state": 24865.68526793115,
+    "count": 63,
+    "average_rmse": 21.38592366268315,
+    "sq_average": 28813.537047085
+   },
+   {
+    "config_id": "qm9_095085",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.169,
+     0.528,
+     0.263,
+     0.278
+    ],
+    "state_rmse": 23.69005580560184,
+    "sq_state": 35356.78087656936,
+    "count": 63,
+    "average_rmse": 21.38592366268315,
+    "sq_average": 28813.537047085
+   },
+   {
+    "config_id": "qm9_096244",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.895,
+     0.303,
+     0.267,
+     0.078
+    ],
+    "state_rmse": 11.71321808723715,
+    "sq_state": 9466.763979183388,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_096244",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.895,
+     0.303,
+     0.267,
+     0.078
+    ],
+    "state_rmse": 19.389548917461823,
+    "sq_state": 25940.867898362507,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_096369",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.358,
+     0.184,
+     0.252,
+     0.158
+    ],
+    "state_rmse": 25.729655904388615,
+    "sq_state": 43693.00273524385,
+    "count": 66
+   },
+   {
+    "config_id": "qm9_096369",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.358,
+     0.184,
+     0.252,
+     0.158
+    ],
+    "state_rmse": 23.578252635802166,
+    "sq_state": 36691.64382560897,
+    "count": 66,
+    "average_rmse": 16.190789405048996,
+    "sq_average": 17301.34966287069
+   },
+   {
+    "config_id": "qm9_096727",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.6,
+     1.115,
+     0.343,
+     0.347
+    ],
+    "state_rmse": 25.563197836824838,
+    "sq_state": 39208.62501867876,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_096727",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.6,
+     1.115,
+     0.343,
+     0.347
+    ],
+    "state_rmse": 38.06854522809322,
+    "sq_state": 86952.84814700275,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_098744",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.599,
+     1.214,
+     0.351,
+     0.148
+    ],
+    "state_rmse": 17.962565271350837,
+    "sq_state": 16455.341307504495,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_098744",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.599,
+     1.214,
+     0.351,
+     0.148
+    ],
+    "state_rmse": 21.340094448988392,
+    "sq_state": 23225.381185679005,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_099426",
+    "state": 1,
+    "cluster": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.165,
+     0.126,
+     0.003,
+     0.298,
+     0.165
+    ],
+    "state_rmse": 35.224264138386744,
+    "sq_state": 52111.44893181521,
+    "count": 42,
+    "average_rmse": 50.88298190384074,
+    "sq_average": 108741.26959191657
+   },
+   {
+    "config_id": "qm9_099426",
+    "state": 2,
+    "cluster": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.165,
+     0.126,
+     0.003,
+     0.298,
+     0.165
+    ],
+    "state_rmse": 749.0836312896147,
+    "sq_state": 23567304.039973486,
+    "count": 42,
+    "average_rmse": 50.88298190384074,
+    "sq_average": 108741.26959191657
+   },
+   {
+    "config_id": "qm9_100694",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.266,
+     0.035,
+     0.178,
+     0.148,
+     0.427
+    ],
+    "state_rmse": 25.49558926807327,
+    "sq_state": 40951.57954395645,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_100694",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.266,
+     0.035,
+     0.178,
+     0.148,
+     0.427
+    ],
+    "state_rmse": 101.15251291969237,
+    "sq_state": 644605.3448080176,
+    "count": 63,
+    "average_rmse": 21.29792870322172,
+    "sq_average": 28576.911323993492
+   },
+   {
+    "config_id": "qm9_102084",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.681,
+     0.248,
+     0.328,
+     0.021
+    ],
+    "state_rmse": 16.69331321186751,
+    "sq_state": 17556.00247733915,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_102084",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.681,
+     0.248,
+     0.328,
+     0.021
+    ],
+    "state_rmse": 12.219168729471427,
+    "sq_state": 9406.409319675418,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_103933",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.248,
+     0.433,
+     0.121,
+     0.104
+    ],
+    "state_rmse": 20.614902549895866,
+    "sq_state": 29323.220292777518,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_103933",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.248,
+     0.433,
+     0.121,
+     0.104
+    ],
+    "state_rmse": 18.617329833861014,
+    "sq_state": 23915.742939851225,
+    "count": 69
+   },
+   {
+    "config_id": "qm9_105452",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.631,
+     0.159,
+     0.131,
+     0.295,
+     0.158
+    ],
+    "state_rmse": 22.68442214804348,
+    "sq_state": 32418.72951601068,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_105452",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.631,
+     0.159,
+     0.131,
+     0.295,
+     0.158
+    ],
+    "state_rmse": 24.44884561348014,
+    "sq_state": 37658.0012654026,
+    "count": 63,
+    "average_rmse": 17.214411478244994,
+    "sq_average": 18669.165640166982
+   },
+   {
+    "config_id": "qm9_109131",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.406,
+     0.303,
+     0.459,
+     0.092
+    ],
+    "state_rmse": 20.769604999711607,
+    "sq_state": 23294.33055957845,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_109131",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.406,
+     0.303,
+     0.459,
+     0.092
+    ],
+    "state_rmse": 33.55295361971081,
+    "sq_state": 60793.23761674912,
+    "count": 54
+   },
+   {
+    "config_id": "qm9_109428",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.484,
+     0.705,
+     0.062,
+     0.089
+    ],
+    "state_rmse": 13.87949008806977,
+    "sq_state": 10980.49397097514,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_109428",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.484,
+     0.705,
+     0.062,
+     0.089
+    ],
+    "state_rmse": 16.505769085384305,
+    "sq_state": 15529.103546701605,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_109802",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.342,
+     0.175,
+     0.181,
+     0.066,
+     0.289
+    ],
+    "state_rmse": 16.10369656679135,
+    "sq_state": 16337.729716263117,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_109802",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.342,
+     0.175,
+     0.181,
+     0.066,
+     0.289
+    ],
+    "state_rmse": 34.78024184055148,
+    "sq_state": 76208.90901669662,
+    "count": 63,
+    "average_rmse": 16.436664658863176,
+    "sq_average": 17020.32854179907
+   },
+   {
+    "config_id": "qm9_110674",
+    "state": 1,
+    "cluster": [
+     1,
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.19,
+     0.089,
+     0.303,
+     0.244
+    ],
+    "state_rmse": 24.404015413729347,
+    "sq_state": 35733.35809881237,
+    "count": 60,
+    "average_rmse": 25.704058173689496,
+    "sq_average": 39641.916395784836
+   },
+   {
+    "config_id": "qm9_110674",
+    "state": 2,
+    "cluster": [
+     1,
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.19,
+     0.089,
+     0.303,
+     0.244
+    ],
+    "state_rmse": 62.79643377201268,
+    "sq_state": 236603.52566896653,
+    "count": 60,
+    "average_rmse": 25.704058173689496,
+    "sq_average": 39641.916395784836
+   },
+   {
+    "config_id": "qm9_111782",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.066,
+     0.918,
+     0.057,
+     0.159
+    ],
+    "state_rmse": 17.62749533609991,
+    "sq_state": 15847.158183035423,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_111782",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.066,
+     0.918,
+     0.057,
+     0.159
+    ],
+    "state_rmse": 12.207907014512612,
+    "sq_state": 7600.682677424298,
+    "count": 51
+   },
+   {
+    "config_id": "qm9_113563",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.088,
+     0.537,
+     0.203,
+     0.238
+    ],
+    "state_rmse": 56.09523027948863,
+    "sq_state": 217120.5653475112,
+    "count": 69,
+    "average_rmse": 17.83716672722626,
+    "sq_average": 21953.35166298586
+   },
+   {
+    "config_id": "qm9_113563",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.088,
+     0.537,
+     0.203,
+     0.238
+    ],
+    "state_rmse": 58.484038805438914,
+    "sq_state": 236006.4128547299,
+    "count": 69,
+    "average_rmse": 17.83716672722626,
+    "sq_average": 21953.35166298586
+   },
+   {
+    "config_id": "qm9_114804",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.366,
+     0.313,
+     0.337,
+     0.031
+    ],
+    "state_rmse": 21.100950144709103,
+    "sq_state": 26715.005820569946,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_114804",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.366,
+     0.313,
+     0.337,
+     0.031
+    ],
+    "state_rmse": 21.023691238392914,
+    "sq_state": 26519.73559723674,
+    "count": 60
+   },
+   {
+    "config_id": "qm9_115978",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.173,
+     0.384,
+     0.609,
+     0.42
+    ],
+    "state_rmse": 14.697802944705488,
+    "sq_state": 13609.600918287777,
+    "count": 63,
+    "average_rmse": 24.203889437107016,
+    "sq_average": 36907.18062467314
+   },
+   {
+    "config_id": "qm9_115978",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.173,
+     0.384,
+     0.609,
+     0.42
+    ],
+    "state_rmse": 51.72347423496384,
+    "sq_state": 168545.020576903,
+    "count": 63,
+    "average_rmse": 24.203889437107016,
+    "sq_average": 36907.18062467314
+   },
+   {
+    "config_id": "qm9_119224",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.302,
+     0.322,
+     0.332,
+     0.367
+    ],
+    "state_rmse": 18.77175018775205,
+    "sq_state": 22199.85212201626,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_119224",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     2.302,
+     0.322,
+     0.332,
+     0.367
+    ],
+    "state_rmse": 15.617839852150224,
+    "sq_state": 15366.766063786938,
+    "count": 63
+   },
+   {
+    "config_id": "qm9_120482",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.986,
+     0.235,
+     0.176,
+     0.166
+    ],
+    "state_rmse": 17.421986991469346,
+    "sq_state": 22764.422304819538,
+    "count": 75
+   },
+   {
+    "config_id": "qm9_120482",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.986,
+     0.235,
+     0.176,
+     0.166
+    ],
+    "state_rmse": 19.735998241659257,
+    "sq_state": 29213.22199460829,
+    "count": 75
+   },
+   {
+    "config_id": "qm9_123161",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.798,
+     0.113,
+     0.041,
+     0.024,
+     0.042
+    ],
+    "state_rmse": 29.50545361172073,
+    "sq_state": 65292.88446250529,
+    "count": 75
+   },
+   {
+    "config_id": "qm9_123161",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "complete": false,
+    "gaps_ev": [
+     0.798,
+     0.113,
+     0.041,
+     0.024,
+     0.042
+    ],
+    "state_rmse": 35.17824030712527,
+    "sq_state": 92813.14433293899,
+    "count": 75
+   },
+   {
+    "config_id": "qm9_124290",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.834,
+     0.068,
+     1.178,
+     0.117
+    ],
+    "state_rmse": 18.765984487026248,
+    "sq_state": 14790.81129822701,
+    "count": 42
+   },
+   {
+    "config_id": "qm9_124290",
+    "state": 2,
+    "cluster": [
+     2,
+     3
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.834,
+     0.068,
+     1.178,
+     0.117
+    ],
+    "state_rmse": 19.386676562387063,
+    "sq_state": 15785.41558165353,
+    "count": 42,
+    "average_rmse": 18.576029211652234,
+    "sq_average": 14492.892173430599
+   },
+   {
+    "config_id": "qm9_128100",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.422,
+     0.249,
+     0.462,
+     0.356
+    ],
+    "state_rmse": 22.265236053156052,
+    "sq_state": 28257.221980657327,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_128100",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.422,
+     0.249,
+     0.462,
+     0.356
+    ],
+    "state_rmse": 29.039082428983924,
+    "sq_state": 48066.29357408741,
+    "count": 57
+   },
+   {
+    "config_id": "qm9_132007",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.057,
+     0.093,
+     0.036,
+     0.569,
+     0.479
+    ],
+    "state_rmse": 16.05127711027658,
+    "sq_state": 11593.957359189999,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_132007",
+    "state": 2,
+    "cluster": [
+     2,
+     3,
+     4
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.057,
+     0.093,
+     0.036,
+     0.569,
+     0.479
+    ],
+    "state_rmse": 18.91328444085805,
+    "sq_state": 16097.054775336139,
+    "count": 45,
+    "average_rmse": 20.13150942912579,
+    "sq_average": 18237.49523527412
+   },
+   {
+    "config_id": "qm9_132532",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.577,
+     0.622,
+     0.123,
+     0.103
+    ],
+    "state_rmse": 14.004481041364265,
+    "sq_state": 9414.023483420697,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_132532",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.577,
+     0.622,
+     0.123,
+     0.103
+    ],
+    "state_rmse": 16.787150583707763,
+    "sq_state": 13526.804386563834,
+    "count": 48
+   },
+   {
+    "config_id": "qm9_133128",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.101,
+     0.262,
+     0.881,
+     0.665
+    ],
+    "state_rmse": 11.170972275208428,
+    "sq_state": 5615.577970806392,
+    "count": 45,
+    "average_rmse": 11.005738328812775,
+    "sq_average": 5450.682427303436
+   },
+   {
+    "config_id": "qm9_133128",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.101,
+     0.262,
+     0.881,
+     0.665
+    ],
+    "state_rmse": 13.624785083665396,
+    "sq_state": 8353.564585923199,
+    "count": 45,
+    "average_rmse": 11.005738328812775,
+    "sq_average": 5450.682427303436
+   },
+   {
+    "config_id": "qm9_133531",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.939,
+     0.381,
+     0.169,
+     0.644
+    ],
+    "state_rmse": 20.432390501937267,
+    "sq_state": 15029.372938451623,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_133531",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     1.939,
+     0.381,
+     0.169,
+     0.644
+    ],
+    "state_rmse": 22.216612034600942,
+    "sq_state": 17768.802610655115,
+    "count": 36
+   },
+   {
+    "config_id": "qm9_133555",
+    "state": 1,
+    "cluster": [
+     1
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.432,
+     0.491,
+     0.348,
+     0.154
+    ],
+    "state_rmse": 19.01480821692352,
+    "sq_state": 16270.331918687198,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_133555",
+    "state": 2,
+    "cluster": [
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.432,
+     0.491,
+     0.348,
+     0.154
+    ],
+    "state_rmse": 30.82616687070804,
+    "sq_state": 42761.36537733321,
+    "count": 45
+   },
+   {
+    "config_id": "qm9_133591",
+    "state": 1,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.02,
+     0.386,
+     0.274,
+     0.243
+    ],
+    "state_rmse": 161.75820745730545,
+    "sq_state": 1098960.142551628,
+    "count": 42,
+    "average_rmse": 26.066792446807938,
+    "sq_average": 28538.06207552846
+   },
+   {
+    "config_id": "qm9_133591",
+    "state": 2,
+    "cluster": [
+     1,
+     2
+    ],
+    "complete": true,
+    "gaps_ev": [
+     0.02,
+     0.386,
+     0.274,
+     0.243
+    ],
+    "state_rmse": 169.23220601358508,
+    "sq_state": 1202860.6611934293,
+    "count": 42,
+    "average_rmse": 26.066792446807938,
+    "sq_average": 28538.06207552846
+   }
+  ]
+ }
+}

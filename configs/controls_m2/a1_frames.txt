@@ -1,0 +1,14 @@
+# A1 / B1 fixed-density test frames: exact PBEh(40)-rVV10 W64 records (relative to $RECORDS), one per bank class,
+# all held out from the exchange-chart training (crc32(file name) % 7 == 0, the trainer's hash split); compressed_oo
+# has no held-out record (its 0000 frame is in the exchange-chart training geometries; densities differ).
+thermal/w64_thermal_0003.npz
+esmd_t0/w64_esmd_t0_0000.npz
+esmd_s0/w64_esmd_s0_0002.npz
+zenodo_density/w64_zenodo_density_0006.npz
+zenodo_near1g/w64_zenodo_near1g_0000.npz
+hbond_defect/w64_hbond_defect_0000.npz
+ion_pair/w64_ion_pair_0000.npz
+oh_stretch/w64_oh_stretch_0002.npz
+proton_shared/w64_proton_shared_0005.npz
+thermal/w64_thermal_0004.npz
+compressed_oo/w64_compressed_oo_0000.npz

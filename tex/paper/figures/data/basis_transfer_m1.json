@@ -1,0 +1,401 @@
+{
+ "description": "Organic model (one checkpoint, unchanged) run in several AO basis sets against a wB97X-D teacher in the same basis; scripts/controls_m1_basis_transfer.py",
+ "training_basis": "def2-svpd",
+ "runs": {
+  "def2-svp": {
+   "basis": "def2-svp",
+   "k0": "exact",
+   "molecules": 16,
+   "failures": [],
+   "nao_mean": 162.25,
+   "s0_force_rmse_mev_per_ang": 15.463804128228459,
+   "ov_mha": 0.10507096500936017,
+   "oo_mha": 0.12210487763287106,
+   "low_vv_mha": 0.19771546449585412,
+   "homo_error_mean_ev": -0.011646546491112408,
+   "lumo_error_mean_ev": 0.001821530824438694,
+   "homo_error_rms_ev": 0.012385530085411921,
+   "lumo_error_rms_ev": 0.004964522930928924,
+   "gap_error_mean_ev": 0.013468077315551105,
+   "gap_error_rms_ev": 0.014707238079590467,
+   "dipole_error_mean_debye": 0.011959964166367786,
+   "s1_root_rms_ev": 0.024327696971903016,
+   "s1_root_mean_ev": -0.011023840985639244,
+   "s1_nondegenerate": {
+    "states": 16,
+    "root_rms_ev": 0.024327696971903016
+   },
+   "roots_rms_ev": 0.031585868876532704,
+   "roots_max_abs_ev": 0.09398801330387485,
+   "roots_nondegenerate": {
+    "states": 56,
+    "root_rms_ev": 0.026539197224960606,
+    "root_mean_ev": -0.006544164951734425
+   },
+   "config_ids": [
+    "qm9_000121",
+    "qm9_001395",
+    "qm9_005539",
+    "qm9_013081",
+    "qm9_017706",
+    "qm9_023906",
+    "qm9_041542",
+    "qm9_050927",
+    "qm9_059390",
+    "qm9_072987",
+    "qm9_080188",
+    "qm9_096369",
+    "qm9_103933",
+    "qm9_113563",
+    "qm9_124290",
+    "qm9_133591"
+   ]
+  },
+  "def2-svpd": {
+   "basis": "def2-svpd",
+   "k0": "exact",
+   "molecules": 16,
+   "failures": [],
+   "nao_mean": 243.4375,
+   "s0_force_rmse_mev_per_ang": 11.961048231184607,
+   "ov_mha": 0.12531382793262535,
+   "oo_mha": 0.10855773209365684,
+   "low_vv_mha": 0.09010428427736951,
+   "homo_error_mean_ev": -0.008376363240394275,
+   "lumo_error_mean_ev": -0.0038121861196061596,
+   "homo_error_rms_ev": 0.009403183876350831,
+   "lumo_error_rms_ev": 0.006101112414160153,
+   "gap_error_mean_ev": 0.004564177120788114,
+   "gap_error_rms_ev": 0.007500152962135672,
+   "dipole_error_mean_debye": 0.012575065225092497,
+   "s1_root_rms_ev": 0.014873418157210836,
+   "s1_root_mean_ev": -0.003258522462922908,
+   "s1_nondegenerate": {
+    "states": 14,
+    "root_rms_ev": 0.01554223652714041
+   },
+   "roots_rms_ev": 0.025106040488915744,
+   "roots_max_abs_ev": 0.0831239187617765,
+   "roots_nondegenerate": {
+    "states": 54,
+    "root_rms_ev": 0.018936325697602327,
+    "root_mean_ev": -0.005363151755992701
+   },
+   "config_ids": [
+    "qm9_000121",
+    "qm9_001395",
+    "qm9_005539",
+    "qm9_013081",
+    "qm9_017706",
+    "qm9_023906",
+    "qm9_041542",
+    "qm9_050927",
+    "qm9_059390",
+    "qm9_072987",
+    "qm9_080188",
+    "qm9_096369",
+    "qm9_103933",
+    "qm9_113563",
+    "qm9_124290",
+    "qm9_133591"
+   ]
+  },
+  "def2-tzvp": {
+   "basis": "def2-tzvp",
+   "k0": "exact",
+   "molecules": 16,
+   "failures": [],
+   "nao_mean": 313.625,
+   "s0_force_rmse_mev_per_ang": 55.1660910756375,
+   "ov_mha": 0.6069047631238663,
+   "oo_mha": 0.6239675367560064,
+   "low_vv_mha": 0.2998281423985726,
+   "homo_error_mean_ev": -0.03159641458000013,
+   "lumo_error_mean_ev": 0.019401812699318226,
+   "homo_error_rms_ev": 0.0379030295816521,
+   "lumo_error_rms_ev": 0.022300523725934124,
+   "gap_error_mean_ev": 0.05099822727931835,
+   "gap_error_rms_ev": 0.05636319078723806,
+   "dipole_error_mean_debye": 0.016902988832989393,
+   "s1_root_rms_ev": 0.03009270716175725,
+   "s1_root_mean_ev": -0.012830689164353232,
+   "s1_nondegenerate": {
+    "states": 16,
+    "root_rms_ev": 0.03009270716175725
+   },
+   "roots_rms_ev": 0.030121789896165072,
+   "roots_max_abs_ev": 0.09257227794567857,
+   "roots_nondegenerate": {
+    "states": 58,
+    "root_rms_ev": 0.028763973299384994,
+    "root_mean_ev": -0.0052816821787508746
+   },
+   "config_ids": [
+    "qm9_000121",
+    "qm9_001395",
+    "qm9_005539",
+    "qm9_013081",
+    "qm9_017706",
+    "qm9_023906",
+    "qm9_041542",
+    "qm9_050927",
+    "qm9_059390",
+    "qm9_072987",
+    "qm9_080188",
+    "qm9_096369",
+    "qm9_103933",
+    "qm9_113563",
+    "qm9_124290",
+    "qm9_133591"
+   ]
+  },
+  "def2-tzvpd": {
+   "basis": "def2-tzvpd",
+   "k0": "exact",
+   "molecules": 16,
+   "failures": [],
+   "nao_mean": 394.8125,
+   "s0_force_rmse_mev_per_ang": 79.18478278543,
+   "ov_mha": 0.6370660506368041,
+   "oo_mha": 0.6303594266764846,
+   "low_vv_mha": 1.2558872790383826,
+   "homo_error_mean_ev": -0.038908917367199945,
+   "lumo_error_mean_ev": 0.07967787575313046,
+   "homo_error_rms_ev": 0.04426208099238478,
+   "lumo_error_rms_ev": 0.08503253810993615,
+   "gap_error_mean_ev": 0.11858679312033041,
+   "gap_error_rms_ev": 0.12624794868806077,
+   "dipole_error_mean_debye": 0.03235350581158813,
+   "s1_root_rms_ev": 0.07035099555069556,
+   "s1_root_mean_ev": 0.03944981676046508,
+   "s1_nondegenerate": {
+    "states": 16,
+    "root_rms_ev": 0.07035099555069556
+   },
+   "roots_rms_ev": 0.081170924696238,
+   "roots_max_abs_ev": 0.18380032807873548,
+   "roots_nondegenerate": {
+    "states": 54,
+    "root_rms_ev": 0.0766929935382256,
+    "root_mean_ev": 0.04810390598274027
+   },
+   "config_ids": [
+    "qm9_000121",
+    "qm9_001395",
+    "qm9_005539",
+    "qm9_013081",
+    "qm9_017706",
+    "qm9_023906",
+    "qm9_041542",
+    "qm9_050927",
+    "qm9_059390",
+    "qm9_072987",
+    "qm9_080188",
+    "qm9_096369",
+    "qm9_103933",
+    "qm9_113563",
+    "qm9_124290",
+    "qm9_133591"
+   ]
+  },
+  "def2-svpd (pair_ri K0)": {
+   "basis": "def2-svpd",
+   "k0": "pair_ri",
+   "molecules": 16,
+   "failures": [],
+   "nao_mean": 243.4375,
+   "s0_force_rmse_mev_per_ang": 12.068552055378978,
+   "ov_mha": 0.15874244570922974,
+   "oo_mha": 0.10767668555440818,
+   "low_vv_mha": 0.1243387848852212,
+   "homo_error_mean_ev": -0.008130131169789744,
+   "lumo_error_mean_ev": -0.005749336333597045,
+   "homo_error_rms_ev": 0.009221712509922857,
+   "lumo_error_rms_ev": 0.007957091008507658,
+   "gap_error_mean_ev": 0.002380794836192698,
+   "gap_error_rms_ev": 0.006905282519684456,
+   "dipole_error_mean_debye": 0.012779410891108678,
+   "s1_root_rms_ev": 0.014876114652497763,
+   "s1_root_mean_ev": -0.004011611259599812,
+   "s1_nondegenerate": {
+    "states": 14,
+    "root_rms_ev": 0.015526818203097524
+   },
+   "roots_rms_ev": 0.02549064772425841,
+   "roots_max_abs_ev": 0.0836845549993166,
+   "roots_nondegenerate": {
+    "states": 54,
+    "root_rms_ev": 0.019272960614991688,
+    "root_mean_ev": -0.007127965476504183
+   },
+   "config_ids": [
+    "qm9_000121",
+    "qm9_001395",
+    "qm9_005539",
+    "qm9_013081",
+    "qm9_017706",
+    "qm9_023906",
+    "qm9_041542",
+    "qm9_050927",
+    "qm9_059390",
+    "qm9_072987",
+    "qm9_080188",
+    "qm9_096369",
+    "qm9_103933",
+    "qm9_113563",
+    "qm9_124290",
+    "qm9_133591"
+   ]
+  }
+ },
+ "terms": {
+  "def2-svp": {
+   "molecules": 8,
+   "config_ids": [
+    "qm9_000121",
+    "qm9_005539",
+    "qm9_017706",
+    "qm9_041542",
+    "qm9_072987",
+    "qm9_096369",
+    "qm9_113563",
+    "qm9_133591"
+   ],
+   "xc": {
+    "ov_mha": 0.041944289888840205,
+    "oo_mha": 0.03724839227732389,
+    "low_vv_mha": 0.05012440306585344
+   },
+   "j": {
+    "ov_mha": 0.05399517579115903,
+    "oo_mha": 0.10239892605100036,
+    "low_vv_mha": 0.23614561131142683
+   },
+   "k": {
+    "ov_mha": 0.07601289003265128,
+    "oo_mha": 0.09234140716317171,
+    "low_vv_mha": 0.08124467349860043
+   },
+   "sum": {
+    "ov_mha": 0.0963856093385799,
+    "oo_mha": 0.12991896369525788,
+    "low_vv_mha": 0.20491684282188938
+   },
+   "chart": {
+    "orthonormality_rms": 0.0012251167325565476,
+    "overlap_relative_error": 0.0034084171446152663
+   }
+  },
+  "def2-svpd": {
+   "molecules": 8,
+   "config_ids": [
+    "qm9_000121",
+    "qm9_005539",
+    "qm9_017706",
+    "qm9_041542",
+    "qm9_072987",
+    "qm9_096369",
+    "qm9_113563",
+    "qm9_133591"
+   ],
+   "xc": {
+    "ov_mha": 0.03631685956918193,
+    "oo_mha": 0.035175308697360935,
+    "low_vv_mha": 0.03409378421816367
+   },
+   "j": {
+    "ov_mha": 0.06376182784992011,
+    "oo_mha": 0.08336080295513751,
+    "low_vv_mha": 0.0957057506769342
+   },
+   "k": {
+    "ov_mha": 0.08876708541176367,
+    "oo_mha": 0.08222133082593186,
+    "low_vv_mha": 0.05546480665509374
+   },
+   "sum": {
+    "ov_mha": 0.11149145983963718,
+    "oo_mha": 0.11368311286552568,
+    "low_vv_mha": 0.09454594466329562
+   },
+   "chart": {
+    "orthonormality_rms": 0.0021661365666355683,
+    "overlap_relative_error": 0.002993071397736499
+   }
+  },
+  "def2-tzvp": {
+   "molecules": 8,
+   "config_ids": [
+    "qm9_000121",
+    "qm9_005539",
+    "qm9_017706",
+    "qm9_041542",
+    "qm9_072987",
+    "qm9_096369",
+    "qm9_113563",
+    "qm9_133591"
+   ],
+   "xc": {
+    "ov_mha": 0.31887475939053495,
+    "oo_mha": 0.3599583555999541,
+    "low_vv_mha": 0.08227830365118242
+   },
+   "j": {
+    "ov_mha": 0.1114904739394745,
+    "oo_mha": 0.17317675009765965,
+    "low_vv_mha": 0.22469849469726275
+   },
+   "k": {
+    "ov_mha": 0.4924042758533787,
+    "oo_mha": 0.5377040486560596,
+    "low_vv_mha": 0.20196028569544613
+   },
+   "sum": {
+    "ov_mha": 0.5979821448532753,
+    "oo_mha": 0.6683485484590507,
+    "low_vv_mha": 0.23738334769644143
+   },
+   "chart": {
+    "orthonormality_rms": 0.005259521765570092,
+    "overlap_relative_error": 0.01879858623248372
+   }
+  },
+  "def2-tzvpd": {
+   "molecules": 8,
+   "config_ids": [
+    "qm9_000121",
+    "qm9_005539",
+    "qm9_017706",
+    "qm9_041542",
+    "qm9_072987",
+    "qm9_096369",
+    "qm9_113563",
+    "qm9_133591"
+   ],
+   "xc": {
+    "ov_mha": 0.28258555857439766,
+    "oo_mha": 0.3599955115161608,
+    "low_vv_mha": 0.09601005771777653
+   },
+   "j": {
+    "ov_mha": 0.1987255243278113,
+    "oo_mha": 0.1883912428839726,
+    "low_vv_mha": 1.433438848051762
+   },
+   "k": {
+    "ov_mha": 0.5108481835396492,
+    "oo_mha": 0.531419683992847,
+    "low_vv_mha": 0.14397197654200897
+   },
+   "sum": {
+    "ov_mha": 0.6135799758097532,
+    "oo_mha": 0.6699195953010355,
+    "low_vv_mha": 1.406588451960729
+   },
+   "chart": {
+    "orthonormality_rms": 0.006545720744502181,
+    "overlap_relative_error": 0.014413016681803073
+   }
+  }
+ }
+}

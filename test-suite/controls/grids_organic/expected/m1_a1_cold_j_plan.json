@@ -1,0 +1,20 @@
+{
+ "component": "j",
+ "family": "cold",
+ "grid": "J plan",
+ "molecules": 100,
+ "points_per_atom": 869.18,
+ "force_rmse_mev_per_ang": 88.701,
+ "ov_rms_mha": 0.47,
+ "oo_rms_mha": 0.8199,
+ "energy_rms_mha": 20.613,
+ "trained_same_run": {
+  "molecules": 100,
+  "points_per_atom": 869.18,
+  "force_rmse_mev_per_ang": 6.507,
+  "ov_rms_mha": 0.0634,
+  "oo_rms_mha": 0.0908,
+  "energy_rms_mha": 1.69
+ },
+ "note": "Coulomb (J) grid of the organic model untrained: zero CDF heads on the trained J grid's own shell plan (scripts/controls_a1_grid_errors.py, family cold, grid 'J plan'), 100 QM9 test molecules at the teacher density, force RMSE pooled over atoms, points per atom averaged over molecules (as m1_a1_summary.json).; the untrained grid is fixed by the architecture arguments and the J shell plan. trained_same_run is the trained J grid of m1_joint_6k (the j / trained row of m1_a1_summary.json)."
+}

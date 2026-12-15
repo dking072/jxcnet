@@ -1,0 +1,1216 @@
+{
+ "fig1": {
+  "learned_vs_untrained": {
+   "b97": {
+    "untrained": [
+     1177.8547669202353,
+     443.16108508359724
+    ],
+    "trained": [
+     1177.8547669202353,
+     7.1059210943975915
+    ],
+    "factor": 62.36504447438794
+   },
+   "k": {
+    "untrained": [
+     300.0,
+     124.16968803218509
+    ],
+    "trained": [
+     300.0,
+     7.005370416300052
+    ],
+    "factor": 17.724928255509205
+   },
+   "j": {
+    "untrained": [
+     869.18,
+     88.701
+    ],
+    "trained": [
+     869.1798096811118,
+     6.5071608674730745
+    ],
+    "factor": 13.631290482364431
+   }
+  },
+  "s1_frame_b200": {
+   "model": {
+    "probe:pyrazine:S1": [
+     10,
+     0.262
+    ],
+    "probe:ms:S1": [
+     19,
+     0.3798
+    ],
+    "probe:3hf:S1": [
+     28,
+     0.6903
+    ],
+    "ladder:ibuprofen:S1": [
+     33,
+     0.6699
+    ],
+    "ladder:testosterone:S1": [
+     49,
+     1.3492
+    ],
+    "ladder:atorvastatin:S1": [
+     76,
+     4.4115
+    ],
+    "ladder:paclitaxel:S1": [
+     113,
+     12.505
+    ],
+    "e3:erythromycin:S1": [
+     118,
+     11.6525
+    ],
+    "ladder:valinomycin:S1": [
+     162,
+     28.8817
+    ],
+    "e3:ala16:S1": [
+     172,
+     35.9136
+    ],
+    "e3:cyclosporin_a:S1": [
+     196,
+     35.5165
+    ]
+   },
+   "teacher": {
+    "probe:pyrazine:S1:teacher": [
+     10,
+     21.77192002299853
+    ],
+    "probe:ms:S1:teacher": [
+     19,
+     34.609168775998114
+    ],
+    "probe:3hf:S1:teacher": [
+     28,
+     48.06421581700124
+    ],
+    "ladder:ibuprofen:S1:teacher": [
+     33,
+     39.146532888000365
+    ],
+    "ladder:testosterone:S1:teacher": [
+     49,
+     100.78819212599774
+    ],
+    "ladder:atorvastatin:S1:teacher": [
+     76,
+     492.0153465159965
+    ],
+    "probe:pyrazine:S1:teacher_df": [
+     10,
+     2.0476750599991647
+    ],
+    "probe:ms:S1:teacher_df": [
+     19,
+     4.1182105569168925
+    ],
+    "probe:3hf:S1:teacher_df": [
+     28,
+     7.605093772057444
+    ],
+    "ladder:ibuprofen:S1:teacher_df": [
+     33,
+     6.383823744021356
+    ],
+    "ladder:testosterone:S1:teacher_df": [
+     49,
+     16.542492066975683
+    ],
+    "ladder:atorvastatin:S1:teacher_df": [
+     76,
+     65.91140653612092
+    ],
+    "ladder:paclitaxel:S1:teacher": [
+     113,
+     2349.7605317709967
+    ],
+    "e3:erythromycin:S1:teacher": [
+     118,
+     1395.5439483059963
+    ],
+    "ladder:paclitaxel:S1:teacher_df": [
+     113,
+     null
+    ],
+    "e3:erythromycin:S1:teacher_df": [
+     118,
+     null
+    ]
+   }
+  },
+  "cold_start_parts": {
+   "b200": {
+    "probe:pyrazine:S1": [
+     10,
+     0.12586363893933594,
+     0.262
+    ],
+    "probe:ms:S1": [
+     19,
+     0.16910535609349608,
+     0.3798
+    ],
+    "probe:3hf:S1": [
+     28,
+     0.3120508608408272,
+     0.6903
+    ],
+    "ladder:ibuprofen:S1": [
+     33,
+     0.2636226210743189,
+     0.6699
+    ],
+    "ladder:testosterone:S1": [
+     49,
+     0.4894587460439652,
+     1.3492
+    ],
+    "ladder:atorvastatin:S1": [
+     76,
+     1.186739429133013,
+     4.4115
+    ],
+    "ladder:paclitaxel:S1": [
+     113,
+     3.3285789128858596,
+     12.505
+    ],
+    "e3:erythromycin:S1": [
+     118,
+     3.139615490101278,
+     11.6525
+    ],
+    "ladder:valinomycin:S1": [
+     162,
+     4.96211888291873,
+     28.8817
+    ],
+    "e3:ala16:S1": [
+     172,
+     4.910514055052772,
+     35.9136
+    ],
+    "e3:cyclosporin_a:S1": [
+     196,
+     6.404994166921824,
+     35.5165
+    ]
+   }
+  },
+  "model_alone_b200": {
+   "ladder:valinomycin:S1": {
+    "atoms": 162,
+    "basis_functions": 2262,
+    "ground_s": 4.96211888291873,
+    "s1_force_s": 28.8817
+   },
+   "e3:ala16:S1": {
+    "atoms": 172,
+    "basis_functions": 2447,
+    "ground_s": 4.910514055052772,
+    "s1_force_s": 35.9136
+   },
+   "e3:cyclosporin_a:S1": {
+    "atoms": 196,
+    "basis_functions": 2624,
+    "ground_s": 6.404994166921824,
+    "s1_force_s": 35.5165
+   },
+   "droplet:3hf_w91:S1": {
+    "atoms": 301,
+    "basis_functions": 3998,
+    "ground_s": 11.03917515091598,
+    "s1_force_s": 65.4109
+   },
+   "droplet:3hf_w168:S1": {
+    "atoms": 532,
+    "basis_functions": 7001,
+    "ground_s": 28.247255130903795,
+    "s1_force_s": 182.1979
+   },
+   "droplet:3hf_w258:S1": {
+    "atoms": 802,
+    "basis_functions": 10511,
+    "ground_s": 56.7809840249829,
+    "s1_force_s": 366.8058
+   }
+  },
+  "cold_start_df_oom": {
+   "S$_0$ SCF": {
+    "basis_functions": [
+     1595
+    ],
+    "extrapolated_s": [
+     16.967258673668397
+    ],
+    "exponent": 2.162452652236306
+   },
+   "S$_1$ force": {
+    "basis_functions": [
+     1595
+    ],
+    "extrapolated_s": [
+     164.31095762218405
+    ],
+    "exponent": 2.5640671899959355
+   }
+  },
+  "m2_step": {
+   "w64_s0": {
+    "model": 1.73,
+    "exact": 64.395,
+    "ratio": 37.22254335260116
+   },
+   "w64_s1": {
+    "model": 1.55,
+    "exact": 68.962,
+    "ratio": 44.49161290322581
+   },
+   "w128_s0": {
+    "model": 3.89,
+    "exact": 420.725,
+    "ratio": 108.15552699228792
+   },
+   "w128_s1": {
+    "model": 3.37,
+    "exact": 437.368,
+    "ratio": 129.78278931750742
+   }
+  }
+ },
+ "fig2": {
+  "qm9_S1_molecules": 100,
+  "qm9_S2_molecules": 94,
+  "qm9_cation_force": {
+   "pooled": 20.885431332966473,
+   "n": 100
+  },
+  "qm9_anion_force": {
+   "pooled": 39.666363660160194,
+   "n": 100
+  },
+  "qm9_triplet_force": {
+   "pooled": 33.40655771840288,
+   "n": 100
+  },
+  "tm_S0_force": {
+   "pooled": 17.49511313054764,
+   "n": 50
+  },
+  "tm_ox_force": {
+   "pooled": 18.330694749726643,
+   "n": 46
+  },
+  "tm_red_force": {
+   "pooled": 20.774475495150288,
+   "n": 37
+  },
+  "tm_triplet_force": {
+   "pooled": 28.687010813228742,
+   "n": 46
+  },
+  "forces": {
+   "qm9:S$_0$": 12.61512762348349,
+   "qm9:S$_1$": 24.444048912201662,
+   "qm9:S$_2$": 29.213105545629897,
+   "qm9:D$_0^+$": 20.885431332966473,
+   "qm9:D$_0^-$": 39.666363660160194,
+   "qm9:T$_1$": 33.40655771840288,
+   "tm:S$_0$": 17.49511313054764,
+   "tm:D$_0^+$": 18.330694749726643,
+   "tm:D$_0^-$": 20.774475495150288,
+   "tm:T$_1$": 28.687010813228742
+  },
+  "quest_ppi_singlets_model_mae": 0.017481415586970417,
+  "quest_ppi_singlets_teacher_mae": 0.3796332437253087,
+  "quest_ppi_triplets_model_mae": 0.04356923321800102,
+  "quest_ppi_triplets_teacher_mae": 0.15095840345238787,
+  "quest_npi_singlets_model_mae": 0.02638103055862451,
+  "quest_npi_singlets_teacher_mae": 0.14720777350771744,
+  "quest_npi_triplets_model_mae": 0.03356341486280389,
+  "quest_npi_triplets_teacher_mae": 0.1703315355386603,
+  "quest_ryd_singlets_model_mae": 0.03371529234012654,
+  "quest_ryd_singlets_teacher_mae": 0.9877322529646,
+  "quest_ryd_triplets_model_mae": 0.04661394659585167,
+  "quest_ryd_triplets_teacher_mae": 0.8897283757798463,
+  "quest_ct_singlets_model_mae": 0.013688826888841177,
+  "quest_ct_singlets_teacher_mae": 0.2119012451858113,
+  "quest_ct_triplets_model_mae": 0.03253294320597311,
+  "quest_ct_triplets_teacher_mae": 0.13951037919619122,
+  "quest_other_singlets_model_mae": 0.03664843835181449,
+  "quest_other_singlets_teacher_mae": 0.7855959155514477,
+  "quest_other_triplets_model_mae": 0.05232632012604475,
+  "quest_other_triplets_teacher_mae": 1.3596177671676415,
+  "quest_singlets": {
+   "model_teacher_mae": 0.024890604481752215,
+   "model_teacher_rmse": 0.03337717307944589,
+   "n": 509,
+   "teacher_tbe_mae": 0.5082538953291451,
+   "teacher_tbe_rmse": 0.7690302719743981,
+   "n_teacher": 509
+  },
+  "quest_triplets": {
+   "model_teacher_mae": 0.04163523057696172,
+   "model_teacher_rmse": 0.049333339489219245,
+   "n": 370,
+   "teacher_tbe_mae": 0.3002677073194993,
+   "teacher_tbe_rmse": 0.617962477667553,
+   "n_teacher": 370
+  },
+  "quest_HOMO_mae": 0.010274077134427507,
+  "tm_HOMO_mae": 0.012116014924600271,
+  "quest_LUMO_mae": 0.011230634420319718,
+  "tm_LUMO_mae": 0.01542433310469249,
+  "quest_gap_mae": 0.019532962425511217,
+  "tm_gap_mae": 0.017948690395388593,
+  "quest_molecules": 109,
+  "gmtkn_G21IP_mad": 1.2229567612719792,
+  "gmtkn_G21IP_n": 10,
+  "gmtkn_G21EA_mad": 1.2000863679917881,
+  "gmtkn_G21EA_n": 9,
+  "tm_dscf_ox_mae": 0.019049316401086026,
+  "tm_dscf_ox_n": 46,
+  "tm_dscf_red_mae": 0.011308860036555738,
+  "tm_dscf_red_n": 37,
+  "tm_dscf_triplet_mae": 0.029608374387855414,
+  "tm_dscf_triplet_n": 46,
+  "uvvis_pna": {
+   "natoms": 16,
+   "n_model": 20,
+   "n_teacher": 19,
+   "window_ev": [
+    3.6,
+    8.1
+   ],
+   "similarity": 0.9981922111526217
+  },
+  "uvvis_porphine": {
+   "natoms": 38,
+   "n_model": 24,
+   "n_teacher": 24,
+   "window_ev": [
+    1.6,
+    6.3
+   ],
+   "similarity": 0.9998135525915409
+  },
+  "uvvis_BAHYEO": {
+   "natoms": 39,
+   "n_model": 18,
+   "n_teacher": 18,
+   "window_ev": [
+    1.0,
+    4.02
+   ],
+   "similarity": 0.9995785490934044
+  },
+  "uvvis_qm9": {
+   "n": 448,
+   "n_bright": 230,
+   "mae": 0.001326683573240929,
+   "bright_median_rel": 0.030270788876569688,
+   "bright_r_log": 0.9959046955319647,
+   "structures": 100,
+   "similarity_median": 0.9990241688228171,
+   "similarity_p10": 0.9933837803151052,
+   "similarity_min": 0.979499705942212
+  },
+  "uvvis_tmqm": {
+   "n": 217,
+   "n_bright": 78,
+   "mae": 0.0010009161745143818,
+   "bright_median_rel": 0.025196302003246428,
+   "bright_r_log": 0.9967117381930612,
+   "structures": 80,
+   "similarity_median": 0.9995759844998195,
+   "similarity_p10": 0.9976049364076289,
+   "similarity_min": 0.978452928525429
+  },
+  "tm_singlets_mae": 0.02248717686393648,
+  "tm_triplets_mae": 0.02788411176841177
+ },
+ "fig3": {
+  "ir_centroid_diff": {
+   "libration": -5.749633905219298,
+   "bend": 3.2921806349661438,
+   "stretch": 14.173835491121281
+  },
+  "m2_step": {
+   "w64_s0": {
+    "model": 1.73,
+    "exact": 64.395,
+    "ratio": 37.22254335260116
+   },
+   "w64_s1": {
+    "model": 1.55,
+    "exact": 68.962,
+    "ratio": 44.49161290322581
+   },
+   "w128_s0": {
+    "model": 3.89,
+    "exact": 420.725,
+    "ratio": 108.15552699228792
+   },
+   "w128_s1": {
+    "model": 3.37,
+    "exact": 437.368,
+    "ratio": 129.78278931750742
+   }
+  },
+  "m2_fock_build": [
+   0.138,
+   0.287,
+   0.619,
+   2.091
+  ],
+  "m2_exchange": [
+   0.053,
+   0.118,
+   0.28,
+   0.669
+  ],
+  "he_spin": [
+   {
+    "trajectory": 44,
+    "mechanism": "HAT",
+    "step": 0,
+    "time_fs": 0.0,
+    "electron_rg_ang": 4.519536362447973,
+    "electron_rg_logged_ang": 4.518577068165549,
+    "roks_converged": true,
+    "view_axis": "x"
+   },
+   {
+    "trajectory": 44,
+    "mechanism": "HAT",
+    "step": 29,
+    "time_fs": 14.5,
+    "electron_rg_ang": 1.3208942843345457,
+    "electron_rg_logged_ang": 1.321784835293972,
+    "roks_converged": true,
+    "view_axis": "x"
+   },
+   {
+    "trajectory": 0,
+    "mechanism": "PCET",
+    "step": 0,
+    "time_fs": 0.0,
+    "electron_rg_ang": 4.3047440753508415,
+    "electron_rg_logged_ang": 4.303889182785938,
+    "roks_converged": true,
+    "view_axis": "x"
+   },
+   {
+    "trajectory": 0,
+    "mechanism": "PCET",
+    "step": 440,
+    "time_fs": 220.0,
+    "electron_rg_ang": 2.696760754906211,
+    "electron_rg_logged_ang": 2.6997200876084837,
+    "roks_converged": true,
+    "view_axis": "x"
+   }
+  ],
+  "mechanism_counts": {
+   "CP2K": {
+    "PCET": 46,
+    "HAT_H3O": 27,
+    "HAT_cavity": 26,
+    "stayed_s1": 2
+   },
+   "model": {
+    "PCET": 43,
+    "HAT_H3O": 26,
+    "HAT_cavity": 27,
+    "stayed_s1": 5
+   }
+  },
+  "mechanism": {
+   "model_hat": 0.564,
+   "reference_hat": 0.553,
+   "mcnemar_exact_p": 1.0,
+   "mechanism_agreement": 0.798,
+   "n_both_crossed": 94,
+   "discordant_model_hat_reference_pcet": 10,
+   "discordant_model_pcet_reference_hat": 9
+  },
+  "incidence_reference_HAT": {
+   "n": 53,
+   "median_fs": 14.0,
+   "within_50fs": 0.9433962264150944
+  },
+  "incidence_reference_PCET": {
+   "n": 46,
+   "median_fs": 368.75,
+   "within_50fs": 0.0
+  },
+  "incidence_model_HAT": {
+   "n": 53,
+   "median_fs": 16.0,
+   "within_50fs": 0.9056603773584906
+  },
+  "incidence_model_PCET": {
+   "n": 43,
+   "median_fs": 266.0,
+   "within_50fs": 0.0
+  },
+  "survival_200": {
+   "model": 0.3465346534653465,
+   "reference": 0.44554455445544555,
+   "value": -0.09900990099009901,
+   "ci95": [
+    -0.19801980198019803,
+    0.0
+   ]
+  },
+  "rmst": {
+   "model": 189.38118811881188,
+   "reference": 218.81683168316832,
+   "value": -29.435643564356436,
+   "ci95": [
+    -88.31893564356436,
+    30.876485148514845
+   ]
+  },
+  "electron_rg_summary_ang": {
+   "start": {
+    "n": 101,
+    "median": 4.48716287043151,
+    "q25": 4.16429852500837,
+    "q75": 4.812199724642313,
+    "min": 3.2222308687679453,
+    "max": 5.5022714890708775
+   },
+   "HAT": {
+    "n": 53,
+    "median": 1.381355566178666,
+    "q25": 1.3015534931962642,
+    "q75": 1.56310414414815,
+    "min": 1.2050768664935905,
+    "max": 2.106393966636577
+   },
+   "PCET": {
+    "n": 43,
+    "median": 2.7037361599012555,
+    "q25": 2.511352435859707,
+    "q75": 2.915923307463952,
+    "min": 2.2424018162430492,
+    "max": 5.317588894346538
+   }
+  }
+ },
+ "fig4": {
+  "pyrazine": {
+   "bright_half_fs": {
+    "teacher": 14.0,
+    "model": 15.5
+   }
+  },
+  "ms_teacher_esipt_fraction": 0.7708333333333334,
+  "ms_m1pt_esipt_fraction": 0.78125,
+  "ms_m1_esipt_fraction": 0.9166666666666666,
+  "ms_teacher_esipt_median_fs": 39.5,
+  "ms_m1pt_esipt_median_fs": 43.5,
+  "ms_m1_esipt_median_fs": 39.0,
+  "ms_pairs": {
+   "m1pt": 192,
+   "m1": 192
+  },
+  "ms_paired_ci": [
+   0.009962239583333334,
+   -0.046875,
+   0.0625
+  ],
+  "ms_paired_keto_ci": {
+   "50": [
+    -0.025971354166666665,
+    -0.07291666666666663,
+    0.015625
+   ],
+   "100": [
+    -0.01569140625,
+    -0.08333333333333337,
+    0.052083333333333315
+   ],
+   "150": [
+    0.036609375,
+    -0.046875,
+    0.11979166666666663
+   ],
+   "200": [
+    0.05709895833333334,
+    -0.02604166666666663,
+    0.140625
+   ]
+  },
+  "ms_m1_paired_ci": [
+   0.1450390625,
+   0.08333333333333337,
+   0.2032552083333338
+  ],
+  "ms_m1_teacher_esipt_fraction": 0.7708333333333334,
+  "ms_m1_teacher_esipt_median_fs": 39.5,
+  "ms_m1_max_keto_difference": 0.11458333333333337,
+  "ms_both": 135,
+  "ms_median_diff": 1.0
+ },
+ "fig6": {
+  "def2-svp": {
+   "molecules": 16,
+   "s0_force_rmse_mev_per_ang": 15.463804128228459,
+   "ov_mha": 0.10507096500936017,
+   "oo_mha": 0.12210487763287106,
+   "low_vv_mha": 0.19771546449585412,
+   "homo_error_rms_ev": 0.012385530085411921,
+   "lumo_error_rms_ev": 0.004964522930928924,
+   "homo_error_mean_ev": -0.011646546491112408,
+   "lumo_error_mean_ev": 0.001821530824438694,
+   "gap_error_rms_ev": 0.014707238079590467,
+   "s1_root_rms_ev": 0.024327696971903016,
+   "roots_rms_ev": 0.026539197224960606,
+   "roots": 56,
+   "terms_ov_mha": {
+    "xc": 0.041944289888840205,
+    "j": 0.05399517579115903,
+    "k": 0.07601289003265128
+   },
+   "terms_molecules": 8,
+   "chart_overlap_relative_error": 0.0034084171446152663
+  },
+  "def2-svpd": {
+   "molecules": 16,
+   "s0_force_rmse_mev_per_ang": 11.961048231184607,
+   "ov_mha": 0.12531382793262535,
+   "oo_mha": 0.10855773209365684,
+   "low_vv_mha": 0.09010428427736951,
+   "homo_error_rms_ev": 0.009403183876350831,
+   "lumo_error_rms_ev": 0.006101112414160153,
+   "homo_error_mean_ev": -0.008376363240394275,
+   "lumo_error_mean_ev": -0.0038121861196061596,
+   "gap_error_rms_ev": 0.007500152962135672,
+   "s1_root_rms_ev": 0.014873418157210836,
+   "roots_rms_ev": 0.018936325697602327,
+   "roots": 54,
+   "terms_ov_mha": {
+    "xc": 0.03631685956918193,
+    "j": 0.06376182784992011,
+    "k": 0.08876708541176367
+   },
+   "terms_molecules": 8,
+   "chart_overlap_relative_error": 0.002993071397736499
+  },
+  "def2-tzvp": {
+   "molecules": 16,
+   "s0_force_rmse_mev_per_ang": 55.1660910756375,
+   "ov_mha": 0.6069047631238663,
+   "oo_mha": 0.6239675367560064,
+   "low_vv_mha": 0.2998281423985726,
+   "homo_error_rms_ev": 0.0379030295816521,
+   "lumo_error_rms_ev": 0.022300523725934124,
+   "homo_error_mean_ev": -0.03159641458000013,
+   "lumo_error_mean_ev": 0.019401812699318226,
+   "gap_error_rms_ev": 0.05636319078723806,
+   "s1_root_rms_ev": 0.03009270716175725,
+   "roots_rms_ev": 0.028763973299384994,
+   "roots": 58,
+   "terms_ov_mha": {
+    "xc": 0.31887475939053495,
+    "j": 0.1114904739394745,
+    "k": 0.4924042758533787
+   },
+   "terms_molecules": 8,
+   "chart_overlap_relative_error": 0.01879858623248372
+  },
+  "def2-tzvpd": {
+   "molecules": 16,
+   "s0_force_rmse_mev_per_ang": 79.18478278543,
+   "ov_mha": 0.6370660506368041,
+   "oo_mha": 0.6303594266764846,
+   "low_vv_mha": 1.2558872790383826,
+   "homo_error_rms_ev": 0.04426208099238478,
+   "lumo_error_rms_ev": 0.08503253810993615,
+   "homo_error_mean_ev": -0.038908917367199945,
+   "lumo_error_mean_ev": 0.07967787575313046,
+   "gap_error_rms_ev": 0.12624794868806077,
+   "s1_root_rms_ev": 0.07035099555069556,
+   "roots_rms_ev": 0.0766929935382256,
+   "roots": 54,
+   "terms_ov_mha": {
+    "xc": 0.28258555857439766,
+    "j": 0.1987255243278113,
+    "k": 0.5108481835396492
+   },
+   "terms_molecules": 8,
+   "chart_overlap_relative_error": 0.014413016681803073
+  }
+ },
+ "fig7": {
+  "ms_m1pt_barrier": 0.06632018215657093,
+  "ms_m1_barrier": 0.023914619920558093,
+  "ms_teacher_barrier": 0.057847274276284874,
+  "ms_barrier_pt": 0.06632018215657093
+ },
+ "fig8": {
+  "tm_b97": {
+   "points_per_atom": 1371.0646790717115,
+   "force": 10.377254787823121
+  },
+  "tm_k": {
+   "points_per_atom": 300.0,
+   "force": 3.637986613562002
+  },
+  "tm_j": {
+   "points_per_atom": 1371.0646790717115,
+   "force": 9.5492001541894
+  },
+  "water_b97": {
+   "points_per_atom": 827.3333333333335,
+   "force": 8.546795297989927
+  },
+  "water_k": {
+   "points_per_atom": 200.0,
+   "force": 12.35291477291655
+  }
+ },
+ "fig_mlip_cost": {
+  "gpu": {
+   "jxcnet": "NVIDIA B200",
+   "equiformer": "NVIDIA B200",
+   "mace": "NVIDIA B200"
+  },
+  "git": {
+   "jxcnet": "",
+   "equiformer": "",
+   "mace": ""
+  },
+  "jxcnet": {
+   "seconds_min": {
+    "probe:pyrazine:S1": 0.1975,
+    "probe:ms:S1": 0.2597,
+    "probe:3hf:S1": 0.4519,
+    "ladder:ibuprofen:S1": 0.4175,
+    "ladder:testosterone:S1": 0.7678,
+    "ladder:atorvastatin:S1": 1.9886,
+    "ladder:paclitaxel:S1": 5.8368,
+    "e3:erythromycin:S1": 5.6645,
+    "ladder:valinomycin:S1": 8.9537,
+    "e3:ala16:S1": 8.938,
+    "e3:cyclosporin_a:S1": 11.474,
+    "droplet:3hf_w91:S1": 20.5,
+    "droplet:3hf_w168:S1": 51.2588,
+    "droplet:3hf_w258:S1": 99.4775
+   },
+   "failed": [],
+   "peak_gib": {
+    "probe:pyrazine:S1": 1.487,
+    "probe:ms:S1": 3.423,
+    "probe:3hf:S1": 7.274,
+    "ladder:ibuprofen:S1": 6.81,
+    "ladder:testosterone:S1": 12.398,
+    "ladder:atorvastatin:S1": 25.267,
+    "ladder:paclitaxel:S1": 30.922,
+    "e3:erythromycin:S1": 28.534,
+    "ladder:valinomycin:S1": 28.534,
+    "e3:ala16:S1": 29.753,
+    "e3:cyclosporin_a:S1": 33.389,
+    "droplet:3hf_w91:S1": 51.921,
+    "droplet:3hf_w168:S1": 72.953,
+    "droplet:3hf_w258:S1": 99.894
+   },
+   "warm_seconds_min": {
+    "probe:pyrazine:S1": 0.1718,
+    "probe:ms:S1": 0.2154,
+    "probe:3hf:S1": 0.3925,
+    "ladder:ibuprofen:S1": 0.3346,
+    "ladder:testosterone:S1": 0.5761,
+    "ladder:atorvastatin:S1": 1.4685,
+    "ladder:paclitaxel:S1": 4.4573,
+    "e3:erythromycin:S1": 4.2697,
+    "ladder:valinomycin:S1": 6.5551,
+    "e3:ala16:S1": 6.6639,
+    "e3:cyclosporin_a:S1": 8.3771,
+    "droplet:3hf_w91:S1": 18.0878,
+    "droplet:3hf_w168:S1": 44.6636,
+    "droplet:3hf_w258:S1": 86.0001
+   }
+  },
+  "equiformer": {
+   "seconds_min": {
+    "probe:pyrazine:S1": 0.013,
+    "probe:ms:S1": 0.0187,
+    "probe:3hf:S1": 0.0295,
+    "ladder:ibuprofen:S1": 0.0384,
+    "ladder:testosterone:S1": 0.0728,
+    "ladder:atorvastatin:S1": 0.1407,
+    "ladder:paclitaxel:S1": 0.2773,
+    "e3:erythromycin:S1": 0.307,
+    "ladder:valinomycin:S1": 0.4828,
+    "e3:ala16:S1": 0.48,
+    "e3:cyclosporin_a:S1": 0.593,
+    "droplet:3hf_w91:S1": 1.2333,
+    "droplet:3hf_w168:S1": 2.7423,
+    "droplet:3hf_w258:S1": 4.6924
+   },
+   "failed": [],
+   "peak_gib": {
+    "probe:pyrazine:S1": 0.211,
+    "probe:ms:S1": 0.407,
+    "probe:3hf:S1": 0.684,
+    "ladder:ibuprofen:S1": 0.885,
+    "ladder:testosterone:S1": 1.695,
+    "ladder:atorvastatin:S1": 3.296,
+    "ladder:paclitaxel:S1": 6.51,
+    "e3:erythromycin:S1": 7.205,
+    "ladder:valinomycin:S1": 11.207,
+    "e3:ala16:S1": 11.169,
+    "e3:cyclosporin_a:S1": 13.784,
+    "droplet:3hf_w91:S1": 28.543,
+    "droplet:3hf_w168:S1": 63.301,
+    "droplet:3hf_w258:S1": 108.124
+   },
+   "info": {
+    "checkpoint": "$MLES_WORK/m1_grid_timing/m1_joint_6k.pt",
+    "backbone_options": {
+     "cutoff_angstrom": 10.0,
+     "average_neighbors": 8.0,
+     "l_max": 6,
+     "m_max": 2,
+     "num_layers": 4,
+     "num_channels": 64,
+     "num_radial_basis": 48,
+     "num_heads": 4,
+     "attn_hidden_channels": 32,
+     "ffn_hidden_channels": 384,
+     "edge_channels": 64
+    },
+    "seed": 0,
+    "trunk_parameters": 12269760,
+    "readout_parameters": 25345,
+    "unused_head_parameters": 0,
+    "readout": "official EquiformerV3 energy_block (ScalarFeedForwardNetwork 64->384->1) on the l=0 features, summed over atoms",
+    "dtype": "float32",
+    "trunk_compile": "all",
+    "family": "m1"
+   }
+  },
+  "mace": {
+   "seconds_min": {
+    "probe:pyrazine:S1": 0.0459,
+    "probe:ms:S1": 0.0435,
+    "probe:3hf:S1": 0.0442,
+    "ladder:ibuprofen:S1": 0.0441,
+    "ladder:testosterone:S1": 0.0465,
+    "ladder:atorvastatin:S1": 0.0535,
+    "ladder:paclitaxel:S1": 0.065,
+    "e3:erythromycin:S1": 0.0666,
+    "ladder:valinomycin:S1": 0.0799,
+    "e3:ala16:S1": 0.0832,
+    "e3:cyclosporin_a:S1": 0.0931,
+    "droplet:3hf_w91:S1": 0.1276,
+    "droplet:3hf_w168:S1": 0.2184,
+    "droplet:3hf_w258:S1": 0.3345
+   },
+   "failed": [],
+   "peak_gib": {
+    "probe:pyrazine:S1": 0.551,
+    "probe:ms:S1": 0.747,
+    "probe:3hf:S1": 0.945,
+    "ladder:ibuprofen:S1": 1.067,
+    "ladder:testosterone:S1": 1.494,
+    "ladder:atorvastatin:S1": 2.097,
+    "ladder:paclitaxel:S1": 3.064,
+    "e3:erythromycin:S1": 3.237,
+    "ladder:valinomycin:S1": 4.247,
+    "e3:ala16:S1": 4.485,
+    "e3:cyclosporin_a:S1": 5.171,
+    "droplet:3hf_w91:S1": 7.777,
+    "droplet:3hf_w168:S1": 14.169,
+    "droplet:3hf_w258:S1": 22.405
+   },
+   "info": {
+    "model": "polar-1-l",
+    "file": "$HOME/.cache/mace/MACEPOLAR1Lmodel",
+    "dtype": "float32",
+    "mace_version": "0.3.16",
+    "parameters": 25718949,
+    "r_max_angstrom": 6.0,
+    "call": "MACECalculator.calculate(atoms, ['energy', 'forces'])"
+   }
+  },
+  "jxcnet_over_equiformer": {
+   "min": 10.546703296703297,
+   "max": 21.19970590742477,
+   "frames": {
+    "probe:pyrazine:S1": 15.192307692307693,
+    "probe:ms:S1": 13.887700534759357,
+    "probe:3hf:S1": 15.318644067796612,
+    "ladder:ibuprofen:S1": 10.872395833333334,
+    "ladder:testosterone:S1": 10.546703296703297,
+    "ladder:atorvastatin:S1": 14.13361762615494,
+    "ladder:paclitaxel:S1": 21.048683736025968,
+    "e3:erythromycin:S1": 18.451140065146582,
+    "ladder:valinomycin:S1": 18.5453603976802,
+    "e3:ala16:S1": 18.620833333333334,
+    "e3:cyclosporin_a:S1": 19.349072512647556,
+    "droplet:3hf_w91:S1": 16.62207086678018,
+    "droplet:3hf_w168:S1": 18.691900959048972,
+    "droplet:3hf_w258:S1": 21.19970590742477
+   }
+  },
+  "jxcnet_over_mace": {
+   "min": 4.302832244008714,
+   "max": 297.3916292974589,
+   "frames": {
+    "probe:pyrazine:S1": 4.302832244008714,
+    "probe:ms:S1": 5.970114942528736,
+    "probe:3hf:S1": 10.223981900452488,
+    "ladder:ibuprofen:S1": 9.467120181405896,
+    "ladder:testosterone:S1": 16.511827956989247,
+    "ladder:atorvastatin:S1": 37.17009345794393,
+    "ladder:paclitaxel:S1": 89.79692307692308,
+    "e3:erythromycin:S1": 85.05255255255256,
+    "ladder:valinomycin:S1": 112.0613266583229,
+    "e3:ala16:S1": 107.42788461538463,
+    "e3:cyclosporin_a:S1": 123.2438238453276,
+    "droplet:3hf_w91:S1": 160.65830721003135,
+    "droplet:3hf_w168:S1": 234.7014652014652,
+    "droplet:3hf_w258:S1": 297.3916292974589
+   }
+  }
+ },
+ "fig_label_controls": {
+  "jxcnet": {
+   "S0": [
+    12.61512762348349,
+    100
+   ],
+   "S1": [
+    24.444048912201662,
+    100
+   ],
+   "S2": [
+    29.213105545629897,
+    94
+   ],
+   "IP": [
+    0.05303242408948734,
+    10
+   ],
+   "EA": [
+    0.052040669978518646,
+    9
+   ],
+   "D0+": [
+    20.885431332966473,
+    100
+   ],
+   "D0+ all": [
+    20.885431332966473,
+    100
+   ],
+   "D0-": [
+    38.4647050030388,
+    99
+   ],
+   "D0- all": [
+    39.6663636601602,
+    100
+   ],
+   "T1": [
+    33.40655771840288,
+    100
+   ],
+   "T1 all": [
+    33.40655771840288,
+    100
+   ],
+   "singlets": [
+    0.024792510997739686,
+    501
+   ],
+   "singlets matched": [
+    0.024888281502774286,
+    503
+   ],
+   "triplets": [
+    0.04153690550695871,
+    368
+   ],
+   "triplets matched": [
+    0.04153690550695871,
+    368
+   ],
+   "HOMO": [
+    0.010274077134427507,
+    109
+   ],
+   "LUMO": [
+    0.011230634420319718,
+    109
+   ],
+   "gap": [
+    0.019532962425511217,
+    109
+   ]
+  },
+  "total_efo": {
+   "S0": [
+    13.438682000804333,
+    100
+   ],
+   "S1": [
+    23.219959508580924,
+    100
+   ],
+   "S2": [
+    30.913505071759054,
+    94
+   ],
+   "IP": [
+    0.0507972433459968,
+    10
+   ],
+   "EA": [
+    0.06503824985084466,
+    9
+   ],
+   "D0+": [
+    25.180063339984514,
+    100
+   ],
+   "D0+ all": [
+    25.180063339984514,
+    100
+   ],
+   "D0-": [
+    42.60968637112201,
+    99
+   ],
+   "D0- all": [
+    42.60968637112201,
+    99
+   ],
+   "T1": [
+    35.3833647075407,
+    100
+   ],
+   "T1 all": [
+    35.3833647075407,
+    100
+   ],
+   "singlets": [
+    0.024112060617550876,
+    501
+   ],
+   "singlets matched": [
+    0.024397205902135656,
+    502
+   ],
+   "triplets": [
+    0.04817152604539907,
+    368
+   ],
+   "triplets matched": [
+    0.04817152604539907,
+    368
+   ],
+   "HOMO": [
+    0.010794163329252265,
+    109
+   ],
+   "LUMO": [
+    0.010064835729719853,
+    109
+   ],
+   "gap": [
+    0.015343751722076438,
+    109
+   ]
+  },
+  "total_ef": {
+   "S0": [
+    31.753835823984065,
+    100
+   ],
+   "S1": [
+    57.63505112267612,
+    100
+   ],
+   "S2": [
+    61.954210023054465,
+    94
+   ],
+   "IP": [
+    0.07281832638001447,
+    10
+   ],
+   "EA": [
+    0.05873373722798133,
+    9
+   ],
+   "D0+": [
+    45.64975052779698,
+    100
+   ],
+   "D0+ all": [
+    45.64975052779698,
+    100
+   ],
+   "D0-": [
+    118.131202767852,
+    99
+   ],
+   "D0- all": [
+    117.68671528428182,
+    100
+   ],
+   "T1": [
+    58.81785568775568,
+    100
+   ],
+   "T1 all": [
+    58.81785568775568,
+    100
+   ],
+   "singlets": [
+    0.03168502316053538,
+    501
+   ],
+   "singlets matched": [
+    0.031743975867132165,
+    505
+   ],
+   "triplets": [
+    0.05207499917235056,
+    368
+   ],
+   "triplets matched": [
+    0.05207499917235056,
+    368
+   ],
+   "HOMO": [
+    0.013994444273024117,
+    109
+   ],
+   "LUMO": [
+    0.042566742203364066,
+    109
+   ],
+   "gap": [
+    0.04334267189255619,
+    109
+   ]
+  }
+ }
+}

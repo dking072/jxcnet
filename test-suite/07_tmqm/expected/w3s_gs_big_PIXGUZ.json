@@ -1,0 +1,170 @@
+{
+ "checkpoint": "$MLES_WORK/m3w3/m3_joint_jlevel_w3.pt",
+ "step": 6000,
+ "j": "learned",
+ "k0": "pair_ri",
+ "one_electron": "local",
+ "lindep": "auto",
+ "lindep_mode": "smooth",
+ "smooth_taus": "1e-3",
+ "smooth_profile": "gauss",
+ "j_grid": "$MLES_WORK/m3w3/m3_joint_jlevel_w3.pt",
+ "rows": [
+  {
+   "code": "PIXGUZ",
+   "metal": "Sc",
+   "natoms": 93,
+   "nao": 1703,
+   "charge": 0,
+   "j": "learned",
+   "context_s": 43.0,
+   "peak_stage_gib": {
+    "context": 35.95,
+    "scf": 39.39,
+    "held_before_force": 32.44,
+    "force": 37.47
+   },
+   "scf_s": 1.6,
+   "scf_builds": 11,
+   "lindep_removed": 0,
+   "lindep": {
+    "lindep_threshold": "smooth",
+    "lindep_removed": 0,
+    "smooth_tau": 0.001,
+    "smooth_softened": 139,
+    "smooth_smin": 2.2489903309710465e-06,
+    "scf_adiis_iterations": 1
+   },
+   "scf_residual": 8.677312151322501e-07,
+   "smooth_penalty_mha": 1.8285836540588654,
+   "energy_error_mha": 34.97069619152171,
+   "fixed_density_energy_error_mha": 33.21492122495329,
+   "fixed_density_errors_mha": {
+    "b97": 20.39659511683567,
+    "k": 21.206467169278653,
+    "j": -8.388403117351118,
+    "one_electron": 0.0004822868504561484
+   },
+   "gap_ev": 3.7510104245859384,
+   "teacher_gap_ev": 3.744467475564725,
+   "homo_error_ev": -0.020170818834557618,
+   "lumo_error_ev": -0.013627869813344354,
+   "density_orth_max": 0.005359938938636922,
+   "density_orth_fro": 0.13949940417417486,
+   "gap_error_ev": 0.006542949021213218,
+   "force_path": "lagrangian",
+   "smooth": {
+    "tau": 0.001,
+    "softened": 139
+   },
+   "force_rmse_mev_per_ang": 17.267620465958885,
+   "force_mae_mev_per_ang": 12.75397292048649,
+   "force_max_mev_per_ang": 71.74310586561465,
+   "force_net_mev_per_ang": 0.6798828071525084,
+   "force_s": 14.0,
+   "seconds": 60.1,
+   "gpu_peak_gib": 39.39
+  }
+ ],
+ "summary": {
+  "complexes": 1,
+  "failures": 0,
+  "energy_error_mha": {
+   "n": 1,
+   "mae": 34.97069619152171,
+   "rmse": 34.97069619152171,
+   "max": 34.97069619152171,
+   "mse": 34.97069619152171
+  },
+  "fixed_density_energy_error_mha": {
+   "n": 1,
+   "mae": 33.21492122495329,
+   "rmse": 33.21492122495329,
+   "max": 33.21492122495329,
+   "mse": 33.21492122495329
+  },
+  "gap_error_ev": {
+   "n": 1,
+   "mae": 0.006542949021213218,
+   "rmse": 0.006542949021213218,
+   "max": 0.006542949021213218,
+   "mse": 0.006542949021213218
+  },
+  "homo_error_ev": {
+   "n": 1,
+   "mae": 0.020170818834557618,
+   "rmse": 0.020170818834557618,
+   "max": 0.020170818834557618,
+   "mse": -0.020170818834557618
+  },
+  "lumo_error_ev": {
+   "n": 1,
+   "mae": 0.013627869813344354,
+   "rmse": 0.013627869813344354,
+   "max": 0.013627869813344354,
+   "mse": -0.013627869813344354
+  },
+  "force_rmse_mev_per_ang": {
+   "n": 1,
+   "mae": 17.267620465958885,
+   "rmse": 17.267620465958885,
+   "max": 17.267620465958885,
+   "mse": 17.267620465958885
+  },
+  "density_orth_max": {
+   "n": 1,
+   "mae": 0.005359938938636922,
+   "rmse": 0.005359938938636922,
+   "max": 0.005359938938636922,
+   "mse": 0.005359938938636922
+  },
+  "force_rmse_pooled_mev_per_ang": 17.267620465958885,
+  "fixed_b97_mha": {
+   "n": 1,
+   "mae": 20.39659511683567,
+   "rmse": 20.39659511683567,
+   "max": 20.39659511683567,
+   "mse": 20.39659511683567
+  },
+  "fixed_k_mha": {
+   "n": 1,
+   "mae": 21.206467169278653,
+   "rmse": 21.206467169278653,
+   "max": 21.206467169278653,
+   "mse": 21.206467169278653
+  },
+  "fixed_j_mha": {
+   "n": 1,
+   "mae": 8.388403117351118,
+   "rmse": 8.388403117351118,
+   "max": 8.388403117351118,
+   "mse": -8.388403117351118
+  },
+  "fixed_one_electron_mha": {
+   "n": 1,
+   "mae": 0.0004822868504561484,
+   "rmse": 0.0004822868504561484,
+   "max": 0.0004822868504561484,
+   "mse": 0.0004822868504561484
+  },
+  "by_metal": {
+   "Sc": {
+    "n": 1,
+    "force_rmse": {
+     "n": 1,
+     "mae": 17.267620465958885,
+     "rmse": 17.267620465958885,
+     "max": 17.267620465958885,
+     "mse": 17.267620465958885
+    },
+    "gap": {
+     "n": 1,
+     "mae": 0.006542949021213218,
+     "rmse": 0.006542949021213218,
+     "max": 0.006542949021213218,
+     "mse": 0.006542949021213218
+    }
+   }
+  }
+ }
+}

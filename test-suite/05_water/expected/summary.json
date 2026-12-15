@@ -1,0 +1,423 @@
+{
+ "skip_ps": 3.0,
+ "runs": {
+  "model": {
+   "production_ps": 21.0,
+   "temperature_k": 299.95694532085224,
+   "temperature_block_sem": 4.256253317887931,
+   "rdf_frames": 4200,
+   "rdf_first_peak": {
+    "OO": {
+     "position_angstrom": 2.71,
+     "height": 3.496795300694726
+    },
+    "OH": {
+     "position_angstrom": 1.75,
+     "height": 1.7718588422084334
+    },
+    "HH": {
+     "position_angstrom": 2.33,
+     "height": 1.738516663646031
+    }
+   },
+   "rdf_first_shell": {
+    "min_position_angstrom": 3.2700000000000005,
+    "min_height": 0.6267503930170203,
+    "coordination": 4.458272920108807
+   },
+   "rdf_first_shell_block_mean": {
+    "oo_peak_height": 3.5251709316622484,
+    "oo_min_height": 0.6149123694129852,
+    "oo_min_position_angstrom": 3.25,
+    "oo_coordination": 4.413337313215266
+   },
+   "rdf_first_shell_block_sem": {
+    "oo_peak_height": 0.12320973886448705,
+    "oo_min_height": 0.040219792642512714,
+    "oo_min_position_angstrom": 0.02708012801545328,
+    "oo_coordination": 0.07995288917408629
+   },
+   "ir_samples": 21001,
+   "ir_maxima_cm1": {
+    "hbond": 188.33350916193615,
+    "libration": 849.0278196813771,
+    "bend": 1718.416018731612,
+    "combination": 2258.9840909747913,
+    "stretch": 3564.0844085185863
+   },
+   "ir_centroids_cm1": {
+    "libration": 739.5497465638332,
+    "bend": 1681.7813774553058,
+    "stretch": 3522.913111522796
+   },
+   "ir_centroids_block_sem_cm1": {
+    "libration": 7.052973470544841,
+    "bend": 1.3514361763672247,
+    "stretch": 4.842608696773585
+   },
+   "blocks": 4,
+   "rdf_windows": {
+    "window_ps": 1.0,
+    "rows": [
+     {
+      "start_ps": 3.0,
+      "frames": 200,
+      "oo_peak_height": 3.723944703030655,
+      "oo_min_height": 0.5369793274381303,
+      "oo_min_position_angstrom": 3.25,
+      "oo_coordination": 4.363949627980312
+     },
+     {
+      "start_ps": 4.0,
+      "frames": 200,
+      "oo_peak_height": 3.9438702336179046,
+      "oo_min_height": 0.4990704300999977,
+      "oo_min_position_angstrom": 3.21,
+      "oo_coordination": 4.267759380276222
+     },
+     {
+      "start_ps": 5.0,
+      "frames": 200,
+      "oo_peak_height": 4.047149632532892,
+      "oo_min_height": 0.41014831620337805,
+      "oo_min_position_angstrom": 3.17,
+      "oo_coordination": 4.169664509343143
+     },
+     {
+      "start_ps": 6.0,
+      "frames": 200,
+      "oo_peak_height": 3.9387215779604396,
+      "oo_min_height": 0.49104913086734703,
+      "oo_min_position_angstrom": 3.17,
+      "oo_coordination": 4.2095056250631835
+     },
+     {
+      "start_ps": 7.0,
+      "frames": 200,
+      "oo_peak_height": 3.7873633798533843,
+      "oo_min_height": 0.48862689100441964,
+      "oo_min_position_angstrom": 3.1900000000000004,
+      "oo_coordination": 4.216807171276247
+     },
+     {
+      "start_ps": 8.0,
+      "frames": 200,
+      "oo_peak_height": 3.835561574238658,
+      "oo_min_height": 0.48622670579595356,
+      "oo_min_position_angstrom": 3.21,
+      "oo_coordination": 4.195220014001973
+     },
+     {
+      "start_ps": 9.0,
+      "frames": 200,
+      "oo_peak_height": 3.734091691322292,
+      "oo_min_height": 0.5121337781008545,
+      "oo_min_position_angstrom": 3.1100000000000003,
+      "oo_coordination": 3.9634747060932436
+     },
+     {
+      "start_ps": 10.0,
+      "frames": 200,
+      "oo_peak_height": 3.7147550568607284,
+      "oo_min_height": 0.645226616503425,
+      "oo_min_position_angstrom": 3.3499999999999996,
+      "oo_coordination": 4.769345285916855
+     },
+     {
+      "start_ps": 11.0,
+      "frames": 200,
+      "oo_peak_height": 3.4699767798189787,
+      "oo_min_height": 0.6270551219774412,
+      "oo_min_position_angstrom": 3.29,
+      "oo_coordination": 4.601885595682603
+     },
+     {
+      "start_ps": 12.0,
+      "frames": 200,
+      "oo_peak_height": 3.3049778839486237,
+      "oo_min_height": 0.645855850717644,
+      "oo_min_position_angstrom": 3.21,
+      "oo_coordination": 4.286489723142905
+     },
+     {
+      "start_ps": 13.0,
+      "frames": 200,
+      "oo_peak_height": 3.251376047688912,
+      "oo_min_height": 0.5852420717169946,
+      "oo_min_position_angstrom": 3.2700000000000005,
+      "oo_coordination": 4.4866479857935655
+     },
+     {
+      "start_ps": 14.0,
+      "frames": 200,
+      "oo_peak_height": 3.4024772315083784,
+      "oo_min_height": 0.6810719746129489,
+      "oo_min_position_angstrom": 3.17,
+      "oo_coordination": 4.2022044139214625
+     },
+     {
+      "start_ps": 15.0,
+      "frames": 200,
+      "oo_peak_height": 3.284842309462432,
+      "oo_min_height": 0.650561630960687,
+      "oo_min_position_angstrom": 3.3100000000000005,
+      "oo_coordination": 4.663472729403538
+     },
+     {
+      "start_ps": 16.0,
+      "frames": 200,
+      "oo_peak_height": 3.2642476868325736,
+      "oo_min_height": 0.6099955128168071,
+      "oo_min_position_angstrom": 3.2700000000000005,
+      "oo_coordination": 4.456806743637824
+     },
+     {
+      "start_ps": 17.0,
+      "frames": 200,
+      "oo_peak_height": 3.155713358699002,
+      "oo_min_height": 0.7738532738802094,
+      "oo_min_position_angstrom": 3.13,
+      "oo_coordination": 3.950617961285447
+     },
+     {
+      "start_ps": 18.0,
+      "frames": 200,
+      "oo_peak_height": 3.337477666468542,
+      "oo_min_height": 0.6200684353815923,
+      "oo_min_position_angstrom": 3.29,
+      "oo_coordination": 4.588552262733474
+     },
+     {
+      "start_ps": 19.0,
+      "frames": 200,
+      "oo_peak_height": 3.561178146638045,
+      "oo_min_height": 0.5291524650305629,
+      "oo_min_position_angstrom": 3.2300000000000004,
+      "oo_coordination": 4.330616426274547
+     },
+     {
+      "start_ps": 20.0,
+      "frames": 200,
+      "oo_peak_height": 3.3764103540420995,
+      "oo_min_height": 0.5726444484577325,
+      "oo_min_position_angstrom": 3.2300000000000004,
+      "oo_coordination": 4.302997591245986
+     },
+     {
+      "start_ps": 21.0,
+      "frames": 200,
+      "oo_peak_height": 3.5036601749046787,
+      "oo_min_height": 0.5657929394242849,
+      "oo_min_position_angstrom": 3.2700000000000005,
+      "oo_coordination": 4.46315571829312
+     },
+     {
+      "start_ps": 22.0,
+      "frames": 200,
+      "oo_peak_height": 3.791100139964639,
+      "oo_min_height": 0.5367368346486268,
+      "oo_min_position_angstrom": 3.4299999999999997,
+      "oo_coordination": 4.9815666732580555
+     },
+     {
+      "start_ps": 23.0,
+      "frames": 200,
+      "oo_peak_height": 3.877320887462112,
+      "oo_min_height": 0.5191185303585445,
+      "oo_min_position_angstrom": 3.13,
+      "oo_coordination": 4.121410566381128
+     }
+    ]
+   },
+   "rdf_common_span": {
+    "end_ps": 14.18,
+    "frames": 2236,
+    "first_shell": {
+     "oo_peak_height": 3.6220193869373247,
+     "oo_min_height": 0.5995160347900963,
+     "oo_min_position_angstrom": 3.21,
+     "oo_coordination": 4.2762119336278275
+    },
+    "first_shell_block_sem": {
+     "oo_peak_height": 0.12213580082158758,
+     "oo_min_height": 0.04200710491516972,
+     "oo_min_position_angstrom": 0.018257418583505554,
+     "oo_coordination": 0.06220569456830124
+    }
+   }
+  },
+  "teacher": {
+   "production_ps": 11.18,
+   "temperature_k": 298.1695661368147,
+   "temperature_block_sem": 3.012919320744455,
+   "rdf_frames": 1119,
+   "rdf_first_peak": {
+    "OO": {
+     "position_angstrom": 2.71,
+     "height": 3.6601926501457647
+    },
+    "OH": {
+     "position_angstrom": 1.77,
+     "height": 1.8253778173603679
+    },
+    "HH": {
+     "position_angstrom": 2.31,
+     "height": 1.7602479434522278
+    }
+   },
+   "rdf_first_shell": {
+    "min_position_angstrom": 3.2700000000000005,
+    "min_height": 0.5119440135541451,
+    "coordination": 4.371997204572194
+   },
+   "rdf_first_shell_block_mean": {
+    "oo_peak_height": 3.6602479819965072,
+    "oo_min_height": 0.49131457511932436,
+    "oo_min_position_angstrom": 3.3,
+    "oo_coordination": 4.4590726452098055
+   },
+   "rdf_first_shell_block_sem": {
+    "oo_peak_height": 0.023977492829287027,
+    "oo_min_height": 0.023306264728737702,
+    "oo_min_position_angstrom": 0.038729833462074086,
+    "oo_coordination": 0.12698299933986215
+   },
+   "ir_samples": 22361,
+   "ir_maxima_cm1": {
+    "hbond": 191.38756606726486,
+    "libration": 794.0547953854606,
+    "bend": 1720.4520566684978,
+    "combination": 2321.083248049808,
+    "stretch": 3493.8410996960265
+   },
+   "ir_centroids_cm1": {
+    "libration": 745.2993804690525,
+    "bend": 1678.4891968203397,
+    "stretch": 3508.7392760316748
+   },
+   "ir_centroids_block_sem_cm1": {
+    "libration": 4.000851787268074,
+    "bend": 1.8960547432714623,
+    "stretch": 5.7766483857489765
+   },
+   "blocks": 4,
+   "rdf_windows": {
+    "window_ps": 1.0,
+    "rows": [
+     {
+      "start_ps": 3.0,
+      "frames": 100,
+      "oo_peak_height": 3.779113252579036,
+      "oo_min_height": 0.49354300727827255,
+      "oo_min_position_angstrom": 3.3899999999999997,
+      "oo_coordination": 4.752678624718167
+     },
+     {
+      "start_ps": 4.0,
+      "frames": 100,
+      "oo_peak_height": 3.670991483772279,
+      "oo_min_height": 0.58567103530355,
+      "oo_min_position_angstrom": 3.3899999999999997,
+      "oo_coordination": 4.826646697408953
+     },
+     {
+      "start_ps": 5.0,
+      "frames": 100,
+      "oo_peak_height": 3.542275092335663,
+      "oo_min_height": 0.5375032924530706,
+      "oo_min_position_angstrom": 3.2700000000000005,
+      "oo_coordination": 4.45585421811026
+     },
+     {
+      "start_ps": 6.0,
+      "frames": 100,
+      "oo_peak_height": 3.74668339125382,
+      "oo_min_height": 0.4541346287301803,
+      "oo_min_position_angstrom": 3.29,
+      "oo_coordination": 4.392997131859929
+     },
+     {
+      "start_ps": 7.0,
+      "frames": 100,
+      "oo_peak_height": 3.3981127339266535,
+      "oo_min_height": 0.48305320023250614,
+      "oo_min_position_angstrom": 3.1900000000000004,
+      "oo_coordination": 4.187283574755116
+     },
+     {
+      "start_ps": 8.0,
+      "frames": 100,
+      "oo_peak_height": 3.9541675449328335,
+      "oo_min_height": 0.4312955023194314,
+      "oo_min_position_angstrom": 3.2300000000000004,
+      "oo_coordination": 4.230140540333534
+     },
+     {
+      "start_ps": 9.0,
+      "frames": 100,
+      "oo_peak_height": 3.501085847075946,
+      "oo_min_height": 0.46971334597646835,
+      "oo_min_position_angstrom": 3.21,
+      "oo_coordination": 4.268870682747166
+     },
+     {
+      "start_ps": 10.0,
+      "frames": 100,
+      "oo_peak_height": 3.779113252579036,
+      "oo_min_height": 0.40732954221396867,
+      "oo_min_position_angstrom": 3.21,
+      "oo_coordination": 4.152997967432706
+     },
+     {
+      "start_ps": 11.0,
+      "frames": 100,
+      "oo_peak_height": 3.675725585357038,
+      "oo_min_height": 0.3500843812687762,
+      "oo_min_position_angstrom": 3.2700000000000005,
+      "oo_coordination": 4.2876006973081
+     },
+     {
+      "start_ps": 12.0,
+      "frames": 100,
+      "oo_peak_height": 4.160113771231418,
+      "oo_min_height": 0.4711631537943369,
+      "oo_min_position_angstrom": 3.2300000000000004,
+      "oo_coordination": 4.2549023571629885
+     },
+     {
+      "start_ps": 13.0,
+      "frames": 100,
+      "oo_peak_height": 3.579467396107206,
+      "oo_min_height": 0.4553022592716398,
+      "oo_min_position_angstrom": 3.17,
+      "oo_coordination": 4.121569346291452
+     },
+     {
+      "start_ps": 14.0,
+      "frames": 19,
+      "oo_peak_height": 4.421023047243959,
+      "oo_min_height": 0.2861314699155892,
+      "oo_min_position_angstrom": 3.2300000000000004,
+      "oo_coordination": 4.322454069747063
+     }
+    ]
+   },
+   "rdf_common_span": {
+    "end_ps": 14.18,
+    "frames": 1119,
+    "first_shell": {
+     "oo_peak_height": 3.6601926501457647,
+     "oo_min_height": 0.5119440135541451,
+     "oo_min_position_angstrom": 3.2700000000000005,
+     "oo_coordination": 4.371997204572194
+    },
+    "first_shell_block_sem": {
+     "oo_peak_height": 0.023977492829287027,
+     "oo_min_height": 0.023306264728737702,
+     "oo_min_position_angstrom": 0.038729833462074086,
+     "oo_coordination": 0.12698299933986215
+    }
+   }
+  }
+ }
+}

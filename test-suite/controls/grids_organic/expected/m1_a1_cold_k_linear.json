@@ -1,0 +1,134 @@
+{
+ "description": "Untrained (cold, zero-head) exchange charts of the organic model on the 100 QM9 test molecules, evaluated with the runtime's linear THC path (set_k_execution('linear', support_radius_ang=30, shell_reach_log=0)); A1 pooling as in m1_a1_summary.json (scripts/controls_m1_figures.py a1). The dense reference path of m1_a1_summary.json holds [pairs, P, P] blocks with their autograd tape (about 38 blocks; 10x110 needs ~60 GB on the 25-atom molecules), so on the 24 GB RTX 3090 only the 21 molecules with <= 14 atoms fitted. Linear = dense to 0.004 meV/A per molecule at 3x26-8x74 and trained (7.01 for m1_joint_6k, largest per-molecule difference 0.004 meV/A), 65.52 vs 65.53 on the 21-molecule 10x110 subset. Charts with >= 16 shells have points beyond the 6 A Becke candidate radius of becke_partition_weights_radius, whose plan drops the owner atom there (model/grids/becke.py, plan builder); those rows use the all-atom partition (--k-becke-cutoff 25), which equals the 6 A one to 0.02 meV/A on charts without far points. The untrained charts are fixed by the architecture arguments.",
+ "command": "python -P -m scripts.controls_a1_grid_errors <checkpoint> --j-grid <checkpoint> --components k --families trained cold --k-execution linear --test 100 --cold-k 3x26 4x38 6x50 8x74 10x110 12x146 14x194; and with --k-becke-cutoff 25 --cold-k 16x194 20x194 16x302 20x350",
+ "trained": {
+  "points_per_atom": 300.0,
+  "force_rmse_mev_per_ang": 7.01,
+  "checkpoint": "m1_joint_6k",
+  "command": "python -P -m scripts.controls_a1_grid_errors m1_joint_6k.pt --j-grid m1_joint_6k.pt --components k --families trained --k-execution linear --test 100 (RTX 3090)",
+  "note": "unchanged by the linear path or the partition"
+ },
+ "rows": [
+  {
+   "grid": "3x26",
+   "points_per_atom": 78.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 492.5764585772574,
+   "ov_rms_mha": 2.501068248519137,
+   "s1_rms_mev": 246.32382874890044,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 0.18,
+   "peak_gpu_gib_max": 2.484
+  },
+  {
+   "grid": "4x38",
+   "points_per_atom": 152.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 380.71800940448793,
+   "ov_rms_mha": 1.7753628058808597,
+   "s1_rms_mev": 218.39116590686385,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 0.18,
+   "peak_gpu_gib_max": 2.532
+  },
+  {
+   "grid": "6x50",
+   "points_per_atom": 300.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 124.16983950480602,
+   "ov_rms_mha": 0.6397796364843008,
+   "s1_rms_mev": 91.00295974354034,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 0.2,
+   "peak_gpu_gib_max": 3.082
+  },
+  {
+   "grid": "8x74",
+   "points_per_atom": 592.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 95.10171555000188,
+   "ov_rms_mha": 0.23632439030656685,
+   "s1_rms_mev": 23.229975762058146,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 0.3,
+   "peak_gpu_gib_max": 4.474
+  },
+  {
+   "grid": "10x110",
+   "points_per_atom": 1100.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 65.86846166913953,
+   "ov_rms_mha": 0.12135377572308523,
+   "s1_rms_mev": 10.013388350641536,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 0.62,
+   "peak_gpu_gib_max": 8.553
+  },
+  {
+   "grid": "12x146",
+   "points_per_atom": 1752.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 36.01082772894013,
+   "ov_rms_mha": 0.08637236005596417,
+   "s1_rms_mev": 8.763013682347943,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 0.83,
+   "peak_gpu_gib_max": 10.236
+  },
+  {
+   "grid": "14x194",
+   "points_per_atom": 2716.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 13.540756875476397,
+   "ov_rms_mha": 0.07983757378117662,
+   "s1_rms_mev": 5.6775806963802475,
+   "becke_partition": "6 A candidate radius (as built)",
+   "model_seconds_median": 1.3,
+   "peak_gpu_gib_max": 10.633
+  },
+  {
+   "grid": "16x194",
+   "points_per_atom": 3104.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 5.725179768584316,
+   "ov_rms_mha": 0.0783360285523651,
+   "s1_rms_mev": 5.223780623358358,
+   "becke_partition": "all atoms (--k-becke-cutoff 25)",
+   "model_seconds_median": 1.5950000000000002,
+   "peak_gpu_gib_max": 7.656
+  },
+  {
+   "grid": "20x194",
+   "points_per_atom": 3880.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 4.168922427963128,
+   "ov_rms_mha": 0.07724293240094937,
+   "s1_rms_mev": 4.6525305254131695,
+   "becke_partition": "all atoms (--k-becke-cutoff 25)",
+   "model_seconds_median": 1.9,
+   "peak_gpu_gib_max": 4.477
+  },
+  {
+   "grid": "16x302",
+   "points_per_atom": 4832.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 5.260976682731544,
+   "ov_rms_mha": 0.07701587044575525,
+   "s1_rms_mev": 3.7488476081624698,
+   "becke_partition": "all atoms (--k-becke-cutoff 25)",
+   "model_seconds_median": 2.675,
+   "peak_gpu_gib_max": 5.052
+  },
+  {
+   "grid": "20x350",
+   "points_per_atom": 7000.0,
+   "molecules": 100,
+   "force_rmse_mev_per_ang": 2.923351509951331,
+   "ov_rms_mha": 0.07603053039445443,
+   "s1_rms_mev": 3.0869621046587277,
+   "becke_partition": "all atoms (--k-becke-cutoff 25)",
+   "model_seconds_median": 5.125,
+   "peak_gpu_gib_max": 6.477
+  }
+ ]
+}

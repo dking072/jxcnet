@@ -1,0 +1,78 @@
+{
+ "bench": "one NVIDIA H200",
+ "engines": {
+  "fast_s1_warm": {
+   "steps": 21,
+   "counted_from_step": 2,
+   "counted": 19,
+   "median_s": 3.37,
+   "mean_s": 3.45,
+   "min_s": 3.05,
+   "max_s": 3.98,
+   "first_step_s": 45.84,
+   "meta": "2026-10-29 20:33:07 8b848bda Mer NVIDIA H200"
+  },
+  "fast_s1_prev": {
+   "steps": 21,
+   "counted_from_step": 2,
+   "counted": 19,
+   "median_s": 4.89,
+   "mean_s": 5.191,
+   "min_s": 4.54,
+   "max_s": 6.71,
+   "first_step_s": 45.39,
+   "meta": "2026-10-29 20:36:03 8b848bda Mer NVIDIA H200"
+  },
+  "fast_s0_warm": {
+   "steps": 21,
+   "counted_from_step": 2,
+   "counted": 19,
+   "median_s": 3.89,
+   "mean_s": 3.817,
+   "min_s": 3.58,
+   "max_s": 3.93,
+   "first_step_s": 23.53,
+   "meta": "2026-10-29 21:23:27 8b848bda Mer NVIDIA H200"
+  },
+  "exact_s1_warm": {
+   "steps": 5,
+   "counted_from_step": 1,
+   "counted": 4,
+   "median_s": 437.368,
+   "mean_s": 520.632,
+   "min_s": 409.061,
+   "max_s": 798.731,
+   "first_step_s": 475.6638948019827,
+   "meta": "2026-10-29 20:39:28 8b848bda Mer NVIDIA H200"
+  },
+  "exact_s0_warm": {
+   "steps": 5,
+   "counted_from_step": 1,
+   "counted": 4,
+   "median_s": 420.725,
+   "mean_s": 420.91,
+   "min_s": 370.723,
+   "max_s": 471.469,
+   "first_step_s": 372.29912287404295,
+   "meta": "2026-10-29 21:26:53 8b848bda Mer NVIDIA H200"
+  }
+ },
+ "ratios": {
+  "s1_warm": {
+   "median": 129.8,
+   "mean": 150.9,
+   "min": 134.1
+  },
+  "s1_exact_warm_vs_model_prev": {
+   "median": 89.4,
+   "mean": 100.3,
+   "min": 90.1
+  },
+  "s0": {
+   "median": 108.2,
+   "mean": 110.3,
+   "min": 103.6
+  }
+ },
+ "cp2k_note": null
+}

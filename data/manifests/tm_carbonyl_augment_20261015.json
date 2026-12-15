@@ -1,0 +1,1047 @@
+{
+ "meta": {
+  "created": "2026-10-15",
+  "purpose": "carbonyl augmentation of the TM training set (pilot F fine-tune)",
+  "source": "tmQM X1-X3, closed shell (S=0), mononuclear 3d, ligand elements H/C/N/O/F/P/S/Cl/Si, not in wave 1",
+  "selection": "terminal M-C-O ligands (M-C < 2.2 A, C-O < 1.25 A), >= 3 CO, <= 40 atoms; all Ni/Co/V; Cr/Fe/Mn: half the most CO-dominated (fewest non-CO atoms), half random <= 35 atoms",
+  "held_out_test": "Ni(CO)4, Cr(CO)6, Fe(CO)5 (special set; tmQM has no homoleptic carbonyls)"
+ },
+ "complexes": {
+  "GOBQIB": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "QETLAG": {
+   "metal": "Mn",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "RALKEY": {
+   "metal": "Mn",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "RIQSAP": {
+   "metal": "Mn",
+   "natoms": 34,
+   "charge": 1,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "NABWIA": {
+   "metal": "Mn",
+   "natoms": 31,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PEHCEM": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "ISEXUC": {
+   "metal": "Mn",
+   "natoms": 28,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "ESIJAS": {
+   "metal": "Mn",
+   "natoms": 35,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "HIVCUN": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "GOBQEX": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "HIVCOH": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "NABWEW": {
+   "metal": "Mn",
+   "natoms": 31,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "VICGIB": {
+   "metal": "Fe",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "NIQCIB": {
+   "metal": "Fe",
+   "natoms": 17,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "BICPEI": {
+   "metal": "Fe",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "YESBOR": {
+   "metal": "Fe",
+   "natoms": 29,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "FURPUD": {
+   "metal": "V",
+   "natoms": 30,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "BEYFEQ": {
+   "metal": "V",
+   "natoms": 35,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "GINYEH": {
+   "metal": "V",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "IVOXIB": {
+   "metal": "V",
+   "natoms": 39,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "DIXFUL": {
+   "metal": "V",
+   "natoms": 25,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "DICGEB": {
+   "metal": "V",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "JUFQIK": {
+   "metal": "Cr",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "JITREK": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "QONTIW": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "VOWRAA": {
+   "metal": "Cr",
+   "natoms": 21,
+   "charge": -1,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "RIQPUC": {
+   "metal": "Cr",
+   "natoms": 18,
+   "charge": -1,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "KAMSUM": {
+   "metal": "Cr",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "KOZROG": {
+   "metal": "Cr",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "YAMJEC": {
+   "metal": "Cr",
+   "natoms": 27,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "HEVBEP": {
+   "metal": "Cr",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "IQIKOJ": {
+   "metal": "Cr",
+   "natoms": 32,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PCTXCR": {
+   "metal": "Cr",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "TUKSOI": {
+   "metal": "Cr",
+   "natoms": 16,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "KOZSOH": {
+   "metal": "Cr",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "ZIJZOH": {
+   "metal": "Cr",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "GIWNEH": {
+   "metal": "Cr",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "IQIKUP": {
+   "metal": "Cr",
+   "natoms": 30,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "XIDWUD": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "PCTHFC": {
+   "metal": "Cr",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "YUBTUK": {
+   "metal": "Cr",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "KUJTOY": {
+   "metal": "Cr",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "ULANIF": {
+   "metal": "Cr",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "TACCRC": {
+   "metal": "Cr",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "KEWGIC": {
+   "metal": "Cr",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "TALRON": {
+   "metal": "Cr",
+   "natoms": 28,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "BZCRCO": {
+   "metal": "Cr",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "BIVTOP": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "GIWNUX": {
+   "metal": "Cr",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "LAWLEA": {
+   "metal": "Cr",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "PESGAV": {
+   "metal": "Cr",
+   "natoms": 34,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CCRTOL": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "JILVAB": {
+   "metal": "Cr",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "EJELOU": {
+   "metal": "Cr",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CICMIK": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "EFOTUO": {
+   "metal": "Cr",
+   "natoms": 26,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "EGEDAV": {
+   "metal": "Cr",
+   "natoms": 34,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "IWOMUC": {
+   "metal": "Cr",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "FANXEZ": {
+   "metal": "Cr",
+   "natoms": 32,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "QONTES": {
+   "metal": "Cr",
+   "natoms": 20,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "SIHNIG": {
+   "metal": "Cr",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "JUPTAP": {
+   "metal": "Cr",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CANXAQ": {
+   "metal": "Cr",
+   "natoms": 26,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MAHWAV": {
+   "metal": "Cr",
+   "natoms": 35,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "YOMGOW": {
+   "metal": "Cr",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "SAKSUS": {
+   "metal": "Cr",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "BOCMIR": {
+   "metal": "Cr",
+   "natoms": 27,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MEGSIA": {
+   "metal": "Mn",
+   "natoms": 28,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "HIVDIC": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "HOHFEP": {
+   "metal": "Mn",
+   "natoms": 29,
+   "charge": 1,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "UMOXUP": {
+   "metal": "Mn",
+   "natoms": 32,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PEHBEL": {
+   "metal": "Mn",
+   "natoms": 20,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PEHCIQ": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "QOTNAO": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": 1,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "SAYGIK": {
+   "metal": "Mn",
+   "natoms": 35,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PEHDEN": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "HIVFAW": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "QOTNES": {
+   "metal": "Mn",
+   "natoms": 22,
+   "charge": 1,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "TAMDAM": {
+   "metal": "Mn",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "SILYOC": {
+   "metal": "Mn",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "ZEYYOT": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "MOFTUX": {
+   "metal": "Mn",
+   "natoms": 15,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "VIPGEG": {
+   "metal": "Mn",
+   "natoms": 32,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "REVJOR": {
+   "metal": "Mn",
+   "natoms": 28,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "YOGBOO": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "LIWZOJ": {
+   "metal": "Mn",
+   "natoms": 20,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "AGAYOX": {
+   "metal": "Mn",
+   "natoms": 31,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MEGSOG": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "JOGLEX": {
+   "metal": "Mn",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CIMGOU": {
+   "metal": "Mn",
+   "natoms": 30,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CIDDAU": {
+   "metal": "Mn",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "VAQGUR": {
+   "metal": "Mn",
+   "natoms": 29,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "LIXBEC": {
+   "metal": "Mn",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 5,
+   "split": "train_augment"
+  },
+  "UMOXID": {
+   "metal": "Mn",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "YIPYII": {
+   "metal": "Mn",
+   "natoms": 16,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "DIRHIX": {
+   "metal": "Fe",
+   "natoms": 13,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "WAJPAA": {
+   "metal": "Fe",
+   "natoms": 23,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "YAMDEW": {
+   "metal": "Fe",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "NAQVOQ": {
+   "metal": "Fe",
+   "natoms": 35,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PYDTCI": {
+   "metal": "Fe",
+   "natoms": 20,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "JAKBAY": {
+   "metal": "Fe",
+   "natoms": 20,
+   "charge": -1,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "YINPOD": {
+   "metal": "Fe",
+   "natoms": 25,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MTPOFE": {
+   "metal": "Fe",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "SESLUX": {
+   "metal": "Fe",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CAFTIM": {
+   "metal": "Fe",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "JULFAX": {
+   "metal": "Fe",
+   "natoms": 27,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "TCIMFE": {
+   "metal": "Fe",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "QERLII": {
+   "metal": "Fe",
+   "natoms": 28,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MAMSAU": {
+   "metal": "Fe",
+   "natoms": 27,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "SUTXEK": {
+   "metal": "Fe",
+   "natoms": 20,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CMXPFE": {
+   "metal": "Fe",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "CPDOFE": {
+   "metal": "Fe",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "KIFFAG": {
+   "metal": "Fe",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "KAMKAK": {
+   "metal": "Fe",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "YAMTEL": {
+   "metal": "Fe",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "OFUQEL": {
+   "metal": "Fe",
+   "natoms": 29,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "OQOLUC": {
+   "metal": "Fe",
+   "natoms": 34,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "KEGDAD": {
+   "metal": "Fe",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "ACAZFE": {
+   "metal": "Fe",
+   "natoms": 26,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "FISBIS": {
+   "metal": "Fe",
+   "natoms": 24,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "CYHXCF": {
+   "metal": "Fe",
+   "natoms": 22,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PIYPAO": {
+   "metal": "Fe",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "REHZEK": {
+   "metal": "Fe",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MXNBFE": {
+   "metal": "Fe",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "CPFEFP": {
+   "metal": "Fe",
+   "natoms": 17,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "NIQCAT": {
+   "metal": "Fe",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "ACUZII": {
+   "metal": "Fe",
+   "natoms": 23,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "PRNFEB": {
+   "metal": "Fe",
+   "natoms": 32,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "ZEJGON": {
+   "metal": "Fe",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "CPFEHQ": {
+   "metal": "Fe",
+   "natoms": 17,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "XUPWAG": {
+   "metal": "Fe",
+   "natoms": 27,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "MILNUQ": {
+   "metal": "Fe",
+   "natoms": 16,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "PYZTCI": {
+   "metal": "Fe",
+   "natoms": 19,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "TCDCSF": {
+   "metal": "Fe",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "AZEPFE": {
+   "metal": "Fe",
+   "natoms": 21,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "FURROZ": {
+   "metal": "Fe",
+   "natoms": 15,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "RURKOE": {
+   "metal": "Co",
+   "natoms": 27,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "JEBNIN": {
+   "metal": "Co",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "DEDBIY": {
+   "metal": "Co",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "JASFOZ": {
+   "metal": "Co",
+   "natoms": 40,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "PAPYEK": {
+   "metal": "Co",
+   "natoms": 33,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "FAJXOD": {
+   "metal": "Co",
+   "natoms": 36,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "OGUBEX": {
+   "metal": "Co",
+   "natoms": 27,
+   "charge": 1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "QAQBIV": {
+   "metal": "Co",
+   "natoms": 31,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "PIFFEP": {
+   "metal": "Co",
+   "natoms": 36,
+   "charge": 0,
+   "n_co": 4,
+   "split": "train_augment"
+  },
+  "ROCQUV": {
+   "metal": "Ni",
+   "natoms": 18,
+   "charge": -1,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "BOFNOC": {
+   "metal": "Ni",
+   "natoms": 40,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  },
+  "KEXVEQ": {
+   "metal": "Ni",
+   "natoms": 18,
+   "charge": 0,
+   "n_co": 3,
+   "split": "train_augment"
+  }
+ }
+}
