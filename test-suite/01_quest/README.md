@@ -58,7 +58,8 @@ is counted:
     python scripts/summarize_quest_more_roots.py $E/triplet_k12.states.csv \
         --rows $E/more_roots/triplet_co_cyclazine_r30.rows.jsonl --csv $E/triplet_k12.more_roots.csv
 
-The fine-tuned model: the ten-root commands with `M1_MODEL=m1pt_joint` (`expected/m1pt_*`).
+The fine-tuned model: the ten-root commands with `M1_MODEL=m1pt_joint` (`expected/m1pt_*`), after sourcing
+`test-suite/common/env.sh` again.
 
 ## Expected results
 

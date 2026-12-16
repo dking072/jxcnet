@@ -276,6 +276,7 @@ def test_saved_tensor_audit_attributes_block_storage_without_tensor_copies(
     monkeypatch,
 ) -> None:
     monkeypatch.setenv("NAO_EQUIFORMER_SAVED_TENSOR_AUDIT", "1")
+    monkeypatch.delenv("NAO_EQUIFORMER_CHECKPOINT_BLOCKS", raising=False)   # test-suite/common/env.sh sets it
     adapter = _tiny_adapter(59)
     numbers = torch.tensor([8, 1, 1])
     positions = torch.tensor(

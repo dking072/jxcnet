@@ -4,6 +4,8 @@
 #   M1_MODEL : key of the organic model's checkpoint in checkpoints.json (default m1_joint_6k; m1pt_joint for the
 #              fine-tuned model); sets M1_CKPT
 #   M1_J_GRID: another learned J grid file for the selected checkpoint (optional)
+# M1_CKPT and MLES_J_GRID are fixed when this file is sourced: after changing M1_MODEL, source it again, or the run
+# keeps the previous model's J grid (no error, but wrong results).
 : "${CKPT_DIR:?set CKPT_DIR to the directory with the checkpoints}"
 : "${PY:=python}"
 export PYTHONPATH=$PWD:$PWD/third_party/equiformer_v3${PYTHONPATH:+:$PYTHONPATH}

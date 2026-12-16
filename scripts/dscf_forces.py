@@ -607,6 +607,7 @@ def gmtkn_category(r):
 
 def summarize(a):
     outdir = Path(a.output_dir)
+    outdir.mkdir(parents=True, exist_ok=True)
     printed = {}
     if a.gmtkn:
         rows = [r for f in a.gmtkn.split(",") for r in map(json.loads, Path(f).read_text().splitlines())
