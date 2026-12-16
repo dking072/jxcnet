@@ -1,4 +1,5 @@
 """The fused FP64 rVV10 (scripts/periodic_rvv10_fused.py) against the line-by-line CP2K port (NumPy reference)."""
+import os
 from pathlib import Path
 
 import numpy as np
@@ -7,7 +8,10 @@ import torch
 
 pytestmark = pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA")
 
+# the training layout, else the model file of checkpoints.json (m2_rvv10_kernel) in CKPT_DIR
 KERNEL = Path(__file__).resolve().parents[1] / "runs/pbeh40_k0/rVV10_kernel_table.dat"
+if not KERNEL.exists() and os.environ.get("CKPT_DIR"):
+    KERNEL = Path(os.environ["CKPT_DIR"]).expanduser() / "m2_rvv10_kernel.dat"
 
 
 def _density(lattice, mesh, seed):

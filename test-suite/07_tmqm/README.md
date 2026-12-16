@@ -47,6 +47,10 @@ forces of the open-shell states:
         --output dscf.json
     python -m scripts.dscf_forces tm-model $CKPT_DIR/m3_joint_jlevel_w3.pt --transfer <transfer labels> \
         --output forces.jsonl
+    # the reduced state of GUYJES, whose SCF stops at a residual of 2.7e-6 in the run above and is left out there
+    python -m scripts.dscf_forces tm-model $CKPT_DIR/m3_joint_jlevel_w3.pt --transfer <transfer labels> \
+        --only GUYJES:red --scf-tolerance 3e-6 --output forces_guyjes_red.jsonl
+    python -m scripts.dscf_forces summarize --tm forces.jsonl,forces_guyjes_red.jsonl --output-dir summary   # later files win
 
 `--shard i/n` splits a set over GPUs, `--max-atoms N` restricts it to complexes of at most N atoms, and every script
 resumes from its `--output`. Tables: `scripts/summarize_tm_transfer.py tda|dscf|ground`, `scripts/dscf_forces.py

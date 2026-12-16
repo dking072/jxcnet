@@ -85,7 +85,7 @@ def main():
         context_options, solver = dict(one_electron=options["one_electron"]), options["solver"]
         scf_options = dict(lindep_threshold=options.get("lindep"))
         timed_options = dict(keep_force_graph=True)     # the S1 force Lagrangian reuses the context's graph
-    records = Records(use_extension=True)
+    records = None if a.teacher_dir else Records(use_extension=True)
     rows, failures = [], []
     paths = sorted(a.references.glob("*.npz"))
     paths = paths[a.start:]

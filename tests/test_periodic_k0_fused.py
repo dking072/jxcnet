@@ -1,13 +1,17 @@
 """scripts/periodic_k0_fused.py (PeriodicPairRIK0 ``fused``): the pair-block K0 contraction and its adjoint against the
 per-centre batch contraction (batch metrics from the pair pool) on a small triclinic two-water cell, whose
 neighbourhoods hold several images of one atom; and the fused plan through the helper's pack / unpack."""
+import os
 from pathlib import Path
 
 import numpy as np
 import pytest
 
 torch = pytest.importorskip("torch")
+# the training layout, else the model file of checkpoints.json (m2_k0_tables) in CKPT_DIR
 TABLES = Path(__file__).resolve().parents[1] / "runs/pbeh40_k0/pair_ri_k0_gth_dzvp_b17.pt"
+if not TABLES.exists() and os.environ.get("CKPT_DIR"):
+    TABLES = Path(os.environ["CKPT_DIR"]).expanduser() / "m2_k0_tables.pt"
 pytestmark = [pytest.mark.skipif(not torch.cuda.is_available(), reason="CUDA"),
               pytest.mark.skipif(not TABLES.exists(), reason="K0 tables")]
 

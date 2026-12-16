@@ -27,7 +27,7 @@ J. Chem. Phys. 138, 074506 (2013).
           test-suite/06_hydrated_electron/inputs/deposited_frames01.extxyz si_frames.npz
 
 - Model files `m2c2oo_xc`, `m2c2oo_x`, `m2_k0_tables` and `m2_rvv10_kernel` (`checkpoints.json`) and the architecture
-  file `common/inputs/m2_architecture_w64-qualify-o16-h8-a110.json`.
+  file `test-suite/common/inputs/m2_architecture_w64-qualify-o16-h8-a110.json`.
 
 ## Commands
 
@@ -36,7 +36,7 @@ Water model, equilibration and then production (the same command continues from 
     python -m scripts.pbeh40_fast_md si_frames.npz --si-id 0 --masses cp2k --thermostat bussi --temperature 300 \
         --dipole-every 2 --checkpoint-every 20 --output production_300K \
         --checkpoint <m2c2oo_xc> --exchange-checkpoint <m2c2oo_x> --k0-tables <m2_k0_tables> \
-        --rvv10-kernel <m2_rvv10_kernel> --architecture-config common/inputs/m2_architecture_w64-qualify-o16-h8-a110.json \
+        --rvv10-kernel <m2_rvv10_kernel> --architecture-config test-suite/common/inputs/m2_architecture_w64-qualify-o16-h8-a110.json \
         --steps 4000 --tau-fs 100          # then the same with --steps 48000 --tau-fs 1000
 
 CP2K, in restart segments on 48-core nodes:
@@ -50,7 +50,7 @@ Analysis:
     python -m scripts.water_spectra --model production_300K --teacher teacher.npz --output spectra.json \
         --skip-ps 3 --plot-dir plots --exp-ir tex/paper/figures/data/water_ir_bertie_lan_1996.dat
     python -m scripts.water_test5_expected --spectra spectra.json --model-md production_300K \
-        --out test-suite/05_water/expected
+        --out results          # not test-suite/05_water/expected, which holds the deposited files
 
 ## Expected results
 

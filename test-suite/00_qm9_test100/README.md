@@ -40,7 +40,12 @@ Excited states (five TDA roots, analytic S₁ and S₂ gradients, grid level 4):
     python -m scripts.compare_qm9_excited_forces $M1_CKPT tda_reference --linear \
         --states 1 2 --teacher-dir teacher_bank/records --output m1_qm9_test100_excited.json
 
-The fine-tuned model: the same two commands with `M1_MODEL=m1pt_joint` (`expected/m1pt_*`).
+The fine-tuned model: the same two commands with `M1_MODEL=m1pt_joint` (`expected/m1pt_*`); source
+`test-suite/common/env.sh` again after changing `M1_MODEL`, since it sets the model's J grid when it is sourced.
+
+The model step takes its molecules from the reference directory and always solves five roots, so it has neither
+`--roots` nor `--only`; `--teacher-dir` points it at the ground-state records (without it, it looks for the training
+banks under `datasets/`, which are not distributed).
 
 The ground-state run reports, per molecule, the S₀ force error, the errors of the Fock-matrix blocks in the
 reference's canonical orbitals, and the HOMO and LUMO errors. The excited-state run reports, per state, the error of
@@ -52,12 +57,18 @@ Where roots lie close together, the force of a single adiabatic state depends on
 gap error changes; the force averaged over the cluster of near-degenerate states does not. Clusters are consecutive
 reference roots less than 0.2 eV apart.
 
-    python -m scripts.generate_qm9_tda_force_reference qm9_test100_geometries.json --output teacher_s3 \
-        --states 1 2 3 --roots 5 --grid-level 4
+    python -m scripts.generate_qm9_tda_force_reference test-suite/00_qm9_test100/inputs/qm9_test100_geometries.json \
+        --output teacher_s3 --states 1 2 3 --roots 5 --grid-level 4
     python -m scripts.compare_qm9_excited_forces $M1_CKPT teacher_s3 --linear --states 1 2 3 \
-        --save-forces forces_s3 --output model_s3.json
-    # the same with --states 1 2 3 4 5 --roots 6 --only <the 19 molecules whose S2 cluster reaches S4>
-    #   -> teacher_s5, forces_s5, model_s5.json
+        --teacher-dir teacher_bank/records --save-forces forces_s3 --output model_s3.json
+    # S1-S5 of the 19 molecules whose S2 cluster reaches S4
+    python -m scripts.generate_qm9_tda_force_reference test-suite/00_qm9_test100/inputs/qm9_test100_geometries.json \
+        --output teacher_s5 --states 1 2 3 4 5 --roots 6 --grid-level 4 \
+        --only qm9_005520 qm9_005539 qm9_011712 qm9_015283 qm9_017706 qm9_041542 qm9_048193 qm9_053598 \
+               qm9_053664 qm9_056909 qm9_078822 qm9_080188 qm9_091755 qm9_099426 qm9_100694 qm9_105452 \
+               qm9_109802 qm9_123161 qm9_132007
+    python -m scripts.compare_qm9_excited_forces $M1_CKPT teacher_s5 --linear --states 1 2 3 4 5 \
+        --teacher-dir teacher_bank/records --save-forces forces_s5 --output model_s5.json
     python -m scripts.analyze_qm9_state_pairs model_s3.json model_s5.json --forces forces_s3 forces_s5 \
         --output m1_qm9_test100_state_clusters.json
 
